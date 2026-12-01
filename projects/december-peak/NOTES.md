@@ -22,3 +22,11 @@
 ## Edit
 - Hook full-screen (indoor track), slams SEASON OVER / NO BUSINESS / IT'S OVER, flow RUN DECENT → RUN CRAZY → IT'S OVER, counter 20.79, signs board (spikes for months / skipping accels / skipping hard days / only block days), poll DID YOU PEAK IN DECEMBER?
 - "Xcellar" in the transcript is captioned as "accels" (best guess).
+
+## Delivered / posted (1 Dec 2026)
+- Export `exports/december_peak_tiktok_hq.mp4`: 1:03.4, CRF 16, 162 MB (LFS), −14.1 LUFS, SSIM 0.990 vs master.
+- Dropbox `/TikTok Exports/`: video + both covers, content_hash verified.
+- YouTube Short: https://www.youtube.com/watch?v=7onods2eXNo
+- Instagram trial reel (@e.diamondz, MANUAL): https://www.instagram.com/reel/DgZRKX0NGIs/
+- Facebook Page E.Diamondz: reel video_id 1121985777132328.
+- TikTok (auto-posted via vidIQ): https://www.tiktok.com/@erinspiderbrown/video/7714208683793861901
