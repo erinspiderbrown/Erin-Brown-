@@ -23,3 +23,4 @@ Talk 67.0 s raw, 61.9 s tight. Owner's clips (lift, two 720p races) upscaled fro
 - TikTok + YouTube: scheduled for 11:00 UTC via vidIQ post 0c6f09b1-4e63-4e38-a511-6277d45cf636
 - Instagram trial reel + Facebook Page: posted at 6:00 a.m. ET by a send_later reminder (vidIQ/Composio can't schedule them)
 - Dropbox: /TikTok Exports/adaejah_hodge_tiktok.mp4 + thumbs
+- Owner then said "Post a video on all platforms" (~2 a.m. ET): Instagram trial reel https://www.instagram.com/reel/DgZYs0shwD8/ and Facebook reel video_id 1361134819365372 posted then. YouTube https://www.youtube.com/watch?v=LDiGTW0P35g uploaded (publish time 6 a.m. ET); TikTok locked to 6 a.m. ET (vidIQ can't move a scheduled post).
