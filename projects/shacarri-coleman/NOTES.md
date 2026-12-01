@@ -50,5 +50,9 @@
 - **"Less than two years out from an Olympic year":** LA28 is about 19–20 months away. Fine.
 - **Format change (owner, 25 Nov):** this is the first video with no slam/keyword text that repeats the captions. Big text is only checked facts: boards, counter, pin, poll and the soundbite badge.
 
-## Posts
-- (pending)
+## Posts (Dec 1, 2026; owner chose "Post + always auto-post")
+- TikTok (Erin Spider Brown): https://www.tiktok.com/@erinspiderbrown/video/7714226578057727245
+- YouTube Short (@theerinbrowntv): https://www.youtube.com/watch?v=1vSS9XHMmuA
+- Instagram trial reel (@e.diamondz, MANUAL): https://www.instagram.com/reel/DgZZAM1BiHK/
+- Facebook Page E.Diamondz reel: https://www.facebook.com/reel/1720296179488394/
+- Dropbox /TikTok Exports/: video + both covers, content hashes verified
