@@ -187,7 +187,7 @@
    "type": "split",
    "start": 60.35,
    "broll": {
-    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/athlosA_hd.mp4",
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/athlosF_hd.mp4",
     "ss": 0,
     "focus": [
      0.5,
@@ -212,10 +212,22 @@
    "start": 68.13,
    "broll": {
     "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/athlosB_hd.mp4",
-    "ss": 1.5,
+    "ss": 0,
     "focus": [
      0.55,
      0.4
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 70.88,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/interview.mov",
+    "ss": 40.0,
+    "focus": [
+     0.55,
+     0.35
     ]
    }
   },
@@ -248,7 +260,7 @@
    "start": 83.38,
    "broll": {
     "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/athlosA_hd.mp4",
-    "ss": 4.0,
+    "ss": 0,
     "focus": [
      0.6,
      0.45

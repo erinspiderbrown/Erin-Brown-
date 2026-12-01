@@ -27,7 +27,7 @@ D = lambda kind, t, dur, **k: {'type': 'data', 'kind': kind, 't': round(t, 2), '
 
 SHA, COLE, FLOWERS = B('p1.jpg'), B('p2.jpg'), B('p3.jpg')
 INT = B('interview.mov')                       # their 1080p sit-down interview (B-roll inside it too)
-RACE, RACE2 = B('athlosA_hd.mp4'), B('athlosB_hd.mp4')   # Athlos London 2026, upscaled from 720p
+RACE, RACE2, FINISH = B('athlosA_hd.mp4'), B('athlosB_hd.mp4'), B('athlosF_hd.mp4')   # Athlos London 2026, upscaled from 720p
 
 t_star, t_less, t_this, t_only, t_since = at('star athletics'), at('we less than'), at('this is christian'), at('he only been'), at("but since he's")
 t_guest = next(x['s'] for x in W if x.get('guest')); t_seen = at("we've seen christian")
@@ -51,12 +51,13 @@ segs = [
     split(t_first - 0.05, INT, 0.3, 0.45, ss=2.5),
     full(t_never - 0.05, FLOWERS, 0.6, 0.35, hit=True),
     split(t_carter - 0.05, SHA, 0.5, 0.3),
-    split(t_fresh - 0.05, RACE, 0.5, 0.45),
+    split(t_fresh - 0.05, FINISH, 0.5, 0.45),
     split(t_dallas - 0.05, INT, 0.3, 0.4, ss=58.0),
-    split(t_melissa - 0.05, RACE2, 0.55, 0.4, ss=1.5),
+    split(t_melissa - 0.05, RACE2, 0.55, 0.4),
+    split(t_comp + 1.2, INT, 0.55, 0.35, ss=40.0),
     split(t_know - 0.05, FLOWERS, 0.55, 0.45),
     full(t_next - 0.05, SHA, 0.5, 0.35),
-    split(t_change - 0.05, RACE, 0.6, 0.45, ss=4.0),
+    split(t_change - 0.05, RACE, 0.6, 0.45),
 ]
 gfx = [
     M('board', 0.4, t_less - 0.5, title='REPORTED: LEAVING STAR ATHLETICS',
