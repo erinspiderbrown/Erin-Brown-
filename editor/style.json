@@ -16,14 +16,13 @@
   "seam_soft": 46,
   "seam_shadow": 0.55,
   "seam_hairline": 0.22,
-  "voice_chain": "polish",
+  "voice_chain": "original",
   "graphic_sfx": false,
   "hit_sfx": false,
   "extra_sfx_on": false,
   "whoosh_level": 0.24,
   "split_swipes": true,
+  "face_grade": "vignette=PI/6",
   "sfx_min_gap": 3.0,
-  "name_tags": false,
-  "stamps": false,
-  "master_crf": 12
+  "name_tags": false
 }

@@ -15,6 +15,7 @@ def run(cmd):
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode:
         err = '\n'.join(l for l in r.stderr.splitlines() if len(l) < 600)   # skip ffmpeg's echo of huge filtergraphs
+        open('/tmp/claude-0/-home-user-Erin-Brown-/86462db5-48b3-5b35-8962-db876d3ef862/scratchpad/last_failed_cmd.txt', 'w').write('\n'.join(cmd))
         sys.exit(f"FAILED: {' '.join(cmd)[:400]}...\n{err[-3000:]}")
 
 IMG = ('.jpg', '.jpeg', '.png', '.webp', '.heic')
@@ -65,6 +66,7 @@ def check_sources(plan, min_short=1080):
     bad = []
     for s in plan['segments']:
         w, h = probe(s['broll']['src'])
+        if s['type'] == 'split' and (w, h) == (W, HALF): continue     # cinefx split-size shot: exactly the bottom half, nothing enlarged
         if min(w, h) < min_short: bad.append(f"  B-roll {os.path.basename(s['broll']['src'])}: {w}x{h}")
     fw, fh = probe(plan['face']['src'])
     if min(fw, fh) < min_short: print(f"WARNING: talking-head source is only {fw}x{fh}")
@@ -96,9 +98,9 @@ def render_segment(plan, seg, a, b, out):
     fss = plan['voice_ss'] + a                 # face stays lip-synced to voice
     bss = max(0.0, br['ss'] + (a - seg['start']))
     dur = b - a
-    # owner, Nov 18, 2026: "besides the little darkened edges, don't alter the quality of the talking head video". Vignette only:
-    # no denoise, sharpen, eq or colour grade (replaces the Nov 14 "option A" cleanup).
-    grade = plan.get('face_grade', 'vignette=PI/6')
+    # Owner (Nov 18, 2026): the talking head is already high quality. Nothing but the dark-edge vignette touches it:
+    # no denoise, sharpen, contrast, saturation or colour. Any other filter in face_grade is dropped.
+    grade = ','.join(f for f in plan.get('face_grade', 'vignette=PI/6').split(',') if f.strip().startswith('vignette')) or 'vignette=PI/6'
     bpush = 0.10 if is_img(br['src']) else 0.04
     if seg['type'] == 'split':
         zt = [f"{k-1}*min(1,(t+{a:.3f}-{z0})/0.12)*between(t+{a:.3f},{z0},{z1})" for z0, z1, k in plan.get('zooms', [])
@@ -117,47 +119,22 @@ def render_segment(plan, seg, a, b, out):
             shade = soft_seam_asset(plan)
             hl = float(plan.get('seam_hairline', 0.22))
             fc = (f"[0:v]{cover(W, HALF, face.get('crop'), focus=ffoc, zexpr='+'.join(zt) or None)},{grade}[f];"
-                  f"[1:v]{cover(W, HALF, br.get('crop'), bpush, dur, focus=bfoc, src_wh=probe(br['src']))}[b];"
+                  f"[1:v]{cover(W, HALF, br.get('crop'), bpush, dur, focus=bfoc, src_wh=probe(br['src']))}{'' if br.get('nograde') or not plan.get('broll_grade') else ',' + plan['broll_grade']}[b];"
                   f"[f][b]vstack[t2];[2:v]format=rgba[sh];[t2][sh]overlay=0:{HALF}-h/2:shortest=1,"
                   f"drawbox=y={HALF-1}:w={W}:h=2:color=white@{hl}:t=fill,fps={FPS},format=yuv420p[v]")
             extra = ['-loop', '1', '-t', f'{dur:.3f}', '-i', shade]
-    elif br.get('fit') == 'frame':
-        # "framed" full screen (owner's preference over blurred fill): the whole shot (older/retro video or a wide photo)
-        # sits uncropped in a band across the middle; the space above and below is filled with REAL content - other
-        # high-res photos of the story with their own slow push - so every part of the 9:16 frame is part of the video.
-        # Graphics/captions land on the panels as usual. broll keys: top/bottom = {src, focus}.
-        sw, sh = probe(br['src'])
-        if br.get('crop'): sw, sh = br['crop'][0], br['crop'][1]
-        bh = min(round(W * sh / sw / 2) * 2, H - 2 * 360)          # band height (keep >= 360px panels)
-        ph = (H - bh) // 4 * 2; ph2 = H - bh - ph                   # even panel heights (yuv420p drops odd rows)
-        tp, bt = br['top'], br['bottom']
-        def pin(i, p, h, push):
-            ip = (['-loop', '1', '-framerate', str(FPS), '-t', f'{dur:.3f}', '-i', p['src']] if is_img(p['src'])
-                  else ['-ss', f"{p.get('ss', 0):.3f}", '-t', f'{dur:.3f}', '-i', p['src']])
-            return ip, (f"[{i}:v]{cover(W, h, p.get('crop'), push, dur, focus=tuple(p.get('focus', (0.5, 0.5))), src_wh=probe(p['src']))},"
-                        f"eq=brightness=-0.05:saturation=1.05[p{i}]")
-        i2, f2 = pin(2, tp, ph, 0.08); i3, f3 = pin(3, bt, ph2, 0.08)
-        fc = (f"{f2};{f3};[1:v]{cover(W, bh, br.get('crop'), 0.04 if is_img(br['src']) else 0.0, dur, seg.get('punch', 0.06), src_wh=(sw, sh))}[mid];"
-              f"[p2][mid][p3]vstack=3,"
-              f"drawbox=y={ph-3}:w={W}:h=6:color=white@0.92:t=fill,drawbox=y={ph+bh-3}:w={W}:h=6:color=white@0.92:t=fill,"
-              f"fps={FPS},format=yuv420p[v]")
-        extra = i2 + i3
-    elif br.get('fit') == 'blur':
-        # "blurred fill" (owner-approved for older / lower-res / wide footage): the WHOLE shot shows, uncropped and
-        # centred, over a blurred, darkened, zoomed copy of itself, so the 9:16 frame is still filled edge to edge.
-        sw, sh = probe(br['src'])
-        if br.get('crop'): sw, sh = br['crop'][0], br['crop'][1]
-        fw, fh = (W, round(W * sh / sw / 2) * 2) if sw / sh >= W / H else (round(H * sw / sh / 2) * 2, H)
-        c = br.get('crop')
-        fc = (f"[1:v]split[s1][s2];"
-              f"[s1]{cover(W, H, c, 0.06, dur, focus=tuple(br.get('focus', (0.5, 0.5))))},gblur=sigma=38,eq=brightness=-0.10:saturation=1.15[bg];"
-              f"[s2]{cover(fw, fh, c, 0.05 if is_img(br['src']) else 0.0, dur, seg.get('punch', 0.06), src_wh=(sw, sh))}[fg];"
-              f"[bg][fg]overlay=(W-w)/2:(H-h)/2,fps={FPS},format=yuv420p[v]")
-        extra = []
+    elif seg['type'] == 'face':                # v2 style: full-screen talking head (vertical crop of the 4K take), lip-synced
+        fv = plan['face_v']
+        zt = [f"{k-1}*min(1,(t+{a:.3f}-{z0})/0.12)*between(t+{a:.3f},{z0},{z1})" for z0, z1, k in plan.get('zooms', []) if z1 > a and z0 < b]
+        drift = f"0.035*max(0,t+{a - seg['start']:.3f})/{max(0.1, seg.get('_len', dur)):.3f}"      # slow push-in across the segment
+        fc = (f"[2:v]{cover(W, H, None, focus=tuple(fv.get('focus', (0.5, 0.4))), zexpr='+'.join(zt + [drift]))},{grade},fps={FPS},format=yuv420p[v]")
+        extra = ['-ss', f'{fss:.3f}', '-t', f'{dur:.3f}', '-i', fv['src']]
     else:
         c = br.get('fullcrop', br.get('crop'))
-        fc = (f"[1:v]{cover(W, H, c, 0.12 if is_img(br['src']) else 0.06, dur, seg.get('punch', 0.10), tuple(br.get('focus', (0.5, 0.5))), src_wh=probe(br['src']))},"
-              f"fps={FPS},format=yuv420p[v]")
+        bg = '' if br.get('nograde') or not plan.get('broll_grade') else ',' + plan['broll_grade']
+        push = 0.0 if br.get('nograde') else (0.12 if is_img(br['src']) else 0.06)
+        fc = (f"[1:v]tpad=stop_mode=clone:stop_duration=1.5,{cover(W, H, c, push, dur, seg.get('punch', 0.0 if br.get('nograde') else 0.10), tuple(br.get('focus', (0.5, 0.5))), src_wh=probe(br['src']))}{bg},"
+              f"fps={FPS},format=yuv420p[v]")     # tpad: a clip cut to the segment's exact length still covers the transition overlap
         extra = []
     bin_ = (['-loop', '1', '-framerate', str(FPS), '-t', f'{dur:.3f}', '-i', br['src']] if is_img(br['src'])
             else ['-ss', f'{bss:.3f}', '-t', f'{dur:.3f}', '-i', br['src']])
@@ -197,6 +174,37 @@ def clean(w):
 
 def hex2ass(h):
     h = h.lstrip('#'); return f'&H{h[4:6]}{h[2:4]}{h[0:2]}&'
+
+def cine_caption_events(plan, words, t0, t1):
+    """v2 style: clean white phrase (2-3 words) near the bottom, no karaoke colour; the KEY words (plan 'caption_emph':
+    names, numbers, places) punch in bigger in Anton + gold on their own beat. Position follows the layout:
+    lower third on full-screen face / B-roll, on the seam in the split."""
+    emph = {e.lower() for e in plan.get('caption_emph', [])}; gold = hex2ass(plan.get('caption_accent', '#FFC83D'))
+    segs = plan['segments']
+    def ypos(t):
+        for sg, nx in zip(segs, segs[1:] + [None]):
+            if sg['start'] <= t < (nx['start'] if nx else 1e9): return HALF if sg['type'] == 'split' else int(H * sg.get('cap_y', 0.74))
+        return int(H * 0.74)
+    ev = []
+    ws = [w for w in merge_words(words) if w['e'] > t0 and w['s'] < t1]
+    cs = list(chunks(ws, maxw=3))
+    for ci, c in enumerate(cs):
+        nxt_s = cs[ci + 1][0]['s'] if ci + 1 < len(cs) else t1      # a phrase never overlaps the next one
+        for wi, w in enumerate(c):
+            a = max(w['s'], t0) - t0
+            b = (c[wi + 1]['s'] if wi + 1 < len(c) else min(c[-1]['e'] + 0.2, nxt_s, t1)) - t0
+            if b <= a: continue
+            y = ypos(a)
+            parts = []
+            for i, x in enumerate(c[:wi + 1]):           # words appear as they're said (build-on), never all at once
+                tok = clean(x['w']); key = tok.lower().strip('.,!?')
+                if key in emph:
+                    pop = r'\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)' if i == wi else ''
+                    parts.append(f'{{\\fnAnton\\fs118\\c{gold}{pop}}}{tok}{{\\fnMontserrat ExtraBold\\fs76\\c&HFFFFFF&\\fscx100\\fscy100}}')
+                else:
+                    parts.append(tok)
+            ev.append(f'Dialogue: 5,{ts(a)},{ts(b)},CapC,,0,0,0,,{{\\an5\\pos({W//2},{y})}}' + ' '.join(parts))
+    return ev
 
 def caption_events(words, t0, t1, colors=('#FFE11A',), ypos=None):
     """Word-by-word karaoke: the word being spoken lights up; chunk pops in."""
@@ -267,6 +275,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,{fonts},86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H50000000,0,0,0,0,100,100,1,0,1,6,3,5,40,40,0,1
+Style: CapC,Montserrat ExtraBold,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,4,4,5,40,40,0,1
 Style: Gfx,Arial,10,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
 Style: Num,Anton,170,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,0,0,0,1
 Style: Unit,Bebas Neue,96,{GOLD_ASS.replace('&H','&H00')},&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,0,0,1,0,0,0,1
@@ -278,7 +287,8 @@ Style: Name,Anton,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     t0 = plan['voice_ss']; t1 = t0 + plan['duration']
-    ev = caption_events(words, t0, t1, plan.get('caption_colors', ['#FFE11A']), plan.get('caption_y'))
+    ev = (cine_caption_events(plan, words, t0, t1) if plan.get('caption_style') == 'cine'
+          else caption_events(words, t0, t1, plan.get('caption_colors', ['#FFE11A']), plan.get('caption_y')))
     for g in plan.get('graphics', []):
         if g['type'] in ('data', 'motion', 'clip'): continue
         ev += stat_card(g) if g['type'] == 'stat' else name_card(g)
@@ -310,13 +320,6 @@ POOLS = {
 }
 BANNED_SFX = {'riser', 'riser_synth', 'riser_space_stutter', 'impact_big_cine', 'impact_deep_cine_whoosh',
               'impact_quick_zoom', 'impact_trailer_whoosh_hit', 'air_windy_swoosh'}
-def is_fs(sg):
-    """true full-screen: type 'full' without the framed middle band (fit: frame counts as a framed layout)"""
-    return sg['type'] == 'full' and (sg.get('broll') or {}).get('fit') != 'frame'
-
-def is_framed(sg):
-    return sg['type'] == 'full' and (sg.get('broll') or {}).get('fit') == 'frame'
-
 import random
 def sfx_cues(plan):
     """-> list of (sfx name, time where its PEAK lands, volume, rate)"""
@@ -330,11 +333,11 @@ def sfx_cues(plan):
     for prev, nxt in zip(segs, segs[1:]):
         T = nxt['start']
         if nxt.get('sfx') is False: continue
-        if is_fs(nxt) and not is_fs(prev):
+        if nxt['type'] == 'full' and prev['type'] != 'full':
             wl = float(plan.get('whoosh_level', 0.24))
             add(3 if nxt.get('hit') else 2, [('air', T, wl, 0)] + ([('impact', T + 0.02, 0.26, 0)] if nxt.get('hit') and plan.get('hit_sfx', False) else []))
             last_full = T
-        elif not is_fs(nxt) and is_fs(prev):
+        elif nxt['type'] != 'full' and prev['type'] == 'full':
             if T - last_full >= 6: add(0, [('air_soft', T, 0.20, 0)])
         elif nxt.get('sfx'):
             add(1, [('air_soft', T, 0.2, 0)])
@@ -359,11 +362,12 @@ def sfx_cues(plan):
     for c in (plan.get('extra_sfx', []) if plan.get('extra_sfx_on', False) else []):
         if c[0] in BANNED_SFX: print(f"NOTE: extra_sfx '{c[0]}' is banned (owner: too loud/drawn out), skipped"); continue
         add(1, [(c[0], c[1], c[2], 0)])
+    # owner-requested meme sounds (plan 'meme_sfx': [[name, start_t, vol], ...]) reserve their slot so no whoosh lands near them
+    kept = [(float(c[1]), 99, []) for c in plan.get('meme_sfx', [])]
     # spacing: keep highest-priority moments first, then anything that is >= gap from every kept moment
-    kept = []
     for m in sorted(moments, key=lambda m: (-m[1], m[0])):
         if all(abs(m[0] - k[0]) >= gap for k in kept): kept.append(m)
-    kept.sort(key=lambda m: m[0])
+    kept = [k for k in kept if k[2]]; kept.sort(key=lambda m: m[0])
     # resolve sound names chronologically; never the same file twice in a row
     rot = {k: rng.randrange(len(v)) for k, v in POOLS.items()}
     out, last = [], None
@@ -391,6 +395,8 @@ def choose_transitions(plan):
       split -> split     -> bottom-half swipe (left/right alternating); your face never moves"""
     rot = {'in': ['zoom', 'whip:left', 'spin', 'whip:up'], 'hit': ['flash', 'shake'], 'out': ['whip:down', 'zoom', 'whip:right', 'glitch'],
            'ff': ['whip:left', 'glitch', 'whip:right'], 'ss': ['swipe:left', 'swipe:right']}
+    if plan.get('transition_style') == 'epic':     # B-roll swaps in the split rotate through bigger moves (bottom half only)
+        rot['ss'] = ['swipe:left', 'zoom', 'swipe:right', 'glitch', 'whip:up', 'swipe:left', 'zoom', 'whip:down', 'glitch', 'swipe:right']
     cnt = {k: 0 for k in rot}
     def take(k):
         v = rot[k][cnt[k] % len(rot[k])]; cnt[k] += 1; return v
@@ -398,12 +404,13 @@ def choose_transitions(plan):
     for prev, nxt in zip(segs, segs[1:]):
         if 'transition' in nxt and nxt['transition'] in transitions.DUR or ':' in str(nxt.get('transition', '')):
             spec = nxt['transition']
-        elif is_fs(nxt) and not is_fs(prev): spec = take('hit') if nxt.get('hit') else take('in')
-        elif is_fs(prev) and not is_fs(nxt): spec = take('out')
-        elif nxt['type'] == 'full': spec = take('ff')      # full->full, framed->framed, split->framed
+        elif nxt['type'] == 'full' and prev['type'] != 'full': spec = take('hit') if nxt.get('hit') else take('in')
+        elif nxt['type'] != 'full' and prev['type'] == 'full': spec = take('out')
+        elif nxt['type'] == 'full': spec = take('ff')
         else: spec = take('ss') if plan.get('split_swipes', True) else 'cut'
         k, _, dr = spec.partition(':')
-        out.append((k, dr or None, 'bottom' if k == 'swipe' else None))
+        both_split = prev['type'] == 'split' and nxt['type'] == 'split'
+        out.append((k, dr or None, 'bottom' if (k == 'swipe' or (both_split and k != 'cut')) else None))
     return out
 
 def main(plan_path):
@@ -413,19 +420,13 @@ def main(plan_path):
     style = {k: (os.path.join(here0, v) if k in ('fontsdir', 'sfxdir') and not os.path.isabs(v) else v)
              for k, v in style.items() if not k.startswith('_')}
     plan = {**style, **json.load(open(plan_path))}
+    if not plan.get('name_tags', False):       # owner (Nov 11 2026): no red-box name tags, in any video
+        dropped = [g for g in plan.get('graphics', []) if g['type'] == 'name']
+        plan['graphics'] = [g for g in plan.get('graphics', []) if g['type'] != 'name']
+        if dropped: print(f"NOTE: {len(dropped)} name tag(s) skipped (name_tags is off; the owner doesn't want them)")
     if plan['duration'] < plan.get('min_duration', 0):
         print(f"WARNING: {plan['duration']:.1f}s is under the {plan['min_duration']}s minimum")
     if plan.get('accent'): GOLD_ASS = hex2ass(plan['accent'])
-    # owner, Nov 2026: "those little red name tag[s] at the bottom, I don't like that. Let's exclude those" and the red
-    # stamps are "too cliche". Name tags are dropped and stamps become 'slam' kinetic text unless a plan opts back in.
-    gl = []
-    for g in plan.get('graphics', []):
-        if g['type'] == 'name' and not plan.get('name_tags', False):
-            print(f"NOTE: name tag '{g.get('name')}' skipped (name_tags off)"); continue
-        if g['type'] == 'motion' and g.get('kind') == 'stamp' and not plan.get('stamps', False):
-            g = {**{k: v for k, v in g.items() if k not in ('angle', 'size', 'sub')}, 'kind': 'slam'}
-        gl.append(g)
-    plan['graphics'] = gl
     if not plan.get('skip_res_check'): check_sources(plan, plan.get('min_broll_short_side', 1080))
     wd = plan['workdir']; os.makedirs(wd, exist_ok=True)
     segs = plan['segments']; end = plan['duration']
@@ -435,8 +436,9 @@ def main(plan_path):
     for i, s in enumerate(segs):
         a = max(0.0, s['start'] - PAD) if i else 0.0
         b = min(end, segs[i + 1]['start'] + PAD) if i + 1 < len(segs) else end
-        key = json.dumps([s, round(a, 3), round(b, 3), plan['face'], plan.get('zooms'), plan.get('seam_style'), plan.get('seam_feather'), plan.get('seam_shade'), plan.get('seam_soft'), plan.get('seam_shadow'), plan.get('seam_hairline'),
-                          plan.get('face_grade', 'default-vignette-only-2026-11-18'), plan.get('voice_ss'), plan.get('accent')], sort_keys=True)
+        st = os.stat(plan['face']['src']) if s['type'] == 'split' else None   # split shots depend on the face/top track's content too
+        key = json.dumps([s, round(a, 3), round(b, 3), plan['face'], [st.st_size, int(st.st_mtime)] if st else None, plan.get('zooms'), plan.get('seam_style'), plan.get('seam_feather'), plan.get('seam_shade'), plan.get('seam_soft'), plan.get('seam_shadow'), plan.get('seam_hairline'),
+                          plan.get('face_grade'), plan.get('voice_ss'), plan.get('accent'), plan.get('face_v'), plan.get('broll_grade')], sort_keys=True)
         p = f'{wd}/seg_{hashlib.md5(key.encode()).hexdigest()[:12]}.mp4'
         if not cached(p, b - a): render_segment(plan, s, a, b, p)
         parts.append((p, a, b))
@@ -476,9 +478,7 @@ def main(plan_path):
                     accent2=(plan.get('caption_colors') or ['#FFE11A'])[-1])
         if g['type'] == 'motion': spec['page'] = 'motion.html'
         sp, mov = f'{wd}/data{gi:02d}.json', f'{wd}/data{gi:02d}.mov'
-        # the cache key covers the graphic's code too, so editing motion.html/gfx.html re-renders graphics that use it
-        page_src = open(f"{here}/datagfx/{spec.get('page', 'gfx.html')}", 'rb').read()
-        h12 = hashlib.md5(json.dumps(spec, sort_keys=True).encode() + page_src).hexdigest()[:12]
+        h12 = hashlib.md5(json.dumps(spec, sort_keys=True).encode()).hexdigest()[:12]
         sp, mov = f'{wd}/gfx_{h12}.json', f'{wd}/gfx_{h12}.mov'
         if not cached(mov, g['dur'] - 0.1):
             json.dump(spec, open(sp, 'w'))
@@ -506,95 +506,64 @@ def main(plan_path):
         # natural: no noise reduction (it made the voice watery/muffled), gentle de-mud + air, light 2:1 compression
         'natural': 'highpass=f=70,equalizer=f=320:t=q:w=1.0:g=-1.5,equalizer=f=4500:t=h:w=0.7:g=2,'
                    'acompressor=threshold=-18dB:ratio=2:attack=15:release=200:makeup=1.5',
-        # HOUSE DEFAULT (owner approved Nov 2026, "I like the way the voice sounds. Save that for all of my future videos"):
-        # a light polish that keeps the bass - rumble filter only below 60 Hz (no low cut, no EQ), very gentle noise reduction,
-        # soft de-ess, light 2:1 leveling. Loudness is still set by the static gain below (never turned down).
-        'polish': 'highpass=f=60,afftdn=nr=8:nf=-48:tn=1,deesser=i=0.35:m=0.5:f=0.5,'
-                  'acompressor=threshold=-22dB:ratio=2:attack=8:release=160:makeup=1.5',
-        'original': 'anull',          # the owner's untouched voice (earlier default; heavier EQ/compression took the bass out)
+        'original': 'anull',          # HOUSE DEFAULT: the owner's untouched voice (EQ/compression took the bass out)
         'raw': 'anull',
         'denoise': 'highpass=f=70,afftdn=nf=-40:nr=6,equalizer=f=4500:t=h:w=0.7:g=2,acompressor=threshold=-18dB:ratio=2:attack=15:release=200',
     }
-    vchain = VOICE.get(plan.get('voice_chain', 'polish'), plan.get('voice_chain'))
+    vchain = VOICE.get(plan.get('voice_chain', 'original'), plan.get('voice_chain'))
     ain = ['-ss', str(plan['voice_ss']), '-t', str(end), '-i', plan['face']['src']]
-    if plan.get('voice_chain', 'polish') == 'polish':
-        # Owner, Nov 2026 (Athlete of the Year): "Why is the audio so loud ... and sound so echoed?" His phone takes come in hot
-        # (-10 LUFS, clipping past 0 dBFS); fed straight in, the 2:1 compressor squashed ~7 dB nonstop and lifted the room echo.
-        # Approved fix (A/B in projects/athlete-of-year/voice_before_after.mp3): repair clipped peaks, then trim the take to
-        # -24 LUFS BEFORE the polish so the compressor only touches peaks; the static gain below brings it to -14.
-        m = subprocess.run(['ffmpeg', '-hide_banner', *ain, '-map', '0:a:0', '-af', 'ebur128=peak=sample', '-f', 'null', '-'],
-                           capture_output=True, text=True).stderr
-        raw_i = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', m)[-1]); raw_pk = float(re.findall(r'Peak:\s+(-?[\d.inf]+) dBFS', m)[-1])
-        pre = []
-        if raw_pk > -0.3: pre.append('adeclip=window=55:overlap=75:arorder=8:threshold=10')
-        if raw_i > -24.0: pre.append(f'volume={-24.0 - raw_i:.2f}dB')
-        if pre:
-            vchain = ','.join(pre) + ',' + vchain
-            print(f'voice input: {raw_i:.1f} LUFS, peak {raw_pk:+.1f} dBFS -> ' + ', '.join(p.split('=')[0] for p in pre) + ' before polish')
-    cues = sfx_cues(plan); mix = [f'[0:a]{vchain}[vo]']
+    cues = sfx_cues(plan); memes = plan.get('meme_sfx', [])
+    mix = [f'[0:a]{vchain},asplit=3[vo][vk][vm]' if cues and memes else f'[0:a]{vchain},asplit=2[vo][vk]' if cues else f'[0:a]{vchain},asplit=2[vo][vm]' if memes else f'[0:a]{vchain}[vo]']
     meta = json.load(open(f"{plan['sfxdir']}/sfx.json"))
     for j, (name, t, vol, rate) in enumerate(cues):
         ain += ['-i', f"{plan['sfxdir']}/{name}.wav"]
         st = t - meta[name]['peak'] / rate               # start so the (re-pitched) peak lands on t
         trim = f'atrim=start={-st:.3f},asetpts=PTS-STARTPTS,' if st < 0 else ''
         mix.append(f'[{1+j}:a]asetrate={int(48000*rate)},aresample=48000,{trim}volume={vol:.3f},adelay={int(max(st,0)*1000)}:all=1[s{j}]')
-    # ambience beds (plan "ambience"): quiet looped atmospheres under a stretch of the story (e.g. campfire crackle,
-    # night crickets). Each is levelled to its own target loudness ("lufs", default -34) far below the -14 voice, faded in/out.
-    amb_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'ambience')
-    beds = []
-    for k, a in enumerate(plan.get('ambience', [])):
-        src = f"{amb_dir}/{a['src']}.wav"
-        lm = subprocess.run(['ffmpeg', '-hide_banner', '-i', src, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
-        g = float(a.get('lufs', -34)) - float(re.findall(r'I:\s+(-?[\d.]+) LUFS', lm)[-1])
-        d = a['end'] - a['t']; f = min(float(a.get('fade', 1.0)), d / 2)
-        ain += ['-stream_loop', '-1', '-i', src]
-        mix.append(f"[{1+len(cues)+k}:a]atrim=0:{d:.3f},asetpts=PTS-STARTPTS,aresample=48000,afade=t=in:d={f:.2f},"
-                   f"afade=t=out:st={d-f:.3f}:d={f:.2f},volume={g:.2f}dB,adelay={int(a['t']*1000)}:all=1[b{k}]")
-        beds.append(f'[b{k}]')
-    others = [f'[s{j}]' for j in range(len(cues))] + beds
-    def measure(graph):
-        m = subprocess.run(['ffmpeg', '-hide_banner', *ain, '-filter_complex', graph + ',ebur128=framelog=quiet:peak=sample[a]',
-                            '-map', '[a]', '-f', 'null', '-'], capture_output=True, text=True).stderr
-        return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', m)[-1]), float(re.findall(r'Peak:\s+(-?[\d.inf]+) dBFS', m)[-1])
-    def graph(vg, fg):
-        g = list(mix)
-        if not others: return ';'.join(g) + f';[vo]volume={vg:.2f}dB'
-        g.append(f'[vo]volume={vg:.2f}dB,asplit[vg][key]')
-        # sfx/beds duck briefly under loud words (sidechain on the voice), so they never stack on a voice peak
-        g.append(''.join(others) + f'amix=inputs={len(others)}:normalize=0,volume={fg:.2f}dB[fxr]')
-        g.append('[fxr][key]sidechaincompress=threshold=0.12:ratio=6:attack=3:release=180:makeup=1[fx]')
-        return ';'.join(g) + ';[vg][fx]amix=inputs=2:normalize=0:duration=first'
-    # The voice is judged ON ITS OWN (not the sum with sfx/beds), so the extra sounds can never cause it to be turned down.
-    # NEVER turn the owner's voice down: a take at or above -14 LUFS passes through bit-for-bit (no gain, no limiter);
-    # a quiet take gets one static boost to -14, with a limiter only then.
-    li, vpk = measure(';'.join(mix[:1]) + ';[vo]anull')
-    fxg = 0.0
-    if -14.0 - li > 0.05:
-        gain = -14.0 - li
-        ln = 'alimiter=limit=0.84:attack=5:release=50:level=false'   # -1.5 dBFS: AAC overshoots ~1 dB on transients
-        # the limiter shaves loudness off a peaky take: measure AFTER it and top the static gain up until it lands on -14
-        for _ in range(3):
-            lo = measure(graph(gain, 0.0) + f',{ln}')[0]
-            if abs(-14.0 - lo) < 0.15: break
-            gain += -14.0 - lo
+    # owner asked for these by name and spot (e.g. the vine boom): exact start, no pitch shift; full level in the pause,
+    # ducked only while he's talking so voice + boom never clips (the voice itself stays untouched)
+    for k, (name, t, vol, *ln) in enumerate(memes):   # optional 4th value: play length (s), faded out so it ends before he talks again
+        src = name if os.path.exists(name) else f"{plan['sfxdir']}/{name}.wav"
+        ain += ['-i', src]
+        cut = f',atrim=0:{ln[0]:.3f},afade=t=out:st={max(0, ln[0]-0.12):.3f}:d=0.12' if ln else ''
+        mix.append(f'[{1+len(cues)+k}:a]aresample=48000{cut},volume={vol:.3f},adelay={int(t*1000)}:all=1[m{k}]')
+    if memes: print('meme SFX: ' + ', '.join(f'{m[1]:.2f}s {os.path.basename(m[0])}' + (f' ({m[3]:.2f}s long)' if len(m) > 3 else '') for m in memes))
+    if cues:   # whooshes duck under the voice (sidechain on the SFX bus only), so they never push the voice's peaks up
+        mix.append(''.join(f'[s{j}]' for j in range(len(cues))) + f'amix=inputs={len(cues)}:normalize=0:duration=longest[sb]')
+        mix.append('[sb][vk]sidechaincompress=threshold=0.05:ratio=8:attack=2:release=180[sd]')
+        mixed = '[vo][sd]amix=inputs=2:normalize=0:duration=first'
+    else:
+        mixed = '[vo]anull'
+    if memes:
+        mix.append(''.join(f'[m{k}]' for k in range(len(memes))) + f'amix=inputs={len(memes)}:normalize=0:duration=longest[mb]')
+        mix.append('[mb][vm]sidechaincompress=threshold=0.05:ratio=8:attack=2:release=120[md]')
+        mixed = mixed.replace('[vo][sd]amix=inputs=2', '[vo][sd][md]amix=inputs=3') if cues else '[vo][md]amix=inputs=2:normalize=0:duration=first'
+    m = subprocess.run(['ffmpeg', '-hide_banner', *ain, '-filter_complex', ';'.join(mix + [mixed + ',ebur128=framelog=quiet:peak=sample[a]']),
+                        '-map', '[a]', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    li = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', m)[-1])
+    # one static gain, tone and dynamics untouched. NEVER turn the owner's voice down: a take already at or above
+    # -14 LUFS passes through bit-for-bit (no gain, no limiter); a quiet take is raised, with a limiter only then.
+    gain = max(0.0, -14.0 - li)
+    if gain > 0.05:
+        ln = f'volume={gain:.2f}dB,alimiter=limit=0.89:attack=5:release=50:level=false'
     else:
         # Untouched, except: a take that peaks right at 0 dBFS gets the minimum static trim to a -0.5 dBFS peak.
         # Measured: ffmpeg's AAC encoder squashes full-scale audio (-0.3 dB quieter + audible crunch, residual -27 dB);
         # with 0.5 dB headroom the encode is clean (residual -41 dB) and the level change is below audibility.
-        gain = min(0.0, -0.5 - vpk); ln = 'anull'
-        # ducking keeps the SUM within ~0.2 dB of the voice peak; if it still goes over -0.3 dBFS, turn down the sfx/beds, never the voice
-        while others and fxg > -12 and measure(graph(gain, fxg))[1] > -0.3: fxg -= 1.5
-    print(f'voice: {li:.1f} LUFS, peak {vpk:.1f} dBFS, static gain {gain:+.2f} dB' + (', limiter' if gain > 0.05 else ', no limiter')
-          + (f'; sfx/beds {fxg:+.1f} dB to avoid clipping' if fxg else ''))
-    mixed = graph(gain, fxg) + (f',{ln}' if ln != 'anull' else '')
+        vm = subprocess.run(['ffmpeg', '-hide_banner', *ain[:6], '-af', f'{vchain},ebur128=framelog=quiet:peak=sample', '-f', 'null', '-'],
+                            capture_output=True, text=True).stderr
+        pk = float(re.findall(r'Peak:\s+(-?[\d.inf]+) dBFS', vm)[-1])      # the voice's own peak, not voice + whooshes
+        gain = min(0.0, -0.5 - pk)
+        ln = f'volume={gain:.2f}dB' if gain < -0.01 else 'anull'
+    print(f'voice: {li:.1f} LUFS, static gain {gain:+.2f} dB' + (', no limiter' if gain <= 0.05 else ', limiter'))
     awav = f'{wd}/mix.wav'
-    run(['ffmpeg', '-v', 'error', '-y', *ain, '-filter_complex', mixed + ',aresample=48000[a]',
+    run(['ffmpeg', '-v', 'error', '-y', *ain, '-filter_complex', ';'.join(mix + [mixed + f',{ln},aresample=48000[a]']),
          '-map', '[a]', '-t', str(end), '-c:a', 'pcm_s16le', awav])
     ai = len(inputs) // 2
     inputs += ['-i', awav]
     run(['ffmpeg', '-v', 'error', '-y', *inputs, '-filter_complex', ';'.join(fc),
-         '-map', '[v]', '-map', f'{ai}:a', '-t', str(end), '-c:v', 'libx264', '-crf', str(plan.get('master_crf', 12)), '-preset', 'slow',
-         '-profile:v', 'high', '-r', str(FPS), '-c:a', 'aac', '-b:a', '256k', '-ar', '48000',
+         '-map', '[v]', '-map', f'{ai}:a', '-t', str(end), '-c:v', 'libx264', '-crf', '17', '-preset', 'slow',
+         '-profile:v', 'high', '-r', str(FPS), '-c:a', 'aac', '-b:a', '320k', '-ac', '2', '-ar', '48000',
          '-movflags', '+faststart', plan['output']])
     print('wrote', plan['output'])
 
