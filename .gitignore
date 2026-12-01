@@ -11,3 +11,8 @@ projects/*/broll/
 projects/*/raw
 projects/*/work
 projects/*/broll
+
+# rebuilt from voice_takes/ by assemble_voice.py
+projects/*/voice_master.wav
+projects/*/voice_cut.wav
+projects/*/raw/source.mp4
