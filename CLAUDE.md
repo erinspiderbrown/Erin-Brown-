@@ -61,6 +61,11 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - Don't turn any of these back on unless the owner asks.
   - (History: the owner first found every-cut whooshes repetitive, then found graphic and impact sounds loud and random, and risers too loud and drawn out.)
 - **Numbers and stats** get animated data graphics (`type: "data"`: counter, compare, bars, line, ring); they're silent by default. Run `suggest_data.py` on the transcript to find every number.
+- **No big text that just repeats the captions** (owner, 25 Nov 2026, after the Yaseen Abdalla video: "I don't like on the videos where the subtitles are there and then they put like big subtitles just replicating the same subtitles on the screen. Take away that for all future videos"; repeated 1 Dec 2026 after the IShowSpeed passport and December-peak videos still had them: "Put in the new editing style for these videos into all the TikTok editing chats").
+  - The word-by-word captions are the only text that says what he's saying. No `slam` or `keyword` whose text is his words at that moment, or a paraphrase of them (e.g. "BE FULLY AFRICAN", "CRABS IN A BUCKET", "SEASON OVER", "NO BUSINESS", "IT'S OVER", "TAG THEM BELOW", "JUST SHOW UP").
+  - Big on-screen text must add something the captions don't: a checked number, a result, a date, a place or a name (`board`, `data` counter/bars, `pin`, `stopwatch`, `calendar`, `flow` of real steps, `podcast` badge, the end `poll`).
+  - This overrides the `slam`/`keyword` density in the Yohan Blake format below: fill those beats with data graphics, B-roll changes, full-screen cuts and punch-in zooms instead. A `slam` is only for a checked fact ("4TH PLACE", "20.79"), never for his line.
+  - Before rendering, read every `slam`/`keyword` in the plan against the transcript and delete any that echo it.
 - **Things being talked about** get motion graphics (`type: "motion"`):
   - `slam`: kinetic punch text with a yellow marker bar on the key word (`hi`), e.g. "BIGGEST LIE". This replaces `stamp` (owner, Nov 2026: the red stamps are "too cliche"); the build turns any `stamp` into a `slam` unless a plan sets `stamps: true`.
   - `keyword`
@@ -92,20 +97,20 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
 **This is the default way to edit every TikTok from now on.** The owner called `exports/yohan_blake_tiktok.mp4` "perfect" and "probably the best video". Its plan is `projects/yohan-blake/plan.json` and its notes are in `projects/yohan-blake/NOTES.md`. Copy its structure, pacing, graphics and transitions unless the owner asks for something different.
 - **Graphics and transitions:** the owner said both were "on point". Keep the same mix and density:
   - The auto-picked viral transitions, with no per-segment overrides.
-  - A graphic on almost every beat (keywords, slams, boards, bars, counters, a poll).
+  - A graphic on almost every beat (boards, bars, counters, pins, a poll), but never big text repeating the captions (see "No big text that just repeats the captions").
   - **No name tags** (owner, Nov 2026: "those little red name tag[s] at the bottom, I don't like that. Let's exclude those"). The build skips `name` graphics unless a plan sets `name_tags: true`. Introduce a person with a **freeze-frame pop-out** instead (`editor/freeze.py`): the shot freezes with a flash, the background drops dark and desaturated, and the athlete pops out with a white edge and glow. Use it as a full-screen segment (see `FRZ()` in `projects/bright/plan_builder.py`); `pick` selects the athlete when several are in frame (choose a frame where they're clear of others). Check the frame: if the 9:16 crop or the cut-out loses limbs (e.g. arms raised holding a flag), use the plain full-screen photo instead; `model` can switch the rembg model.
   - Don't thin them out or swap in new styles without asking.
 - **Pull relevant historical media online whenever the owner's footage doesn't cover the story.** That means photos of the athletes, races and moments being discussed. Use it even when he sends B-roll, if a moment he talks about isn't covered. See "When the owner sends only a talking head" below for sources and rules.
 - **Story arc:** build the edit as an argument with a payoff.
-  1. **Hook (0–15 s):** the subject full-screen (freeze pop-out on their first mention), the claim as a `keyword` ("ALWAYS 2ND TO BOLT?"), a `slam` on the punchline ("BIGGEST LIE"), and `bubbles` for "what people say online".
+  1. **Hook (0–15 s):** the subject full-screen (freeze pop-out on their first mention), the key fact as a data graphic, and `bubbles` for "what people say online". (Older edits put his claim and punchline in a `keyword`/`slam`; that's banned now because it repeats the captions.)
   2. **Context:** what's true about the subject, shown as data (an all-time `board`, a `pin` for where it happened, a `slam` for the twist, e.g. "NOT A CHAMPIONSHIP").
   3. **Turn:** cut to full-screen on the key fact, with a `data` counter.
   4. **The real story:** a freeze pop-out for each new person, then a `board` listing the evidence, one row landing on each spoken item (`times`).
-  5. **Callback:** full-screen with the claim slammed again ("WRONG ERA?" → "LIE").
-  6. **Proof:** actual results for each event the owner names (`bars` with real times, the subject's place in the name), with a slam on each verdict ("4TH PLACE", "4TH AGAIN").
+  5. **Callback:** full-screen on the claim, with a fact graphic (no slam of his words).
+  6. **Proof:** actual results for each event the owner names (`bars` with real times, the subject's place in the name); a slam is OK only for a checked result ("4TH PLACE").
   7. **Ending:** `poll` on the core question ("BORN IN THE WRONG ERA? YES / NO").
 - **Pacing:**
-  - A graphic on almost every beat, about every 3–5 s.
+  - A graphic on almost every beat, about every 3–5 s, where there is a fact to show; otherwise a B-roll change or punch-in zoom (no caption-repeating text).
   - A new B-roll shot every 4–7 s.
   - Full-screen at each act turn (4–5 per video), with `hit` on the two biggest.
   - Punch-in zooms on the owner's rhetorical questions ("Where was he?").
