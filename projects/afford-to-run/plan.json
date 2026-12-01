@@ -1,0 +1,374 @@
+{
+ "workdir": "work/build",
+ "output": "out/afford_v1.mp4",
+ "words": "work/words_tight.json",
+ "voice_ss": 0.0,
+ "duration": 97.3,
+ "min_duration": 61,
+ "face": {
+  "src": "work/face_tight.mov",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "face_grade": "vignette=PI/6",
+ "broll_grade": "eq=contrast=1.07:saturation=1.06:gamma=0.98,colorbalance=rs=0.03:bs=-0.03:rh=0.03:bh=-0.03,noise=alls=2:allf=t,vignette=PI/5",
+ "caption_style": "cine",
+ "caption_accent": "#FFC83D",
+ "caption_emph": [
+  "grow",
+  "track.",
+  "afford",
+  "run.",
+  "college,",
+  "skills,",
+  "shoe",
+  "company",
+  "life.",
+  "desperate",
+  "slaves",
+  "anything.",
+  "education",
+  "AI,",
+  "useless",
+  "monetize,",
+  "$200K,",
+  "$300K,",
+  "$400K",
+  "freely,",
+  "sponsors,",
+  "better.",
+  "own",
+  "money",
+  "pennies",
+  "level.",
+  "marketing",
+  "promised",
+  "land,",
+  "hamster",
+  "wheel."
+ ],
+ "flash": false,
+ "meme_sfx": [
+  [
+   "impact_quick_zoom",
+   10.5,
+   0.2,
+   0.9
+  ],
+  [
+   "impact_quick_zoom",
+   76.6,
+   0.22,
+   0.9
+  ]
+ ],
+ "segments": [
+  {
+   "type": "split",
+   "start": 0.0,
+   "broll": {
+    "src": "raw/yt/lyles.mp4",
+    "ss": 66,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 3.0,
+   "broll": {
+    "src": "raw/yt/shacarri.mp4",
+    "ss": 50,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 7.3,
+   "broll": {
+    "src": "raw/yt/sydney.mp4",
+    "ss": 30,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "full",
+   "start": 10.5,
+   "broll": {
+    "src": "fx/afford.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "nograde": true
+   },
+   "transition": "zoom"
+  },
+  {
+   "type": "split",
+   "start": 14.1,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/jane-hedengren/raw/sh/tenk.mp4",
+    "ss": 40,
+    "crop": [
+     1920,
+     960,
+     0,
+     0
+    ],
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "whip:down"
+  },
+  {
+   "type": "split",
+   "start": 18.2,
+   "broll": {
+    "src": "raw/yt/felix.mp4",
+    "ss": 25,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 23.4,
+   "broll": {
+    "src": "raw/yt/felix.mp4",
+    "ss": 110,
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 29.9,
+   "broll": {
+    "src": "raw/yt/shacarri.mp4",
+    "ss": 20,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 35.6,
+   "broll": {
+    "src": "raw/yt/sydney.mp4",
+    "ss": 60,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 40.8,
+   "broll": {
+    "src": "raw/yt/lyles.mp4",
+    "ss": 120,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "full",
+   "start": 43.9,
+   "broll": {
+    "src": "fx/money.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "nograde": true
+   },
+   "transition": "zoom"
+  },
+  {
+   "type": "split",
+   "start": 47.5,
+   "broll": {
+    "src": "raw/yt/sydney.mp4",
+    "ss": 20,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "whip:down"
+  },
+  {
+   "type": "split",
+   "start": 52.2,
+   "broll": {
+    "src": "raw/yt/shacarri.mp4",
+    "ss": 38,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 56.4,
+   "broll": {
+    "src": "raw/yt/felix.mp4",
+    "ss": 64,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 61.2,
+   "broll": {
+    "src": "raw/yt/lyles.mp4",
+    "ss": 75,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 65.8,
+   "broll": {
+    "src": "raw/yt/sydney.mp4",
+    "ss": 95,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 69.3,
+   "broll": {
+    "src": "raw/yt/felix.mp4",
+    "ss": 195,
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "full",
+   "start": 76.6,
+   "broll": {
+    "src": "fx/survey.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "nograde": true
+   },
+   "transition": "glitch"
+  },
+  {
+   "type": "split",
+   "start": 81.0,
+   "broll": {
+    "src": "raw/yt/shacarri.mp4",
+    "ss": 60,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "whip:right"
+  },
+  {
+   "type": "split",
+   "start": 86.9,
+   "broll": {
+    "src": "raw/yt/lyles.mp4",
+    "ss": 135,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "full",
+   "start": 94.4,
+   "broll": {
+    "src": "fx/hamster.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "nograde": true
+   },
+   "transition": "zoom"
+  }
+ ],
+ "zooms": [
+  [
+   23.4,
+   25.0,
+   1.1
+  ],
+  [
+   32.3,
+   34.0,
+   1.12
+  ],
+  [
+   73.5,
+   76.0,
+   1.1
+  ],
+  [
+   89.0,
+   91.0,
+   1.08
+  ]
+ ],
+ "graphics": []
+}
