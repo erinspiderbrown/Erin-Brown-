@@ -17,3 +17,9 @@ Talk 67.0 s raw, 61.9 s tight. Owner's clips (lift, two 720p races) upscaled fro
 - Bodyweight ~115 lb is unverified (roster lists 5'3", no weight).
 - She lost the NCAA 100m final (2nd, 10.93) after the 10.63 semi, which fits his "race pattern" point.
 - Not in the video: she served an AIU doping ban (Aug 2024 to Jan 2026; GW501516 at World U20 2024, ruled unintentional; U20 medals stripped). Expect comments about it.
+
+## Posting (owner: 6:00 a.m. ET, Dec 1, 2026 on all platforms)
+- vidIQ upload: uploadId 899f0607-b53b-4aea-a9ea-afb7ecf8a1e2 (exports/adaejah_hodge_social_hq.mp4)
+- TikTok + YouTube: scheduled for 11:00 UTC via vidIQ post 0c6f09b1-4e63-4e38-a511-6277d45cf636
+- Instagram trial reel + Facebook Page: posted at 6:00 a.m. ET by a send_later reminder (vidIQ/Composio can't schedule them)
+- Dropbox: /TikTok Exports/adaejah_hodge_tiktok.mp4 + thumbs
