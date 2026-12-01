@@ -1,6 +1,6 @@
 {
  "workdir": "work/build",
- "output": "out/afford_v1.mp4",
+ "output": "out/afford_v2.mp4",
  "words": "work/words_tight.json",
  "voice_ss": 0.0,
  "duration": 97.3,
@@ -53,12 +53,6 @@
  "meme_sfx": [
   [
    "impact_quick_zoom",
-   10.5,
-   0.2,
-   0.9
-  ],
-  [
-   "impact_quick_zoom",
    76.6,
    0.22,
    0.9
@@ -104,18 +98,17 @@
    "transition": "cut"
   },
   {
-   "type": "full",
+   "type": "split",
    "start": 10.5,
    "broll": {
-    "src": "fx/afford.mp4",
-    "ss": 0,
+    "src": "raw/yt/lyles.mp4",
+    "ss": 90,
     "focus": [
-     0.5,
+     0.4,
      0.5
-    ],
-    "nograde": true
+    ]
    },
-   "transition": "zoom"
+   "transition": "cut"
   },
   {
    "type": "split",
@@ -134,7 +127,7 @@
      0.5
     ]
    },
-   "transition": "whip:down"
+   "transition": "cut"
   },
   {
    "type": "split",
@@ -202,18 +195,17 @@
    "transition": "cut"
   },
   {
-   "type": "full",
+   "type": "split",
    "start": 43.9,
    "broll": {
-    "src": "fx/money.mp4",
-    "ss": 0,
+    "src": "raw/yt/felix.mp4",
+    "ss": 150,
     "focus": [
-     0.5,
-     0.5
-    ],
-    "nograde": true
+     0.45,
+     0.45
+    ]
    },
-   "transition": "zoom"
+   "transition": "cut"
   },
   {
    "type": "split",
@@ -226,7 +218,7 @@
      0.5
     ]
    },
-   "transition": "whip:down"
+   "transition": "cut"
   },
   {
    "type": "split",
@@ -334,21 +326,25 @@
    "transition": "cut"
   },
   {
-   "type": "full",
+   "type": "split",
    "start": 94.4,
    "broll": {
-    "src": "fx/hamster.mp4",
-    "ss": 0,
+    "src": "raw/yt/sydney.mp4",
+    "ss": 14,
     "focus": [
      0.5,
      0.5
-    ],
-    "nograde": true
+    ]
    },
-   "transition": "zoom"
+   "transition": "cut"
   }
  ],
  "zooms": [
+  [
+   10.5,
+   12.5,
+   1.1
+  ],
   [
    23.4,
    25.0,
@@ -360,6 +356,11 @@
    1.12
   ],
   [
+   44.0,
+   46.7,
+   1.1
+  ],
+  [
    73.5,
    76.0,
    1.1
@@ -368,6 +369,11 @@
    89.0,
    91.0,
    1.08
+  ],
+  [
+   94.5,
+   96.9,
+   1.12
   ]
  ],
  "graphics": []

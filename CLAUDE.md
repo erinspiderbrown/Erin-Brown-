@@ -54,6 +54,11 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - Don't turn any of these back on unless the owner asks.
   - (History: the owner first found every-cut whooshes repetitive, then found graphic and impact sounds loud and random, and risers too loud and drawn out.)
 - **Numbers and stats** get animated data graphics (`type: "data"`: counter, compare, bars, line, ring); they're silent by default. Run `suggest_data.py` on the transcript to find every number.
+- **No big text that just repeats the captions** (owner, Nov 25, 2026: "I don't like on the videos where the subtitles are there and then they put like big subtitles just replicating the same subtitles on the screen. Take away that for all future videos"; repeated Dec 1, 2026).
+  - The word-by-word captions are the only text that says what he's saying. No `stamp`/`slam`/`keyword`, and no FX `title_card` or headline, whose text is his words at that moment or a paraphrase of them (e.g. "CRABS IN A BUCKET", "SEASON OVER", "AFFORD TO RUN", "HAMSTER ON THE WHEEL").
+  - Big on-screen text must add something the captions don't: a checked number, result, date, place or name (`board`, `data` counter/bars, `pin`, `stopwatch`, `calendar`, a `flow` of real steps, the `podcast` badge, the end `poll`, a `result_card` with sourced figures). A stamp/slam is only for a checked fact ("4TH PLACE").
+  - This overrides the keyword/stamp density in the Yohan Blake format and the title cards in the v2 style: fill those beats with data graphics, B-roll changes, full-screen cuts and punch-in zooms instead.
+  - Before rendering, read every stamp/slam/keyword/title card in the plan and `fx.json` against the transcript and delete any that echo it.
 - **Things being talked about** get motion graphics (`type: "motion"`):
   - `stamp`: e.g. "FRAUD?"
   - `keyword`
@@ -109,7 +114,7 @@ The owner said viewers called the old edits "regular Claude editing" with "stick
 - **No neon theme.** The owner rejected the neon look from the 30-second test and Breaking 21 edits: no `neon`/`battery` graphics, no neon caption colors, no per-video "epic" transition or sound overrides. Use the house red/yellow captions and this style's graphics. The owner called `exports/yohan_blake_tiktok.mp4` "perfect" and "probably the best video". Its plan is `projects/yohan-blake/plan.json` and its notes are in `projects/yohan-blake/NOTES.md`. Copy its structure, pacing, graphics and transitions unless the owner asks for something different.
 - **Graphics and transitions:** the owner said both were "on point". Keep the same mix and density:
   - The auto-picked viral transitions, with no per-segment overrides.
-  - A graphic on almost every beat (keywords, stamps, boards, bars, counters, a poll).
+  - A graphic on almost every beat (boards, bars, counters, pins, a poll), but never big text repeating the captions (see "No big text that just repeats the captions").
   - **No name tags.** The owner rejected the red-box `name` graphic (Nov 11, 2026) for every video; `name_tags: false` in `style.json` makes `build.py` skip them. Introduce a person with a `keyword`, the captions, or the `podcast` mic badge for a guest clip.
   - Don't thin them out or swap in new styles without asking.
 - **Footage rights (owner, Nov 12, 2026):** for TikTok edits, use the real footage: broadcast race clips, news packages, interviews and athlete profiles, cut in as B-roll and soundbites. Don't use it in anything made for YouTube; YouTube versions need licensed or the owner's own footage. Credit the sources in `CREDITS.md`.
@@ -117,7 +122,7 @@ The owner said viewers called the old edits "regular Claude editing" with "stick
   - YouTube, FloTrack and MileSplit block downloads here. Don't try to get around that; list those clips in `footage_wanted.md` for the owner to drop in Dropbox.
 - **Pull relevant historical media online whenever the owner's footage doesn't cover the story.** That means photos of the athletes, races and moments being discussed. Use it even when he sends B-roll, if a moment he talks about isn't covered. See "When the owner sends only a talking head" below for sources and rules.
 - **Story arc:** build the edit as an argument with a payoff.
-  1. **Hook (0–15 s):** the subject full-screen, the claim as a `keyword` ("ALWAYS 2ND TO BOLT?"), a `stamp` on the punchline ("BIGGEST LIE"), and `bubbles` for "what people say online".
+  1. **Hook (0–15 s):** the subject full-screen, the key fact as a data graphic, and `bubbles` for "what people say online".
   2. **Context:** what's true about the subject, shown as data (an all-time `board`, a `pin` for where it happened, a `stamp` for the twist, e.g. "NOT A CHAMPIONSHIP").
   3. **Turn:** cut to full-screen on the key fact, with a `data` counter.
   4. **The real story:** each new person introduced in the voice/captions (or a `keyword`), then a `board` listing the evidence, one row landing on each spoken item (`times`).

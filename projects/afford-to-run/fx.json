@@ -1,29 +1,5 @@
 [
  {
-  "fx": "title_card",
-  "out": "fx/afford.mp4",
-  "dur": 3.6,
-  "bg_src": "/home/user/Erin-Brown-/projects/jane-hedengren/raw/sh/tenk.mp4",
-  "bg_t": 25.0,
-  "title": "AFFORD TO RUN",
-  "sub": "WHAT ACTUALLY GROWS TRACK",
-  "size": 190,
-  "ty": 0.42,
-  "force": true
- },
- {
-  "fx": "title_card",
-  "out": "fx/money.mp4",
-  "dur": 3.6,
-  "bg_src": "/home/user/Erin-Brown-/projects/jane-hedengren/raw/sh/tenk.mp4",
-  "bg_t": 120.0,
-  "title": "$200K\u2013$400K",
-  "sub": "IN COLLEGE \u00b7 NO SHOE DEAL NEEDED",
-  "size": 170,
-  "ty": 0.42,
-  "force": true
- },
- {
   "fx": "result_card",
   "out": "fx/survey.mp4",
   "dur": 4.4,
@@ -43,18 +19,6 @@
   "hi": 0,
   "t_rows": 0.9,
   "note": "PER YEAR FROM THE SPORT",
-  "force": true
- },
- {
-  "fx": "title_card",
-  "out": "fx/hamster.mp4",
-  "dur": 3.0,
-  "bg_src": "/home/user/Erin-Brown-/projects/jane-hedengren/raw/sh/tenk.mp4",
-  "bg_t": 180.0,
-  "title": "HAMSTER ON THE WHEEL",
-  "sub": "OR CAN YOU AFFORD TO RUN?",
-  "size": 120,
-  "ty": 0.42,
   "force": true
  }
 ]
