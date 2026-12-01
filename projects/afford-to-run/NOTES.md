@@ -12,11 +12,11 @@ Caption (ready to paste):
 
 ## Edit
 - Talking head: 4K .mov, cropped to 2340x2080 → 1440x1280, tightened 104.3 s → 97.3 s (above the 61 s minimum).
-- v2 cinematic style: split for all talking-head time; full-screen FX cards at 10.5 (AFFORD TO RUN), 43.9 ($200K–$400K), 76.6 (THE REAL PAY), 94.4 (HAMSTER ON THE WHEEL). No stickers; cine captions; face vignette only.
+- v2 cinematic style: split for all talking-head time; one full-screen FX card at 76.6 (THE REAL PAY, sourced). v1 also had AFFORD TO RUN, $200K–$400K and HAMSTER ON THE WHEEL cards; removed in v2 under the owner's Nov 25 rule (no big text repeating the captions) and replaced with split B-roll + punch-in zooms. No stickers; cine captions; face vignette only.
 - Voice untouched (the take peaked at 0 dBFS, so it got the −0.5 dBFS peak trim only). Export is −13.3 LUFS: the take is louder than −14, so it wasn't turned down.
 - All B-roll is 1920x1080 and used in the split (bottom half) only. Full-screen shots are the FX cards.
 - Captions censor the swears (f*ck, sh*t, motherf*ckers).
-- Exports: `exports/afford_to_run_hq.mp4` (LFS, 142 MB, SSIM 0.9807 vs the master) and `exports/afford_to_run_phone.mp4` (58 MB).
+- Exports: `exports/afford_to_run_hq.mp4` (LFS, 130 MB, SSIM 0.983 vs the master) and `exports/afford_to_run_phone.mp4` (58 MB).
 
 ## Facts on screen
 - "$200K–$400K": the owner's own figure for what a college scholarship is worth. It's his claim, shown as he said it, not a sourced stat.
