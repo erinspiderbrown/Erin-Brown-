@@ -1,0 +1,488 @@
+{
+ "workdir": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/shacarri16/build",
+ "output": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/shacarri16/out/shacarri_v1.mp4",
+ "words": "/home/user/Erin-Brown-/projects/shacarri-coleman/words_final.json",
+ "voice_ss": 0.0,
+ "duration": 90.8,
+ "face": {
+  "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/work/aroll.mov",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "type": "full",
+   "start": 0.0,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/p1.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "hit": true
+  },
+  {
+   "type": "split",
+   "start": 4.88,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/p2.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 6.78,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/p3.jpg",
+    "ss": 0,
+    "focus": [
+     0.6,
+     0.3
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 11.25,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/p2.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.25
+    ]
+   },
+   "hit": true
+  },
+  {
+   "type": "split",
+   "start": 13.29,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/interview.mov",
+    "ss": 35.3,
+    "focus": [
+     0.62,
+     0.4
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 17.89,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/interview.mov",
+    "ss": 1.0,
+    "focus": [
+     0.3,
+     0.45
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 22.26,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/interview.mov",
+    "ss": 44.0,
+    "focus": [
+     0.45,
+     0.4
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 26.86,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/p1.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 31.42,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/p2.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 38.81,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/interview.mov",
+    "ss": 36.2,
+    "focus": [
+     0.62,
+     0.4
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 44.93,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/p2.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.25
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 47.92,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/interview.mov",
+    "ss": 2.5,
+    "focus": [
+     0.3,
+     0.45
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 51.83,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/p3.jpg",
+    "ss": 0,
+    "focus": [
+     0.6,
+     0.35
+    ]
+   },
+   "hit": true
+  },
+  {
+   "type": "split",
+   "start": 56.13,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/p1.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 60.35,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/athlosA_hd.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 62.15,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/interview.mov",
+    "ss": 58.0,
+    "focus": [
+     0.3,
+     0.4
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 68.13,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/athlosB_hd.mp4",
+    "ss": 1.5,
+    "focus": [
+     0.55,
+     0.4
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 75.11,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/p3.jpg",
+    "ss": 0,
+    "focus": [
+     0.55,
+     0.45
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 78.3,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/p1.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 83.38,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/shacarri-coleman/broll/athlosA_hd.mp4",
+    "ss": 4.0,
+    "focus": [
+     0.6,
+     0.45
+    ]
+   }
+  }
+ ],
+ "zooms": [
+  [
+   51.78,
+   53.28,
+   1.1
+  ],
+  [
+   75.06,
+   76.56,
+   1.08
+  ],
+  [
+   86.96000000000001,
+   88.36,
+   1.12
+  ]
+ ],
+ "graphics": [
+  {
+   "type": "motion",
+   "kind": "board",
+   "t": 0.4,
+   "dur": 6.33,
+   "title": "REPORTED: LEAVING STAR ATHLETICS",
+   "rows": [
+    {
+     "event": "SHA'CARRI \u00b7 SINCE",
+     "value": "2019"
+    },
+    {
+     "event": "COLEMAN \u00b7 SINCE",
+     "value": "2024"
+    }
+   ],
+   "times": [
+    0.4,
+    1.2
+   ]
+  },
+  {
+   "type": "motion",
+   "kind": "board",
+   "t": 6.83,
+   "dur": 4.370000000000001,
+   "title": "NEXT TWO YEARS",
+   "rows": [
+    {
+     "event": "WORLDS \u00b7 BEIJING",
+     "value": "SEP 2027"
+    },
+    {
+     "event": "OLYMPICS \u00b7 LA",
+     "value": "JUL 2028"
+    }
+   ],
+   "times": [
+    0.3,
+    1.0
+   ]
+  },
+  {
+   "type": "motion",
+   "kind": "board",
+   "t": 13.34,
+   "dur": 8.623999999999999,
+   "title": "COLEMAN AT STAR ATHLETICS",
+   "rows": [
+    {
+     "event": "JOINED",
+     "value": "JUL 2024"
+    },
+    {
+     "event": "TIME THERE",
+     "value": "2 YRS 4 MO"
+    }
+   ],
+   "times": [
+    0.3,
+    1.1
+   ]
+  },
+  {
+   "type": "motion",
+   "kind": "podcast",
+   "t": 22.56,
+   "dur": 3.4,
+   "text": "SHA'CARRI RICHARDSON",
+   "tag": "ON TRAINING WITH COLEMAN"
+  },
+  {
+   "type": "motion",
+   "kind": "board",
+   "t": 35.09,
+   "dur": 9.689999999999994,
+   "title": "COLEMAN'S COACHES",
+   "rows": [
+    {
+     "event": "TIM HALL \u00b7 TENN./KY.",
+     "value": "TO 2024"
+    },
+    {
+     "event": "DENNIS MITCHELL",
+     "value": "2024\u201326"
+    }
+   ],
+   "times": [
+    0.4,
+    8.079999999999997
+   ]
+  },
+  {
+   "type": "data",
+   "kind": "counter",
+   "t": 45.38,
+   "dur": 2.49,
+   "value": "9.76",
+   "unit": "SEC",
+   "label": "Coleman \u00b7 2019 world champion",
+   "sub": "Doha 100m"
+  },
+  {
+   "type": "motion",
+   "kind": "board",
+   "t": 47.97,
+   "dur": 3.7100000000000035,
+   "title": "COLEMAN AT STAR",
+   "rows": [
+    {
+     "event": "2025 \u00b7 DL FINAL",
+     "value": "1ST"
+    },
+    {
+     "event": "2026 \u00b7 SEASON BEST",
+     "value": "9.90"
+    }
+   ],
+   "times": [
+    0.3,
+    2.2600000000000007
+   ]
+  },
+  {
+   "type": "motion",
+   "kind": "board",
+   "t": 56.18,
+   "dur": 5.820000000000003,
+   "title": "SHA'CARRI'S PATH",
+   "rows": [
+    {
+     "event": "CARTER HIGH SCHOOL",
+     "value": "DALLAS"
+    },
+    {
+     "event": "LSU \u00b7 NCAA CHAMP",
+     "value": "10.75"
+    },
+    {
+     "event": "STAR ATHLETICS",
+     "value": "2019"
+    }
+   ],
+   "times": [
+    0.2,
+    1.980000000000001,
+    3.0200000000000005
+   ]
+  },
+  {
+   "type": "motion",
+   "kind": "pin",
+   "t": 62.6,
+   "dur": 3.4,
+   "text": "DALLAS, TX",
+   "sub": "REPORTED NIKE GROUP \u00b7 NOT CONFIRMED"
+  },
+  {
+   "type": "motion",
+   "kind": "board",
+   "t": 67.88,
+   "dur": 6.77999999999999,
+   "title": "ATHLOS LONDON \u00b7 SEP 2026",
+   "rows": [
+    {
+     "event": "1ST \u00b7 MEET RECORD",
+     "value": "10.80"
+    }
+   ],
+   "times": [
+    0.4
+   ]
+  },
+  {
+   "type": "motion",
+   "kind": "board",
+   "t": 78.35,
+   "dur": 4.980000000000013,
+   "title": "SHA'CARRI \u00b7 BIG STAGES",
+   "rows": [
+    {
+     "event": "2023 WORLDS \u00b7 GOLD",
+     "value": "10.65"
+    },
+    {
+     "event": "PARIS 2024 \u00b7 SILVER",
+     "value": "10.87"
+    },
+    {
+     "event": "2026 US CHAMPION",
+     "value": "10.77"
+    }
+   ],
+   "times": [
+    0.3,
+    1.0,
+    1.7
+   ]
+  },
+  {
+   "type": "motion",
+   "kind": "poll",
+   "t": 83.43,
+   "dur": 7.36999999999999,
+   "question": "IS THE MOVE GOOD FOR SHA'CARRI?",
+   "options": [
+    "YES",
+    "NO"
+   ]
+  }
+ ]
+}
