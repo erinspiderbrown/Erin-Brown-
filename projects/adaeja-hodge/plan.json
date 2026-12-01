@@ -1,0 +1,245 @@
+{
+ "workdir": "build",
+ "output": "out/adaejah_hodge.mp4",
+ "words": "work/words_final.json",
+ "voice_ss": 0.0,
+ "duration": 61.88,
+ "min_duration": 61,
+ "face": {
+  "src": "work/face_tight.mov",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "face_grade": "vignette=PI/6",
+ "broll_grade": "eq=contrast=1.07:saturation=1.06:gamma=0.98,colorbalance=rs=0.03:bs=-0.03:rh=0.03:bh=-0.03,noise=alls=2:allf=t,vignette=PI/5",
+ "caption_style": "cine",
+ "caption_accent": "#FFC83D",
+ "caption_emph": [
+  "adaejah",
+  "hodge",
+  "10.2",
+  "20.7",
+  "230",
+  "115",
+  "power",
+  "world.",
+  "single",
+  "ratio",
+  "force",
+  "sha'carri",
+  "richardson",
+  "melissa",
+  "jefferson",
+  "technique",
+  "consistent",
+  "10.27",
+  "20.74",
+  "young",
+  "20",
+  "21",
+  "crazy",
+  "before."
+ ],
+ "flash": false,
+ "zooms": [],
+ "segments": [
+  {
+   "type": "full",
+   "start": 0.0,
+   "broll": {
+    "src": "fx/open_par.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "nograde": true
+   }
+  },
+  {
+   "type": "split",
+   "start": 5.4,
+   "broll": {
+    "src": "up/clipA.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "full",
+   "start": 11.1,
+   "broll": {
+    "src": "fx/clean_card.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "nograde": true
+   },
+   "transition": "zoom"
+  },
+  {
+   "type": "split",
+   "start": 14.1,
+   "broll": {
+    "src": "br/lift_photo.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.55
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 20.3,
+   "broll": {
+    "src": "up/clipA.mp4",
+    "ss": 6,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 25.9,
+   "broll": {
+    "src": "br/hodge_sec.jpg",
+    "ss": 0,
+    "focus": [
+     0.05,
+     0.3
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 31.1,
+   "broll": {
+    "src": "up/clipC.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 35.4,
+   "broll": {
+    "src": "br/richardson.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 36.5,
+   "broll": {
+    "src": "br/jefferson.jpg",
+    "ss": 0,
+    "focus": [
+     0.78,
+     0.25
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 37.9,
+   "broll": {
+    "src": "up/clipC.mp4",
+    "ss": 4.3,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "full",
+   "start": 42.2,
+   "broll": {
+    "src": "fx/call_card.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "nograde": true
+   },
+   "transition": "glitch"
+  },
+  {
+   "type": "full",
+   "start": 47.5,
+   "broll": {
+    "src": "fx/age_card.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "nograde": true
+   },
+   "transition": "whip:left"
+  },
+  {
+   "type": "split",
+   "start": 51.3,
+   "broll": {
+    "src": "br/pose.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 53.6,
+   "broll": {
+    "src": "up/clipB.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 58.5,
+   "broll": {
+    "src": "fx/end_par.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "nograde": true
+   },
+   "transition": "zoom"
+  }
+ ],
+ "graphics": []
+}

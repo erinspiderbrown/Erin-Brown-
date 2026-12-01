@@ -1,0 +1,85 @@
+[
+ {
+  "effect": "parallax",
+  "out": "fx/open_par.mp4",
+  "photo": "br/hodge_flag.jpg",
+  "dur": 5.6,
+  "text": "ADAEJAH HODGE",
+  "sub": "GEORGIA \u00b7 BRITISH VIRGIN ISLANDS",
+  "fx": 0.55,
+  "fy": 0.3,
+  "ty": 0.12,
+  "size": 190,
+  "subj_scale": 0.8,
+  "cy": 0.75,
+  "sy": 0.94,
+  "force": false
+ },
+ {
+  "effect": "title_card",
+  "out": "fx/clean_card.mp4",
+  "dur": 3.2,
+  "bg_src": "br/lift_photo.jpg",
+  "bg_t": 0,
+  "title": "230 LB CLEAN",
+  "sub": "IN THE CLIP \u00b7 ~115 LB BODYWEIGHT",
+  "size": 200,
+  "force": true
+ },
+ {
+  "effect": "result_card",
+  "out": "fx/call_card.mp4",
+  "dur": 5.5,
+  "bg_src": "br/hodge_200.jpg",
+  "bg_t": 0,
+  "event": "HIS CALL",
+  "meet": "NOW \u2192 NEXT",
+  "rows": [
+   [
+    "",
+    "100m",
+    "PB 10.63 \u00b7 NCAA 2026",
+    "10.27",
+    null
+   ],
+   [
+    "",
+    "200m",
+    "PB 21.68 \u00b7 NCAA 2026",
+    "20.74",
+    null
+   ]
+  ],
+  "hi": 0,
+  "t_rows": 0.5,
+  "note": "WORLD RECORDS: 10.49 \u00b7 21.34",
+  "force": false
+ },
+ {
+  "effect": "title_card",
+  "out": "fx/age_card.mp4",
+  "dur": 4.0,
+  "bg_src": "br/pose.jpg",
+  "bg_t": 0,
+  "title": "20 YEARS OLD",
+  "sub": "BORN MARCH 21, 2006",
+  "size": 200,
+  "force": false
+ },
+ {
+  "effect": "parallax",
+  "out": "fx/end_par.mp4",
+  "photo": "br/hodge_200.jpg",
+  "dur": 3.6,
+  "text": "10.63 \u00b7 21.68",
+  "sub": "COLLEGIATE RECORDS \u00b7 NCAA 2026",
+  "fx": 0.33,
+  "fy": 0.3,
+  "ty": 0.12,
+  "size": 170,
+  "subj_scale": 0.8,
+  "cy": 0.75,
+  "sy": 0.94,
+  "force": true
+ }
+]
