@@ -24,7 +24,7 @@
   "title": "230 LB CLEAN",
   "sub": "IN THE CLIP \u00b7 ~115 LB BODYWEIGHT",
   "size": 200,
-  "force": true
+  "force": false
  },
  {
   "effect": "result_card",
@@ -61,10 +61,10 @@
   "dur": 4.0,
   "bg_src": "br/pose.jpg",
   "bg_t": 0,
-  "title": "20 YEARS OLD",
-  "sub": "BORN MARCH 21, 2006",
+  "title": "BORN 2006",
+  "sub": "BVI \u00b7 TURNS 21 NEXT MARCH",
   "size": 200,
-  "force": false
+  "force": true
  },
  {
   "effect": "parallax",
@@ -80,6 +80,6 @@
   "subj_scale": 0.8,
   "cy": 0.75,
   "sy": 0.94,
-  "force": true
+  "force": false
  }
 ]

@@ -72,28 +72,27 @@
    "transition": "cut"
   },
   {
-   "type": "full",
-   "start": 11.1,
-   "broll": {
-    "src": "fx/clean_card.mp4",
-    "ss": 0,
-    "focus": [
-     0.5,
-     0.45
-    ],
-    "nograde": true
-   },
-   "transition": "zoom"
-  },
-  {
    "type": "split",
-   "start": 14.1,
+   "start": 11.1,
    "broll": {
     "src": "br/lift_photo.jpg",
     "ss": 0,
     "focus": [
      0.5,
-     0.55
+     0.45
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 14.1,
+   "broll": {
+    "src": "br/hodge_200.jpg",
+    "ss": 0,
+    "focus": [
+     0.3,
+     0.3
     ]
    },
    "transition": "cut"

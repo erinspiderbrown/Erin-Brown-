@@ -13,8 +13,8 @@ json.dump(res, open('work/words_final.json', 'w'))
 SEG = [  # start, type, src, ss, focus, transition
  (0.0,  'full',  'fx/open_par.mp4',   0,   None,         None),
  (5.4,  'split', 'up/clipA.mp4',      0,   (0.5, 0.5),   'cut'),
- (11.1, 'full',  'fx/clean_card.mp4', 0,   None,         'zoom'),
- (14.1, 'split', 'br/lift_photo.jpg', 0,   (0.5, 0.55),  'cut'),
+ (11.1, 'split', 'br/lift_photo.jpg', 0,   (0.5, 0.45),  'cut'),
+ (14.1, 'split', 'br/hodge_200.jpg',  0,   (0.3, 0.3),   'cut'),
  (20.3, 'split', 'up/clipA.mp4',      6,   (0.5, 0.5),   None),
  (25.9, 'split', 'br/hodge_sec.jpg',  0,   (0.05, 0.3),  None),
  (31.1, 'split', 'up/clipC.mp4',      0,   (0.5, 0.5),   None),
