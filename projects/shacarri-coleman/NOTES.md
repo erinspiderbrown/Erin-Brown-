@@ -10,7 +10,7 @@
 - **Guest soundbite:** from the owner's 1080p interview clip (`raw/c2.mov`), 33.9–43.15 s (9 s, kept short per his Nov 25 note). Sha'Carri says: "…now you're training together. Yes. It's a challenge, but not a bad challenge… he keeps me on my toes… iron sharpening iron."
   - Cropped 1215×1080 @ x=300 → 1440×1280.
   - +1.3 dB to match his voice.
-  - Placed after "…he gone too now". A-roll total: 1:29.5.
+  - Placed after "…he gone too now". A-roll total: 1:29.5. Final 1:31 (export 171 MB, SSIM 0.991, −14.1 LUFS). Athlos clips: AI upscale to 1582×960, then Lanczos to 1780×1080 to meet the 1080 check.
   - Caption fix: "iron shopping iron" → "iron sharpening iron".
 - **Owner's photos (all ≥1365 px short side, no upscale):**
   - p1: Sha'Carri, RICHARDSON bib

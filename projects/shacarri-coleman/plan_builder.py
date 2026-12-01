@@ -60,13 +60,13 @@ segs = [
     split(t_change - 0.05, RACE, 0.6, 0.45),
 ]
 gfx = [
-    M('board', 0.4, t_less - 0.5, title='REPORTED: LEAVING STAR ATHLETICS',
+    M('board', 0.4, t_less - 0.5, title='REPORTED EXIT · STAR ATH.',
       rows=[{'event': "SHA'CARRI · SINCE", 'value': '2019'}, {'event': 'COLEMAN · SINCE', 'value': '2024'}], times=[0.4, 1.2]),
     M('board', t_less, t_this - t_less - 0.1, title='NEXT TWO YEARS',
       rows=[{'event': 'WORLDS · BEIJING', 'value': 'SEP 2027'}, {'event': 'OLYMPICS · LA', 'value': 'JUL 2028'}], times=[0.3, 1.0]),
     M('board', t_only, t_guest - t_only - 0.3, title='COLEMAN AT STAR ATHLETICS',
       rows=[{'event': 'JOINED', 'value': 'JUL 2024'}, {'event': 'TIME THERE', 'value': '2 YRS 4 MO'}], times=[0.3, 1.1]),
-    M('podcast', t_guest + 0.3, 3.4, text="SHA'CARRI RICHARDSON", tag='ON TRAINING WITH COLEMAN'),
+    M('podcast', t_guest + 0.3, 3.4, text="SHA'CARRI", tag='ON TRAINING WITH COLEMAN'),
     M('board', t_south, t_did - t_south - 0.2, title="COLEMAN'S COACHES",
       rows=[{'event': 'TIM HALL · TENN./KY.', 'value': 'TO 2024'}, {'event': 'DENNIS MITCHELL', 'value': '2024–26'}], times=[0.4, t_hall - t_south + 0.6]),
     D('counter', t_did + 0.4, round(t_first - t_did - 0.5, 2), value='9.76', unit='SEC', label='Coleman · 2019 world champion', sub='Doha 100m'),
