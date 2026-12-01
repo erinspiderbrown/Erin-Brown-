@@ -79,6 +79,8 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - No `slam` or `keyword` whose text is the words he's saying at that moment (e.g. "BE FULLY AFRICAN", "CRABS IN A BUCKET", "GOOFY", "BORN IN THE USA").
   - Big on-screen text must add something the captions don't: a checked number, a result, a place or a name (`board`, `data`, `pin`, `stopwatch`, `poll`, `podcast` badge, etc.).
   - This overrides the `slam`/`keyword` density in the Jane and Yohan Blake formats below: fill those beats with data graphics, B-roll changes and punch-in zooms instead.
+  - Reconfirmed by the owner on 1 Dec 2026 for every chat. The word-by-word captions are the only text that says what he's saying, so there's no paraphrase either ("SEASON OVER", "IT'S OVER"). A `slam` is only for a checked fact ("4TH PLACE").
+  - Before rendering, read every `slam`/`keyword` in the plan against the transcript and delete any that echo it.
 - **Things being talked about** get motion graphics (`type: "motion"`):
   - `slam`: kinetic punch text with a yellow marker bar on the key word (`hi`), e.g. "BIGGEST LIE". This replaces `stamp` (owner, Nov 2026: the red stamps are "too cliche"); the build turns any `stamp` into a `slam` unless a plan sets `stamps: true`.
   - `keyword`
