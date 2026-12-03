@@ -250,7 +250,7 @@ Learned on the Asafa Powell video (Nov 2026); details in `projects/asafa-powell/
    - Upload the `editor/social_cover.sh` copy (cover as the first 0.1 s) where a platform takes no cover image.
    - This supersedes the older "the owner posts TikTok himself" note below.
    - Via vidIQ (`vidiq_video_upload` → `vidiq_social_post_draft_create` + `vidiq_social_post_publish`; `vidiq_instagram_publish_reel` for the trial reel).
-   - **TikTok: do NOT post it.** TikTok re-compresses uploads sent through its posting API; the app's "Upload HD" option is only in the app. Deliver the export to Dropbox `/TikTok Exports/` as usual and give him the caption to paste. He posts it on "Erin Spider Brown" from the app with "Upload HD" on.
+   - **TikTok:** (superseded) an older note said not to API-post TikTok because of re-compression. The owner has since asked for TikTok posts on every video (Dec 1 and Dec 3, 2026), so post it with the rest.
    - **YouTube Short:** "The Erin Brown" (@theerinbrowntv, `UCiMHg3V2Q414zFIjb8PyTcg`), public, category 17 (Sports), `#Shorts` in the description, the video title as the YouTube title.
    - **Instagram trial reel:** @e.diamondz (`29211548525143718`), `trialParams.graduationStrategy: SS_PERFORMANCE` (owner, 3 Dec 2026: auto-share to followers when it performs; replaces MANUAL).
    - **Facebook Page "E.Diamondz"** (id `506309812910570`, the Page linked to @e.diamondz): post every finished video there too, with the same caption as the Instagram reel.

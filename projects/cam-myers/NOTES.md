@@ -48,5 +48,10 @@
 - **"Periodization":** no interview of his about it was found. That's the owner's read.
 - Captions are censored: sh*t. "Getting rated" → "getting ready".
 
-## Posts
-- (pending)
+## Posts (Dec 3, 2026; auto-post, Instagram auto-share)
+- YouTube Short (@theerinbrowntv): https://www.youtube.com/watch?v=c6AbOHCSB5o
+- Instagram trial reel (@e.diamondz, SS_PERFORMANCE): https://www.instagram.com/reel/DgeEmWnPRtz/
+- Facebook Page E.Diamondz reel: https://www.facebook.com/reel/1885605029224734/
+- TikTok (Erin Spider Brown): vidIQ publication 6f181207-21b4-4280-89f6-6eb0cc939246 (Public, comments on). Processing when this was written.
+- All four used the social copy `exports/cam_myers_social.mp4`.
+- Dropbox /TikTok Exports/: HQ video + both covers, content hashes verified.
