@@ -1,0 +1,164 @@
+[
+ {
+  "fx": "result_card",
+  "out": "fx/valencia.mp4",
+  "dur": 4.0,
+  "bg_src": "raw/yt/dream.mp4",
+  "bg_t": 124,
+  "event": "VALENCIA",
+  "meet": "MARATHON · SUNDAY, DEC 6",
+  "rows": [
+   [
+    "",
+    "YASEEN ABDALLA",
+    "SUDAN · BIB 97 · PERSONAL BEST",
+    "2:11:41",
+    ""
+   ]
+  ],
+  "hi": 0,
+  "t_rows": 0.5,
+  "note": "HIS TARGET: U.S. RECORD 2:04:43"
+ },
+ {
+  "fx": "result_card",
+  "out": "fx/hismarathons.mp4",
+  "dur": 6.5,
+  "bg_src": "raw/yt/paris.mp4",
+  "bg_t": 12,
+  "event": "HIS MARATHONS",
+  "meet": "OFFICIAL RESULTS",
+  "rows": [
+   [
+    "",
+    "PARIS 2024",
+    "OLYMPIC GAMES · 33RD",
+    "2:11:41",
+    ""
+   ],
+   [
+    "",
+    "TOKYO 2025",
+    "WORLD CHAMPS · 21ST",
+    "2:13:32",
+    ""
+   ]
+  ],
+  "hi": 0,
+  "t_rows": 0.4
+ },
+ {
+  "fx": "result_card",
+  "out": "fx/treadmill.mp4",
+  "dur": 3.8,
+  "bg_src": "raw/yt/dream.mp4",
+  "bg_t": 46,
+  "event": "TREADMILL",
+  "meet": "ONE SESSION",
+  "rows": [
+   [
+    "",
+    "23.5 MILES",
+    "37.85 KM",
+    "1:45:09",
+    ""
+   ]
+  ],
+  "hi": 0,
+  "t_rows": 0.4
+ },
+ {
+  "fx": "result_card",
+  "out": "fx/london.mp4",
+  "dur": 6.2,
+  "bg_src": "raw/yt/london.mp4",
+  "bg_t": 6,
+  "event": "LONDON 2026",
+  "meet": "MARATHON · APRIL 26",
+  "rows": [
+   [
+    "1",
+    "SABASTIAN SAWE",
+    "KENYA · WORLD RECORD",
+    "1:59:30",
+    ""
+   ],
+   [
+    "2",
+    "YOMIF KEJELCHA",
+    "ETHIOPIA · DEBUT",
+    "1:59:41",
+    ""
+   ]
+  ],
+  "hi": 0,
+  "t_rows": 0.6
+ },
+ {
+  "fx": "result_card",
+  "out": "fx/withdrawn.mp4",
+  "dur": 4.2,
+  "bg_src": "raw/yt/london.mp4",
+  "bg_t": 114,
+  "event": "VALENCIA",
+  "meet": "WITHDRAWN · NOV 13 · INJURY",
+  "rows": [
+   [
+    "",
+    "YOMIF KEJELCHA",
+    "ONLY SUB-2 MAN IN THE FIELD",
+    "OUT",
+    ""
+   ]
+  ],
+  "hi": 0,
+  "t_rows": 0.5
+ },
+ {
+  "fx": "result_card",
+  "out": "fx/halfwr.mp4",
+  "dur": 4.9,
+  "bg_src": "raw/yt/london.mp4",
+  "bg_t": 120,
+  "event": "HALF MARATHON",
+  "meet": "WORLD RECORD · AUG 23, 2026",
+  "rows": [
+   [
+    "",
+    "YOMIF KEJELCHA",
+    "ETHIOPIA · BUENOS AIRES",
+    "56:51",
+    ""
+   ]
+  ],
+  "hi": 0,
+  "t_rows": 0.4
+ },
+ {
+  "fx": "result_card",
+  "out": "fx/targets.mp4",
+  "dur": 2.9,
+  "bg_src": "raw/yt/dream.mp4",
+  "bg_t": 128,
+  "event": "THE GAP",
+  "meet": "WORLD & AFRICAN RECORD vs HIS PB",
+  "rows": [
+   [
+    "",
+    "SABASTIAN SAWE",
+    "WR · LONDON 2026",
+    "1:59:30",
+    ""
+   ],
+   [
+    "",
+    "YASEEN ABDALLA",
+    "PB · PARIS 2024",
+    "2:11:41",
+    ""
+   ]
+  ],
+  "hi": 1,
+  "t_rows": 0.3
+ }
+]

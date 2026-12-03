@@ -1,0 +1,427 @@
+{
+ "workdir": "work/build",
+ "output": "out/yaseen_marathon.mp4",
+ "words": "work/words_tight.json",
+ "voice_ss": 0.0,
+ "duration": 87.27,
+ "min_duration": 61,
+ "face": {
+  "src": "work/face_tight.mov",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "face_grade": "vignette=PI/6",
+ "broll_grade": "eq=contrast=1.07:saturation=1.06:gamma=0.98,colorbalance=rs=0.03:bs=-0.03:rh=0.03:bh=-0.03,noise=alls=2:allf=t,vignette=PI/5",
+ "caption_style": "cine",
+ "caption_accent": "#FFC83D",
+ "caption_emph": [
+  "Sudan",
+  "Yaseen",
+  "Abdalla",
+  "marathon",
+  "Olympics",
+  "30th",
+  "40th",
+  "Tokyo",
+  "treadmills",
+  "older",
+  "debut",
+  "count.",
+  "Africans",
+  "world",
+  "record.",
+  "1:59s",
+  "2:01s",
+  "Kejelcha",
+  "second",
+  "1:59",
+  "pulled",
+  "57s",
+  "shine",
+  "Africa",
+  "African",
+  "record",
+  "10?",
+  "comments."
+ ],
+ "flash": false,
+ "meme_sfx": [
+  [
+   "impact_quick_zoom",
+   79.1,
+   0.22,
+   0.9
+  ]
+ ],
+ "segments": [
+  {
+   "type": "split",
+   "start": 0.0,
+   "broll": {
+    "src": "raw/yt/dream.mp4",
+    "ss": 1.0,
+    "focus": [
+     0.4,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "full",
+   "start": 3.6,
+   "broll": {
+    "src": "fx/valencia.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "nograde": true
+   },
+   "transition": "whip:left"
+  },
+  {
+   "type": "split",
+   "start": 7.6,
+   "broll": {
+    "src": "raw/yt/paris.mp4",
+    "ss": 12,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "whip:down"
+  },
+  {
+   "type": "full",
+   "start": 9.9,
+   "broll": {
+    "src": "fx/hismarathons.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "nograde": true
+   },
+   "transition": "zoom"
+  },
+  {
+   "type": "split",
+   "start": 16.4,
+   "broll": {
+    "src": "raw/yt/dream.mp4",
+    "ss": 124,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "crop": [
+     1215,
+     1080,
+     348,
+     0
+    ]
+   },
+   "transition": "glitch"
+  },
+  {
+   "type": "split",
+   "start": 17.9,
+   "broll": {
+    "src": "raw/yt/dream.mp4",
+    "ss": 40,
+    "focus": [
+     0.6,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 21.0,
+   "broll": {
+    "src": "raw/yt/dream.mp4",
+    "ss": 50,
+    "focus": [
+     0.35,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "full",
+   "start": 24.1,
+   "broll": {
+    "src": "fx/treadmill.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "nograde": true
+   },
+   "transition": "whip:up"
+  },
+  {
+   "type": "split",
+   "start": 27.9,
+   "broll": {
+    "src": "raw/yt/dream.mp4",
+    "ss": 20,
+    "focus": [
+     0.4,
+     0.5
+    ]
+   },
+   "transition": "whip:right"
+  },
+  {
+   "type": "split",
+   "start": 30.8,
+   "broll": {
+    "src": "raw/yt/dream.mp4",
+    "ss": 85,
+    "focus": [
+     0.4,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 35.3,
+   "broll": {
+    "src": "raw/yt/dream.mp4",
+    "ss": 93,
+    "focus": [
+     0.4,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 38.9,
+   "broll": {
+    "src": "raw/yt/paris.mp4",
+    "ss": 18,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 41.7,
+   "broll": {
+    "src": "raw/yt/london.mp4",
+    "ss": 8,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "full",
+   "start": 45.9,
+   "broll": {
+    "src": "fx/london.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "nograde": true
+   },
+   "transition": "zoom"
+  },
+  {
+   "type": "split",
+   "start": 52.1,
+   "broll": {
+    "src": "raw/yt/dream.mp4",
+    "ss": 46,
+    "focus": [
+     0.55,
+     0.5
+    ]
+   },
+   "transition": "whip:down"
+  },
+  {
+   "type": "split",
+   "start": 55.6,
+   "broll": {
+    "src": "raw/yt/london.mp4",
+    "ss": 114,
+    "focus": [
+     0.6,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 59.0,
+   "broll": {
+    "src": "raw/yt/london.mp4",
+    "ss": 120,
+    "focus": [
+     0.45,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "full",
+   "start": 61.2,
+   "broll": {
+    "src": "fx/withdrawn.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "nograde": true
+   },
+   "transition": "glitch"
+  },
+  {
+   "type": "full",
+   "start": 65.4,
+   "broll": {
+    "src": "fx/halfwr.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "nograde": true
+   },
+   "transition": "whip:left"
+  },
+  {
+   "type": "split",
+   "start": 70.3,
+   "broll": {
+    "src": "raw/yt/paris.mp4",
+    "ss": 36,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "whip:right"
+  },
+  {
+   "type": "split",
+   "start": 73.3,
+   "broll": {
+    "src": "raw/yt/dream.mp4",
+    "ss": 103,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 77.0,
+   "broll": {
+    "src": "raw/yt/dream.mp4",
+    "ss": 128,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "crop": [
+     1215,
+     1080,
+     372,
+     0
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "full",
+   "start": 79.1,
+   "broll": {
+    "src": "fx/targets.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "nograde": true
+   },
+   "transition": "spin"
+  },
+  {
+   "type": "split",
+   "start": 82.0,
+   "broll": {
+    "src": "raw/yt/paris.mp4",
+    "ss": 27,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "glitch"
+  },
+  {
+   "type": "split",
+   "start": 85.2,
+   "broll": {
+    "src": "raw/yt/dream.mp4",
+    "ss": 30,
+    "focus": [
+     0.6,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  }
+ ],
+ "zooms": [
+  [
+   52.8,
+   55.2,
+   1.1
+  ],
+  [
+   37.6,
+   38.9,
+   1.1
+  ],
+  [
+   74.1,
+   76.4,
+   1.1
+  ],
+  [
+   82.0,
+   84.4,
+   1.12
+  ]
+ ],
+ "graphics": []
+}
