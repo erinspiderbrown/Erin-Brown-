@@ -1,0 +1,7 @@
+[
+ {"effect": "title_card", "out": "fx/open_card.mp4", "dur": 5.9, "bg_src": "br/news_action.jpg", "bg_t": 0, "title": "TIAAN WHELPTON", "sub": "NEW ZEALAND · 4× NZ 100m CHAMPION", "size": 190},
+ {"effect": "result_card", "out": "fx/race_card.mp4", "dur": 4.4, "bg_src": "br/group.jpg", "bg_t": 0, "event": "MCKINNON SHIELD #5", "meet": "MT SMART, AUCKLAND · NOV 28, 2026", "rows": [["", "TIAAN WHELPTON", "WIND +3.4 m/s", "10.04", null], ["", "SHAY VEITCH", "2ND", "10.37", null]], "hi": 0, "t_rows": 0.4, "note": "LEGAL LIMIT: +2.0 m/s"},
+ {"effect": "result_card", "out": "fx/windy_card.mp4", "dur": 5.5, "bg_src": "br/news_tv.jpg", "bg_t": 0, "event": "HIS WINDY 100s", "meet": "STILL NEVER UNDER 10.00", "rows": [["", "COOKS CLASSIC", "JAN 24, 2026 · +5.8", "10.02", null], ["", "CHRISTCHURCH", "FEB 21, 2026 · +4.9", "10.01", null], ["", "MT SMART", "NOV 28, 2026 · +3.4", "10.04", null]], "hi": 0, "t_rows": 0.4, "note": "LEGAL PB: 10.10"},
+ {"effect": "title_card", "out": "fx/rylan_card.mp4", "dur": 4.9, "bg_src": "br/group.jpg", "bg_t": 0, "title": "RYLAN NOOME", "sub": "3RD IN THIS RACE · 10.43", "size": 200},
+ {"effect": "title_card", "out": "fx/end_card.mp4", "dur": 3.1, "bg_src": "br/finish.jpg", "bg_t": 0, "title": "10.10", "sub": "LEGAL PB · NZ RECORD: 10.08", "size": 260}
+]

@@ -1,0 +1,289 @@
+{
+ "workdir": "build",
+ "output": "out/tiaan_1004.mp4",
+ "words": "work/words_final.json",
+ "voice_ss": 0.0,
+ "duration": 89.89,
+ "min_duration": 61,
+ "face": {
+  "src": "work/face_tight.mov",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "face_grade": "vignette=PI/6",
+ "broll_grade": "eq=contrast=1.07:saturation=1.06:gamma=0.98,colorbalance=rs=0.03:bs=-0.03:rh=0.03:bh=-0.03,noise=alls=2:allf=t,vignette=PI/5",
+ "caption_style": "cine",
+ "caption_accent": "#FFC83D",
+ "caption_emph": [
+  "tiaan",
+  "whelpton",
+  "zealand",
+  "disturbing",
+  "allergic",
+  "ten",
+  "10.04",
+  "november",
+  "thanksgiving",
+  "3.4",
+  "wind",
+  "10",
+  "5.7",
+  "rylan",
+  "60",
+  "meters.",
+  "form",
+  "speed",
+  "big",
+  "sub",
+  "10.0",
+  "never"
+ ],
+ "flash": false,
+ "zooms": [],
+ "segments": [
+  {
+   "type": "full",
+   "start": 0.0,
+   "broll": {
+    "src": "fx/open_card.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "nograde": true
+   }
+  },
+  {
+   "type": "split",
+   "start": 5.7,
+   "broll": {
+    "src": "br/news_action.jpg",
+    "ss": 0,
+    "focus": [
+     0.4,
+     0.3
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 9.3,
+   "broll": {
+    "src": "br/news_tv.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 13.3,
+   "broll": {
+    "src": "br/group.jpg",
+    "ss": 0,
+    "focus": [
+     0.25,
+     0.4
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 17.4,
+   "broll": {
+    "src": "up/clip1.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 23.7,
+   "broll": {
+    "src": "br/team.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 29.5,
+   "broll": {
+    "src": "up/clip2.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 34.4,
+   "broll": {
+    "src": "fx/race_card.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "nograde": true
+   },
+   "transition": "zoom"
+  },
+  {
+   "type": "split",
+   "start": 38.6,
+   "broll": {
+    "src": "br/finish.jpg",
+    "ss": 0,
+    "focus": [
+     0.4,
+     0.35
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "full",
+   "start": 44.7,
+   "broll": {
+    "src": "fx/windy_card.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "nograde": true
+   },
+   "transition": "glitch"
+  },
+  {
+   "type": "split",
+   "start": 50.0,
+   "broll": {
+    "src": "up/clip1.mp4",
+    "ss": 8,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 53.7,
+   "broll": {
+    "src": "br/news_tv.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 58.0,
+   "broll": {
+    "src": "br/group.jpg",
+    "ss": 0,
+    "focus": [
+     0.6,
+     0.4
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 62.7,
+   "broll": {
+    "src": "fx/rylan_card.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "nograde": true
+   },
+   "transition": "whip:left"
+  },
+  {
+   "type": "split",
+   "start": 67.4,
+   "broll": {
+    "src": "up/clip1.mp4",
+    "ss": 2,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 72.3,
+   "broll": {
+    "src": "up/clip2.mp4",
+    "ss": 1,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 75.8,
+   "broll": {
+    "src": "br/news_action.jpg",
+    "ss": 0,
+    "focus": [
+     0.4,
+     0.45
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 81.5,
+   "broll": {
+    "src": "br/finish.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 87.0,
+   "broll": {
+    "src": "fx/end_card.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "nograde": true
+   },
+   "transition": "zoom"
+  }
+ ],
+ "graphics": []
+}
