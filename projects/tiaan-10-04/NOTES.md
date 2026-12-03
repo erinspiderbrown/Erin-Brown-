@@ -16,3 +16,10 @@ Talk 96.5 s raw, 89.9 s tight. Owner's race clips upscaled from the originals (c
 - "Before Thanksgiving": the race was Nov 28, two days after US Thanksgiving.
 - "6-foot-5": no official source; his coach only says he's tall "like Usain Bolt".
 - "Wylin" = Rylan Noome (3rd, 10.43w). His "39 seconds in a 300" isn't in any results; his 200m PB is 21.45.
+
+## Posted (Dec 3, 2026)
+- TikTok (public): delivered (vidIQ post d8ef4979-db70-4768-9feb-94e35b308005; no link returned)
+- YouTube Short: https://www.youtube.com/watch?v=98GgfdsuFzY
+- Instagram trial reel (auto-share, SS_PERFORMANCE): https://www.instagram.com/reel/DgeDspNwp1M/
+- Facebook Page E.Diamondz: reel video_id 1194821749639812
+- Dropbox: /TikTok Exports/tiaan_1004_tiktok.mp4 + thumbs (hashes verified)
