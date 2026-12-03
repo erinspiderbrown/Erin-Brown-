@@ -21,3 +21,11 @@ Style: **v2 cinematic** (owner switched this chat to it on Dec 1, 2026). Cine ca
 ## Notes
 - vidIQ ran out of credits for stock search (Dec 3); no paid vidIQ calls after that.
 - Export is level 4.1 (phone-safe); upload copy has the cover as the first 0.1 s (`editor/social_cover.sh`).
+
+## Delivered / posted (3 Dec 2026)
+- Export `exports/heat_sheets_tiktok_hq.mp4`: 1:11.4, CRF 16, level 4.1, 213.8 MB (LFS), SSIM 0.985 vs master. Upload copy `exports/heat_sheets_upload.mp4` (cover first 0.1 s, 56 MB).
+- Dropbox `/TikTok Exports/`: video + both covers, content_hash verified.
+- YouTube Short: https://www.youtube.com/watch?v=CuupMrlnBxI
+- Instagram trial reel (@e.diamondz, MANUAL): https://www.instagram.com/reel/Dgfcc3wBSXY/
+- Facebook Page E.Diamondz: reel video_id 1062441683568428.
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7715094848503680287
