@@ -101,7 +101,7 @@ def render_segment(plan, seg, a, b, out):
     # Owner (Nov 18, 2026): the talking head is already high quality. Nothing but the dark-edge vignette touches it:
     # no denoise, sharpen, contrast, saturation or colour. Any other filter in face_grade is dropped.
     grade = ','.join(f for f in plan.get('face_grade', 'vignette=PI/6').split(',') if f.strip().startswith('vignette')) or 'vignette=PI/6'
-    bpush = 0.10 if is_img(br['src']) else 0.04
+    bpush = 0.0 if br.get('nograde') else (0.10 if is_img(br['src']) else 0.04)   # nograde: finished cinefx shot, no extra push
     if seg['type'] == 'split':
         zt = [f"{k-1}*min(1,(t+{a:.3f}-{z0})/0.12)*between(t+{a:.3f},{z0},{z1})" for z0, z1, k in plan.get('zooms', [])
               if z1 > a and z0 < b]
@@ -158,7 +158,9 @@ def render_segment(plan, seg, a, b, out):
         extra = []
     else:
         c = br.get('fullcrop', br.get('crop'))
-        fc = (f"[1:v]{cover(W, H, c, 0.12 if is_img(br['src']) else 0.06, dur, seg.get('punch', 0.10), tuple(br.get('focus', (0.5, 0.5))), src_wh=probe(br['src']))},"
+        ng = br.get('nograde')                      # v2: a finished cinefx shot plays as rendered (no push/punch on top)
+        fc = (f"[1:v]{'tpad=stop_mode=clone:stop_duration=1.5,' if ng else ''}"
+              f"{cover(W, H, c, 0.0 if ng else (0.12 if is_img(br['src']) else 0.06), dur, seg.get('punch', 0.0 if ng else 0.10), tuple(br.get('focus', (0.5, 0.5))), src_wh=probe(br['src']))},"
               f"fps={FPS},format=yuv420p[v]")
         extra = []
     bin_ = (['-loop', '1', '-framerate', str(FPS), '-t', f'{dur:.3f}', '-i', br['src']] if is_img(br['src'])
@@ -199,6 +201,37 @@ def clean(w):
 
 def hex2ass(h):
     h = h.lstrip('#'); return f'&H{h[4:6]}{h[2:4]}{h[0:2]}&'
+
+def cine_caption_events(plan, words, t0, t1):
+    """v2 style: clean white phrase (2-3 words) near the bottom, no karaoke colour; the KEY words (plan 'caption_emph':
+    names, numbers, places) punch in bigger in Anton + gold on their own beat. Position follows the layout:
+    lower third on full-screen face / B-roll, on the seam in the split."""
+    emph = {e.lower() for e in plan.get('caption_emph', [])}; gold = hex2ass(plan.get('caption_accent', '#FFC83D'))
+    segs = plan['segments']
+    def ypos(t):
+        for sg, nx in zip(segs, segs[1:] + [None]):
+            if sg['start'] <= t < (nx['start'] if nx else 1e9): return HALF if sg['type'] == 'split' else int(H * sg.get('cap_y', 0.74))
+        return int(H * 0.74)
+    ev = []
+    ws = [w for w in merge_words(words) if w['e'] > t0 and w['s'] < t1]
+    cs = list(chunks(ws, maxw=3))
+    for ci, c in enumerate(cs):
+        nxt_s = cs[ci + 1][0]['s'] if ci + 1 < len(cs) else t1      # a phrase never overlaps the next one
+        for wi, w in enumerate(c):
+            a = max(w['s'], t0) - t0
+            b = (c[wi + 1]['s'] if wi + 1 < len(c) else min(c[-1]['e'] + 0.2, nxt_s, t1)) - t0
+            if b <= a: continue
+            y = ypos(a)
+            parts = []
+            for i, x in enumerate(c[:wi + 1]):           # words appear as they're said (build-on), never all at once
+                tok = clean(x['w']); key = tok.lower().strip('.,!?')
+                if key in emph:
+                    pop = r'\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)' if i == wi else ''
+                    parts.append(f'{{\\fnAnton\\fs118\\c{gold}{pop}}}{tok}{{\\fnMontserrat ExtraBold\\fs76\\c&HFFFFFF&\\fscx100\\fscy100}}')
+                else:
+                    parts.append(tok)
+            ev.append(f'Dialogue: 5,{ts(a)},{ts(b)},CapC,,0,0,0,,{{\\an5\\pos({W//2},{y})}}' + ' '.join(parts))
+    return ev
 
 def caption_events(words, t0, t1, colors=('#FFE11A',), ypos=None):
     """Word-by-word karaoke: the word being spoken lights up; chunk pops in."""
@@ -269,6 +302,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Cap,{fonts},86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H50000000,0,0,0,0,100,100,1,0,1,6,3,5,40,40,0,1
+Style: CapC,Montserrat ExtraBold,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,4,4,5,40,40,0,1
 Style: Gfx,Arial,10,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
 Style: Num,Anton,170,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,0,0,0,1
 Style: Unit,Bebas Neue,96,{GOLD_ASS.replace('&H','&H00')},&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,0,0,1,0,0,0,1
@@ -280,7 +314,8 @@ Style: Name,Anton,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     t0 = plan['voice_ss']; t1 = t0 + plan['duration']
-    ev = caption_events(words, t0, t1, plan.get('caption_colors', ['#FFE11A']), plan.get('caption_y'))
+    ev = (cine_caption_events(plan, words, t0, t1) if plan.get('caption_style') == 'cine'   # v2 cinematic captions (ported Dec 2026)
+          else caption_events(words, t0, t1, plan.get('caption_colors', ['#FFE11A']), plan.get('caption_y')))
     for g in plan.get('graphics', []):
         if g['type'] in ('data', 'motion', 'clip'): continue
         ev += stat_card(g) if g['type'] == 'stat' else name_card(g)

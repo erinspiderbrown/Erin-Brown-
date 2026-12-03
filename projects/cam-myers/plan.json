@@ -1,0 +1,237 @@
+{
+ "workdir": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/cam17/build",
+ "output": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/cam17/out/cam_v1.mp4",
+ "words": "/home/user/Erin-Brown-/projects/cam-myers/words_final.json",
+ "voice_ss": 0.0,
+ "duration": 73.13,
+ "face": {
+  "src": "/home/user/Erin-Brown-/projects/cam-myers/work/face_tight.mov",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "type": "full",
+   "start": 0.0,
+   "broll": {
+    "src": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/cam17/fx/open.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 6.21,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p2_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.62,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 10.77,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p4_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 15.53,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p3_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.55,
+     0.3
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 21.45,
+   "broll": {
+    "src": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/cam17/fx/season.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "whip:left"
+  },
+  {
+   "type": "split",
+   "start": 23.5,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p2_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.4,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 26.94,
+   "broll": {
+    "src": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/cam17/fx/cwg.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "zoom"
+  },
+  {
+   "type": "full",
+   "start": 32.11,
+   "broll": {
+    "src": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/cam17/fx/last.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 37.62,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p5_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 41.54,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p1_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "transition": "glitch"
+  },
+  {
+   "type": "full",
+   "start": 44.9,
+   "broll": {
+    "src": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/cam17/fx/zatopek.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 53.42,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p4_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 57.78,
+   "broll": {
+    "src": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/cam17/fx/la28.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "whip:up"
+  },
+  {
+   "type": "split",
+   "start": 62.28,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p2_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.62,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 65.8,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p5_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  }
+ ],
+ "zooms": [],
+ "graphics": [
+  {
+   "type": "motion",
+   "kind": "poll",
+   "t": 66.05,
+   "dur": 7.080000000000001,
+   "question": "RACING IN DECEMBER: SMART OR A MISTAKE?",
+   "options": [
+    "SMART",
+    "MISTAKE"
+   ]
+  }
+ ],
+ "caption_style": "cine",
+ "caption_emph": [
+  "CAM",
+  "MYERS",
+  "CAMERON",
+  "AUSTRALIA",
+  "MARCH",
+  "APRIL",
+  "DECEMBER",
+  "2028",
+  "PERIODIZATION"
+ ],
+ "caption_accent": "#FFC83D",
+ "flash": false
+}

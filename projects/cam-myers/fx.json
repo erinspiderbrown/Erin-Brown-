@@ -1,0 +1,108 @@
+[
+ {
+  "out": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/cam17/fx/open.mp4",
+  "dur": 6.56,
+  "effect": "parallax",
+  "photo": "/home/user/Erin-Brown-/projects/cam-myers/broll/p5_hd.jpg",
+  "text": "CAM MYERS",
+  "sub": "20 \u00b7 AUSTRALIA",
+  "fx": 0.5,
+  "fy": 0.2,
+  "ty": 0.12,
+  "size": 210,
+  "subj_scale": 0.84,
+  "cy": 0.75,
+  "sy": 0.94
+ },
+ {
+  "out": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/cam17/fx/season.mp4",
+  "dur": 2.35,
+  "effect": "result_card",
+  "bg_src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p3_hd.jpg",
+  "bg_t": 0,
+  "event": "2026 SEASON",
+  "meet": "DIAMOND LEAGUE \u00b7 PRE CLASSIC",
+  "rows": [
+   [
+    "1",
+    "PARIS DL \u00b7 1500M",
+    "JUN 28 \u00b7 OCEANIAN RECORD",
+    "3:28.00",
+    null
+   ],
+   [
+    "1",
+    "PRE CLASSIC \u00b7 MILE",
+    "JUL 4 \u00b7 EUGENE",
+    "3:46.06",
+    null
+   ],
+   [
+    "1",
+    "DL FINAL \u00b7 1500M",
+    "SEP 4 \u00b7 BRUSSELS",
+    "3:30.14",
+    null
+   ]
+  ],
+  "hi": 2,
+  "t_rows": 0.4
+ },
+ {
+  "out": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/cam17/fx/cwg.mp4",
+  "dur": 5.47,
+  "effect": "parallax",
+  "photo": "/home/user/Erin-Brown-/projects/cam-myers/broll/p4_hd.jpg",
+  "text": "SILVER",
+  "sub": "COMMONWEALTH GAMES MILE \u00b7 3:55.26",
+  "fx": 0.5,
+  "fy": 0.25,
+  "ty": 0.13,
+  "size": 240,
+  "subj_scale": 0.86,
+  "cy": 0.75,
+  "sy": 0.94
+ },
+ {
+  "out": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/cam17/fx/last.mp4",
+  "dur": 5.81,
+  "effect": "result_card",
+  "bg_src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p2_hd.jpg",
+  "bg_t": 0,
+  "event": "LAST RACE: SEP 13",
+  "meet": "ULTIMATE CHAMPIONSHIP \u00b7 BUDAPEST",
+  "rows": [
+   [
+    "2",
+    "CAM MYERS \u00b7 1500M",
+    "BEHIND JOSH KERR (3:29.35)",
+    "3:29.68",
+    null
+   ]
+  ],
+  "hi": 0,
+  "t_rows": 0.4
+ },
+ {
+  "out": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/cam17/fx/zatopek.mp4",
+  "dur": 8.82,
+  "effect": "title_card",
+  "bg_src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p3_hd.jpg",
+  "bg_t": 0,
+  "title": "DECEMBER 11",
+  "sub": "Z\u00c1TOPEK:10 \u00b7 MELBOURNE",
+  "size": 210,
+  "ty": 0.42
+ },
+ {
+  "out": "/tmp/claude-0/-home-user-Erin-Brown-/44aa0cd6-8023-5301-82fa-277e8bea228e/scratchpad/cam17/fx/la28.mp4",
+  "dur": 4.8,
+  "effect": "title_card",
+  "bg_src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p5_hd.jpg",
+  "bg_t": 0,
+  "title": "LA 2028",
+  "sub": "AFTER WORLDS \u00b7 BEIJING SEP 2027",
+  "size": 240,
+  "ty": 0.42
+ }
+]
