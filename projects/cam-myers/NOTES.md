@@ -21,10 +21,10 @@
 ## Sources
 - `raw/talking_head.mov`: 4K landscape (rotated), 1:15.5. **Hot take: −8.1 LUFS, peak +0.8 dBFS (clipping).** The hot-take fix repaired it (`adeclip`, trim, −14). Tell him: record a bit farther from the phone.
   - Cropped 2430×2160 @ x=705 → 1440×1280 (CRF 10).
-  - Tightened to 1:11.9 (9 pauses cut).
+  - Tightened to 1:11.9 (9 pauses cut). Final 1:13.1: HQ export 321 MB (SSIM 0.986, −14.0 LUFS). Social upload copy `exports/cam_myers_social.mp4` (cover as the first 0.1 s, CRF 17, 12 Mbps cap, 112 MB) because the platforms cap uploads at 299 MB.
   - Face: vignette only.
 - **Owner's photos:** all about 1206 px wide, so all are under 1080 on at least one side or too small for full-screen. Upscaled from the originals with `enhance.py` (blend 0.6).
-  - p1: Zátopek:10 poster
+  - p1: Zátopek:10 poster. Shown in the framed layout (whole poster in a band, flag and Brussels photos above and below) so its text isn't cropped.
   - p2, p3: Brussels DL Final with Koech
   - p4: Commonwealth Games mile with Cheruiyot
   - p5: with the Australian flag and his silver medal

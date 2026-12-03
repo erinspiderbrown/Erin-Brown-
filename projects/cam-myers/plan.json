@@ -131,15 +131,32 @@
   {
    "type": "full",
    "start": 41.54,
+   "transition": "glitch",
    "broll": {
     "src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p1_hd.jpg",
     "ss": 0,
-    "focus": [
-     0.5,
-     0.45
-    ]
-   },
-   "transition": "glitch"
+    "fit": "frame",
+    "crop": [
+     2566,
+     2566,
+     0,
+     300
+    ],
+    "top": {
+     "src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p5_hd.jpg",
+     "focus": [
+      0.5,
+      0.25
+     ]
+    },
+    "bottom": {
+     "src": "/home/user/Erin-Brown-/projects/cam-myers/broll/p3_hd.jpg",
+     "focus": [
+      0.5,
+      0.6
+     ]
+    }
+   }
   },
   {
    "type": "full",
