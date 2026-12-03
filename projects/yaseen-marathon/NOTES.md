@@ -32,6 +32,10 @@
 - **"Ran 1:59":** 1:59:41.
 - Captions are censored: sh*t, n*gga.
 
+## Export
+- `exports/yaseen_marathon_hq.mp4`: 87.2 s, 252 MB (LFS), SSIM 0.986 vs master, −8.9 LUFS (his take is louder than −14, so it passes through; −0.5 dB peak trim only).
+- `exports/yaseen_marathon_phone.mp4`: 74 MB, 6.5 Mbps.
+
 ## Cover
 - Hero: the owner's Tokyo 2025 photo of Abdalla in Sudan kit, the same one used on the Nov 25 cover.
 - Ring: Kejelcha and Sawe at London 2026, from the imago press photo (EssentiallySports lead image), at native pixels.
