@@ -3,7 +3,7 @@
 Usage: python3 build.py plan.json
 All times in the plan are OUTPUT seconds (0 = start of edit), except *_ss fields which are source seek times.
 """
-import hashlib, json, os, re, subprocess, sys
+import hashlib, json, os, re, subprocess, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import transitions
 
@@ -15,7 +15,7 @@ def run(cmd):
     r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode:
         err = '\n'.join(l for l in r.stderr.splitlines() if len(l) < 600)   # skip ffmpeg's echo of huge filtergraphs
-        open('/tmp/claude-0/-home-user-Erin-Brown-/86462db5-48b3-5b35-8962-db876d3ef862/scratchpad/last_failed_cmd.txt', 'w').write('\n'.join(cmd))
+        open(os.path.join(tempfile.gettempdir(), 'last_failed_cmd.txt'), 'w').write('\n'.join(cmd))
         sys.exit(f"FAILED: {' '.join(cmd)[:400]}...\n{err[-3000:]}")
 
 IMG = ('.jpg', '.jpeg', '.png', '.webp', '.heic')
