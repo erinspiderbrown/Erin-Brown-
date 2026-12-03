@@ -246,13 +246,13 @@ Learned on the Asafa Powell video (Nov 2026); details in `projects/asafa-powell/
    - He can also put raw footage in his Dropbox and name the folder; read it from there instead of asking for share links.
 6b. **Post every finished video on all four platforms right away, without asking** (owner, 1 Dec 2026, answering in this chat: "Post + always auto-post"; it matches his Nov 17 and Nov 24 instructions to other chats).
    - TikTok "Erin Spider Brown" (`_000ssAV0cJxYmcJ0XSxwm8rgS87rI5_tVPx`): `PUBLIC_TO_EVERYONE`, comments on, `musicUsageConfirmed: true`. Post now even if vidIQ suggests a later pacing time.
-   - YouTube Short, Instagram trial reel (MANUAL), and the Facebook Page reel (check `FACEBOOK_LIST_PAGE_REELS` for a duplicate first). All the details are below.
+   - YouTube Short, Instagram trial reel (SS_PERFORMANCE: auto-shares to followers when it performs), and the Facebook Page reel (check `FACEBOOK_LIST_PAGE_REELS` for a duplicate first). All the details are below.
    - Upload the `editor/social_cover.sh` copy (cover as the first 0.1 s) where a platform takes no cover image.
    - This supersedes the older "the owner posts TikTok himself" note below.
    - Via vidIQ (`vidiq_video_upload` → `vidiq_social_post_draft_create` + `vidiq_social_post_publish`; `vidiq_instagram_publish_reel` for the trial reel).
    - **TikTok: do NOT post it.** TikTok re-compresses uploads sent through its posting API; the app's "Upload HD" option is only in the app. Deliver the export to Dropbox `/TikTok Exports/` as usual and give him the caption to paste. He posts it on "Erin Spider Brown" from the app with "Upload HD" on.
    - **YouTube Short:** "The Erin Brown" (@theerinbrowntv, `UCiMHg3V2Q414zFIjb8PyTcg`), public, category 17 (Sports), `#Shorts` in the description, the video title as the YouTube title.
-   - **Instagram trial reel:** @e.diamondz (`29211548525143718`), `trialParams.graduationStrategy: MANUAL`.
+   - **Instagram trial reel:** @e.diamondz (`29211548525143718`), `trialParams.graduationStrategy: SS_PERFORMANCE` (owner, 3 Dec 2026: auto-share to followers when it performs; replaces MANUAL).
    - **Facebook Page "E.Diamondz"** (id `506309812910570`, the Page linked to @e.diamondz): post every finished video there too, with the same caption as the Instagram reel.
      - Use the Composio Facebook connector, connected 17 Nov 2026: `FACEBOOK_CREATE_VIDEO_POST` with `file_url` set to the export's GitHub LFS media URL. vidIQ has no Facebook Page connected.
      - Then check `FACEBOOK_GET_GRAPH_OBJECT` (fields `permalink_url,status`) until `video_status` is ready, and record the link.
