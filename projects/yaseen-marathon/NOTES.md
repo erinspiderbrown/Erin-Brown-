@@ -39,3 +39,10 @@
 ## Cover
 - Hero: the owner's Tokyo 2025 photo of Abdalla in Sudan kit, the same one used on the Nov 25 cover.
 - Ring: Kejelcha and Sawe at London 2026, from the imago press photo (EssentiallySports lead image), at native pixels.
+
+## Posts (Dec 3, 2026; owner's standing instruction: post when done)
+- YouTube Short: https://www.youtube.com/watch?v=a99BfEFwI28
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/DgeEOLdBDEb/
+- Facebook Page reel: video_id 1182142860938479
+- TikTok: (see below)
+- Dropbox `/TikTok Exports/`: hq, phone, thumb, thumb_3x4 (content_hash verified).
