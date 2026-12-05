@@ -1,0 +1,11 @@
+# Credits
+- Photos via Wikimedia Commons:
+  - "School bus parked outside McDonald's, Windsor, Ontario, 2025-06-03" (CC BY-SA 4.0)
+  - "Markel-fernandez-soto-atleta-400m-fc-barcelona (12)" (CC BY-SA 4.0)
+  - "Crusaders School Bus, Chalmette, Louisiana" (public domain)
+  - "US $20 Series 2006 Obverse" (public domain)
+- Race footage (TikTok use):
+  - Drake Relays 2026 (RunnerSpace)
+  - Central Champs 400 final (trackalerts)
+  - South Eugene vs Roseburg dual meet
+- Caption credit line: Photos: Wikimedia Commons (CC BY-SA 4.0)

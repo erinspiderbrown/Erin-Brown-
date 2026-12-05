@@ -275,17 +275,17 @@
    "transition": "cut"
   },
   {
-   "type": "split",
+   "type": "full",
    "start": 53.0,
    "broll": {
-    "src": "raw/yt/drake.mp4",
-    "ss": 97,
+    "src": "raw/ph/lactic.jpg",
+    "ss": 0,
     "focus": [
-     0.5,
+     0.4,
      0.5
     ]
    },
-   "transition": "cut"
+   "transition": "whip:left"
   },
   {
    "type": "split",
@@ -304,7 +304,7 @@
      0
     ]
    },
-   "transition": "cut"
+   "transition": "whip:right"
   },
   {
    "type": "full",
@@ -362,14 +362,14 @@
    "type": "split",
    "start": 80.3,
    "broll": {
-    "src": "raw/yt/lot.mp4",
-    "ss": 4,
+    "src": "raw/ph/twenty.jpg",
+    "ss": 0,
     "focus": [
      0.5,
      0.5
     ]
    },
-   "transition": "cut"
+   "transition": "glitch"
   },
   {
    "type": "split",
