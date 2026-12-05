@@ -63,6 +63,10 @@ v2 cinematic style:
   - "Tori" → "Torrie"
   - censored "motherf*ckers"
 
-## Posts
-- (pending)
+## Posts (Dec 5, 2026; auto-post on all 4, using the social copy)
+- YouTube Short (@theerinbrowntv): https://www.youtube.com/watch?v=mejQEZqr0N8
+- Instagram trial reel (@e.diamondz, SS_PERFORMANCE auto-share): https://www.instagram.com/reel/DgksM_7xT2B/
+- Facebook Page E.Diamondz reel: https://www.facebook.com/reel/4639829249588744/
+- TikTok (Erin Spider Brown): https://www.tiktok.com/@erinspiderbrown/video/7715854988899044622 (Public, comments on)
+- Dropbox /TikTok Exports/: video + both covers, content hashes verified
 
