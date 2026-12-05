@@ -27,3 +27,11 @@ Style: **FUTURE** (owner, Dec 5, 2026: "I like it"; editor/future.py). Talking h
   - The 2025 follow-up (JAMA; checked from summaries only) puts arrests at about 0.6 per 100,000, with deaths halved to about 0.19, thanks to CPR and AEDs.
   - Not shown on screen.
 - Ellis's and Apa's causes are the families' accounts (rhabdomyolysis); Shay's was a heart condition. These are different causes, and none is presented as the same on screen.
+
+## Delivered / posted (5 Dec 2026)
+- Export `exports/marathon_ban_tiktok_hq.mp4`: 1:20.7, CRF 16, level 4.1, 177.5 MB (LFS), SSIM 0.990, −13.6 LUFS. Upload copy `exports/marathon_ban_upload.mp4` (cover first 0.1 s).
+- Dropbox `/TikTok Exports/`: video + both covers, content_hash verified.
+- YouTube Short: https://www.youtube.com/watch?v=bWuo4XdU9qc
+- Instagram trial reel (@e.diamondz, MANUAL): https://www.instagram.com/reel/Dgk264BoAMM/
+- Facebook Page E.Diamondz: reel video_id 4681482795399129.
+- TikTok: delivered via vidIQ (no post link returned); check the profile.
