@@ -11,6 +11,10 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
     - Scale only to the size the slot needs (e.g. 1440×1280 for the top slot, 1080×960 for the split), not beyond.
     - `upscale.py` mixes the AI result with a plain resize of the original (`UPSCALE_BLEND`, default 0.6), so faces, hair and text keep their real texture instead of a waxy, smeared AI look. Don't push it to 1.0.
     - Check a full-resolution frame of every upscaled photo and clip (face, hands, text) before it goes in. If it still looks smeared or soft, flag it to the owner instead of using it.
+- **Talking head: no edits except the vintage dark-edge vignette (owner, Dec 5, 2026: "It seems like the quality is being lowered of my talking head videos … Don't put any type of editing unless it's just a vintage edit, making the outsides darker … don't edit the talking head videos, making them appear lower quality when the video is uploaded").**
+  - Crop and downscale only (never enlarge), then the vignette. No grade, sharpen, denoise, glow, scan lines, punch-in zooms or shake on his face (`punches` are ignored by vivid.py/future.py). Captions may sit on top of it.
+  - Colour: read and write BT.709 and tag the files (vivid.py/future.py do this); never convert his footage through BT.601, which shifts his skin tones.
+  - Upload copy (`editor/social_cover.sh`): CRF 16, up to 20 Mbps, keeps the master's colour matrix. The old 6 Mbps cap was what made his face look soft after upload: on the marathon video it kept only ~61% of the face detail, vs ~95% now.
 - **Full-screen B-roll covers the whole 9:16 frame.** No letterboxing, blurred fill or blank space. Use `focus` to keep the action in the crop.
 - **Use the owner's original voice audio, untouched, on every video.** The default is `voice_chain: "original"`.
   - No EQ, no compression, no noise reduction: the owner said processing made his voice "weird / muffled" and "took the bass out".
@@ -84,7 +88,7 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - `scoreboard`: clean LED stadium scoreboard (`title`, `clock`, `rows` of `place`, `name`, `team`, `time`; `hi` row glows). Use it to recreate a blurry real scoreboard, with the real times only.
   - `battery`: neon batteries draining (`rows` of `label`, `to` 0–1, `color`, `end` text). Illustrative only, never a measured value.
 - **Never invent data.** Don't fake stats or poll percentages. If a value is interpreted (e.g. "23 mid" → 23.5), say so to the owner.
-- **Punch-in zooms** on the talking head for emphasis (`zooms`).
+- ~~Punch-in zooms~~: no longer used on the talking head (owner, Dec 5, 2026; see the talking-head hard rule).
 - **Animation clips are a standing request for future videos.** Plan short animated clips that illustrate what's being said, alongside the motion graphics. Examples: an animated track, a running-figure loop, a stopwatch or a globe spin.
   - Before each edit, list the animation moments you'd add and ask the owner to supply clips, or offer to generate them.
   - AI generation costs credits and the owner doesn't want an "AI look", so get approval first.
