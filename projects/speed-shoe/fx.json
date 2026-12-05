@@ -1,0 +1,70 @@
+[
+ {
+  "out": "/tmp/claude-0/s/582112885979/scratchpad/speed18/fx/open.mp4",
+  "dur": 6.81,
+  "effect": "parallax",
+  "photo": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p3_hd.jpg",
+  "text": "ISHOWSPEED",
+  "sub": "SPEEDY 01 \u00b7 BY BALUN",
+  "fx": 0.5,
+  "fy": 0.4,
+  "ty": 0.13,
+  "size": 200,
+  "subj_scale": 0.85,
+  "cy": 0.62,
+  "sy": 0.94
+ },
+ {
+  "out": "/tmp/claude-0/s/582112885979/scratchpad/speed18/fx/subs.mp4",
+  "dur": 4.26,
+  "effect": "title_card",
+  "bg_src": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p2_hd.jpg",
+  "bg_t": 0,
+  "title": "63M+",
+  "sub": "YOUTUBE SUBSCRIBERS",
+  "size": 260,
+  "ty": 0.42
+ },
+ {
+  "out": "/tmp/claude-0/s/582112885979/scratchpad/speed18/fx/price.mp4",
+  "dur": 3.83,
+  "effect": "title_card",
+  "bg_src": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p5_hd.jpg",
+  "bg_t": 0,
+  "title": "$59.99",
+  "sub": "SPEEDY 01 \u00b7 11 COLORWAYS",
+  "size": 260,
+  "ty": 0.42
+ },
+ {
+  "out": "/tmp/claude-0/s/582112885979/scratchpad/speed18/fx/track.mp4",
+  "dur": 6.5,
+  "effect": "result_card",
+  "bg_src": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p2_hd.jpg",
+  "bg_t": 0,
+  "event": "SPEED ON THE TRACK",
+  "meet": "COACH ATO BOLDON \u00b7 SINCE SEP 2025",
+  "rows": [
+   [
+    "",
+    "SPEED GOES PRO \u00b7 100M",
+    "NOV 22 \u00b7 UNOFFICIAL \u00b7 BOLT WATCHING",
+    "10.35",
+    null
+   ]
+  ],
+  "hi": 0,
+  "t_rows": 0.4
+ },
+ {
+  "out": "/tmp/claude-0/s/582112885979/scratchpad/speed18/fx/soon.mp4",
+  "dur": 4.12,
+  "effect": "title_card",
+  "bg_src": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p7_hd.jpg",
+  "bg_t": 0,
+  "title": "COMING SOON",
+  "sub": "BALUN.COM \u00b7 ALL 11 COLORS",
+  "size": 200,
+  "ty": 0.42
+ }
+]

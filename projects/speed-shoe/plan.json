@@ -1,0 +1,234 @@
+{
+ "workdir": "/tmp/claude-0/s/582112885979/scratchpad/speed18/build",
+ "output": "/tmp/claude-0/s/582112885979/scratchpad/speed18/out/speedshoe_v1.mp4",
+ "words": "/home/user/Erin-Brown-/projects/speed-shoe/words_final.json",
+ "voice_ss": 0.0,
+ "duration": 77.77,
+ "face": {
+  "src": "/home/user/Erin-Brown-/projects/speed-shoe/work/face_tight.mov",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "type": "full",
+   "start": 0.0,
+   "broll": {
+    "src": "/tmp/claude-0/s/582112885979/scratchpad/speed18/fx/open.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "full",
+   "start": 6.46,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p7_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "transition": "zoom"
+  },
+  {
+   "type": "split",
+   "start": 9.55,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p1_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.4,
+     0.4
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 14.16,
+   "broll": {
+    "src": "/tmp/claude-0/s/582112885979/scratchpad/speed18/fx/subs.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "whip:left"
+  },
+  {
+   "type": "split",
+   "start": 18.12,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p2_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 21.8,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p4_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.45,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 27.68,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p5_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 33.25,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p6_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 41.96,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p4_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.45,
+     0.4
+    ]
+   },
+   "transition": "glitch"
+  },
+  {
+   "type": "full",
+   "start": 48.23,
+   "broll": {
+    "src": "/tmp/claude-0/s/582112885979/scratchpad/speed18/fx/price.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 51.76,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p3_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 54.76,
+   "broll": {
+    "src": "/tmp/claude-0/s/582112885979/scratchpad/speed18/fx/track.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "whip:up"
+  },
+  {
+   "type": "split",
+   "start": 60.96,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p1_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.4,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 67.94,
+   "broll": {
+    "src": "/tmp/claude-0/s/582112885979/scratchpad/speed18/fx/soon.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "zoom"
+  },
+  {
+   "type": "split",
+   "start": 71.76,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/speed-shoe/broll/p7_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  }
+ ],
+ "zooms": [],
+ "graphics": [
+  {
+   "type": "motion",
+   "kind": "poll",
+   "t": 72.01,
+   "dur": 5.759999999999994,
+   "question": "WOULD YOU BUY THE SPEEDY 01?",
+   "options": [
+    "YES",
+    "NO"
+   ]
+  }
+ ],
+ "caption_style": "cine",
+ "caption_emph": [
+  "ISHOWSPEED",
+  "YEEZY",
+  "NIKE",
+  "50",
+  "RED",
+  "TRACK",
+  "FIELD"
+ ],
+ "caption_accent": "#FFC83D",
+ "flash": false
+}
