@@ -51,7 +51,7 @@ segs = [
          size=260, ty=0.42), ng=True, transition='cut'),
     split(t_esp - 0.05, FLIP, 0.5, 0.5),
     full(t_track - 0.05, FX('track', t_despite - t_track, effect='result_card', bg_src=BALL, bg_t=0, event='SPEED ON THE TRACK', meet='COACH ATO BOLDON · SINCE SEP 2025',
-         rows=[['', 'SPEED GOES PRO · 100M', 'NOV 22 · UNOFFICIAL · BOLT WATCHING', '10.35', None]], hi=0, t_rows=0.4), ng=True, transition='whip:up'),
+         rows=[['', 'SPEED GOES PRO · 100M', 'NOV 22 · UNOFFICIAL', '10.35', None]], hi=0, t_rows=0.4), ng=True, transition='whip:up'),
     split(t_despite - 0.05, KNEEL, 0.4, 0.35),
     full(t_yeah - 0.05, FX('soon', t_they - t_yeah, effect='title_card', bg_src=LAUNCH, bg_t=0, title='COMING SOON', sub='BALUN.COM · ALL 11 COLORS',
          size=200, ty=0.42), ng=True, transition='zoom'),

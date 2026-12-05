@@ -15,7 +15,7 @@ v2 cinematic style, the second video in it:
 ## Sources
 - `raw/talking_head.mov`: 4K landscape (rotated), 1:21.2. **Hot take: −9.5 LUFS, peak +0.7 dBFS (clipping).** The hot-take fix repaired it. Tell him: record a bit farther from the phone.
   - Cropped 2430×2160 @ x=705 → 1440×1280 (CRF 10).
-  - Tightened to 1:16.7 (11 pauses cut).
+  - Tightened to 1:16.7 (11 pauses cut). Final 1:17.8: HQ export 286 MB (SSIM 0.988, −14.0 LUFS). Social upload copy `exports/speed_shoe_social.mp4` (cover as the first 0.1 s, 116 MB).
   - Face: vignette only.
 - **Owner's photos:** Balun campaign shots of Speed plus a product sheet, all 1280×1707. They meet the 1080 rule. Upscaled from the originals (blend 0.6) to about 2400×3200 so the full-screen shots stay sharp.
   - p1: kneeling, slate blue
