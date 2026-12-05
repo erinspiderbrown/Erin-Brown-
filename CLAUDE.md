@@ -3,6 +3,10 @@
 This repo holds the editing setup for the owner's TikTok sports/track videos. The tools are in `editor/` (see `editor/README.md`), and the house defaults are in `editor/style.json`.
 
 ## Hard rules
+- **Talking head: no edits except the vintage dark-edge vignette (owner, Dec 5, 2026: "It seems like the quality is being lowered of my talking head videos … Don't put any type of editing unless it's just a vintage edit, making the outsides darker … don't edit the talking head videos, making them appear lower quality when the video is uploaded").**
+  - Crop and downscale only (never enlarge), then the vignette. No grade, sharpen, denoise, glow, scan lines, punch-in zooms or shake on his face (`punches` are ignored by vivid.py/future.py). Captions may sit on top of it.
+  - Colour: read and write BT.709 and tag the files (vivid.py/future.py do this); never convert his footage through BT.601, which shifts his skin tones.
+  - Upload copy (`editor/social_cover.sh`): CRF 16, up to 20 Mbps, keeps the master's colour matrix. The old 6 Mbps cap was what made his face look soft after upload: on the marathon video it kept only ~61% of the face detail, vs ~95% now.
 - **Length:** the final video is **at least 61 seconds** (1:01).
 - **B-roll quality:** B-roll and photos must be **1080p or higher** on the short side. If something isn't, flag it to the owner and don't silently use it.
   - Never use sub-1080p footage full-screen. If the owner wants it used, keep it in the split and AI-upscale it first with `editor/upscale.py` (Real-ESRGAN general-x4v3; CPU, about 8 s per frame).
