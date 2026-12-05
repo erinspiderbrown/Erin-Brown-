@@ -92,7 +92,19 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - As of Nov 2026 the owner's Higgsfield account is on the free plan with 10 credits. Its 1080p models need the Basic plan or higher, and the only clips 10 credits cover are 720p, which breaks the 1080p rule. Until that changes, hand-build animations as `motion` graphics.
   - Clips go in as `type: "clip"` overlays: keyed with `key: "green"`/`"black"`, as alpha video, or full-frame as a B-roll segment.
 
-## Current house style (owner, Dec 4–5, 2026): VIVID (`editor/vivid.py`)
+## Current house style (owner, Dec 5, 2026): FUTURE (`editor/future.py`)
+The owner rejected VIVID after one video ("I don't like the editing style. Revert back to the original or do something futuristic"), picked "Futuristic (new)", and approved the test: "I like it. I feel like the overlay on the bottom shouldn't be as much. Don't make the transition noises too repetitive. Find other B-roll footage online that's relevant … that can sometime even take over the full screen." First video: `projects/marathon/`.
+- Same plan format and layout as VIVID (talking head top half, B-roll bottom half, exact hard split, captions on the lower part of his shot), run with `python3 editor/future.py plan.json`.
+- **Captions:** Orbitron Black (variable font, `editor/assets/fonts/Orbitron.ttf`), words "decode" in from random glyphs, white with an electric-blue / ultraviolet glow; key words bigger with a chrome→ice→cyan fill.
+- **Bottom overlay kept light:** gentle cool grade (colour 0.9, faint blue shadows), very faint scan lines, thin small cyan corner brackets only. No REC timer or other HUD clutter.
+- **Transitions:** scan line, pixel dissolve, hologram flicker (plain cuts mixed in).
+- **SFX:** synth set (sweep, data chirp, holo pad, glass ping, air swish, low pulse), chosen per transition, never the same sound twice in a row, at least 4 s apart, every third split transition silent.
+- **Full-screen takeovers:** a shot with `"full": true` fills the frame (sharp vertical video or high-res photo only); captions drop to the lower third, stats move up. `"crop": [x,y,w,h]` pre-crops a source (e.g. to drop burned-in news captions).
+- **B-roll:** find real, relevant footage online for what he talks about: news clips from Dailymotion (search API + yt-dlp, best height), Wikimedia Commons photos. Credit sources on screen (small mono credit, top-right of the B-roll) and in CREDITS.md.
+- **Stats:** decoding glow number with mono label/sub-line, low on the B-roll half (off faces), checked facts only; fitted to width.
+- **Cover:** subject photo as a glowing card (or clean cut-out) over the blurred scene photo, Orbitron headline (`projects/marathon/cover/make_cover.py`).
+
+## Previous house style (Dec 4–5, 2026, rejected Dec 5): VIVID (`editor/vivid.py`)
 The owner said viewers call his edits "Claude edits": the fonts, colours, transitions and text boxes all look generic ("the orange color, the text box below, all that looks Claude made"). He rejected three mock-up looks (track broadcast, cut-and-paste zine, 16mm doc), kept "the talking head covers the full top", asked for "vibrant colors, edits, transitions, sound effects", then: "the split … not precise" and "the captions in the middle … I want them … at the top [half], at the bottom [of it], not merging in between the split screen". First video in this style: `projects/indoor-200/`.
 - **Layout:** talking head full-width on the top half (1080×960 intermediate), B-roll on the bottom half; an exact 50/50 split with a hard edge: no shadow band, no line, nothing crossing it.
 - **Captions:** no boxes, no orange theme. Dela Gothic One, 2–3 words, each word pops in with a bounce, white with a black outline and a hard coloured shadow that rotates per phrase (cyan #00E5FF, magenta #FF2D95, lime #B6FF00, sun #FFD600, violet #8C52FF). Key words bigger with a pink→orange→yellow fill. They sit on the lower part of the talking head and never cross the split.

@@ -313,7 +313,8 @@ def main(pp):
                 age = t - st['t']; out_a = min(1, (st['t'] + st['dur'] - t) / .25); sc = back_out(age / .22)
                 L = word_layer(decoding(st['value'], age, 3) if age < .3 else st['value'], 170, PAL[0], True)
                 if out_a < 1: L = L.copy(); L.putalpha(L.getchannel('A').point(lambda v: int(v * out_a)))
-                SB = 380 if FULL else SEAM   # on full-screen shots the stat sits higher, clear of the lower-third captions
+                SB = 380 if FULL else SEAM + 330   # full: higher, clear of the captions; split: low on the B-roll, off faces
+                if L.width > W - 60: L = L.resize((W - 60, int(L.height * (W - 60) / L.width)), Image.LANCZOS)
                 c.paste(L, ((W - L.width) // 2, SB + 300 - L.height // 2), L)
                 for j, (txt, sz, yy_) in enumerate(((st.get('label', ''), 54, 470), (st.get('sub', ''), 36, 545))):
                     if not txt: continue
@@ -321,10 +322,10 @@ def main(pp):
                     d.text(((W - tw) / 2, SB + yy_), txt, font=f, fill=(255, 255, 255, a), stroke_width=6, stroke_fill=(0, 0, 0, a))
         for cr in P.get('credits', []):
             if cr['t0'] <= t < cr['t1']:
-                u = ease((t - cr['t0']) / .35); s_ = cr['text']; tw = d.textlength(s_, font=fsmall)
-                d.text((48, 1820), s_, font=fsmall, fill=(255, 255, 255, int(255 * u)), stroke_width=4, stroke_fill=(0, 0, 0, int(200 * u)))
-                for x in range(int(tw * u)):
-                    q = x / max(1, tw); d.line([(48 + x, 1872), (48 + x, 1880)], fill=tuple(int(PAL[1][j] + (PAL[0][j] - PAL[1][j]) * q) for j in range(3)))
+                u = ease((t - cr['t0']) / .35); s_ = cr['text']; cf = mono(26); tw = d.textlength(s_, font=cf)
+                cx_, cy_ = W - 48 - tw, (60 if FULL else SEAM + 60)     # top-right of the B-roll, clear of stats and source labels
+                d.text((cx_, cy_), s_, font=cf, fill=(230, 250, 255, int(230 * u)), stroke_width=3, stroke_fill=(0, 0, 0, int(200 * u)))
+                d.line([(cx_, cy_ + 38), (cx_ + tw * u, cy_ + 38)], fill=(61, 242, 255, int(220 * u)), width=3)
         pl = P.get('poll')
         if pl and t >= pl['t']:
             age = t - pl['t']; sc = back_out(age / .25)
