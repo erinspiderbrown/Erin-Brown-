@@ -14,7 +14,7 @@ v2 cinematic style:
 ## Sources
 - `raw/talking_head.mov`: 4K landscape (rotated), 1:30.1. **Hot take: −10.7 LUFS, peak +0.6 dBFS (clipping).** The hot-take fix repaired it.
   - Cropped 2430×2160 @ x=705 → 1440×1280 (CRF 10).
-  - Tightened to 1:27.1.
+  - Tightened to 1:27.1. Final 1:29.8: HQ export `exports/charlotte_2253_tiktok_hq.mp4` 113 MB (SSIM 0.994, −14.1 LUFS). Social upload copy `exports/charlotte_2253_social.mp4` (cover as the first 0.1 s, 93 MB).
   - Face: vignette only.
 - `raw/clip1.mp4`: the broadcast of the U16 girls 200m final (Australian All Schools, Perth), 1080×1920, 1:13.
   - **The real detail is soft.** It's an enlarged social-media copy, so it's used **in the split only**, not full-screen.
@@ -65,3 +65,4 @@ v2 cinematic style:
 
 ## Posts
 - (pending)
+
