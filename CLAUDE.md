@@ -92,6 +92,19 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - As of Nov 2026 the owner's Higgsfield account is on the free plan with 10 credits. Its 1080p models need the Basic plan or higher, and the only clips 10 credits cover are 720p, which breaks the 1080p rule. Until that changes, hand-build animations as `motion` graphics.
   - Clips go in as `type: "clip"` overlays: keyed with `key: "green"`/`"black"`, as alpha video, or full-frame as a B-roll segment.
 
+## Current house style (owner, Dec 4–5, 2026): VIVID (`editor/vivid.py`)
+The owner said viewers call his edits "Claude edits": the fonts, colours, transitions and text boxes all look generic ("the orange color, the text box below, all that looks Claude made"). He rejected three mock-up looks (track broadcast, cut-and-paste zine, 16mm doc), kept "the talking head covers the full top", asked for "vibrant colors, edits, transitions, sound effects", then: "the split … not precise" and "the captions in the middle … I want them … at the top [half], at the bottom [of it], not merging in between the split screen". First video in this style: `projects/indoor-200/`.
+- **Layout:** talking head full-width on the top half (1080×960 intermediate), B-roll on the bottom half; an exact 50/50 split with a hard edge: no shadow band, no line, nothing crossing it.
+- **Captions:** no boxes, no orange theme. Dela Gothic One, 2–3 words, each word pops in with a bounce, white with a black outline and a hard coloured shadow that rotates per phrase (cyan #00E5FF, magenta #FF2D95, lime #B6FF00, sun #FFD600, violet #8C52FF). Key words bigger with a pink→orange→yellow fill. They sit on the lower part of the talking head and never cross the split.
+- **B-roll:** saturated (+32% colour, +10% contrast), slow push on photos. Low-res clips stay in the bottom half (upscaled per the upscale rule).
+- **Transitions:** rotate colour slice (pink/cyan/lime bands sweep), RGB glitch punch-zoom, light streak; a plain cut now and then. Never the same twice in a row.
+- **Sound:** original synthesized SFX on each transition (whoosh / glitch zap / shimmer) and a soft pop on stat pops and the poll, at least 2.5 s apart, under the voice. No stock library sounds.
+- **Graphics:** stat pops (big gradient number + small white label, no box) on the B-roll half for checked numbers only; small credit with a gradient underline; end poll in the same type. Still no big text repeating the captions.
+- **Face:** untouched except the vignette; quick punch-ins with a tiny settle shake on big lines.
+- **Cover:** his/the subject's real photo, cut-out with a white rim and pink/cyan hard shadows over the blurred photo, Dela Gothic headline + gradient number (`projects/indoor-200/cover/make_cover.py`).
+- Setup on a fresh machine: `pip install faster-whisper "opencv-contrib-python-headless<5" "rembg[cpu]"`, Dela Gothic One font (setup.sh), FSRCNN model (setup.sh); fast upscaler `editor/upscale_fsrcnn.py`.
+- The v2 cinematic and Yohan Blake sections below are previous styles; their fact-checking, voice, posting and story rules still apply.
+
 ## Default editing method (from Nov 17, 2026): the v2 cinematic style
 **Every TikTok chat uses this style** (owner, Dec 1, 2026: "apply this editing style to all of my TikTok chats"; the first "TikTok editing" chat had kept the Yohan Blake style and switched on Dec 1).
 The owner said viewers called the old edits "regular Claude editing" with "stickers slapping on the screen" and asked to go "higher and more complex". He approved the Gift Bright test (`projects/gift-bright/`, `exports/gift_bright_v2style_test_hq.mp4`) and chose this style for the next video. **Use it for every video unless he asks for the old one.** It overrides the sticker-density and split-screen parts of the Yohan Blake method below; the fact-checking, story-arc, sound and voice rules still apply.

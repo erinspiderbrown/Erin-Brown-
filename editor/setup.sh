@@ -9,6 +9,7 @@ mkdir -p "$HERE/assets/fonts" "$HERE/assets/sfx_raw" "$HERE/assets/sfx"
 F="$HERE/assets/fonts"
 curl -sSL -o "$F/Anton-Regular.ttf"      https://raw.githubusercontent.com/google/fonts/main/ofl/anton/Anton-Regular.ttf
 curl -sSL -o "$F/BebasNeue-Regular.ttf"  https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/BebasNeue-Regular.ttf
+curl -sSL -o "$F/DelaGothicOne-Regular.ttf" https://raw.githubusercontent.com/google/fonts/main/ofl/delagothicone/DelaGothicOne-Regular.ttf   # VIVID captions (editor/vivid.py)
 for w in Black ExtraBold; do
   curl -sSL -o "$F/Montserrat-$w.ttf" "https://raw.githubusercontent.com/JulietaUla/Montserrat/master/fonts/ttf/Montserrat-$w.ttf"
 done
