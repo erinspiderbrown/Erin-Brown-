@@ -40,10 +40,10 @@ t_fast, t_mind, t_gout, t_got, t_look, t_but, t_earlier, t_know, t_can, t_tell, 
 
 segs = [
     split(0.0, FX('open', t_fast, effect='freeze_pop', src=CLIP, t=45.0, title='EHIOGHAE', sub='15 · WESTERN AUSTRALIA',
-                  fx=0.5, fy=0.3, ty=0.30, title_size=210, sy=0.88, frame=[1080, 960], largest=True), ng=True, transition='cut'),
+                  fx=0.5, fy=0.3, ty=0.78, title_size=170, sy=0.93, frame=[1080, 960], largest=True, front=True), ng=True, transition='cut'),
     full(t_fast - 0.05, FX('record', t_mind - t_fast, effect='result_card', bg_src=RACE, bg_t=0, event='AUSTRALIAN U20 RECORD',
          meet='ALL SCHOOLS · PERTH · DEC 4, 2026', rows=[['', 'RAELENE BOYLE', 'MEXICO CITY 1968 · AGE 17', '22.74', None],
-                                                         ['', 'C. EHIOGHAE', 'U16 200M · AGE 15', '22.53', '+1.7']],
+                                                         ['', 'C. EHIOGHAE', 'AGE 15 · WIND +1.7', '22.53', None]],
          hi=1, t_rows=0.4), ng=True, transition='whip:left'),
     split(t_mind - 0.05, CLIP, 0.5, 0.45, ss=9.0),
     split(t_gout - 0.05, CLIP, 0.5, 0.5, ss=22.0),
@@ -55,7 +55,7 @@ segs = [
     split(at('but somehow these') - 0.05, CLIP, 0.5, 0.5, ss=26.0),
     split(t_but - 0.05, FINISH, 0.5, 0.3),
     full(t_earlier - 0.05, FX('brisbane', t_know - t_earlier, effect='result_card', bg_src=FINISH, bg_t=0, event='HER LAST 200 TITLE',
-         meet='AUS JUNIOR CHAMPS · BRISBANE · APR 2026', rows=[['1', 'C. EHIOGHAE', 'U16 200M · AGE 14', '23.07', '+0.3 · LEGAL']],
+         meet='AUS JUNIOR CHAMPS · BRISBANE · APR 2026', rows=[['1', 'C. EHIOGHAE', 'AGE 14 · WIND +0.3', '23.07', None]],
          hi=0, t_rows=0.4), ng=True, transition='cut'),
     split(t_know - 0.05, RACE, 0.45, 0.3),
     split(t_can - 0.05, CLIP, 0.5, 0.5, ss=6.0),
@@ -73,7 +73,7 @@ segs = [
     split(t_hey - 0.05, CLIP, 0.5, 0.35, ss=69.0),
     split(t_hope - 0.05, CLIP, 0.5, 0.35, ss=0.3),
     full(t_might - 0.05, FX('ausrec', t_bl - t_might, effect='title_card', bg_src=RACE, bg_t=0, title='22.23',
-         sub='AUSTRALIAN RECORD · GAINSFORD-TAYLOR 1997', size=260, ty=0.42), ng=True, transition='zoom'),
+         sub='AUSTRALIAN RECORD · 1997', size=260, ty=0.42), ng=True, transition='zoom'),
     split(t_bl - 0.05, RACE, 0.45, 0.3),
 ]
 gfx = [M('poll', t_bl + 0.3, END - t_bl - 0.3, question='WILL SHE BREAK 22.23?', options=['YES', 'NO'])]
