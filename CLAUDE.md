@@ -49,6 +49,11 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - Intermediates: face crop and `tighten.py` at CRF 10 (24-bit audio); segments CRF 12; master `master_crf` 12 (style.json).
   - **Final export: x264 CRF 16, preset slow, no bitrate cap, audio copied** (`-c:v libx264 -crf 16 -preset slow -profile:v high -pix_fmt yuv420p -r 30 -c:a copy -movflags +faststart`). Big files go through Git LFS; don't squeeze to 100 MB or ~8 Mbps any more.
   - After changing the face source, clear the project's build cache (segments are cached by path, not content).
+  - **Upload copy and colour (Dec 5, 2026):** the owner reported the talking head looking lower quality once uploaded (relayed from the "TikTok editing" chat; it matches the Face look rule).
+    - Old cause: `social_cover.sh` capped the platform copy at 6 Mbps against his 36 Mbps take.
+    - Now: CRF 16 with peaks up to 20 Mbps, keeping and tagging the master's colour matrix.
+    - `future.py` and `vivid.py` read and write BT.709 and tag the output.
+    - `punches` are ignored, so there are no punch-ins or shake on his face.
 - **Export:** 1080×1920, 30 fps. Loudness is −14 LUFS, or louder if the owner's take is already louder (see above). Save finished edits to `exports/` and push them so the owner can download from GitHub. (Superseded: the old "under 100 MB, CRF 20 / 6–9 Mbps" export; see Quality first above.) Copy the audio (`-c:a copy`; the build writes 256k AAC) so the voice is never re-compressed.
 
 ## Style

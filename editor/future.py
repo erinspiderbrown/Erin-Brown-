@@ -67,7 +67,7 @@ class Stream:
     """sequential frame reader, cover-cropped to w x h, starting at ss"""
     def __init__(s, src, ss, w, h, focus=(.5, .4), grade=True, vf_pre=None):
         s.w, s.h, s.grade = w, h, grade; fx, fy = focus
-        vf = ((vf_pre + ',') if vf_pre else '') + (f"fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase,"
+        vf = ((vf_pre + ',') if vf_pre else '') + (f"fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase:in_color_matrix=bt709:in_range=tv,"
               f"crop={w}:{h}:(iw-{w})*{fx}:(ih-{h})*{fy}")
         s.p = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', str(ss), '-i', src, '-vf', vf, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
                                stdout=subprocess.PIPE)
@@ -245,7 +245,7 @@ def main(pp):
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                             '-i', P['face'], '-i', 'build/sfx.wav',
                             '-filter_complex', f"[2:a]volume={P.get('sfx_gain', .55)}[s];[1:a]aresample=48000[v];[v][s]amix=inputs=2:duration=first:normalize=0[a]",
-                            '-map', '0:v', '-map', '[a]', '-t', str(DUR), '-c:v', 'libx264', '-crf', '12', '-preset', 'medium',
+                            '-map', '0:v', '-map', '[a]', '-t', str(DUR), '-vf', 'scale=out_color_matrix=bt709:out_range=tv', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-color_range', 'tv', '-c:v', 'libx264', '-crf', '12', '-preset', 'medium',
                             '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     cuts = [(s['t'], s.get('trans', 'cut'), k) for k, s in enumerate(shots) if k]
     fsmall = font(34)
@@ -258,7 +258,7 @@ def main(pp):
             fr = ov['st'].next()
         else:
             pz = 0
-            for kt in P.get('punches', []):
+            for kt in []:   # punch-ins disabled: owner wants the talking head untouched except the vignette (Dec 5, 2026)
                 if kt <= t < kt + .5: pz = .06 * (1 - (t - kt) / .5)
             if pz:
                 cw, ch = int(W / (1 + pz)), int(SEAM / (1 + pz)); sx = int(math.sin(t * 90) * 6 * pz / .06)
