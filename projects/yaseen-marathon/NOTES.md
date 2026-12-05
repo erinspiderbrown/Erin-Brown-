@@ -44,5 +44,5 @@
 - YouTube Short: https://www.youtube.com/watch?v=a99BfEFwI28
 - Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/DgeEOLdBDEb/
 - Facebook Page reel: video_id 1182142860938479
-- TikTok: (see below)
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7714900456136396045
 - Dropbox `/TikTok Exports/`: hq, phone, thumb, thumb_3x4 (content_hash verified).
