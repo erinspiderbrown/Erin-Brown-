@@ -313,11 +313,12 @@ def main(pp):
                 age = t - st['t']; out_a = min(1, (st['t'] + st['dur'] - t) / .25); sc = back_out(age / .22)
                 L = word_layer(decoding(st['value'], age, 3) if age < .3 else st['value'], 170, PAL[0], True)
                 if out_a < 1: L = L.copy(); L.putalpha(L.getchannel('A').point(lambda v: int(v * out_a)))
-                c.paste(L, ((W - L.width) // 2, SEAM + 300 - L.height // 2), L)
+                SB = 380 if FULL else SEAM   # on full-screen shots the stat sits higher, clear of the lower-third captions
+                c.paste(L, ((W - L.width) // 2, SB + 300 - L.height // 2), L)
                 for j, (txt, sz, yy_) in enumerate(((st.get('label', ''), 54, 470), (st.get('sub', ''), 36, 545))):
                     if not txt: continue
                     a = int(255 * min(1, max(0, (age - .2 - j * .12) / .2)) * out_a); f = mono(sz - 6); tw = d.textlength(txt, font=f)
-                    d.text(((W - tw) / 2, SEAM + yy_), txt, font=f, fill=(255, 255, 255, a), stroke_width=6, stroke_fill=(0, 0, 0, a))
+                    d.text(((W - tw) / 2, SB + yy_), txt, font=f, fill=(255, 255, 255, a), stroke_width=6, stroke_fill=(0, 0, 0, a))
         for cr in P.get('credits', []):
             if cr['t0'] <= t < cr['t1']:
                 u = ease((t - cr['t0']) / .35); s_ = cr['text']; tw = d.textlength(s_, font=fsmall)
