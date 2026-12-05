@@ -1,0 +1,369 @@
+{
+ "face": "work/face_tight.mov",
+ "words": "work/words_final.json",
+ "duration": 80.67,
+ "emph": [
+  "marathon",
+  "useless",
+  "dangerous",
+  "collapse",
+  "permanent",
+  "die",
+  "anthony",
+  "ellis,",
+  "25",
+  "healthy",
+  "philly",
+  "collapsed",
+  "dying.",
+  "ryan",
+  "shay",
+  "2008",
+  "olympic",
+  "taxing",
+  "lifespan",
+  "ridiculous.",
+  "ban",
+  "peace"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "br/philly_half.jpg",
+   "ss": 0,
+   "focus": [
+    0.62,
+    0.5
+   ],
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 3.3,
+   "src": "work/bbc1_2x.mp4",
+   "ss": 2,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 6.6,
+   "src": "work/rollover_2x.mp4",
+   "ss": 24,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 9.9,
+   "src": "br/first_aid.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 13.6,
+   "src": "dm/xc1kdv6.mp4",
+   "ss": 8.6,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "scan",
+   "crop": [
+    0,
+    0,
+    1080,
+    1440
+   ]
+  },
+  {
+   "t": 17.6,
+   "src": "dm/xc1kdv6.mp4",
+   "ss": 31.0,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1080,
+    1440
+   ]
+  },
+  {
+   "t": 20.2,
+   "src": "br/philly_half.jpg",
+   "ss": 0,
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "trans": "pixel",
+   "full": true
+  },
+  {
+   "t": 22.1,
+   "src": "work/bbc2_2x.mp4",
+   "ss": 19,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 25.2,
+   "src": "br/bems.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 28.3,
+   "src": "work/boston_c_2x.mp4",
+   "ss": 10,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "cut",
+   "crop": [
+    40,
+    0,
+    1120,
+    2000
+   ]
+  },
+  {
+   "t": 31.6,
+   "src": "br/shay_plaque.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "trans": "pixel",
+   "full": true
+  },
+  {
+   "t": 35.3,
+   "src": "br/nyc_finish.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 40.8,
+   "src": "work/bbc1_2x.mp4",
+   "ss": 8,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 45.3,
+   "src": "dm/xc1kdv6.mp4",
+   "ss": 36.0,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "pixel",
+   "full": true,
+   "crop": [
+    0,
+    0,
+    1080,
+    1440
+   ]
+  },
+  {
+   "t": 47.3,
+   "src": "br/first_aid2.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 52.6,
+   "src": "work/rollover_2x.mp4",
+   "ss": 5,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 57.0,
+   "src": "br/philly_half.jpg",
+   "ss": 0,
+   "focus": [
+    0.75,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 62.0,
+   "src": "work/boston_c_2x.mp4",
+   "ss": 2,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "pixel",
+   "crop": [
+    40,
+    0,
+    1120,
+    2000
+   ]
+  },
+  {
+   "t": 65.2,
+   "src": "br/first_aid.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 68.2,
+   "src": "br/bems.jpg",
+   "ss": 0,
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 70.5,
+   "src": "dm/xc1kdv6.mp4",
+   "ss": 9.2,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "pixel",
+   "crop": [
+    0,
+    0,
+    1080,
+    1440
+   ]
+  },
+  {
+   "t": 74.0,
+   "src": "br/nyc_finish.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "holo"
+  }
+ ],
+ "punches": [
+  2.0,
+  24.1,
+  57.4,
+  68.4
+ ],
+ "stats": [
+  {
+   "t": 14.6,
+   "dur": 3.0,
+   "value": "25",
+   "label": "ANTHONY ELLIS",
+   "sub": "SUN VALLEY HS COACH \u00b7 ASTON, PA"
+  },
+  {
+   "t": 20.6,
+   "dur": 1.5,
+   "value": "NOV 22",
+   "label": "PHILADELPHIA MARATHON",
+   "sub": "2026 \u00b7 HIS FIRST MARATHON"
+  },
+  {
+   "t": 25.6,
+   "dur": 2.6,
+   "value": "NOV 24",
+   "label": "DIED 2 DAYS LATER",
+   "sub": "FAMILY: CARDIAC EVENT FROM RHABDOMYOLYSIS"
+  },
+  {
+   "t": 32.0,
+   "dur": 3.2,
+   "value": "2:14:08",
+   "label": "RYAN SHAY \u00b7 2003 US MARATHON CHAMP",
+   "sub": "MEMORIAL PLAQUE \u00b7 CENTRAL PARK"
+  },
+  {
+   "t": 36.0,
+   "dur": 4.4,
+   "value": "NOV 3, 2007",
+   "label": "US OLYMPIC TRIALS \u00b7 NYC",
+   "sub": "AGE 28 \u00b7 ENLARGED HEART (MEDICAL EXAMINER)"
+  },
+  {
+   "t": 71.0,
+   "dur": 3.0,
+   "value": "R.I.P.",
+   "label": "ANTHONY ELLIS",
+   "sub": "ORGAN DONOR \u00b7 KIDNEYS TO 2 PEOPLE"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 13.6,
+   "t1": 20.1,
+   "text": "VIDEO: NEW YORK POST"
+  },
+  {
+   "t0": 3.3,
+   "t1": 6.5,
+   "text": "BBC \u00b7 GLASGOW 2014"
+  },
+  {
+   "t0": 28.3,
+   "t1": 31.5,
+   "text": "EURONEWS \u00b7 BOSTON 2026"
+  }
+ ],
+ "poll": {
+  "t": 74.2,
+  "question": "SHOULD THE MARATHON|BE BANNED?",
+  "options": [
+   "YES",
+   "NO"
+  ]
+ },
+ "output": "out/marathon_future.mp4"
+}
