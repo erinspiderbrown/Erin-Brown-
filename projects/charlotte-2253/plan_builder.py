@@ -66,7 +66,7 @@ segs = [
          meet='WOMEN · 200M · SENIORS INCLUDED', rows=[['7', 'LAUREN HEWITT', '2000', '22.52', None],
                                                       ['8', 'C. EHIOGHAE', '2026 · AGE 15', '22.53', None],
                                                       ['9', 'TORRIE LEWIS', 'TOKYO 2025 · PB', '22.56', None]],
-         hi=1, t_rows=0.5), ng=True, transition='whip:up'),
+         hi=1, t_rows=0.5), ng=True, transition='whip:up', cap_y=0.86),
     split(t_run - 0.05, CLIP, 0.5, 0.5, ss=51.0),
     full(t_girl - 0.05, FX('u18', t_hey - t_girl, effect='title_card', bg_src=CLIP, bg_t=69, title='22.53', sub='7TH FASTEST U18 EVER · WORLD',
          size=260, ty=0.42), ng=True, transition='cut'),

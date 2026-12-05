@@ -200,7 +200,8 @@
     ],
     "nograde": true
    },
-   "transition": "whip:up"
+   "transition": "whip:up",
+   "cap_y": 0.86
   },
   {
    "type": "split",
