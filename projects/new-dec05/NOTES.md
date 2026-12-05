@@ -42,3 +42,12 @@
 - `exports/thumbnails/hid_behind_bus_thumb(.jpg|_3x4.jpg)`.
 - Design: the Windsor school bus as the hero (plate blurred), and Markel Fernández after a 400 in a yellow ring.
 - The ring photo is a real athlete who isn't in the story; he stands in as "the 400 he skipped". Tell the owner.
+
+## Export & posts (Dec 5, 2026)
+- Exports: `exports/hid_behind_bus_hq.mp4` (303 MB, LFS, SSIM 0.989 vs master), `exports/hid_behind_bus_phone.mp4` (94 MB, 5.2 Mbps two-pass). Voice −9.9 LUFS take, −0.5 dB peak trim only. 136.7 s.
+- Swapped the parking-lot stock clip (burned-in "Stock Footage" watermarks) for the Windsor bus photo at 75.2 s.
+- Dropbox `/TikTok Exports/`: hq, phone, both thumbs — content_hash verified.
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7715867451480706317
+- YouTube Short: https://www.youtube.com/watch?v=LPSdSCwL7Uc
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/DgkxToaM4lq/
+- Facebook Page reel: video_id 1545551684075845
