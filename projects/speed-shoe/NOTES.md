@@ -44,5 +44,9 @@ v2 cinematic style, the second video in it:
 - **"Coming to track and field and interacting":** fair. He trains with Ato Boldon, ran the 10.35 in *Speed Goes Pro*, and has done exhibition races. He hasn't raced at an official meet, and nothing on screen says he did.
 - Captions: "a repair" → "a pair"; censored "motherf*ckers".
 
-## Posts
-- (pending)
+## Posts (Dec 5, 2026; auto-post on all 4, using the social copy)
+- YouTube Short (@theerinbrowntv): https://www.youtube.com/watch?v=a_QuEGI2XdA
+- Instagram trial reel (@e.diamondz, SS_PERFORMANCE auto-share): https://www.instagram.com/reel/Dgj5HQrv35B/
+- Facebook Page E.Diamondz reel: https://www.facebook.com/reel/1416537646970574/
+- TikTok (Erin Spider Brown): https://www.tiktok.com/@erinspiderbrown/video/7715739762816027918 (Public, comments on)
+- Dropbox /TikTok Exports/: video + both covers, content hashes verified
