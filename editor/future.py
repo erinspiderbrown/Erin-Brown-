@@ -110,27 +110,22 @@ def transition(kind, u, prev, nxt, t):
 
 _cache = {}
 GLYPHS = '01<>/\\|#*+=-_ABCDEFHKLMNPRSTXZ'
-def word_layer(s, size, shadow, grad):
-    key = (s, size, shadow, grad)
+def word_layer(s, size, shadow=None, grad=False):
+    """Plain white word (owner, Dec 5, 2026: "just make it regular white words that's popping up versus the futuristic
+    colors and it glitching ... that's doing too much"): Montserrat Black, white fill, thin black outline, soft dark
+    drop shadow for legibility. No coloured glow, no gradient fill, no decode/glitch. shadow/grad are ignored."""
+    key = (s, size)
     if key in _cache: return _cache[key]
-    f = font(size); bb = f.getbbox(s); w, h = bb[2] + 60, bb[3] + 60
+    f = ImageFont.truetype(os.path.join(FONTD, 'Montserrat-Black.ttf'), size); bb = f.getbbox(s); w, h = bb[2] + 40, bb[3] + 40
     L = Image.new('RGBA', (w, h), (0, 0, 0, 0))
-    glow = Image.new('RGBA', (w, h), (0, 0, 0, 0)); ImageDraw.Draw(glow).text((30, 26), s, font=f, fill=shadow + (255,), stroke_width=6, stroke_fill=shadow + (255,))
-    g1 = glow.filter(ImageFilter.GaussianBlur(16)); L.alpha_composite(g1); L.alpha_composite(g1); L.alpha_composite(glow.filter(ImageFilter.GaussianBlur(5)))
-    d = ImageDraw.Draw(L); d.text((30, 26), s, font=f, fill=(4, 10, 20, 255), stroke_width=5, stroke_fill=(4, 10, 20, 255))
-    if grad:
-        g = Image.new('RGBA', L.size); gd = ImageDraw.Draw(g)
-        for y in range(h):
-            v = y / h; c0, c1 = (GRAD[0], GRAD[1]) if v < .5 else (GRAD[1], GRAD[2]); k = (v % .5) * 2
-            gd.line([(0, y), (w, y)], fill=tuple(int(c0[i] + (c1[i] - c0[i]) * k) for i in range(3)) + (255,))
-        m = Image.new('L', L.size, 0); ImageDraw.Draw(m).text((30, 26), s, font=f, fill=255); L.paste(g, (0, 0), m)
-    else: d.text((30, 26), s, font=f, fill=(240, 252, 255, 255))
+    sh = Image.new('RGBA', (w, h), (0, 0, 0, 0)); ImageDraw.Draw(sh).text((20, 22), s, font=f, fill=(0, 0, 0, 150), stroke_width=4, stroke_fill=(0, 0, 0, 150))
+    L.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6)))
+    ImageDraw.Draw(L).text((20, 18), s, font=f, fill=(255, 255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0, 255))
     _cache[key] = L; return L
 
 def decoding(s, age, seed):
-    """characters resolve left to right out of random glyphs over ~0.18 s"""
-    n = len(s); done = int(n * min(1, age / .18)); r = random.Random(seed + int(age * 40))
-    return ''.join(ch if (i < done or not ch.strip()) else r.choice(GLYPHS) for i, ch in enumerate(s))
+    """decode/glitch effect removed (owner, Dec 5, 2026): words appear as-is"""
+    return s
 
 def phrases(words, emph):
     out, cur = [], []
@@ -295,17 +290,20 @@ def main(pp):
             layers = []
             for w, wt, em in ws:
                 if t < wt: continue
-                age = t - wt; txt = decoding(w, age, hash(w) & 255) if age < .18 else w
-                L = word_layer(txt, 78 if em else 62, col, em)
-                if age < .08: L = L.copy(); L.putalpha(L.getchannel('A').point(lambda v: int(v * age / .08)))
+                age = t - wt
+                # plain white pop-in; smaller on full-screen shots so lines stay inside the frame (owner, Dec 5, 2026)
+                L = word_layer(w, (60 if em else 52) if FULL else (68 if em else 58))
+                if age < .12:
+                    sc = .7 + .3 * back_out(age / .12); L = L.resize((max(1, int(L.width * sc)), max(1, int(L.height * sc))), Image.LANCZOS)
                 layers.append(L)
             if layers:
-                tw = sum(l.width for l in layers) + 6 * (len(layers) - 1)
-                if tw > W - 40:
-                    s_ = (W - 40) / tw; layers = [l.resize((max(1, int(l.width * s_)), max(1, int(l.height * s_)))) for l in layers]; tw = W - 40
+                tw = sum(l.width for l in layers) + 4 * (len(layers) - 1)
+                MAXW = W - 160      # keep clear of the frame edges and TikTok's side buttons
+                if tw > MAXW:
+                    s_ = MAXW / tw; layers = [l.resize((max(1, int(l.width * s_)), max(1, int(l.height * s_))), Image.LANCZOS) for l in layers]; tw = MAXW
                 x = (W - tw) // 2
                 for l in layers:
-                    c.paste(l, (int(x), int(1480 - l.height / 2) if FULL else int(min(SEAM - 120 - l.height / 2, SEAM - 24 - l.height))), l); x += l.width + 6
+                    c.paste(l, (int(x), int(1480 - l.height / 2) if FULL else int(min(SEAM - 120 - l.height / 2, SEAM - 24 - l.height))), l); x += l.width + 4
             break
         # stat pops on the B-roll half
         for st in P.get('stats', []):

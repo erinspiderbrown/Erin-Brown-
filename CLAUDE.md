@@ -120,10 +120,12 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
 - **Reference:** the first video is Anthony Ellis's marathon one (`exports/marathon_ban_tiktok_hq.mp4` on branch `claude/beautiful-maxwell-p138pb`). Its plan is `projects/marathon/plan.json`, and the full plan format is in the docstring of `editor/future.py` (shared with `vivid.py`).
 - **Run it:** `python3 editor/future.py plan.json`.
 - **Layout:** the talking head fills the top half (a 1080×960 intermediate) and the B-roll the bottom half. The split is exactly 50/50 with a hard edge: no band and no line.
-- **Captions:** they sit on the lower part of his shot and never cross the split.
-  - Font: Orbitron Black (`editor/assets/fonts/Orbitron.ttf`, a variable font).
-  - Words "decode" in from random glyphs, in white with an electric-blue / ultraviolet glow.
-  - Key words are bigger, with a chrome → ice → cyan fill.
+- **Captions** (owner, Dec 5, 2026, relayed from the "TikTok editing 4" chat: "just make it regular white words that's popping up versus the futuristic colors and it glitching. I don't like that. That's doing too much"; "make them a bit smaller where they fit the full screen, because some of those are going outside of the frame"; to apply in every chat):
+  - They sit on the lower part of his shot and never cross the split.
+  - Plain white Montserrat Black, with a thin black outline and a soft drop shadow. Each word pops in with a quick scale-up.
+  - Key words are only slightly bigger and stay white.
+  - No decode or glitch, no glow, no coloured or gradient fill.
+  - Sizes: 58/68 px in the split, 52/60 px on full-screen shots. A line is scaled down to fit 920 px so it never leaves the frame.
 - **Bottom overlay, kept light:**
   - A gentle cool grade (colour 0.9, faint blue shadows) on the B-roll only, with very faint scan lines and small thin cyan corner brackets.
   - No REC timer or other HUD clutter.
@@ -141,9 +143,9 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
 - **B-roll:** find real, relevant footage online for what he talks about.
   - Sources: Dailymotion news clips (search API + yt-dlp, best height) and Wikimedia Commons photos. It must show the actual subject (the B-roll subject rule).
   - Credit sources on screen (a small mono credit, top-right of the B-roll) and in `CREDITS.md`.
-- **Stats:** a decoding glow number with a mono label and sub-line, low on the B-roll half and off faces, fitted to width. Checked facts only, and never text that repeats his captions.
+- **Stats:** a plain white number in the caption type (no decode or glow) with a mono label and sub-line, low on the B-roll half and off faces, fitted to width. Checked facts only, and never text that repeats his captions.
 - **Cover:** the subject's photo as a glowing card (or a clean cut-out) over the blurred scene photo, with an Orbitron headline (`projects/marathon/cover/make_cover.py`).
-- **Fresh machine:** `setup.sh` fetches Orbitron and IBM Plex Mono. FSRCNN fast upscaler: `editor/upscale_fsrcnn.py`. VIVID (`editor/vivid.py`) was rejected and is kept for reference only.
+- **Fresh machine:** `setup.sh` fetches Orbitron (still used by the cover) and IBM Plex Mono. FSRCNN fast upscaler: `editor/upscale_fsrcnn.py`. VIVID (`editor/vivid.py`) was rejected and is kept for reference only.
 
 ## Previous default editing method (superseded by FUTURE, Dec 5, 2026): the v2 cinematic style (owner chose it for this chat on 1 Dec 2026)
 The owner said viewers called the old edits "regular Claude editing" with "stickers slapping on the screen" and asked to go "higher and more complex". He approved the Gift Bright test (`projects/gift-bright/`, `exports/gift_bright_v2style_test_hq.mp4`) and chose this style for the next video. **Use it for every video unless he asks for the old one.** It overrides the sticker-density and split-screen parts of the Yohan Blake method below; the fact-checking, story-arc, sound and voice rules still apply.
