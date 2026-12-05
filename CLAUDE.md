@@ -108,7 +108,39 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - As of Nov 2026 the owner's Higgsfield account is on the free plan with 10 credits. Its 1080p models need the Basic plan or higher, and the only clips 10 credits cover are 720p, which breaks the 1080p rule. Until that changes, hand-build animations as `motion` graphics.
   - Clips go in as `type: "clip"` overlays: keyed with `key: "green"`/`"black"`, as alpha video, or full-frame as a B-roll segment.
 
-## Default editing method: the v2 cinematic style (owner chose it for this chat on 1 Dec 2026)
+## Current house style (owner, Dec 5, 2026): FUTURE (`editor/future.py`)
+**This is the primary editing style for every TikTok** (owner, Dec 5, 2026, in the "TikTok editing" chat: "move this editing style to the primary editing style for these TikTok videos, push it into every chat"; confirmed directly in this chat with "Yes" after being told what it changes).
+- **Replaces v2 cinematic** (below) as the default. The fact-checking, voice, upscale, sharpness, posting, title, NOTES and no-caption-echo rules still apply.
+- **Background:** he rejected VIVID after one video ("Revert back to the original or do something futuristic") and approved the FUTURE test: "I like it. I feel like the overlay on the bottom shouldn't be as much. Don't make the transition noises too repetitive. Find other B-roll footage online that's relevant … that can sometime even take over the full screen."
+- **Reference:** the first video is Anthony Ellis's marathon one (`exports/marathon_ban_tiktok_hq.mp4` on branch `claude/beautiful-maxwell-p138pb`). Its plan is `projects/marathon/plan.json`, and the full plan format is in the docstring of `editor/future.py` (shared with `vivid.py`).
+- **Run it:** `python3 editor/future.py plan.json`.
+- **Layout:** the talking head fills the top half (a 1080×960 intermediate) and the B-roll the bottom half. The split is exactly 50/50 with a hard edge: no band and no line.
+- **Captions:** they sit on the lower part of his shot and never cross the split.
+  - Font: Orbitron Black (`editor/assets/fonts/Orbitron.ttf`, a variable font).
+  - Words "decode" in from random glyphs, in white with an electric-blue / ultraviolet glow.
+  - Key words are bigger, with a chrome → ice → cyan fill.
+- **Bottom overlay, kept light:**
+  - A gentle cool grade (colour 0.9, faint blue shadows) on the B-roll only, with very faint scan lines and small thin cyan corner brackets.
+  - No REC timer or other HUD clutter.
+  - The owner approved this cool B-roll look as part of FUTURE; it's the one exception to "no filters or looks". The face is still untouched except the vignette.
+- **Transitions:** scan line, pixel dissolve and hologram flicker, with plain cuts mixed in.
+- **Sound effects:** for FUTURE videos this replaces the whoosh-only rule.
+  - The synth set: sweep, data chirp, holo pad, glass ping, air swish and low pulse, chosen per transition.
+  - Never the same sound twice in a row, at least 4 s apart, and every third split transition silent.
+  - Keep them quiet under the voice, and never put risers or impacts mid-sentence.
+- **Voice:** `future.py` uses the face file's audio as-is. Run the take through the house `polish` chain and the hot-take fix (build.py's voice path, −14 LUFS) before building the 1080×960 face file, and check the loudness afterwards.
+- **Full-screen takeovers:** a shot with `"full": true` fills the whole frame.
+  - Only for a sharp vertical video or a high-res photo (the sharpness rule still applies).
+  - Captions drop to the lower third and stats move up.
+  - `"crop": [x,y,w,h]` pre-crops a source, e.g. to drop burned-in news captions.
+- **B-roll:** find real, relevant footage online for what he talks about.
+  - Sources: Dailymotion news clips (search API + yt-dlp, best height) and Wikimedia Commons photos. It must show the actual subject (the B-roll subject rule).
+  - Credit sources on screen (a small mono credit, top-right of the B-roll) and in `CREDITS.md`.
+- **Stats:** a decoding glow number with a mono label and sub-line, low on the B-roll half and off faces, fitted to width. Checked facts only, and never text that repeats his captions.
+- **Cover:** the subject's photo as a glowing card (or a clean cut-out) over the blurred scene photo, with an Orbitron headline (`projects/marathon/cover/make_cover.py`).
+- **Fresh machine:** `setup.sh` fetches Orbitron and IBM Plex Mono. FSRCNN fast upscaler: `editor/upscale_fsrcnn.py`. VIVID (`editor/vivid.py`) was rejected and is kept for reference only.
+
+## Previous default editing method (superseded by FUTURE, Dec 5, 2026): the v2 cinematic style (owner chose it for this chat on 1 Dec 2026)
 The owner said viewers called the old edits "regular Claude editing" with "stickers slapping on the screen" and asked to go "higher and more complex". He approved the Gift Bright test (`projects/gift-bright/`, `exports/gift_bright_v2style_test_hq.mp4`) and chose this style for the next video. **Use it for every video unless he asks for the old one.** It overrides the sticker-density and split-screen parts of the Yohan Blake method below; the fact-checking, story-arc, sound and voice rules still apply.
 - **Layout (owner, Nov 17, 2026):** full-screen B-roll, FX shots and cards for the big moments. **Whenever it's back on the talking head, it's a split:** face on top, a high-quality photo or video underneath. No full-screen talking head (the `"face"` segment type exists but isn't used). Sub-1080 footage still stays in the split (AI-upscaled); render FX of it at `"frame": [1080, 960]` in `fx.json`.
 - **FX shots** (`editor/cinefx.py`, driven by a project `fx.json`; each renders a finished 1080×1920 clip used as a `"nograde": true` full segment):
@@ -238,8 +270,8 @@ Learned on the Asafa Powell video (Nov 2026); details in `projects/asafa-powell/
    - **Guest soundbites:** when the owner references someone's interview or podcast, cut the guest's best 15–25 s into the A-roll right after the owner introduces them. The guest's footage takes the top "speaker" slot, in the same 1440×1280 framing with any on-screen banners cropped off. Match its loudness to the owner's voice, and merge the guest's captions into the timeline. See `projects/flotrack-masai/`.
 2. **Transcribe** with `transcribe.py … medium.en`, then fix names and numbers by hand (check bibs and graphics).
 3. **Crop** the talking head to the top-half framing (1440×1280 intermediate), then run `tighten.py` to cut dead air. Check the result is still at least 61 s.
-4. **Write `plan.json`.** Start from `projects/jane-hedengren/plan.json` (the current reference format), built on the Yohan Blake method (see above).
-5. **Render** with `python3 editor/build.py plan.json`, check sample frames, then export to `exports/` and push.
+4. **Write `plan.json`.** Start from `projects/marathon/plan.json` (FUTURE, the current house style; format in `editor/future.py`). The older Jane Hedengren / Yohan Blake plans are for `build.py` styles.
+5. **Render** with `python3 editor/future.py plan.json` (FUTURE; `build.py` for the older styles), check sample frames, then export to `exports/` and push.
 6. **Deliver to the owner's Dropbox** too: save every finished export to `/TikTok Exports/` in his Dropbox. He's connected it through the Composio connector (account "Erin Brown Track & Field").
    - Files over about 150 MB can't go through `DROPBOX_UPLOAD_FILE`. Use `DROPBOX_SAVE_URL` with the file's GitHub LFS URL (`https://media.githubusercontent.com/media/<owner>/<repo>/<branch>/exports/<file>`), so Dropbox fetches it server-side.
    - Check the returned `content_hash` against the local file (SHA-256 of the per-4 MB-block SHA-256s) before telling the owner it's there.
