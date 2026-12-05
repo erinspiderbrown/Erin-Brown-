@@ -93,6 +93,7 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - Clips go in as `type: "clip"` overlays: keyed with `key: "green"`/`"black"`, as alpha video, or full-frame as a B-roll segment.
 
 ## Current house style (owner, Dec 5, 2026): FUTURE (`editor/future.py`)
+**This is the primary editing style for every TikTok, in every TikTok editing chat** (owner, Dec 5, 2026: "move this editing style to the primary editing style for these TikTok videos, push it into every chat"). It replaces VIVID, v2 cinematic and Yohan Blake as the default; their fact-checking, voice, posting and no-caption-echo rules still apply.
 The owner rejected VIVID after one video ("I don't like the editing style. Revert back to the original or do something futuristic"), picked "Futuristic (new)", and approved the test: "I like it. I feel like the overlay on the bottom shouldn't be as much. Don't make the transition noises too repetitive. Find other B-roll footage online that's relevant … that can sometime even take over the full screen." First video: `projects/marathon/`.
 - Same plan format and layout as VIVID (talking head top half, B-roll bottom half, exact hard split, captions on the lower part of his shot), run with `python3 editor/future.py plan.json`.
 - **Captions:** Orbitron Black (variable font, `editor/assets/fonts/Orbitron.ttf`), words "decode" in from random glyphs, white with an electric-blue / ultraviolet glow; key words bigger with a chrome→ice→cyan fill.
