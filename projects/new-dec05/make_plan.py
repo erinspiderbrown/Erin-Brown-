@@ -47,7 +47,7 @@ segs = [
     full(62.5, BC, 'spin', (0.3, 0.5), nograde=False),
     sp(66.9, DU, 56, (0.3, 0.5), tr='whip:down'),
     sp(72.1, DR, 104),
-    sp(75.2, LOT, 0),
+    sp(75.2, BW, 0, (0.45, 0.5)),
     sp(80.3, DOLLAR, 0, tr='glitch'),
     sp(82.3, DR, 44, tr='cut'),
     sp(85.2, DR, 50),
