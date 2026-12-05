@@ -1,0 +1,151 @@
+[
+ {
+  "out": "/tmp/claude-0/s/582112885979/scratchpad/new19/fx/open.mp4",
+  "dur": 6.19,
+  "effect": "freeze_pop",
+  "src": "/home/user/Erin-Brown-/projects/charlotte-2253/raw/clip1.mp4",
+  "t": 45.0,
+  "title": "EHIOGHAE",
+  "sub": "15 \u00b7 WESTERN AUSTRALIA",
+  "fx": 0.5,
+  "fy": 0.3,
+  "ty": 0.3,
+  "title_size": 210,
+  "sy": 0.88,
+  "frame": [
+   1080,
+   960
+  ],
+  "largest": true
+ },
+ {
+  "out": "/tmp/claude-0/s/582112885979/scratchpad/new19/fx/record.mp4",
+  "dur": 6.23,
+  "effect": "result_card",
+  "bg_src": "/home/user/Erin-Brown-/projects/charlotte-2253/broll/race_ia_hd.jpg",
+  "bg_t": 0,
+  "event": "AUSTRALIAN U20 RECORD",
+  "meet": "ALL SCHOOLS \u00b7 PERTH \u00b7 DEC 4, 2026",
+  "rows": [
+   [
+    "",
+    "RAELENE BOYLE",
+    "MEXICO CITY 1968 \u00b7 AGE 17",
+    "22.74",
+    null
+   ],
+   [
+    "",
+    "C. EHIOGHAE",
+    "U16 200M \u00b7 AGE 15",
+    "22.53",
+    "+1.7"
+   ]
+  ],
+  "hi": 1,
+  "t_rows": 0.4
+ },
+ {
+  "out": "/tmp/claude-0/s/582112885979/scratchpad/new19/fx/winds.mp4",
+  "dur": 7.74,
+  "effect": "result_card",
+  "bg_src": "/home/user/Erin-Brown-/projects/charlotte-2253/raw/clip1.mp4",
+  "bg_t": 12,
+  "event": "DAY 1 \u00b7 100M WINDS",
+  "meet": "ALL SCHOOLS \u00b7 PERTH \u00b7 DEC 4",
+  "rows": [
+   [
+    "",
+    "U18 BOYS 100M",
+    "LUBENDA 10.11 \u00b7 AIDED",
+    "+2.5",
+    null
+   ],
+   [
+    "",
+    "U18 GIRLS 100M",
+    "TABER 11.41 \u00b7 LEGAL",
+    "+1.9",
+    null
+   ]
+  ],
+  "hi": 0,
+  "t_rows": 0.5
+ },
+ {
+  "out": "/tmp/claude-0/s/582112885979/scratchpad/new19/fx/brisbane.mp4",
+  "dur": 6.94,
+  "effect": "result_card",
+  "bg_src": "/home/user/Erin-Brown-/projects/charlotte-2253/broll/p1.jpg",
+  "bg_t": 0,
+  "event": "HER LAST 200 TITLE",
+  "meet": "AUS JUNIOR CHAMPS \u00b7 BRISBANE \u00b7 APR 2026",
+  "rows": [
+   [
+    "1",
+    "C. EHIOGHAE",
+    "U16 200M \u00b7 AGE 14",
+    "23.07",
+    "+0.3 \u00b7 LEGAL"
+   ]
+  ],
+  "hi": 0,
+  "t_rows": 0.4
+ },
+ {
+  "out": "/tmp/claude-0/s/582112885979/scratchpad/new19/fx/alltime.mp4",
+  "dur": 7.92,
+  "effect": "result_card",
+  "bg_src": "/home/user/Erin-Brown-/projects/charlotte-2253/broll/race_ia_hd.jpg",
+  "bg_t": 0,
+  "event": "AUSTRALIA ALL-TIME",
+  "meet": "WOMEN \u00b7 200M \u00b7 SENIORS INCLUDED",
+  "rows": [
+   [
+    "7",
+    "LAUREN HEWITT",
+    "2000",
+    "22.52",
+    null
+   ],
+   [
+    "8",
+    "C. EHIOGHAE",
+    "2026 \u00b7 AGE 15",
+    "22.53",
+    null
+   ],
+   [
+    "9",
+    "TORRIE LEWIS",
+    "TOKYO 2025 \u00b7 PB",
+    "22.56",
+    null
+   ]
+  ],
+  "hi": 1,
+  "t_rows": 0.5
+ },
+ {
+  "out": "/tmp/claude-0/s/582112885979/scratchpad/new19/fx/u18.mp4",
+  "dur": 7.13,
+  "effect": "title_card",
+  "bg_src": "/home/user/Erin-Brown-/projects/charlotte-2253/raw/clip1.mp4",
+  "bg_t": 69,
+  "title": "22.53",
+  "sub": "7TH FASTEST U18 EVER \u00b7 WORLD",
+  "size": 260,
+  "ty": 0.42
+ },
+ {
+  "out": "/tmp/claude-0/s/582112885979/scratchpad/new19/fx/ausrec.mp4",
+  "dur": 2.64,
+  "effect": "title_card",
+  "bg_src": "/home/user/Erin-Brown-/projects/charlotte-2253/broll/race_ia_hd.jpg",
+  "bg_t": 0,
+  "title": "22.23",
+  "sub": "AUSTRALIAN RECORD \u00b7 GAINSFORD-TAYLOR 1997",
+  "size": 260,
+  "ty": 0.42
+ }
+]

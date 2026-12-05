@@ -44,8 +44,10 @@ def zoom(im, k, cx=0.5, cy=0.5):
 _rng = np.random.default_rng(7)
 _vig = None
 def grade(im, grain=0.012, strength=1.0):
-    """film-ish: S-curve contrast, warm highlights / cool shadows, light grain, vignette"""
+    """film-ish: S-curve contrast, warm highlights / cool shadows, light grain, vignette.
+    OFF by default (owner, Nov 2026: no filters or colour "looks" on B-roll); set CINEFX_FILM=1 to turn it back on."""
     global _vig
+    if os.environ.get('CINEFX_FILM') != '1': return im.convert('RGB')
     a = np.asarray(im.convert('RGB')).astype(np.float32) / 255
     a = a + strength * 0.10 * (a - 0.5) * (1 - np.abs(2 * a - 1))               # gentle S-curve
     lum = a.mean(axis=2, keepdims=True)

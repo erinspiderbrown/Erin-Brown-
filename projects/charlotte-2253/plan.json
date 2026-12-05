@@ -1,0 +1,313 @@
+{
+ "workdir": "/tmp/claude-0/s/582112885979/scratchpad/new19/build",
+ "output": "/tmp/claude-0/s/582112885979/scratchpad/new19/out/charlotte2253_v1.mp4",
+ "words": "/home/user/Erin-Brown-/projects/charlotte-2253/words_final.json",
+ "voice_ss": 0.0,
+ "duration": 89.82,
+ "face": {
+  "src": "/home/user/Erin-Brown-/projects/charlotte-2253/work/face_tight.mov",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "type": "split",
+   "start": 0.0,
+   "broll": {
+    "src": "/tmp/claude-0/s/582112885979/scratchpad/new19/fx/open.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "full",
+   "start": 5.84,
+   "broll": {
+    "src": "/tmp/claude-0/s/582112885979/scratchpad/new19/fx/record.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "whip:left"
+  },
+  {
+   "type": "split",
+   "start": 11.77,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/charlotte-2253/raw/clip1.mp4",
+    "ss": 9.0,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 15.08,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/charlotte-2253/raw/clip1.mp4",
+    "ss": 22.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 16.68,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/charlotte-2253/raw/clip1.mp4",
+    "ss": 33.0,
+    "focus": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 19.24,
+   "broll": {
+    "src": "/tmp/claude-0/s/582112885979/scratchpad/new19/fx/winds.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "zoom"
+  },
+  {
+   "type": "split",
+   "start": 26.68,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/charlotte-2253/raw/clip1.mp4",
+    "ss": 26.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 30.32,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/charlotte-2253/broll/p1.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 32.5,
+   "broll": {
+    "src": "/tmp/claude-0/s/582112885979/scratchpad/new19/fx/brisbane.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 39.14,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/charlotte-2253/broll/race_ia_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.45,
+     0.3
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 43.64,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/charlotte-2253/raw/clip1.mp4",
+    "ss": 6.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 47.97,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/charlotte-2253/raw/clip1.mp4",
+    "ss": 66.0,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 52.48,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/charlotte-2253/raw/clip1.mp4",
+    "ss": 39.0,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 55.08,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/charlotte-2253/broll/p1.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.3
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 58.48,
+   "broll": {
+    "src": "/tmp/claude-0/s/582112885979/scratchpad/new19/fx/alltime.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "whip:up"
+  },
+  {
+   "type": "split",
+   "start": 66.1,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/charlotte-2253/raw/clip1.mp4",
+    "ss": 51.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 69.84,
+   "broll": {
+    "src": "/tmp/claude-0/s/582112885979/scratchpad/new19/fx/u18.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "cut"
+  },
+  {
+   "type": "split",
+   "start": 76.67,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/charlotte-2253/raw/clip1.mp4",
+    "ss": 69.0,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 78.77,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/charlotte-2253/raw/clip1.mp4",
+    "ss": 0.3,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 83.65,
+   "broll": {
+    "src": "/tmp/claude-0/s/582112885979/scratchpad/new19/fx/ausrec.mp4",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "nograde": true
+   },
+   "transition": "zoom"
+  },
+  {
+   "type": "split",
+   "start": 85.99,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/charlotte-2253/broll/race_ia_hd.jpg",
+    "ss": 0,
+    "focus": [
+     0.45,
+     0.3
+    ]
+   }
+  }
+ ],
+ "zooms": [],
+ "graphics": [
+  {
+   "type": "motion",
+   "kind": "poll",
+   "t": 86.34,
+   "dur": 3.479999999999987,
+   "question": "WILL SHE BREAK 22.23?",
+   "options": [
+    "YES",
+    "NO"
+   ]
+  }
+ ],
+ "caption_style": "cine",
+ "caption_emph": [
+  "EHIOGHAE",
+  "AUSTRALIA",
+  "AUSTRALIAN",
+  "22.5",
+  "1.7",
+  "LEGAL",
+  "23",
+  "TORRIE",
+  "LEWIS",
+  "15",
+  "20.7",
+  "SENIORS"
+ ],
+ "caption_accent": "#FFC83D",
+ "flash": false
+}
