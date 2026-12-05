@@ -21,3 +21,11 @@ Style: **VIVID** (owner's new look, Dec 4–5, 2026; editor/vivid.py). Full-widt
 ## Where his wording differs from the record
 - "Last year … ran 20.8 with my ankle taped up": his 20.79 is from Dec 2023 (TFRRS), so not last year unless it's a different 20.8. Kept as said, no graphic.
 - "Slowest time in the last 3–4 years is 21 flat": TFRRS shows 21.09 (Spokane, 14 Dec 2024). Kept as said, no graphic.
+
+## Delivered / posted (5 Dec 2026)
+- Export `exports/indoor_200_tiktok_hq.mp4`: 1:45.9, CRF 16, level 4.1, 199.3 MB (LFS), SSIM 0.990, −11.1 LUFS. Upload copy `exports/indoor_200_upload.mp4` (cover first 0.1 s).
+- Dropbox `/TikTok Exports/`: video + both covers, content_hash verified.
+- YouTube Short: https://www.youtube.com/watch?v=0CCtTiXuXbM
+- Instagram trial reel (@e.diamondz, MANUAL): https://www.instagram.com/reel/DgjrPlRB1i4/
+- Facebook Page E.Diamondz: reel video_id 1579905333944580.
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7715708526391315743
