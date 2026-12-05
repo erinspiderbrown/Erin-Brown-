@@ -92,7 +92,35 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - As of Nov 2026 the owner's Higgsfield account is on the free plan with 10 credits. Its 1080p models need the Basic plan or higher, and the only clips 10 credits cover are 720p, which breaks the 1080p rule. Until that changes, hand-build animations as `motion` graphics.
   - Clips go in as `type: "clip"` overlays: keyed with `key: "green"`/`"black"`, as alpha video, or full-frame as a B-roll segment.
 
-## Default editing method (from Nov 17, 2026): the v2 cinematic style
+## Current house style (owner, Dec 5, 2026): FUTURE (`editor/future.py`)
+**This is the primary editing style for every TikTok, in every TikTok editing chat** (owner, Dec 5, 2026: "move this editing style to the primary editing style for these TikTok videos, push it into every chat"). It replaces VIVID, v2 cinematic and Yohan Blake as the default; their fact-checking, voice, posting and no-caption-echo rules still apply.
+The owner rejected VIVID after one video ("I don't like the editing style. Revert back to the original or do something futuristic"), picked "Futuristic (new)", and approved the test: "I like it. I feel like the overlay on the bottom shouldn't be as much. Don't make the transition noises too repetitive. Find other B-roll footage online that's relevant … that can sometime even take over the full screen." First video: `projects/marathon/`.
+- Same plan format and layout as VIVID (talking head top half, B-roll bottom half, exact hard split, captions on the lower part of his shot), run with `python3 editor/future.py plan.json`.
+- **Captions:** Orbitron Black (variable font, `editor/assets/fonts/Orbitron.ttf`), words "decode" in from random glyphs, white with an electric-blue / ultraviolet glow; key words bigger with a chrome→ice→cyan fill.
+- **Bottom overlay kept light:** gentle cool grade (colour 0.9, faint blue shadows), very faint scan lines, thin small cyan corner brackets only. No REC timer or other HUD clutter.
+- **Transitions:** scan line, pixel dissolve, hologram flicker (plain cuts mixed in).
+- **SFX:** synth set (sweep, data chirp, holo pad, glass ping, air swish, low pulse), chosen per transition, never the same sound twice in a row, at least 4 s apart, every third split transition silent.
+- **Full-screen takeovers:** a shot with `"full": true` fills the frame (sharp vertical video or high-res photo only); captions drop to the lower third, stats move up. `"crop": [x,y,w,h]` pre-crops a source (e.g. to drop burned-in news captions).
+- **B-roll:** find real, relevant footage online for what he talks about: news clips from Dailymotion (search API + yt-dlp, best height), Wikimedia Commons photos. Credit sources on screen (small mono credit, top-right of the B-roll) and in CREDITS.md.
+- **Stats:** decoding glow number with mono label/sub-line, low on the B-roll half (off faces), checked facts only; fitted to width.
+- **Cover:** subject photo as a glowing card (or clean cut-out) over the blurred scene photo, Orbitron headline (`projects/marathon/cover/make_cover.py`).
+
+## Previous house style (Dec 4–5, 2026, rejected Dec 5): VIVID (`editor/vivid.py`)
+The owner said viewers call his edits "Claude edits": the fonts, colours, transitions and text boxes all look generic ("the orange color, the text box below, all that looks Claude made"). He rejected three mock-up looks (track broadcast, cut-and-paste zine, 16mm doc), kept "the talking head covers the full top", asked for "vibrant colors, edits, transitions, sound effects", then: "the split … not precise" and "the captions in the middle … I want them … at the top [half], at the bottom [of it], not merging in between the split screen". First video in this style: `projects/indoor-200/`.
+- **Layout:** talking head full-width on the top half (1080×960 intermediate), B-roll on the bottom half; an exact 50/50 split with a hard edge: no shadow band, no line, nothing crossing it.
+- **Captions:** no boxes, no orange theme. Dela Gothic One, 2–3 words, each word pops in with a bounce, white with a black outline and a hard coloured shadow that rotates per phrase (cyan #00E5FF, magenta #FF2D95, lime #B6FF00, sun #FFD600, violet #8C52FF). Key words bigger with a pink→orange→yellow fill. They sit on the lower part of the talking head and never cross the split.
+- **B-roll:** saturated (+32% colour, +10% contrast), slow push on photos. Low-res clips stay in the bottom half (upscaled per the upscale rule).
+- **Transitions:** rotate colour slice (pink/cyan/lime bands sweep), RGB glitch punch-zoom, light streak; a plain cut now and then. Never the same twice in a row.
+- **Sound:** original synthesized SFX on each transition (whoosh / glitch zap / shimmer) and a soft pop on stat pops and the poll, at least 2.5 s apart, under the voice. No stock library sounds.
+- **Graphics:** stat pops (big gradient number + small white label, no box) on the B-roll half for checked numbers only; small credit with a gradient underline; end poll in the same type. Still no big text repeating the captions.
+- **Face:** untouched except the vignette; quick punch-ins with a tiny settle shake on big lines.
+- **Cover:** his/the subject's real photo, cut-out with a white rim and pink/cyan hard shadows over the blurred photo, Dela Gothic headline + gradient number (`projects/indoor-200/cover/make_cover.py`).
+- Setup on a fresh machine: `pip install faster-whisper "opencv-contrib-python-headless<5" "rembg[cpu]"`, Dela Gothic One font (setup.sh), FSRCNN model (setup.sh); fast upscaler `editor/upscale_fsrcnn.py`.
+- The v2 cinematic and Yohan Blake sections below are previous styles; their fact-checking, voice, posting and story rules still apply.
+- Example plans, covers and the full VIVID/FUTURE history live on branch `claude/beautiful-maxwell-p138pb` (`projects/marathon/`, `projects/indoor-200/`). Owner confirmed FUTURE as primary in this chat too (Dec 5, 2026: "Yes").
+- Fonts needed in `editor/assets/fonts`: Orbitron.ttf (google/fonts ofl/orbitron), IBMPlexMono-Medium.ttf, Dela Gothic One.
+
+## Previous editing method (from Nov 17, 2026): the v2 cinematic style
 The owner said viewers called the old edits "regular Claude editing" with "stickers slapping on the screen" and asked to go "higher and more complex". He approved the Gift Bright test (`projects/gift-bright/`, `exports/gift_bright_v2style_test_hq.mp4`) and chose this style for the next video. **Use it for every video unless he asks for the old one.** It overrides the sticker-density and split-screen parts of the Yohan Blake method below; the fact-checking, story-arc, sound and voice rules still apply.
 - **Layout (owner, Nov 17, 2026):** full-screen B-roll, FX shots and cards for the big moments. **Whenever it's back on the talking head, it's a split:** face on top, a high-quality photo or video underneath. No full-screen talking head (the `"face"` segment type exists but isn't used). Sub-1080 footage still stays in the split (AI-upscaled); render FX of it at `"frame": [1080, 960]` in `fx.json`.
 - **FX shots** (`editor/cinefx.py`, driven by a project `fx.json`; each renders a finished 1080×1920 clip used as a `"nograde": true` full segment):
