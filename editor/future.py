@@ -50,11 +50,11 @@ def back_out(x): x = min(1, max(0, x)); c = 1.9; return 1 + (c + 1) * (x - 1) **
 _SL = None
 def vivid(im):
     global _SL
-    im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(.72)).enhance(1.12)
+    im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(.9)).enhance(1.06)
     a = np.asarray(im, np.float32); lum = a.mean(2, keepdims=True) / 255
-    a = a * np.array([.88, .98, 1.08]) + (1 - lum) * np.array([-6, 4, 18])            # teal-blue shadows, cool highs
+    a = a * np.array([.95, 1.0, 1.04]) + (1 - lum) * np.array([-3, 2, 8])            # teal-blue shadows, cool highs
     if _SL is None or _SL.shape[:2] != a.shape[:2]:
-        _SL = np.ones(a.shape[:2] + (1,), np.float32); _SL[::4] = .9                    # fine scanlines
+        _SL = np.ones(a.shape[:2] + (1,), np.float32); _SL[::4] = .965                    # fine scanlines
     return Image.fromarray(np.clip(a * _SL, 0, 255).astype(np.uint8))
 
 
@@ -65,9 +65,9 @@ def cover(im, w, h, fx=.5, fy=.4):
 
 class Stream:
     """sequential frame reader, cover-cropped to w x h, starting at ss"""
-    def __init__(s, src, ss, w, h, focus=(.5, .4), grade=True):
+    def __init__(s, src, ss, w, h, focus=(.5, .4), grade=True, vf_pre=None):
         s.w, s.h, s.grade = w, h, grade; fx, fy = focus
-        vf = (f"fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase,"
+        vf = ((vf_pre + ',') if vf_pre else '') + (f"fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase,"
               f"crop={w}:{h}:(iw-{w})*{fx}:(ih-{h})*{fy}")
         s.p = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', str(ss), '-i', src, '-vf', vf, '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
                                stdout=subprocess.PIPE)
@@ -85,6 +85,7 @@ def rgb_split(im, dx):
 
 
 def transition(kind, u, prev, nxt, t):
+    BH = prev.size[1]
     if kind in ('slice', 'scan'):        # bright scan line sweeps down, the next shot is written in behind it
         y = int(ease(u) * (BH + 60)) - 30; img = prev.copy(); img.paste(nxt.crop((0, 0, W, max(0, y))), (0, 0))
         gl = Image.new('RGB', (W, BH)); d = ImageDraw.Draw(gl)
@@ -159,12 +160,17 @@ def main(pp):
     photos, streams = {}, {}
     def shot_frame(k, t):
         s = shots[k]; src = s['src']; t1 = shots[k + 1]['t'] if k + 1 < len(shots) else DUR
+        hh = H if s.get('full') else BH
         if src.lower().endswith(IMG):
-            if src not in photos: photos[src] = vivid(cover(Image.open(src).convert('RGB'), W, BH, *s.get('focus', (.5, .4))))
-            im = photos[src]; z = 1 + .07 * min(1, max(0, (t - s['t']) / max(.1, t1 - s['t'])))
-            cw, ch = int(W / z), int(BH / z)
-            return im.crop(((W - cw) // 2, (BH - ch) // 2, (W - cw) // 2 + cw, (BH - ch) // 2 + ch)).resize((W, BH), Image.BILINEAR)
-        if k not in streams: streams[k] = Stream(src, s.get('ss', 0), W, BH, s.get('focus', (.5, .4)))
+            key = (src, hh, tuple(s.get('focus', (.5, .4))))
+            if key not in photos: photos[key] = vivid(cover(Image.open(src).convert('RGB'), W, hh, *s.get('focus', (.5, .4))))
+            im = photos[key]; z = 1 + .07 * min(1, max(0, (t - s['t']) / max(.1, t1 - s['t'])))
+            cw, ch = int(W / z), int(hh / z)
+            return im.crop(((W - cw) // 2, (hh - ch) // 2, (W - cw) // 2 + cw, (hh - ch) // 2 + ch)).resize((W, hh), Image.BILINEAR)
+        if k not in streams:
+            if s.get('crop'):   # pre-crop [x,y,w,h] of the source (e.g. drop burned-in captions) before cover-scaling
+                x_, y_, w_, h_ = s['crop']; streams[k] = Stream(src, s.get('ss', 0), W, hh, (.5, .5), vf_pre=f'crop={w_}:{h_}:{x_}:{y_}')
+            else: streams[k] = Stream(src, s.get('ss', 0), W, hh, s.get('focus', (.5, .4)))
         st = streams[k]
         if t >= s['t'] or st.last is None: return st.next()
         return st.last
@@ -191,7 +197,7 @@ def main(pp):
     def pop(seed):
         n = int(.09 * SR); tt = np.arange(n) / SR; return np.sin(2 * math.pi * ((900 + 60 * (seed % 4)) - 5000 * tt) * tt) * np.exp(-tt * 45) * .32
     def place(sig, t, gain=1.0, force=False):
-        if not force and t - last[0] < 2.5: return
+        if not force and t - last[0] < 4.0: return
         last[0] = t; i = int(max(0, t) * SR); s = sig * gain; mix[i:i + len(s), 0] += s; mix[i:i + len(s), 1] += s
     def sweep(seed):      # scan: rising sine sweep with a soft tail
         n = int(.5 * SR); tt = np.arange(n) / SR; f = 300 + 2600 * (tt / tt[-1]) ** 2
@@ -204,11 +210,31 @@ def main(pp):
         n = int(.6 * SR); tt = np.arange(n) / SR
         s = sum(np.sin(2 * math.pi * f * tt) for f in (880, 886, 1320, 1327)) / 4
         return s * np.exp(-tt * 4) * env(n, .04, .3) * .28
-    SFX = {'slice': sweep, 'scan': sweep, 'glitch': chirp, 'pixel': chirp, 'streak': holo, 'holo': holo}
+    def ping(seed):       # glassy FM ping
+        n = int(.5 * SR); tt = np.arange(n) / SR; f = 1100 + 220 * (seed % 4)
+        return np.sin(2 * math.pi * f * tt + 2.5 * np.sin(2 * math.pi * f * 1.41 * tt) * np.exp(-tt * 12)) * np.exp(-tt * 7) * .2
+    def air(seed):        # short filtered air swish
+        n = int(.35 * SR); x = np.random.default_rng(seed + 50).normal(0, 1, n); out = np.zeros(n); y = 0
+        fc = 900 + 2400 * np.sin(np.linspace(0, math.pi, n))
+        for k in range(n): a = min(.99, 2 * math.pi * fc[k] / SR); y += a * (x[k] - y); out[k] = y
+        return out * env(n, .08, .2) * .32
+    def pulse(seed):      # soft low pulse
+        n = int(.4 * SR); tt = np.arange(n) / SR; return np.sin(2 * math.pi * (95 - 40 * tt) * tt) * np.exp(-tt * 9) * .35
+    POOL = [sweep, chirp, holo, ping, air, pulse]
+    PREF = {'scan': (sweep, air), 'slice': (sweep, air), 'pixel': (chirp, ping), 'glitch': (chirp, ping), 'holo': (holo, ping), 'streak': (holo, pulse)}
+    SFX = PREF
     def pop(seed):        # stat / poll: soft digital blip
         n = int(.12 * SR); tt = np.arange(n) / SR; return np.sin(2 * math.pi * (1500 + 300 * (seed % 3)) * tt) * np.exp(-tt * 30) * .25
+    rng_s = random.Random(11); prev_fn = None; used = 0
     for i, s in enumerate(shots[1:], 1):
-        if s.get('trans', 'cut') in SFX: place(SFX[s['trans']](i), s['t'] - .2, .9)
+        tr = s.get('trans', 'cut')
+        if tr not in PREF or s.get('sfx') is False: continue
+        if used % 3 == 2 and not s.get('full'): used += 1; continue          # every third transition stays silent
+        opts = [f for f in PREF[tr] if f is not prev_fn] or list(PREF[tr])
+        fn = rng_s.choice(opts)
+        if s['t'] - .2 - last[0] >= 4.0:
+            place(fn(i), s['t'] - .2, .55 + .35 * rng_s.random()); prev_fn = fn
+        used += 1
     for i, st in enumerate(P.get('stats', [])): place(pop(i), st['t'], .8)
     if P.get('poll'): place(pop(9), P['poll']['t'], .8)
     os.makedirs('build', exist_ok=True)
@@ -238,24 +264,31 @@ def main(pp):
                 cw, ch = int(W / (1 + pz)), int(SEAM / (1 + pz)); sx = int(math.sin(t * 90) * 6 * pz / .06)
                 fr = fr.crop(((W - cw) // 2 + sx, (SEAM - ch) // 2, (W - cw) // 2 + cw + sx, (SEAM - ch) // 2 + ch)).resize((W, SEAM), Image.BILINEAR)
             fr = Image.fromarray((np.asarray(fr) * VIG).astype(np.uint8))
-        c.paste(fr, (0, 0))
+        FACE_FR = fr
         memo = {}
         def get(j):
             if j not in memo: memo[j] = shot_frame(j, t)
             return memo[j]
+        def hud(cv, top):
+            d_ = ImageDraw.Draw(cv, 'RGBA'); cy_ = (61, 242, 255, 140); L_ = 28
+            for (x0, y0, sx_, sy_) in ((22, top + 22, 1, 1), (W - 22, top + 22, -1, 1), (22, H - 22, 1, -1), (W - 22, H - 22, -1, -1)):
+                d_.line([(x0, y0), (x0 + sx_ * L_, y0)], fill=cy_, width=2); d_.line([(x0, y0), (x0, y0 + sy_ * L_)], fill=cy_, width=2)
+        def compose(j):
+            cv = Image.new('RGB', (W, H))
+            if shots[j].get('full'): cv.paste(get(j), (0, 0)); hud(cv, 0)
+            else: cv.paste(FACE_FR, (0, 0)); cv.paste(get(j), (0, SEAM)); hud(cv, SEAM)
+            return cv
         k = max(j for j, s in enumerate(shots) if s['t'] <= t) if t >= shots[0]['t'] else 0
-        bot = get(k)
+        c = None
         for ct, kind, j in cuts:
             u = (t - ct + .18) / .42
-            if 0 <= u <= 1 and kind != 'cut': bot = transition(kind, u, get(j - 1), get(j), t)
-        c.paste(bot, (0, SEAM))
+            if 0 <= u <= 1 and kind != 'cut':
+                if shots[j].get('full') or shots[j - 1].get('full'): c = transition(kind, u, compose(j - 1), compose(j), t)
+                else:
+                    c = Image.new('RGB', (W, H)); c.paste(FACE_FR, (0, 0)); c.paste(transition(kind, u, get(j - 1), get(j), t), (0, SEAM)); hud(c, SEAM)
+        if c is None: c = compose(k)
+        FULL = bool(shots[k].get('full'))
         d = ImageDraw.Draw(c, 'RGBA')
-        # HUD: corner brackets on the B-roll panel + a tiny live timecode (no line on the split)
-        cy_ = (61, 242, 255, 210); L_ = 46
-        for (x0, y0, sx_, sy_) in ((24, SEAM + 24, 1, 1), (W - 24, SEAM + 24, -1, 1), (24, H - 24, 1, -1), (W - 24, H - 24, -1, -1)):
-            d.line([(x0, y0), (x0 + sx_ * L_, y0)], fill=cy_, width=4); d.line([(x0, y0), (x0, y0 + sy_ * L_)], fill=cy_, width=4)
-        d.text((W - 300, SEAM + 40), f'REC  {int(t // 60):02d}:{t % 60:05.2f}', font=mono(26), fill=(61, 242, 255, 200))
-        if int(t * 2) % 2 == 0: d.ellipse([W - 322, SEAM + 50, W - 308, SEAM + 64], fill=(61, 242, 255, 230))
         # captions: lower part of the talking head, never crossing the split
         for p0, p1, ws, col in PHR:
             if not p0 <= t < p1: continue
@@ -272,14 +305,14 @@ def main(pp):
                     s_ = (W - 40) / tw; layers = [l.resize((max(1, int(l.width * s_)), max(1, int(l.height * s_)))) for l in layers]; tw = W - 40
                 x = (W - tw) // 2
                 for l in layers:
-                    c.paste(l, (int(x), int(min(SEAM - 120 - l.height / 2, SEAM - 24 - l.height))), l); x += l.width + 6
+                    c.paste(l, (int(x), int(1480 - l.height / 2) if FULL else int(min(SEAM - 120 - l.height / 2, SEAM - 24 - l.height))), l); x += l.width + 6
             break
         # stat pops on the B-roll half
         for st in P.get('stats', []):
             if st['t'] <= t < st['t'] + st['dur']:
                 age = t - st['t']; out_a = min(1, (st['t'] + st['dur'] - t) / .25); sc = back_out(age / .22)
                 L = word_layer(decoding(st['value'], age, 3) if age < .3 else st['value'], 170, PAL[0], True)
-                if out_a < 1: L.putalpha(L.getchannel('A').point(lambda v: int(v * out_a)))
+                if out_a < 1: L = L.copy(); L.putalpha(L.getchannel('A').point(lambda v: int(v * out_a)))
                 c.paste(L, ((W - L.width) // 2, SEAM + 300 - L.height // 2), L)
                 for j, (txt, sz, yy_) in enumerate(((st.get('label', ''), 54, 470), (st.get('sub', ''), 36, 545))):
                     if not txt: continue
