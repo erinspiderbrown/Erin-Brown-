@@ -1,0 +1,87 @@
+[
+ {
+  "fx": "result_card",
+  "out": "fx/prelims.mp4",
+  "dur": 4.9,
+  "bg_src": "raw/yt/drake.mp4",
+  "bg_t": 66,
+  "event": "DISTRICT 400",
+  "meet": "PRELIMS · HIS FRESHMAN YEAR",
+  "rows": [
+   [
+    "",
+    "THE GUY",
+    "RUNS IN THE 40s",
+    "47",
+    ""
+   ],
+   [
+    "",
+    "HIM",
+    "YOUNGEST IN THE FINAL",
+    "52",
+    ""
+   ]
+  ],
+  "hi": 1,
+  "t_rows": 0.3
+ },
+ {
+  "fx": "result_card",
+  "out": "fx/final.mp4",
+  "dur": 5.0,
+  "bg_src": "raw/yt/champs.mp4",
+  "bg_t": 186,
+  "event": "THE FINAL",
+  "meet": "THE RACE HE HID FROM",
+  "rows": [
+   [
+    "1",
+    "THE WINNER",
+    "HIS FIRST EVER 46",
+    "46",
+    ""
+   ],
+   [
+    "",
+    "LAST PLACE",
+    "AS HE REMEMBERS IT",
+    "49",
+    ""
+   ]
+  ],
+  "hi": 0,
+  "t_rows": 0.4
+ },
+ {
+  "fx": "progression",
+  "out": "fx/his400.mp4",
+  "dur": 5.7,
+  "bg_src": "raw/yt/dual.mp4",
+  "bg_t": 70,
+  "title": "HIS 400",
+  "cols": [
+   {
+    "head": "DISTRICT",
+    "t": 0.3,
+    "rows": [
+     [
+      "400M",
+      "52"
+     ]
+    ]
+   },
+   {
+    "head": "SUMMER",
+    "t": 1.6,
+    "rows": [
+     [
+      "400M",
+      "49"
+     ]
+    ],
+    "hi": true
+   }
+  ]
+ }
+]
