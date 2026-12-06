@@ -16,7 +16,7 @@ This one has no talking head. The narration is ElevenLabs, with music and SFX. I
 
 ## Voice and music
 - **Voice:** "Erin Brown 2026" (`uBqzFhqGLj9GteaUaPDl`), eleven_v4, stability 0.45, similarity 0.85, `[calm] [relaxed] [Texas accent]` tags, dialect script (`script_sections.txt`).
-  - Flow `HQnMQwEn8phReRZWRFzg`. Two takes per section; the picks were s01_b, s02_a, s03_b and s04_b (steadiest pace, every line said).
+  - Flow `HQnMQwEn8phReRZWRFzg`. Two takes per section (steadiest pace, every line said).
   - The final picks are the new results-first take for s01, the edited s02_a, s03_b and s04_b. Joined with 1.5 s breaths, that's 2:12 of narration and 2:15 of video.
   - `voice_chain` original: no polish, a static gain to −14 LUFS and a limiter.
 - **Music:** ElevenLabs Music v2.5, instrumental, 140 s (take A, which builds through the race).
@@ -46,3 +46,13 @@ This one has no talking head. The narration is ElevenLabs, with music and SFX. I
 - **"Six weeks later":** Oct 25 to Dec 6 is six weeks exactly.
 - **"The rabbits drop out" at 30 km:** that's from the race reports; the clock at 30 km is 1:27:51.
 - **The last-2K split** in the narration is 2.2 km. The screen says "LAST 2.2 KM".
+
+## Delivery and posts (Dec 6, 2026; auto-posted on all 4 platforms, using the social copy)
+- **Exports:**
+  - HQ: `exports/yaseen_valencia_tiktok_hq.mp4`, 2:15.5, 149 MB, SSIM 0.995, −13.9 LUFS, peak −2.7 dBFS
+  - Social copy: `exports/yaseen_valencia_social.mp4` (the cover is the first 0.1 s)
+  - Covers: `exports/thumbnails/yaseen_valencia_thumb.jpg` (3:4) and `_thumb_916.jpg`
+- **Dropbox** /TikTok Exports/: the video and both covers, content hashes verified.
+- **Caption credit line:** "Video: Valencia Noticias, L'Équipe. Photos: Arkansas Athletics." (on the Facebook reel; credits are also on screen).
+- **YouTube Short** (@theerinbrowntv): https://www.youtube.com/watch?v=4cvAPKckZJM
+- **Facebook Page** E.Diamondz reel: https://www.facebook.com/reel/1610206084459435/
