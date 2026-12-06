@@ -1,18 +1,20 @@
-=== 01 Cold open
-[calm] [relaxed] [Texas accent] Aight, so check it out. Valencia Marathon, December sixth. One of the fastest marathon courses in the world.
+=== 01 Results open (owner, Dec 6: no "check it out", read the top 3 first, no glazing)
+[calm] [relaxed] [Texas accent] Valencia Marathon, December sixth. First place, Tesfaye Deriba, Ethiopia. Two oh three eleven.
 
-[calm] [relaxed] [Texas accent] And the name everybody talkin' 'bout after this one ain't even the winner. It's the man who came second. Yaseen Abdalla. Runnin' for Sudan.
+[calm] [relaxed] [Texas accent] Second, Yaseen Abdalla, Sudan. Two oh three thirty.
 
-[pause] [calm] [relaxed] [Texas accent] Two oh three thirty. Sudanese record. Lemme tell y'all how it went down.
+[calm] [relaxed] [Texas accent] Third, Nibret Melak, Ethiopia. Two oh three forty.
 
-=== 02 Who he is
-[calm] [relaxed] [Texas accent] First, who he is. Yaseen twenty-five. His parents from Sudan, but he came up in the States. Ran college at Texas, Tennessee and Arkansas. Then he chose to run for Sudan.
+[pause] [calm] [relaxed] [Texas accent] Yaseen's time is a new Sudanese record. Here's who he is, and how the race played out.
+
+=== 02 Who he is (trimmed: the US half-record line is cut)
+[calm] [relaxed] [Texas accent] Yaseen twenty-five. His parents from Sudan, but he came up in the States. Ran college at Texas, Tennessee and Arkansas. Then he chose to run for Sudan.
 
 [calm] [relaxed] [Texas accent] Paris Olympics, 2024. Two eleven forty-one. Thirty-third. That was the Sudanese record.
 
 [calm] [relaxed] [Texas accent] Tokyo worlds last year? Two thirteen thirty-two. Twenty-first.
 
-[pause] [calm] [relaxed] [Texas accent] Then October, the Valencia Half. Fifty-nine twelve in his debut. That's faster than the American record, but it don't count, 'cause he run for Sudan.
+[pause] [calm] [relaxed] [Texas accent] Then October, the Valencia Half. Fifty-nine twelve in his debut.
 
 [calm] [relaxed] [Texas accent] Six weeks later, same city, he take eight minutes and eleven seconds off his marathon best. Two eleven… to two oh three.
 

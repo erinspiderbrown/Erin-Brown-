@@ -3,13 +3,14 @@ import json, os, re
 H = os.path.dirname(os.path.abspath(__file__))
 R = json.load(open(f'{H}/work/words_raw.json'))
 MERGE = {('203', '-30,'): '2:03:30,', ('203', '-30.'): '2:03:30.', ('211', '-41,'): '2:11:41,', ('213', '-32,'): '2:13:32,',
-         ('59', '-12'): '59:12', ('101', '-36.'): '1:01:36.', ('14', '-23'): '14:23', ('203', '-11,'): '2:03:11,',
+         ('59', '-12'): '59:12', ('101', '-36.'): '1:01:36.', ('14', '-23'): '14:23', ('203', '-11,'): '2:03:11,', ('203', '-11.'): '2:03:11.',
          ('203', '-40.'): '2:03:40.', ('201', '-48'): '2:01:48', ('204', '-43.'): '2:04:43.', ('2', '.2'): '2.2K',
          ('y', "'all"): "y'all"}
 FIX = {'All': 'Aight,', 'right,': None, 'Yassine': 'Yaseen', 'Yassine,': 'Yaseen,', 'Yassine.': 'Yaseen.', "Yassine's": "Yaseen's",
        'Abdallah,': 'Abdalla,', 'Dariba': 'Deriba', 'Dariba,': 'Deriba,', 'Niebret': 'Nibret', 'Melok,': 'Melak,', 'Melok': 'Melak',
        "Melok's": "Melak's", 'Faye': 'Feyisa', 'Samulu,': 'Mulu,', 'Connor': 'Conner', 'Mance,': 'Mantz,', '614': '6:14', '635.': '6:35.',
-       '6th,': '6,'}
+       '6th,': '6,', '6th.': '6.', 'marathon,': 'Marathon,', 'Nibrat': 'Nibret', 'Yasin,': 'Yaseen,', 'Yasin': 'Yaseen',
+       'Yasin.': 'Yaseen.', "Yasin's": "Yaseen's", '211': '2:11', '203.': '2:03.'}
 W = []
 i = 0
 while i < len(R):

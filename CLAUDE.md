@@ -56,6 +56,10 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
 - **Export:** 1080×1920, 30 fps. Loudness is −14 LUFS, or louder if the owner's take is already louder (see above). Save finished edits to `exports/` and push them so the owner can download from GitHub. (Superseded: the old "under 100 MB, CRF 20 / 6–9 Mbps" export; see Quality first above.) Copy the audio (`-c:a copy`; the build writes 256k AAC) so the voice is never re-compressed.
 
 ## Style
+- **Openers and tone (owner, Dec 6, 2026, all videos):** "Don't start with check it out. Just jump straight into it ... This video is somewhat glazing. Just started off with something like reading the race results."
+  - No warm-up line ("Aight, so check it out", "lemme tell y'all", "y'all ain't ready"). The first words are the story.
+  - Race videos open by reading the result: 1st, 2nd and 3rd with their times, then go into the subject.
+  - Stay neutral, with no glazing. Say what happened, the losses and caveats included, and don't hype the subject.
 - **Layout:** talking head on top, B-roll on the bottom most of the time, switching to full-screen B-roll for big moments.
 - **Seam:** a clear separation between the face and the B-roll, but soft: `seam_style: "soft"` gives a clean edge with a soft shadow band and a faint 2 px hairline.
   - The face must **not** blend or dissolve into the B-roll; the owner rejected `"blend"`.
@@ -247,11 +251,11 @@ The owner said viewers called the old edits "regular Claude editing" with "stick
   - Join sections with about 1.5 s of breath.
   - If the video must reach a length, lengthen about 15 of the longest in-section pauses by about 0.4 s.
 - **Mix:** set `voice_chain: "original"` in the plan for ElevenLabs narration. The clone was approved as generated (Drummond, Asafa v3); the `polish` default is for his real recordings.
-- **Voice:** his clone "Erin Brown" (`voice_id` `dk6cvd5UilZRrcpZ7dNK`).
+- **Voice:** "Erin Brown 2026" (`voice_id` `uBqzFhqGLj9GteaUaPDl`), the new default (owner, Dec 6, 2026, after an A/B against "Erin Brown Real"). The old clone `dk6cvd5UilZRrcpZ7dNK` no longer resolves. Don't pass `output_format` to eleven_v4 (it's rejected).
 - **Model and settings:** `eleven_v4`, `voice_settings` `{"stability": 0.45, "similarity": 0.85}`. Nothing else.
 - **Tags:** every paragraph starts with `[calm] [relaxed] [Texas accent]`. Put `[pause]` before big beats.
 - **Spelling:** write it the way he talks, in his urban Texas dialect:
-  - "Aight, so check it out", "lemme tell y'all", "'Cause", "nah, mane", "damn near a hour", "they was", "4 by 1"
+  - "'Cause", "nah, mane", "damn near a hour", "they was", "4 by 1"
   - dropped g's: "leavin'", "standin'", "lookin'"
   - phonetic name spellings where needed ("Drummund")
 - **Length:** seven-ish short sections of about 900–1,900 characters, each its own node. That keeps the delivery steady, where one long take speeds up.
@@ -263,7 +267,7 @@ Learned on the Asafa Powell video (Nov 2026); details in `projects/asafa-powell/
   - An enthusiastic, "too proper" open.
   - `eleven_multilingual_v2` with stability 0.75 and style 0 (Asafa v2): he called it "horrible". Don't use that model or those settings for him.
 - **Script:** write it in his **urban Texas dialect**, modelled on his real transcripts (Klan, Yohan Blake, Drummond, 200m):
-  - phrases like "Man, let me tell y'all", "he ain't even make it to the final", "Where he finish? Fifth.", "Make it make sense", "they was", "4x1", "worlds"
+  - phrases like "he ain't even make it to the final", "Where he finish? Fifth.", "Make it make sense", "they was", "4x1", "worlds"
   - times said the track way ("nine seventy-four")
   - keep it conversational and calm, not performed
 - **Words the voice mangles:** "Mane" came out as "May-nay", and "fr" came out as "far". Avoid them, or check every take's transcript and cut them.

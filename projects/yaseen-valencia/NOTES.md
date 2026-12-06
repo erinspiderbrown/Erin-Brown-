@@ -3,17 +3,21 @@
 **Title:** Yaseen Abdalla Ran 2:03:30… and Still Lost Valencia 🇸🇩 (51 chars)
 
 This one has no talking head. The narration is ElevenLabs, with music and SFX. It's in FUTURE style (`editor/future.py`).
+- **Opener (owner, Dec 6, 2026):** no "check it out". It reads the result first (1st Deriba, 2nd Abdalla, 3rd Melak) over full-screen finish-line footage, then goes into him. The section-2 take was edited, not regenerated (ElevenLabs ran out of credits): the "First, who he is" opener and the US half-record line ("faster than the American record, but it don't count") were cut out of take s02_a to reduce the glazing. The US-record point still comes once, at the end.
 - **Top half:** a race-data HUD (`hud.py` → `work/hud.mov`).
-  - Title, the 2nd-place card, his profile, the marathon log and the −8:11 drop.
+  - The results board (1st/2nd/3rd), his profile, the marathon log and the −8:11 drop.
   - A live race tracker from halfway to the finish, with 30/35/40 km splits, the last-2.2 km split and the top 3.
   - A "keep it real" facts board.
-- **Bottom half:** race footage and photos; see CREDITS.md.
+- **Bottom half and full-screen:** Valencia Noticias' vertical 1080×1920 finish footage, your two Instagram reels of Abdalla in the race, L'Équipe and Arkansas Athletics photos; see CREDITS.md.
+  - Full-screen uses only the wide finish shots, which are sharp.
+  - The news clip's zoomed close-ups are soft, so they stay in the split at native size, along with the 720×1280 reels.
+  - Nothing is upscaled.
 - **Tone:** neutral, as the owner asked ("no glazing"). The script says he was 19 s behind, that there was no course record, that the Sudanese record was his own, and that the US record doesn't apply. The finish board shows Deriba's PB next to Abdalla's NR.
 
 ## Voice and music
 - **Voice:** "Erin Brown 2026" (`uBqzFhqGLj9GteaUaPDl`), eleven_v4, stability 0.45, similarity 0.85, `[calm] [relaxed] [Texas accent]` tags, dialect script (`script_sections.txt`).
   - Flow `HQnMQwEn8phReRZWRFzg`. Two takes per section; the picks were s01_b, s02_a, s03_b and s04_b (steadiest pace, every line said).
-  - Joined with 1.5 s breaths, 2:16 of narration.
+  - The final picks are the new results-first take for s01, the edited s02_a, s03_b and s04_b. Joined with 1.5 s breaths, that's 2:12 of narration and 2:15 of video.
   - `voice_chain` original: no polish, a static gain to −14 LUFS and a limiter.
 - **Music:** ElevenLabs Music v2.5, instrumental, 140 s (take A, which builds through the race).
   - About 15 dB under the voice, with sidechain ducking under speech.

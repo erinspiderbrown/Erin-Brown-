@@ -84,34 +84,35 @@ def rowbar(im, y, a, hi=False, h=64):
     if hi: d.rectangle([60, y, 67, y + h], fill=CY + (int(255 * a),))
 
 # ---------- scenes
-T = dict(s2=at('it\'s'), s3=at('first'), s4=at('paris'), s5=at('now'), s6=at('now', 2))
+T = dict(s3=at('yaseen', 2), s4=at('paris'), s5=at('now'), s6=at('now', 2))
 
-def scene_title(im, t):
-    tag(im, 'VALENCIA · SPAIN', fade(t, 0))
-    u = fade(t, .2, .6)
-    glow_text(im, (W // 2, 300), 'VALENCIA', orb(128), a=u, anchor='mm')
-    text(im, (W // 2, 410), 'MARATHON  ·  42.195 KM', mono(44), DIM, fade(t, .6), 'mm')
-    text(im, (W // 2, 470), 'SUN 6 DEC 2026', mono(44), CY, fade(t, 1.0), 'mm')
-    d = ImageDraw.Draw(im, 'RGBA'); x1 = 140 + (W - 280) * ease((t - .3) / 1.6)
-    d.line([(140, 530), (x1, 530)], fill=CY + (200,), width=3)
-
-def scene_name(im, t):
-    t0 = T['s2']; tag(im, 'RESULT · 2ND PLACE', fade(t, t0))
-    u = fade(t, at('yaseen'), .4)
-    fl = FLAG.copy(); fl.putalpha(fl.getchannel('A').point(lambda v: int(v * u)))
-    im.alpha_composite(fl, (W // 2 - 75, 150))
-    glow_text(im, (W // 2, 320), 'YASEEN ABDALLA', mont(96), a=u, anchor='mm')
-    text(im, (W // 2, 395), 'SUDAN  ·  AGE 25', mono(40), DIM, fade(t, at('sudan,')), 'mm')
-    u3 = fade(t, at('2:03:30,'), .3)
-    glow_text(im, (W // 2, 530), '2:03:30', orb(150), a=u3, anchor='mm')
-    text(im, (W // 2, 640), 'SUDANESE NATIONAL RECORD', mono(36), CY, fade(t, at('sudanese')), 'mm')
+def scene_podium(im, t):
+    """results board: the open reads 1st/2nd/3rd (owner, Dec 6, 2026)"""
+    tag(im, 'VALENCIA MARATHON · 6 DEC 2026', fade(t, 0))
+    glow_text(im, (W // 2, 150), 'RESULTS', orb(90), a=fade(t, .1), anchor='mm')
+    rows = [(at('first'), '1', 'TESFAYE DERIBA', 'ETH', '2:03:11', 'PB', False),
+            (at('second'), '2', 'YASEEN ABDALLA', 'SUD', '2:03:30', 'NR', True),
+            (at('third'), '3', 'NIBRET MELAK', 'ETH', '2:03:40', '', False)]
+    for i, (tt, pl, n, c, v, tg, hi) in enumerate(rows):
+        a = fade(t, tt); y = 250 + i * 100
+        if a <= 0: continue
+        rowbar(im, y, a, hi, 82)
+        text(im, (95, y + 41), pl, orb(44), CY, a, 'lm')
+        text(im, (150, y + 41), n, mont(40), WH if hi else DIM, a, 'lm')
+        text(im, (640, y + 41), c, mono(28), CY if hi else DIM, a, 'lm')
+        (glow_text if hi else text)(im, (W - 160, y + 41), v, orb(42, 'Bold'), a=a, anchor='rm')
+        if tg: text(im, (W - 90, y + 41), tg, mono(28), CY, a, 'rm')
+    if t >= at("yaseen's"):
+        u = fade(t, at("yaseen's")); fl = FLAG.copy(); fl.putalpha(fl.getchannel('A').point(lambda v: int(v * u)))
+        im.alpha_composite(fl, (W // 2 - 260, 585))
+        text(im, (W // 2 - 90, 622), 'NEW SUDANESE RECORD', mono(34), WH, u, 'lm')
 
 def scene_profile(im, t):
     t0 = T['s3']; tag(im, 'WHO HE IS', fade(t, t0))
     im.alpha_composite(FLAG, (W - 60 - 150, 50)) if t > t0 + .2 else None
     glow_text(im, (80, 130), 'YASEEN ABDALLA', mont(74), a=fade(t, t0 + .1))
     rows = [(at('yaseen', 2), 'BORN', '13 AUG 2001  (25)'), (at('his'), 'PARENTS', 'FROM SUDAN'),
-            (at('came', 2), 'HOMETOWN', 'LANHAM, MARYLAND, USA'), (at('ran'), 'COLLEGE', 'TEXAS → TENNESSEE → ARKANSAS'),
+            (at('came'), 'HOMETOWN', 'LANHAM, MARYLAND, USA'), (at('ran'), 'COLLEGE', 'TEXAS → TENNESSEE → ARKANSAS'),
             (at('chose'), 'REPRESENTS', 'SUDAN')]
     for i, (tt, k, v) in enumerate(rows):
         a = fade(t, tt); y = 250 + i * 86
@@ -132,11 +133,6 @@ def scene_log(im, t):
         text(im, (90, y + 39), ev, mono(30), WH if hi else DIM, a, 'lm')
         (glow_text if hi else text)(im, (790, y + 39), v, orb(46) if hi else orb(40, 'Bold'), a=a, anchor='rm')
         text(im, (W - 90, y + 39), pl, mono(30), CY, a, 'rm')
-    ta = at("that's")
-    if ta <= t < at('six'):
-        a = fade(t, ta) * min(1, (at('six') - t) / .3)
-        text(im, (W // 2, 545), 'US HALF RECORD 59:17 · C. MANTZ', mono(32), WH, a, 'mm')
-        text(im, (W // 2, 595), 'HIS 59:12 IS 5 S FASTER · NOT ELIGIBLE (SUDAN)', mono(28), CY, a, 'mm')
     tm = at('eight')
     if t >= tm:
         a = fade(t, tm, .3)
@@ -167,11 +163,11 @@ def scene_race(im, t):
             [('DERIBA', 'ETH', '1:42:37', 0), ('MELAK', 'ETH', '1:42:37', 0), ('ABDALLA', 'SUD', '+0:08', 1)], ''),
            (at('then', 3), 40, '40 KM', '1:57:00',
             [('DERIBA', 'ETH', '1:57:00', 0), ('MELAK', 'ETH', '+0:05', 0), ('ABDALLA', 'SUD', '+0:16', 1)], 'DERIBA 35–40 KM: 14:23'),
-           (at('but', 3), 42.195, 'LAST 2.2 KM · SPLIT', '',
+           (at('but', 2), 42.195, 'LAST 2.2 KM · SPLIT', '',
             [('DERIBA', 'ETH', '6:11', 0), ('ABDALLA', 'SUD', '6:14', 1), ('MELAK', 'ETH', '6:35', 0)], 'FROM OFFICIAL 40 KM AND FINISH TIMES'),
-           (at("yaseen's"), 42.195, 'FINISH · 42.195 KM', '',
+           (at("yaseen's", 2), 42.195, 'FINISH · 42.195 KM', '',
             [('1  DERIBA', 'ETH', '2:03:11', 0), ('2  ABDALLA', 'SUD', '2:03:30', 1), ('3  MELAK', 'ETH', '2:03:40', 0)], 'DERIBA PB · ABDALLA SUDAN NR')]
-    i = max(j for j, c in enumerate(cps) if c[0] <= t)
+    i = max((j for j, c in enumerate(cps) if c[0] <= t), default=0)
     tt, km, title, clock, rows, note = cps[i]
     tag(im, 'THE RACE · ' + title, fade(t, tt))
     track(im, t, cps[i - 1][1] if i else 0, km, tt)
@@ -191,7 +187,7 @@ def scene_real(im, t):
     rows = [(at('19'), 'GAP TO WINNER', '+19 S', False),
             (at('no', 1), 'COURSE RECORD (STANDS)', '2:01:48', False),
             (at('broke,'), 'OLD SUDAN NR (HIS OWN)', '2:11:41', False),
-            (at('american', 2), 'US RECORD · C. MANTZ', '2:04:43', False),
+            (at('american'), 'US RECORD · C. MANTZ', '2:04:43', False),
             (at('ran', 2), 'ABDALLA · NOT US-ELIGIBLE', '2:03:30', True)]
     for i, (tt, k, v, hi) in enumerate(rows):
         a = fade(t, tt); y = 120 + i * 92
@@ -202,7 +198,7 @@ def scene_real(im, t):
     tl = at('lemma\'s')
     if t >= tl: text(im, (W // 2, 120 + 5 * 92 + 40), 'COURSE RECORD: SISAY LEMMA · 2023', mono(28), CY, fade(t, tl), 'mm')
 
-SCENES = [(0, scene_title), (T['s2'] - .1, scene_name), (T['s3'] - .1, scene_profile), (T['s4'] - .1, scene_log),
+SCENES = [(0, scene_podium), (T['s3'] - .1, scene_profile), (T['s4'] - .1, scene_log),
           (T['s5'] - .1, scene_race), (T['s6'] - .1, scene_real)]
 
 def frame(t):
