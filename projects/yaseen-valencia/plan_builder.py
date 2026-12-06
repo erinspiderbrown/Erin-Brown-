@@ -33,7 +33,7 @@ shots = [
     S(at('ran college'), XC, .55, .15, 'scan'),                    # NCAA XC 2024, Arkansas singlet
     S(at('then he chose'), R1, .5, .62, 'holo'),                   # Valencia, confetti stretch (owner's reel)
     S(at('paris'), R2, .5, .52, 'cut', ss=5.5),
-    S(at('tokyo'), VN, .5, .42, 'pixel', ss=37.4),                 # close-up, split only
+    S(at('tokyo'), VN, .5, .0, 'pixel', ss=37.4),                 # close-up, split only
     S(at('then october'), R2, .5, .52, 'scan', ss=10.0),
     S(at('six weeks'), VN, .5, .3, 'holo', ss=42.8, full=True),    # wide: clock 2:03:29 as he crosses
     S(at('2:11 to'), VN, .5, .45, 'cut', ss=46.2),
@@ -44,10 +44,10 @@ shots = [
     S(at('tesfaye deriba', 2), VN, .5, .3, 'cut', ss=10.2),
     S(at('by 35k'), VN, .5, .2, 'scan', ss=0.2),                    # Deriba, tight
     S(at('yaseen eight'), R2, .5, .52, 'pixel', ss=2.5),           # eight seconds back, alone
-    S(at('then deriba'), VN, .5, .3, 'holo', ss=15.2, full=True),  # wide finish area: Deriba arriving
+    S(at('then deriba'), VN, .5, .3, 'holo', ss=20.3, full=True),  # aerial: the finish straight, Deriba alone
     S(at('he win'), VN, .5, .3, 'cut', ss=23.4, full=True),        # crossing, clock 2:03:1x
     S(at('but them'), R2, .5, .52, 'scan', ss=7.0),
-    S(at('6:14'), VN, .5, .42, 'pixel', ss=38.0),
+    S(at('6:14'), VN, .5, .0, 'pixel', ss=37.6),
     S(at("yaseen's second"), VN, .5, .3, 'holo', ss=43.4, full=True),
     S(at('melak third'), VN, .5, .3, 'cut', ss=55.2, full=True),
     # --- keep it real
@@ -67,7 +67,7 @@ emph = ['deriba', 'abdalla', 'melak', 'yaseen', 'sudan', 'sudanese', '2:03:11', 
         '1:01:36', '14:23', '6:14', '6:35', '2:01:48', '2:04:43', '19', 'record', 'valencia']
 plan = {'face': 'work/hud.mov', 'words': 'words_final.json', 'duration': END, 'emph': emph, 'shots': shots,
         'stats': [], 'credits': credits, 'sfx_gain': .45,
-        'poll': {'t': at('let me know'), 'question': 'MAJORS THREAT|OR A FAST DAY?', 'options': ['THREAT', 'FAST DAY']},
+        'poll': {'t': at('let me know'), 'question': 'REAL THREAT|IN THE MAJORS?', 'options': ['YES', 'NO']},
         'output': 'out/yaseen_valencia_future.mp4'}
 json.dump(plan, open(f'{H}/plan.json', 'w'), indent=1)
 for a, b in zip(shot_t, shot_t[1:]):
