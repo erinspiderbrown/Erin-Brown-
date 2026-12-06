@@ -5,11 +5,12 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
 ## Hard rules
 - **Length:** the final video is **at least 61 seconds** (1:01).
 - **B-roll quality:** B-roll and photos must be **1080p or higher** on the short side. If something isn't, flag it to the owner and don't silently use it.
-  - **Upscales must not look blurry or distorted** (owner, Nov 23, 2026, all videos, all chats: "When you upscale photos and videos, make sure that they aren't really blurry or super distorted. Make them just good enough to where they meet the quality qualifications").
-    - Always upscale from the original resolution. Never shrink a clip first to save time (the old "720p → 540×960" trick): it throws real detail away and comes out blurry.
-    - Scale only to the size the slot needs (e.g. 1440×1280 top slot, 1080×960 split, 1080×1920 full-screen; photos cap at 3200 px), not beyond.
-    - `editor/enhance.py` mixes the AI result with a plain Lanczos resize of the original (`--blend`, env `UPSCALE_BLEND`, default 0.6), so faces, hair and text keep their real texture instead of a waxy AI look. Don't push it to 1.0.
-    - Check a full-resolution frame of every upscaled photo and clip (face, hands, text) before it goes in. If it still looks smeared or soft, flag it to the owner instead of using it.
+  - **No upscaling, ever** (owner, Dec 6, 2026, all videos, all chats; relayed from the "TikTok editing" chat and confirmed in this chat: "don't upscale the talking head video or none of the videos. Keep it the exact same. Maybe throw a vintage edit on it. And really, as long as the videos are 1080 or close to 1080p, they don't need any upscaling. Bottom line. Because it makes the video quality look lowered").
+    - Never run `editor/enhance.py`, `upscale.py`, `upscale_fsrcnn.py` or any AI upscaler on the talking head, B-roll clips or photos. Use every source exactly as it is.
+    - 1080p or close to it (e.g. 720×1280 vertical, 1280×720) goes in the bottom half of the split as-is, with only the renderer's plain fit-to-slot scaling. Crop with the plan's `crop` key, not a pre-processed copy.
+    - Footage far below that (e.g. 360p) is left out, and the owner is told, instead of being upscaled.
+    - Full-screen still needs sources that are sharp at native size (see the sharpness rule).
+    - This replaces the Nov 23 upscale rules. The talking head gets only the dark-edge vignette.
 - **Full-screen B-roll covers the whole 9:16 frame.** No letterboxing, blurred fill or blank space. Use `focus` to keep the action in the crop.
 - **Use the owner's real voice with the approved light polish on every video.** The default is `voice_chain: "polish"` (owner, Nov 2026, after an A/B of his Felix/Tarmoh narration: "I like the way the voice sounds. Save that for all of my future videos").
   - The chain (in `build.py`): rumble filter below 60 Hz only, very gentle noise reduction (`afftdn nr=8`), soft de-ess, light 2:1 leveling. No EQ and no low cut: it measured *fuller* in the low end than the original.
@@ -42,9 +43,7 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - Photos of a star he name-checks (e.g. Usain Bolt) are fine.
   - No stock athletes, random meet/Olympic footage, other lifters or generic "sprinter" photos standing in for the subject. If there isn't enough, reuse the subject's clips with different framing and ask him for more.
   - If the subject's own footage shows numbers that contradict the script (e.g. lifts), show the real numbers and tell him.
-- **Low-res clips of the subject:** flag them first (see 6b). If he wants them used, `editor/enhance.py` (Real-ESRGAN, local CPU, no credits) upscales them.
-  - Upscale from the clip's original resolution straight to the slot size (no shrinking first; see B-roll quality).
-  - It takes about 5 s per frame, so enhance only the ranges you use, one job at a time.
+- **Low-res clips of the subject:** flag them first (see 6b). Near-1080 clips go in the split as-is; far-below ones are left out. Never upscale (Dec 6 rule above).
 - **Quality first** (owner, Nov 2026: "even the videos that were exported to Dropbox were very low quality … keep the quality really high"):
   - Intermediates: face crop and `tighten.py` at CRF 10 (24-bit audio); segments CRF 12; master `master_crf` 12 (style.json).
   - **Final export: x264 CRF 16, preset slow, no bitrate cap, audio copied** (`-c:v libx264 -crf 16 -preset slow -profile:v high -pix_fmt yuv420p -r 30 -c:a copy -movflags +faststart`). Big files go through Git LFS; don't squeeze to 100 MB or ~8 Mbps any more.
@@ -115,7 +114,7 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
 
 ## Current house style (owner, Dec 5, 2026): FUTURE (`editor/future.py`)
 **This is the primary editing style for every TikTok** (owner, Dec 5, 2026, in the "TikTok editing" chat: "move this editing style to the primary editing style for these TikTok videos, push it into every chat"; confirmed directly in this chat with "Yes" after being told what it changes).
-- **Replaces v2 cinematic** (below) as the default. The fact-checking, voice, upscale, sharpness, posting, title, NOTES and no-caption-echo rules still apply.
+- **Replaces v2 cinematic** (below) as the default. The fact-checking, voice, no-upscale, sharpness, posting, title, NOTES and no-caption-echo rules still apply.
 - **Background:** he rejected VIVID after one video ("Revert back to the original or do something futuristic") and approved the FUTURE test: "I like it. I feel like the overlay on the bottom shouldn't be as much. Don't make the transition noises too repetitive. Find other B-roll footage online that's relevant … that can sometime even take over the full screen."
 - **Reference:** the first video is Anthony Ellis's marathon one (`exports/marathon_ban_tiktok_hq.mp4` on branch `claude/beautiful-maxwell-p138pb`). Its plan is `projects/marathon/plan.json`, and the full plan format is in the docstring of `editor/future.py` (shared with `vivid.py`).
 - **Run it:** `python3 editor/future.py plan.json`.
@@ -145,11 +144,11 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - Credit sources on screen (a small mono credit, top-right of the B-roll) and in `CREDITS.md`.
 - **Stats:** a plain white number in the caption type (no decode or glow) with a mono label and sub-line, low on the B-roll half and off faces, fitted to width. Checked facts only, and never text that repeats his captions.
 - **Cover:** the subject's photo as a glowing card (or a clean cut-out) over the blurred scene photo, with an Orbitron headline (`projects/marathon/cover/make_cover.py`).
-- **Fresh machine:** `setup.sh` fetches Orbitron (still used by the cover) and IBM Plex Mono. FSRCNN fast upscaler: `editor/upscale_fsrcnn.py`. VIVID (`editor/vivid.py`) was rejected and is kept for reference only.
+- **Fresh machine:** `setup.sh` fetches Orbitron (still used by the cover) and IBM Plex Mono. VIVID (`editor/vivid.py`) was rejected and is kept for reference only.
 
 ## Previous default editing method (superseded by FUTURE, Dec 5, 2026): the v2 cinematic style (owner chose it for this chat on 1 Dec 2026)
 The owner said viewers called the old edits "regular Claude editing" with "stickers slapping on the screen" and asked to go "higher and more complex". He approved the Gift Bright test (`projects/gift-bright/`, `exports/gift_bright_v2style_test_hq.mp4`) and chose this style for the next video. **Use it for every video unless he asks for the old one.** It overrides the sticker-density and split-screen parts of the Yohan Blake method below; the fact-checking, story-arc, sound and voice rules still apply.
-- **Layout (owner, Nov 17, 2026):** full-screen B-roll, FX shots and cards for the big moments. **Whenever it's back on the talking head, it's a split:** face on top, a high-quality photo or video underneath. No full-screen talking head (the `"face"` segment type exists but isn't used). Sub-1080 footage still stays in the split (AI-upscaled); render FX of it at `"frame": [1080, 960]` in `fx.json`.
+- **Layout (owner, Nov 17, 2026):** full-screen B-roll, FX shots and cards for the big moments. **Whenever it's back on the talking head, it's a split:** face on top, a high-quality photo or video underneath. No full-screen talking head (the `"face"` segment type exists but isn't used). Near-1080 footage stays in the split as-is (never upscaled); render FX of it at `"frame": [1080, 960]` in `fx.json`.
 - **FX shots** (`editor/cinefx.py`, driven by a project `fx.json`; each renders a finished 1080×1920 clip used as a `"nograde": true` full segment):
   - `freeze_pop`: the action freezes, the athlete is cut out with a white outline and glow, the background darkens and drifts, and the name/time sits above or behind them, with a gold sub-line.
   - `text_behind`: per-frame cutout, so a big title sits behind the moving athlete.
