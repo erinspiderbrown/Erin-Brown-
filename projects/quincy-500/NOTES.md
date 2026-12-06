@@ -34,3 +34,5 @@ Style: **FUTURE** (editor/future.py) with the Dec 5 plain-white Montserrat pop-i
 - Dropbox `/TikTok Exports/`: video + both covers, content_hash verified.
 - YouTube Short: https://www.youtube.com/watch?v=62YKvKcDXGY
 - Facebook Page E.Diamondz: reel video_id 1188148337010956.
+- Instagram trial reel (@e.diamondz, MANUAL): https://www.instagram.com/reel/DglohxoNvMI/
+- TikTok (Erin Spider Brown, public): submitted via vidIQ; was still processing at last check.
