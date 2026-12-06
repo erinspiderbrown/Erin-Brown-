@@ -1,0 +1,301 @@
+{
+ "face": "work/face_tight.mov",
+ "words": "work/words_final.json",
+ "duration": 71.4,
+ "emph": [
+  "december",
+  "rolled",
+  "months",
+  "natural",
+  "ability",
+  "training",
+  "enough",
+  "healthy",
+  "practice",
+  "meets",
+  "time",
+  "line",
+  "effort",
+  "motivation",
+  "results"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "br/own_ph2.jpg",
+   "ss": 0,
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 3.0,
+   "src": "work/up_c3a.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 5.4,
+   "src": "br/indoor_race_ncaa_v2.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 7.0,
+   "src": "br/indoor_race_ncaa_v.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 9.7,
+   "src": "br/exhausted_bent_over.jpg",
+   "ss": 0,
+   "focus": [
+    0.3,
+    0.3
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 13.1,
+   "src": "work/up_c2.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 15.2,
+   "src": "br/own_ph3.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 18.1,
+   "src": "br/indoor_sprinter_lsu_v.jpg",
+   "ss": 0,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 21.6,
+   "src": "br/dm_acc_indoor_2018.mp4",
+   "ss": 52,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 24.7,
+   "src": "br/own_clip4.mov",
+   "ss": 0.5,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 27.2,
+   "src": "work/up_c2.mp4",
+   "ss": 2.1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 29.4,
+   "src": "br/indoor_race_ncaa_v2.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 32.4,
+   "src": "work/up_c3a.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 35.5,
+   "src": "br/own_ph1.jpg",
+   "ss": 0,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 38.1,
+   "src": "br/own_clip4.mov",
+   "ss": 4,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 42.4,
+   "src": "br/indoor_race_ncaa_v.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 44.3,
+   "src": "work/up_c2.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 47.6,
+   "src": "work/up_c3b.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 51.4,
+   "src": "br/indoor_sprinter_lsu_v.jpg",
+   "ss": 0,
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 54.7,
+   "src": "work/up_c3c.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 57.1,
+   "src": "br/own_ph2.jpg",
+   "ss": 0,
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 61.2,
+   "src": "br/own_ph1.jpg",
+   "ss": 0,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 64.5,
+   "src": "br/exhausted_bent_over.jpg",
+   "ss": 0,
+   "focus": [
+    0.32,
+    0.5
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 67.4,
+   "src": "work/up_c3b.mp4",
+   "ss": 1.5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  }
+ ],
+ "punches": [],
+ "stats": [
+  {
+   "t": 15.6,
+   "dur": 2.8,
+   "value": "20.68",
+   "label": "E. BROWN \u00b7 200M \u00b7 1ST",
+   "sub": "DON KIRBY ELITE INVITATIONAL \u00b7 ALBUQUERQUE"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 21.6,
+   "t1": 24.7,
+   "text": "ACC DIGITAL NETWORK"
+  },
+  {
+   "t0": 47.6,
+   "t1": 51.4,
+   "text": "NAU INDOOR \u00b7 OWN FOOTAGE"
+  }
+ ],
+ "poll": {
+  "t": 67.6,
+  "question": "HOW'D YOUR|DECEMBER MEET GO?",
+  "options": [
+   "PR'D",
+   "ROLLED"
+  ]
+ },
+ "output": "out/december_meets_future.mp4"
+}
