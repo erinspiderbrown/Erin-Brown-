@@ -1,0 +1,304 @@
+{
+ "face": "work/face_v.mov",
+ "words": "work/words_final.json",
+ "duration": 70.03,
+ "emph": [
+  "quincy",
+  "wilson",
+  "500",
+  "400",
+  "60",
+  "maryland",
+  "record",
+  "debut",
+  "technique"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "br/hs_record.jpg",
+   "ss": 0,
+   "focus": [
+    0.46,
+    0.55
+   ],
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 3.4,
+   "src": "work/intro_2x.mp4",
+   "ss": 0.6,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 7.0,
+   "src": "work/race_2x.mp4",
+   "ss": 5.5,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 9.6,
+   "src": "dm/x93sdpe.mp4",
+   "ss": 17.0,
+   "focus": [
+    0.68,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 12.8,
+   "src": "raw/photo3.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 15.0,
+   "src": "raw/photo4.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 17.0,
+   "src": "work/race_2x.mp4",
+   "ss": 13.0,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 21.3,
+   "src": "work/intro_2x.mp4",
+   "ss": 4.4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 23.9,
+   "src": "work/race_2x.mp4",
+   "ss": 29.5,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 28.9,
+   "src": "work/race_2x.mp4",
+   "ss": 54.0,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 33.0,
+   "src": "raw/photo1.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 36.5,
+   "src": "work/intro_2x.mp4",
+   "ss": 6.4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 38.6,
+   "src": "raw/photo2.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 43.4,
+   "src": "raw/photo5.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 47.0,
+   "src": "work/race_2x.mp4",
+   "ss": 0.0,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 50.5,
+   "src": "raw/photo3.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 54.5,
+   "src": "raw/photo4.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 58.5,
+   "src": "work/race_2x.mp4",
+   "ss": 31.0,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 61.5,
+   "src": "br/hs_record.jpg",
+   "ss": 0,
+   "focus": [
+    0.44,
+    0.5
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 64.9,
+   "src": "dm/x93sdpe.mp4",
+   "ss": 17.2,
+   "focus": [
+    0.68,
+    0.45
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 67.3,
+   "src": "work/intro_2x.mp4",
+   "ss": 4.4,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  }
+ ],
+ "punches": [],
+ "stats": [
+  {
+   "t": 1.2,
+   "dur": 2.3,
+   "value": "44.10",
+   "label": "HS 400M RECORD",
+   "sub": "MEMPHIS \u00b7 JULY 2025"
+  },
+  {
+   "t": 12.4,
+   "dur": 2.2,
+   "value": "1:00.56",
+   "label": "VA SHOWCASE \u00b7 JAN 2026",
+   "sub": "0.07 SHORT OF THE HS RECORD"
+  },
+  {
+   "t": 15.0,
+   "dur": 2.0,
+   "value": "1:00.22",
+   "label": "HS NATIONAL RECORD \u00b7 500M",
+   "sub": "PENN \u00b7 FEB 2026"
+  },
+  {
+   "t": 31.3,
+   "dur": 2.6,
+   "value": "1:00.79",
+   "label": "NAVY INVITATIONAL \u00b7 1ST",
+   "sub": "ANNAPOLIS \u00b7 DEC 5, 2026"
+  },
+  {
+   "t": 34.2,
+   "dur": 2.6,
+   "value": "0.57",
+   "label": "OFF HIS HS RECORD",
+   "sub": "1:00.79 VS 1:00.22"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "text": "PHOTO: COOPERRIVERRUNNER \u00b7 CC0"
+  },
+  {
+   "t0": 9.6,
+   "t1": 12.8,
+   "text": "FLOTRACK"
+  },
+  {
+   "t0": 38.6,
+   "t1": 43.4,
+   "text": "MARYLAND TRACK & FIELD"
+  },
+  {
+   "t0": 61.5,
+   "t1": 64.9,
+   "text": "PHOTO: COOPERRIVERRUNNER \u00b7 CC0"
+  },
+  {
+   "t0": 64.9,
+   "t1": 67.3,
+   "text": "FLOTRACK"
+  }
+ ],
+ "poll": {
+  "t": 66.8,
+  "question": "WILL QUINCY BREAK|1:00 THIS SEASON?",
+  "options": [
+   "YES",
+   "NO"
+  ]
+ },
+ "output": "out/quincy_future.mp4"
+}
