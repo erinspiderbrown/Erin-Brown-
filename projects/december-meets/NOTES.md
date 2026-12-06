@@ -3,7 +3,7 @@
 **Title:** Rolled at Your December Meet? Here's the Real Reason
 **Caption:** Rolled at Your December Meet? Here's the Real Reason #track #trackandfield #indoortrack #sprinter #trackszn
 
-**Posted (Dec 6, 2026):** YouTube Short https://www.youtube.com/watch?v=HmC4d6ztd1U · Facebook Page reel id 3117207825288546 · TikTok + Instagram trial reel (SS_PERFORMANCE) submitted · Dropbox /TikTok Exports/ (hash verified).
+**Posted (Dec 6, 2026):** YouTube Short https://www.youtube.com/watch?v=HmC4d6ztd1U · Facebook Page reel id 3117207825288546 · TikTok https://www.tiktok.com/@erinspiderbrown/video/7716005468254014733 · Instagram trial reel (SS_PERFORMANCE) https://www.instagram.com/reel/DglvHj1K7OB/ · Dropbox /TikTok Exports/ (hash verified).
 
 Style: FUTURE (`python3 editor/future.py plan.json`). 71.4 s. Export: `exports/december_meets_tiktok.mp4`.
 
