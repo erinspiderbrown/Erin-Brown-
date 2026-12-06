@@ -5,12 +5,12 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
 ## Hard rules
 - **Length:** the final video is **at least 61 seconds** (1:01).
 - **B-roll quality:** B-roll and photos must be **1080p or higher** on the short side. If something isn't, flag it to the owner and don't silently use it.
-  - Never use sub-1080p footage full-screen. If the owner wants it used, keep it in the split and AI-upscale it first with `editor/upscale.py` (Real-ESRGAN general-x4v3; CPU, about 8 s per frame).
-  - **Upscales must not look blurry or distorted (owner, Nov 23, 2026, all videos, all chats):** make them just good enough to meet the 1080 rule, no more.
-    - Always upscale from the original resolution. Never shrink a clip first to save time: that throws real detail away and comes out blurry.
-    - Scale only to the size the slot needs (e.g. 1440×1280 for the top slot, 1080×960 for the split), not beyond.
-    - `upscale.py` mixes the AI result with a plain resize of the original (`UPSCALE_BLEND`, default 0.6), so faces, hair and text keep their real texture instead of a waxy, smeared AI look. Don't push it to 1.0.
-    - Check a full-resolution frame of every upscaled photo and clip (face, hands, text) before it goes in. If it still looks smeared or soft, flag it to the owner instead of using it.
+  - Never use sub-1080p footage full-screen.
+  - **No upscaling, ever (owner, Dec 6, 2026, all videos, all chats: "don't upscale the talking head video or none of the videos. Keep it the exact same. Maybe throw a vintage edit on it. And really, as long as the videos are 1080 or close to 1080p, they don't need any upscaling. Bottom line. Because it makes the video quality look lowered").**
+    - Never run `editor/upscale.py`, `upscale_fsrcnn.py` or any AI upscaler on the talking head, B-roll clips or photos. Use every source exactly as it is.
+    - 1080p or close to it (e.g. 720p vertical, 1280x720) goes in the bottom half of the split as-is, with only the plain fit-to-slot scaling the renderer already does. Crop with the plan's `crop` key, not a pre-processed copy.
+    - Footage far below that (e.g. 360p) is too soft for the split: leave it out and tell the owner, instead of upscaling it.
+    - This replaces the Nov 23 upscale rules. The talking head gets only the vintage dark-edge vignette (below).
 - **Talking head: no edits except the vintage dark-edge vignette (owner, Dec 5, 2026: "It seems like the quality is being lowered of my talking head videos … Don't put any type of editing unless it's just a vintage edit, making the outsides darker … don't edit the talking head videos, making them appear lower quality when the video is uploaded").**
   - Crop and downscale only (never enlarge), then the vignette. No grade, sharpen, denoise, glow, scan lines, punch-in zooms or shake on his face (`punches` are ignored by vivid.py/future.py). Captions may sit on top of it.
   - Colour: read and write BT.709 and tag the files (vivid.py/future.py do this); never convert his footage through BT.601, which shifts his skin tones.
@@ -113,20 +113,20 @@ The owner rejected VIVID after one video ("I don't like the editing style. Rever
 The owner said viewers call his edits "Claude edits": the fonts, colours, transitions and text boxes all look generic ("the orange color, the text box below, all that looks Claude made"). He rejected three mock-up looks (track broadcast, cut-and-paste zine, 16mm doc), kept "the talking head covers the full top", asked for "vibrant colors, edits, transitions, sound effects", then: "the split … not precise" and "the captions in the middle … I want them … at the top [half], at the bottom [of it], not merging in between the split screen". First video in this style: `projects/indoor-200/`.
 - **Layout:** talking head full-width on the top half (1080×960 intermediate), B-roll on the bottom half; an exact 50/50 split with a hard edge: no shadow band, no line, nothing crossing it.
 - **Captions:** no boxes, no orange theme. Dela Gothic One, 2–3 words, each word pops in with a bounce, white with a black outline and a hard coloured shadow that rotates per phrase (cyan #00E5FF, magenta #FF2D95, lime #B6FF00, sun #FFD600, violet #8C52FF). Key words bigger with a pink→orange→yellow fill. They sit on the lower part of the talking head and never cross the split.
-- **B-roll:** saturated (+32% colour, +10% contrast), slow push on photos. Low-res clips stay in the bottom half (upscaled per the upscale rule).
+- **B-roll:** saturated (+32% colour, +10% contrast), slow push on photos. Lower-res clips (close to 1080p) stay in the bottom half as-is, never upscaled.
 - **Transitions:** rotate colour slice (pink/cyan/lime bands sweep), RGB glitch punch-zoom, light streak; a plain cut now and then. Never the same twice in a row.
 - **Sound:** original synthesized SFX on each transition (whoosh / glitch zap / shimmer) and a soft pop on stat pops and the poll, at least 2.5 s apart, under the voice. No stock library sounds.
 - **Graphics:** stat pops (big gradient number + small white label, no box) on the B-roll half for checked numbers only; small credit with a gradient underline; end poll in the same type. Still no big text repeating the captions.
 - **Face:** untouched except the vignette; quick punch-ins with a tiny settle shake on big lines.
 - **Cover:** his/the subject's real photo, cut-out with a white rim and pink/cyan hard shadows over the blurred photo, Dela Gothic headline + gradient number (`projects/indoor-200/cover/make_cover.py`).
-- Setup on a fresh machine: `pip install faster-whisper "opencv-contrib-python-headless<5" "rembg[cpu]"`, Dela Gothic One font (setup.sh), FSRCNN model (setup.sh); fast upscaler `editor/upscale_fsrcnn.py`.
+- Setup on a fresh machine: `pip install faster-whisper "opencv-contrib-python-headless<5" "rembg[cpu]"`, Dela Gothic One font (setup.sh), FSRCNN model (setup.sh). (No upscaling: see the Dec 6 hard rule.)
 - The v2 cinematic and Yohan Blake sections below are previous styles; their fact-checking, voice, posting and story rules still apply.
 - Example plans, covers and the full VIVID/FUTURE history live on branch `claude/beautiful-maxwell-p138pb` (`projects/marathon/`, `projects/indoor-200/`). Owner confirmed FUTURE as primary in this chat too (Dec 5, 2026: "Yes").
 - Fonts needed in `editor/assets/fonts`: Orbitron.ttf (google/fonts ofl/orbitron), IBMPlexMono-Medium.ttf, Dela Gothic One.
 
 ## Previous editing method (from Nov 17, 2026): the v2 cinematic style
 The owner said viewers called the old edits "regular Claude editing" with "stickers slapping on the screen" and asked to go "higher and more complex". He approved the Gift Bright test (`projects/gift-bright/`, `exports/gift_bright_v2style_test_hq.mp4`) and chose this style for the next video. **Use it for every video unless he asks for the old one.** It overrides the sticker-density and split-screen parts of the Yohan Blake method below; the fact-checking, story-arc, sound and voice rules still apply.
-- **Layout (owner, Nov 17, 2026):** full-screen B-roll, FX shots and cards for the big moments. **Whenever it's back on the talking head, it's a split:** face on top, a high-quality photo or video underneath. No full-screen talking head (the `"face"` segment type exists but isn't used). Sub-1080 footage still stays in the split (AI-upscaled); render FX of it at `"frame": [1080, 960]` in `fx.json`.
+- **Layout (owner, Nov 17, 2026):** full-screen B-roll, FX shots and cards for the big moments. **Whenever it's back on the talking head, it's a split:** face on top, a high-quality photo or video underneath. No full-screen talking head (the `"face"` segment type exists but isn't used). Near-1080 footage stays in the split as-is (never upscaled); render FX of it at `"frame": [1080, 960]` in `fx.json`.
 - **FX shots** (`editor/cinefx.py`, driven by a project `fx.json`; each renders a finished 1080×1920 clip used as a `"nograde": true` full segment):
   - `freeze_pop`: the action freezes, the athlete is cut out with a white outline and glow, the background darkens and drifts, and the name/time sits above or behind them, with a gold sub-line.
   - `text_behind`: per-frame cutout, so a big title sits behind the moving athlete.

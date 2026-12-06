@@ -33,13 +33,19 @@
   },
   {
    "t": 3.0,
-   "src": "work/up_c3a.mp4",
-   "ss": 0,
+   "src": "br/own_clip3.mov",
+   "ss": 0.3,
    "focus": [
     0.5,
     0.5
    ],
-   "trans": "scan"
+   "trans": "scan",
+   "crop": [
+    0,
+    400,
+    720,
+    640
+   ]
   },
   {
    "t": 5.4,
@@ -74,13 +80,19 @@
   },
   {
    "t": 13.1,
-   "src": "work/up_c2.mp4",
+   "src": "br/own_clip2.mov",
    "ss": 0,
    "focus": [
     0.5,
     0.5
    ],
-   "trans": "pixel"
+   "trans": "pixel",
+   "crop": [
+    235,
+    0,
+    810,
+    720
+   ]
   },
   {
    "t": 15.2,
@@ -125,13 +137,19 @@
   },
   {
    "t": 27.2,
-   "src": "work/up_c2.mp4",
+   "src": "br/own_clip2.mov",
    "ss": 2.1,
    "focus": [
     0.5,
     0.5
    ],
-   "trans": "cut"
+   "trans": "cut",
+   "crop": [
+    235,
+    0,
+    810,
+    720
+   ]
   },
   {
    "t": 29.4,
@@ -146,13 +164,19 @@
   },
   {
    "t": 32.4,
-   "src": "work/up_c3a.mp4",
-   "ss": 0,
+   "src": "br/own_clip3.mov",
+   "ss": 0.3,
    "focus": [
     0.5,
     0.5
    ],
-   "trans": "scan"
+   "trans": "scan",
+   "crop": [
+    0,
+    400,
+    720,
+    640
+   ]
   },
   {
    "t": 35.5,
@@ -186,23 +210,35 @@
   },
   {
    "t": 44.3,
-   "src": "work/up_c2.mp4",
+   "src": "br/own_clip2.mov",
    "ss": 0,
    "focus": [
     0.5,
     0.5
    ],
-   "trans": "pixel"
+   "trans": "pixel",
+   "crop": [
+    235,
+    0,
+    810,
+    720
+   ]
   },
   {
    "t": 47.6,
-   "src": "work/up_c3b.mp4",
-   "ss": 0,
+   "src": "br/own_clip3.mov",
+   "ss": 6.3,
    "focus": [
     0.5,
     0.5
    ],
-   "trans": "holo"
+   "trans": "holo",
+   "crop": [
+    0,
+    150,
+    720,
+    640
+   ]
   },
   {
    "t": 51.4,
@@ -216,13 +252,19 @@
   },
   {
    "t": 54.7,
-   "src": "work/up_c3c.mp4",
-   "ss": 0,
+   "src": "br/own_clip3.mov",
+   "ss": 11.8,
    "focus": [
     0.5,
     0.5
    ],
-   "trans": "pixel"
+   "trans": "pixel",
+   "crop": [
+    0,
+    620,
+    720,
+    640
+   ]
   },
   {
    "t": 57.1,
@@ -258,13 +300,19 @@
   },
   {
    "t": 67.4,
-   "src": "work/up_c3b.mp4",
-   "ss": 1.5,
+   "src": "br/own_clip3.mov",
+   "ss": 7.8,
    "focus": [
     0.5,
     0.5
    ],
-   "trans": "scan"
+   "trans": "scan",
+   "crop": [
+    0,
+    150,
+    720,
+    640
+   ]
   }
  ],
  "punches": [],
@@ -282,11 +330,6 @@
    "t0": 21.6,
    "t1": 24.7,
    "text": "ACC DIGITAL NETWORK"
-  },
-  {
-   "t0": 47.6,
-   "t1": 51.4,
-   "text": "NAU INDOOR \u00b7 OWN FOOTAGE"
   }
  ],
  "poll": {
