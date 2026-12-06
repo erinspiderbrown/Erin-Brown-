@@ -28,3 +28,9 @@ Style: **FUTURE** (editor/future.py) with the Dec 5 plain-white Montserrat pop-i
 - **"Four or five attempts":** the reports document 1:00.56 (Jan 2026) before the 1:00.22 record; the exact number of attempts isn't documented, so no number is shown.
 - **"60 seconds … damn near that same record":** 1:00.79 vs his 1:00.22 HS record, 0.57 s slower.
 - **"Recruits":** no names shown (not checked).
+
+## Delivered / posted (6 Dec 2026)
+- Export `exports/quincy_wilson_500_tiktok_hq.mp4`: 1:10.0, CRF 16, level 4.1, 141.6 MB (LFS), SSIM 0.990, −14.0 LUFS (peak −3.0). Upload copy `exports/quincy_wilson_500_upload_hq.mp4` (cover first 0.1 s, CRF 16 / 20 Mbps, BT.709).
+- Dropbox `/TikTok Exports/`: video + both covers, content_hash verified.
+- YouTube Short: https://www.youtube.com/watch?v=62YKvKcDXGY
+- Facebook Page E.Diamondz: reel video_id 1188148337010956.
