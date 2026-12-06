@@ -52,3 +52,14 @@ FUTURE style (`editor/future.py`), the second video in it after the marathon one
   - "Elsinga Kiprudo" → "Elsingi Kipruto"
   - "applied building" → "at BU" (a best guess at an unclear phrase)
   - "13.08" → "13:08"
+
+## Delivery and posts (Dec 6, 2026; auto-posted on all 4 platforms, using the social copy)
+- **Exports:**
+  - HQ: `exports/kipruto_1308_tiktok_hq.mp4`, 1:08.2, 127 MB, SSIM 0.990, −14.0 LUFS
+  - Social copy: `exports/kipruto_1308_social.mp4` (the cover is the first 0.1 s)
+  - Covers: `exports/thumbnails/kipruto_1308_thumb.jpg` (3:4) and `_thumb_916.jpg`
+- **Dropbox** /TikTok Exports/: the video and both covers, content hashes verified.
+- **YouTube Short** (@theerinbrowntv): https://www.youtube.com/watch?v=AGbsr8aTZKk
+- **Instagram trial reel** (@e.diamondz, SS_PERFORMANCE auto-share): https://www.instagram.com/reel/DglpcYVh94Q/
+- **Facebook Page** E.Diamondz reel: https://www.facebook.com/reel/1688740929319165/ (ready)
+- **TikTok** (Erin Spider Brown): https://www.tiktok.com/@erinspiderbrown/video/7715992904476429581 (Public, comments on)
