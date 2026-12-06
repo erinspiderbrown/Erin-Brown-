@@ -56,3 +56,5 @@ This one has no talking head. The narration is ElevenLabs, with music and SFX. I
 - **Caption credit line:** "Video: Valencia Noticias, L'Équipe. Photos: Arkansas Athletics." (on the Facebook reel; credits are also on screen).
 - **YouTube Short** (@theerinbrowntv): https://www.youtube.com/watch?v=4cvAPKckZJM
 - **Facebook Page** E.Diamondz reel: https://www.facebook.com/reel/1610206084459435/
+- **Instagram trial reel** (@e.diamondz, SS_PERFORMANCE auto-share): https://www.instagram.com/reel/DgmwWlHTVaY/
+- **TikTok** (Erin Spider Brown): https://www.tiktok.com/@erinspiderbrown/video/7716152260916415757 (Public, comments on)
