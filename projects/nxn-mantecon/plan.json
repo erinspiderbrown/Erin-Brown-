@@ -1,0 +1,410 @@
+{
+ "face": "work/face_final.mov",
+ "words": "words_final.json",
+ "duration": 86.23,
+ "emph": [
+  "marcelo",
+  "mantecon",
+  "nike",
+  "nationals",
+  "cheated",
+  "disqualified",
+  "real",
+  "eighth",
+  "fourth",
+  "senior",
+  "abdi",
+  "hassan",
+  "dives",
+  "win",
+  "salute",
+  "cheating",
+  "rules",
+  "junior",
+  "record"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "raw/clip_doc.mp4",
+   "ss": 50.5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 4.83,
+   "src": "raw/clip_doc.mp4",
+   "ss": 53.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 8.51,
+   "src": "raw/clip_doc.mp4",
+   "ss": 59.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 11.2,
+   "src": "raw/p_podium.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 14.57,
+   "src": "raw/clip_doc.mp4",
+   "ss": 8.5,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 21.25,
+   "src": "raw/clip_doc.mp4",
+   "ss": 0.5,
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 22.86,
+   "src": "raw/clip_doc.mp4",
+   "ss": 24.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 29.02,
+   "src": "raw/clip_doc.mp4",
+   "ss": 29.5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 31.95,
+   "src": "raw/p_race.jpg",
+   "ss": 0,
+   "focus": [
+    0.45,
+    0.22
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 34.71,
+   "src": "raw/clip_doc.mp4",
+   "ss": 39.0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 38.27,
+   "src": "raw/clip_doc.mp4",
+   "ss": 33.0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 41.52,
+   "src": "broll/yt/hassan_int.mp4",
+   "ss": 40.0,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "holo",
+   "crop": [
+    100,
+    0,
+    1215,
+    1080
+   ]
+  },
+  {
+   "t": 47.94,
+   "src": "raw/clip_doc.mp4",
+   "ss": 45.5,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 50.1,
+   "src": "raw/clip_doc.mp4",
+   "ss": 3.0,
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 56.84,
+   "src": "raw/clip_doc.mp4",
+   "ss": 52.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 60.14,
+   "src": "raw/p_dive.jpg",
+   "ss": 0,
+   "focus": [
+    0.55,
+    0.35
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 61.8,
+   "src": "raw/clip_doc.mp4",
+   "ss": 72.0,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 63.76,
+   "src": "raw/clip_dad.mp4",
+   "ss": 16.0,
+   "focus": [
+    0.5,
+    0.1
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 66.92,
+   "src": "raw/clip_dad.mp4",
+   "ss": 20.0,
+   "focus": [
+    0.5,
+    0.1
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 70.54,
+   "src": "raw/clip_doc.mp4",
+   "ss": 81.5,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 73.78,
+   "src": "raw/clip_doc.mp4",
+   "ss": 66.5,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 77.42,
+   "src": "broll/yt/hassan_int.mp4",
+   "ss": 90.0,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "holo",
+   "crop": [
+    100,
+    0,
+    1215,
+    1080
+   ]
+  },
+  {
+   "t": 81.16,
+   "src": "raw/clip_dad.mp4",
+   "ss": 22.5,
+   "focus": [
+    0.5,
+    0.1
+   ],
+   "trans": "scan"
+  }
+ ],
+ "stats": [
+  {
+   "t": 11.799999999999999,
+   "dur": 3.0,
+   "value": "14:32.3",
+   "label": "NXN CHAMPION \u00b7 MEET RECORD",
+   "sub": "PORTLAND \u00b7 DEC 5, 2026"
+  },
+  {
+   "t": 23.66,
+   "dur": 3.2,
+   "value": "5TH NXN",
+   "label": "FIRST BOY TO RUN NXN 5 TIMES",
+   "sub": "MIAMI HAVANA \u00b7 BELEN JESUIT (FL)"
+  },
+  {
+   "t": 33.150000000000006,
+   "dur": 2.6,
+   "value": "4TH",
+   "label": "NXN 2025 \u00b7 AS A JUNIOR",
+   "sub": "2026: 1ST AS A SENIOR"
+  },
+  {
+   "t": 45.4,
+   "dur": 3.0,
+   "value": "1ST AT 4K",
+   "label": "ABDINASIR HASSAN \u00b7 JUNIOR",
+   "sub": "LED AT 3K (8:51.8) AND 4K (11:46.3)"
+  },
+  {
+   "t": 60.54,
+   "dur": 2.8,
+   "value": "0.018 S",
+   "label": "PHOTO FINISH \u00b7 BOTH 14:32.3",
+   "sub": "3. JACK McGOVERN 14:40.0"
+  },
+  {
+   "t": 77.72,
+   "dur": 2.8,
+   "value": "14:44.5",
+   "label": "OLD MEET RECORD \u00b7 TOP 5 ALL BROKE IT",
+   "sub": "AARON SAHLMAN \u00b7 2022"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 4.83,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 4.83,
+   "t1": 8.51,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 8.51,
+   "t1": 11.2,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 14.57,
+   "t1": 21.25,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 21.25,
+   "t1": 22.86,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 22.86,
+   "t1": 29.02,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 29.02,
+   "t1": 31.95,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 34.71,
+   "t1": 38.27,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 38.27,
+   "t1": 41.52,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 41.52,
+   "t1": 47.94,
+   "text": "VIDEO: NXN / YOUTUBE"
+  },
+  {
+   "t0": 47.94,
+   "t1": 50.1,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 50.1,
+   "t1": 56.84,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 56.84,
+   "t1": 60.14,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 61.8,
+   "t1": 63.76,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 70.54,
+   "t1": 73.78,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 73.78,
+   "t1": 77.42,
+   "text": "VIDEO: NXN / NIKE"
+  },
+  {
+   "t0": 77.42,
+   "t1": 81.16,
+   "text": "VIDEO: NXN / YOUTUBE"
+  }
+ ],
+ "poll": {
+  "t": 81.16,
+  "question": "DIVE FOR THE WIN|LEGIT?",
+  "options": [
+   "YES",
+   "NO"
+  ]
+ },
+ "output": "out/nxn_mantecon_future.mp4"
+}
