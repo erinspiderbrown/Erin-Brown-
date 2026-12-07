@@ -47,3 +47,4 @@ FUTURE style (`editor/future.py`): the owner's face on top (untouched apart from
 - **Instagram trial reel** (@e.diamondz, SS_PERFORMANCE auto-share): https://www.instagram.com/reel/Dgp4NbYhHf9/
 - **Facebook Page** E.Diamondz reel: https://www.facebook.com/reel/2103678223624120/ (ready, no copyright matches)
 - **YouTube Short** (@theerinbrowntv): https://www.youtube.com/watch?v=6CTj3RBnpTw
+- **TikTok** (Erin Spider Brown): https://www.tiktok.com/@erinspiderbrown/video/7716609264659336462 (Public, comments on)
