@@ -46,3 +46,4 @@ FUTURE style (`editor/future.py`): the owner's face on top (untouched apart from
 - **Dropbox** /TikTok Exports/: the video and both covers, content hashes verified.
 - **Instagram trial reel** (@e.diamondz, SS_PERFORMANCE auto-share): https://www.instagram.com/reel/Dgp4NbYhHf9/
 - **Facebook Page** E.Diamondz reel: https://www.facebook.com/reel/2103678223624120/ (ready, no copyright matches)
+- **YouTube Short** (@theerinbrowntv): https://www.youtube.com/watch?v=6CTj3RBnpTw
