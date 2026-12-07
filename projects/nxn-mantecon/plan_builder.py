@@ -47,7 +47,7 @@ shots = [
     S(at('and he was winning'), DOC, .5, .45, 'pixel', ss=33.0),
     S(at('then this eleventh'), INT, .5, .3, 'holo', ss=40.0, crop=INT_HASSAN),   # Hassan, post-race
     S(at('he come run'), DOC, .5, .5, 'scan', ss=45.5),      # finish straight, clock
-    S(at('and marcelo like'), DOC, .45, .4, 'pixel', ss=3.0),
+    S(at('and marcelo like'), DOC, 1.0, .4, 'pixel', ss=40.0),
     S(at('so he dives'), DOC, .5, .5, 'cut', ss=52.0),       # the dive again
     S(at('and that was'), DIVE, .55, .35, 'holo'),           # owner photo: the dive at the tape
     S(at('so how could'), DOC, .5, .35, 'scan', ss=72.0),    # hands over face

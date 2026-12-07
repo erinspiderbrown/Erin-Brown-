@@ -163,9 +163,9 @@
   {
    "t": 50.1,
    "src": "raw/clip_doc.mp4",
-   "ss": 3.0,
+   "ss": 40.0,
    "focus": [
-    0.45,
+    1.0,
     0.4
    ],
    "trans": "pixel"
