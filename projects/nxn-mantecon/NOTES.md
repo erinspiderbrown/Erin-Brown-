@@ -37,3 +37,12 @@ FUTURE style (`editor/future.py`): the owner's face on top (untouched apart from
   - "Mantican" → "Mantecon"
   - "dies for the line" → "dives for the line"
   - "this is best finish" → "this is his best finish"
+
+## Delivery and posts (Dec 7, 2026; auto-posted on all 4 platforms, using the social copy)
+- **Exports:**
+  - HQ: `exports/nxn_mantecon_tiktok_hq.mp4`, 1:26.2, 187 MB, SSIM 0.989, −14.0 LUFS, peak −4.0 dBFS
+  - Social copy: `exports/nxn_mantecon_social.mp4` (the cover is the first 0.1 s)
+  - Covers: `exports/thumbnails/nxn_mantecon_thumb.jpg` (3:4) and `_thumb_916.jpg`
+- **Dropbox** /TikTok Exports/: the video and both covers, content hashes verified.
+- **Instagram trial reel** (@e.diamondz, SS_PERFORMANCE auto-share): https://www.instagram.com/reel/Dgp4NbYhHf9/
+- **Facebook Page** E.Diamondz reel: https://www.facebook.com/reel/2103678223624120/ (ready, no copyright matches)
