@@ -335,7 +335,8 @@ def main(pp):
             for j, (opt, col) in enumerate(zip(pl['options'], (PAL[2], PAL[1]))):
                 s2 = back_out((age - .25 - j * .12) / .22)
                 if s2 <= .05: continue
-                L = word_layer(opt, 110, col, False); L = L.resize((max(1, int(L.width * s2)), max(1, int(L.height * s2))))
+                L = word_layer(opt, 110, col, False); fit = min(1, 440 / L.width)   # each option fits its half (~440 px) so long words never overlap
+                L = L.resize((max(1, int(L.width * s2 * fit)), max(1, int(L.height * s2 * fit))))
                 c.paste(L, (int(W * (.27 + .46 * j) - L.width / 2), SEAM + 470 - L.height // 2), L)
             tw = d.textlength('COMMENT BELOW', font=fsmall); d.text(((W - tw) / 2, SEAM + 640), 'COMMENT BELOW', font=fsmall, fill=(255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0))
         enc.stdin.write(c.tobytes())
