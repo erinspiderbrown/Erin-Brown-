@@ -1,0 +1,432 @@
+{
+ "face": "work/face_final.mov",
+ "words": "words_final.json",
+ "duration": 302.05,
+ "output": "out/hamstring_master.mp4",
+ "emph": [
+  "hamstring",
+  "hamstrings",
+  "grade",
+  "bone.",
+  "body,",
+  "body.",
+  "break",
+  "150",
+  "10",
+  "2.",
+  "third",
+  "fourth",
+  "10.35",
+  "20.70",
+  "pr",
+  "smarter,",
+  "harder.",
+  "hurt.",
+  "over.",
+  "rebuild",
+  "fast",
+  "twitch.",
+  "accels",
+  "top",
+  "end.",
+  "doomed.",
+  "force",
+  "it."
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "broll/dm/x91tl38.mp4",
+   "ss": 33.0,
+   "crop": [
+    0,
+    0,
+    808,
+    718
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 4.2,
+   "src": "broll/r3d/orbit_full.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 7.0,
+   "src": "broll/r3d/orbit_split.mp4",
+   "ss": 0,
+   "trans": "holo"
+  },
+  {
+   "t": 11.5,
+   "src": "broll/r3d/stretch_split.mp4",
+   "ss": 0,
+   "trans": "pixel"
+  },
+  {
+   "t": 17.8,
+   "src": "broll/r3d/grades_full.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 21.9,
+   "src": "broll/r3d/avulsion_full.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 26.2,
+   "src": "broll/r3d/stretch_split.mp4",
+   "ss": 3,
+   "trans": "holo"
+  },
+  {
+   "t": 29.5,
+   "src": "broll/r3d/orbit_split.mp4",
+   "ss": 4,
+   "trans": "cut"
+  },
+  {
+   "t": 32.7,
+   "src": "broll/r3d/fatigue_split.mp4",
+   "ss": 0,
+   "trans": "pixel"
+  },
+  {
+   "t": 38.0,
+   "src": "broll/r3d/fatigue_full.mp4",
+   "ss": 2,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 43.4,
+   "src": "broll/r3d/days_split.mp4",
+   "ss": 0,
+   "trans": "holo"
+  },
+  {
+   "t": 50.7,
+   "src": "broll/r3d/days_full.mp4",
+   "ss": 1,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 54.9,
+   "src": "broll/r3d/orbit_split.mp4",
+   "ss": 6,
+   "trans": "pixel"
+  },
+  {
+   "t": 57.1,
+   "src": "broll/r3d/fibers_split.mp4",
+   "ss": 0,
+   "trans": "cut"
+  },
+  {
+   "t": 63.5,
+   "src": "broll/r3d/orbit_full.mp4",
+   "ss": 2,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 71.3,
+   "src": "broll/r3d/fatigue_split.mp4",
+   "ss": 3,
+   "trans": "holo"
+  },
+  {
+   "t": 76.5,
+   "src": "broll/r3d/fatigue_full.mp4",
+   "ss": 4,
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 83.3,
+   "src": "broll/r3d/track150_full.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 97.3,
+   "src": "broll/r3d/grades2_split.mp4",
+   "ss": 0,
+   "trans": "pixel"
+  },
+  {
+   "t": 99.6,
+   "src": "broll/r3d/timeline_split.mp4",
+   "ss": 0,
+   "trans": "cut"
+  },
+  {
+   "t": 108.9,
+   "src": "broll/r3d/sprint_full.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 115.1,
+   "src": "broll/r3d/timeline_full.mp4",
+   "ss": 6.5,
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 118.1,
+   "src": "broll/dm/x91tl38.mp4",
+   "ss": 36.0,
+   "crop": [
+    0,
+    0,
+    808,
+    718
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 123.5,
+   "src": "broll/dm/x91tl38.mp4",
+   "ss": 60.0,
+   "crop": [
+    0,
+    0,
+    808,
+    718
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 128.9,
+   "src": "broll/r3d/orbit_split.mp4",
+   "ss": 2,
+   "trans": "pixel"
+  },
+  {
+   "t": 136.1,
+   "src": "broll/r3d/stretch_full.mp4",
+   "ss": 1,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 144.9,
+   "src": "broll/r3d/fibers_full.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 149.9,
+   "src": "broll/r3d/gauge_split.mp4",
+   "ss": 0,
+   "trans": "holo"
+  },
+  {
+   "t": 155.0,
+   "src": "broll/r3d/jog_split.mp4",
+   "ss": 0,
+   "trans": "cut"
+  },
+  {
+   "t": 160.5,
+   "src": "broll/r3d/accels_split.mp4",
+   "ss": 17.7,
+   "trans": "pixel"
+  },
+  {
+   "t": 170.8,
+   "src": "broll/r3d/gauge_full.mp4",
+   "ss": 3.5,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 178.5,
+   "src": "broll/r3d/avulsion_split.mp4",
+   "ss": 0,
+   "trans": "holo"
+  },
+  {
+   "t": 184.2,
+   "src": "broll/r3d/days_split.mp4",
+   "ss": 2,
+   "trans": "cut"
+  },
+  {
+   "t": 187.5,
+   "src": "broll/r3d/timeline_split.mp4",
+   "ss": 4,
+   "trans": "pixel"
+  },
+  {
+   "t": 193.8,
+   "src": "broll/r3d/orbit_split.mp4",
+   "ss": 5,
+   "trans": "scan"
+  },
+  {
+   "t": 196.9,
+   "src": "broll/r3d/grades_full.mp4",
+   "ss": 1.4,
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 202.1,
+   "src": "broll/r3d/sprint_full.mp4",
+   "ss": 2,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 212.3,
+   "src": "broll/r3d/fibers_split.mp4",
+   "ss": 2,
+   "trans": "holo"
+  },
+  {
+   "t": 216.8,
+   "src": "broll/r3d/jog_split.mp4",
+   "ss": 0,
+   "trans": "cut"
+  },
+  {
+   "t": 223.9,
+   "src": "broll/r3d/fibers_full.mp4",
+   "ss": 1,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 230.0,
+   "src": "broll/r3d/jog_split.mp4",
+   "ss": 3,
+   "trans": "pixel"
+  },
+  {
+   "t": 233.9,
+   "src": "broll/r3d/accels_full.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 238.4,
+   "src": "broll/r3d/stretch_full.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 245.8,
+   "src": "broll/r3d/accels_split.mp4",
+   "ss": 0,
+   "trans": "holo"
+  },
+  {
+   "t": 255.9,
+   "src": "broll/r3d/stretch_split.mp4",
+   "ss": 2,
+   "trans": "pixel"
+  },
+  {
+   "t": 260.7,
+   "src": "broll/r3d/accels_split.mp4",
+   "ss": 14.9,
+   "trans": "cut"
+  },
+  {
+   "t": 266.4,
+   "src": "broll/r3d/jog_split.mp4",
+   "ss": 1,
+   "trans": "holo"
+  },
+  {
+   "t": 273.6,
+   "src": "broll/r3d/days_full.mp4",
+   "ss": 2,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 275.7,
+   "src": "broll/r3d/timeline_full.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 282.3,
+   "src": "broll/r3d/fatigue_split.mp4",
+   "ss": 1,
+   "trans": "pixel"
+  },
+  {
+   "t": 288.9,
+   "src": "broll/r3d/orbit_full.mp4",
+   "ss": 4,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 294.2,
+   "src": "broll/r3d/orbit_clean.mp4",
+   "ss": 3,
+   "trans": "holo"
+  }
+ ],
+ "stats": [
+  {
+   "t": 118.6,
+   "dur": 4.4,
+   "value": "1992",
+   "label": "DEREK REDMOND \u00b7 400 M SEMI",
+   "sub": "hamstring tear \u00b7 Barcelona Olympics"
+  },
+  {
+   "t": 194.2,
+   "dur": 2.6,
+   "value": "3\u20138 WKS",
+   "label": "TYPICAL GRADE 2 RETURN",
+   "sub": "range in sports-medicine guides"
+  },
+  {
+   "t": 273.8,
+   "dur": 3.6,
+   "value": "24%",
+   "label": "GRADE 2 STRAINS THAT RECURRED",
+   "sub": "14 of 58 athletes \u00b7 cohort study"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 4.2,
+   "text": "Barcelona 1992 broadcast \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 118.1,
+   "t1": 128.9,
+   "text": "Barcelona 1992 broadcast \u00b7 via Dailymotion"
+  }
+ ],
+ "poll": {
+  "t": 294.8,
+  "question": "REHAB:|SLOW JOGS OR ACCELS?",
+  "options": [
+   "JOGS",
+   "ACCELS"
+  ]
+ }
+}

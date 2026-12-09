@@ -1,0 +1,528 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Orb;src:url(/fonts/Orbitron.ttf)}
+@font-face{font-family:Mono;src:url(/fonts/IBMPlexMono-Medium.ttf)}
+@font-face{font-family:MB;src:url(/fonts/Montserrat-Black.ttf)}
+html,body{margin:0;padding:0;overflow:hidden;background:#02050a}
+#stage{position:absolute;left:0;top:0;overflow:hidden;
+  background:radial-gradient(ellipse at 50% 42%, #0b2233 0%, #06121d 38%, #02060b 75%, #010307 100%)}
+canvas{position:absolute;left:0;top:0}
+#ov{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+.lab{position:absolute;font-family:Mono;color:#e8fbff;white-space:nowrap;text-shadow:0 0 10px rgba(61,242,255,.55),0 2px 4px #000}
+.lab b{font-family:Orb;font-weight:900;letter-spacing:2px;display:block}
+.chip{position:absolute;font-family:Mono;color:#9eeeff;letter-spacing:2px;opacity:.85}
+.big{position:absolute;font-family:MB;color:#fff;text-align:center;-webkit-text-stroke:3px #000;text-shadow:0 0 18px rgba(61,242,255,.35),0 6px 14px rgba(0,0,0,.7)}
+</style>
+<script type="importmap">{"imports":{"three":"/three/package/build/three.module.js"}}</script>
+</head><body>
+<div id="stage"><div id="ov"><svg id="svg" width="100%" height="100%" style="position:absolute;left:0;top:0"></svg></div></div>
+<script type="module">
+import * as THREE from 'three';
+import { OBJLoader } from '/three/package/examples/jsm/loaders/OBJLoader.js';
+
+const CY = new THREE.Color('#3df2ff'), RED = new THREE.Color('#ff2a3a'), AMB = new THREE.Color('#ffb02e');
+let W, H, renderer, scene, camera, S = {}, OV, SVG;
+const $ = (h) => { const d = document.createElement('div'); d.innerHTML = h; return d.firstElementChild; };
+
+// ---------------- hologram shader with a 2-joint leg rig (hip / knee, sagittal plane, BodyParts3D mm coords: z up, -y anterior)
+const VS = `
+uniform float uHip, uKnee, uDrop; uniform vec3 uHipC, uKneeC; uniform int uMode;
+varying vec3 vN; varying vec3 vV; varying vec3 vP; varying vec3 vO;
+vec3 rx(vec3 p, vec3 c, float a){ vec3 q=p-c; float cs=cos(a), sn=sin(a); return vec3(q.x, q.y*cs - q.z*sn, q.y*sn + q.z*cs)+c; }
+vec3 rxn(vec3 n, float a){ float cs=cos(a), sn=sin(a); return vec3(n.x, n.y*cs - n.z*sn, n.y*sn + n.z*cs); }
+void main(){
+  vec3 p = position; float z = p.z;
+  if (uDrop > 0.0 && uMode == 3) p.z -= uDrop * smoothstep(380.0, 760.0, z);
+  float wp=0., wt=0., ws=0.;
+  if (uMode==0){ wp=1.; }
+  else if (uMode==1){ wp=smoothstep(780.,850.,z); wt=1.-wp; }                       // thigh (femur, vasti, patella)
+  else if (uMode==2){ wt=smoothstep(360.,400.,z); ws=1.-wt; }                       // shank (tibia, fibula, gastroc)
+  else if (uMode==3){ wp=smoothstep(640.,740.,z); ws=1.-smoothstep(340.,470.,z); wt=max(0.,1.-wp-ws); } // biarticular hamstring / rectus / gracilis / sartorius
+  else if (uMode==4){ ws=1.-smoothstep(340.,450.,z); wt=1.-ws; }                    // short head BF: femur -> shank
+  else if (uMode==5){ wp=smoothstep(690.,780.,z); wt=1.-wp; }                       // glutes / adductor: pelvis -> femur
+  vec3 pt = rx(p, uHipC, uHip);
+  vec3 ps = rx(rx(p, uKneeC, uKnee), uHipC, uHip);
+  vec3 q = p*wp + pt*wt + ps*ws;
+  vec3 n = normal*wp + rxn(normal,uHip)*wt + rxn(rxn(normal,uKnee),uHip)*ws;
+  vO = p;
+  vec4 wpw = modelMatrix * vec4(q,1.0); vP = wpw.xyz;
+  vN = normalize(mat3(modelMatrix) * n); vV = normalize(cameraPosition - wpw.xyz);
+  gl_Position = projectionMatrix * viewMatrix * wpw;
+}`;
+const FS = `
+uniform vec3 uCol; uniform float uBase, uRim, uAlpha, uLines, uScan, uTime, uTearZ, uTearW, uTearX, uHeat;
+varying vec3 vN; varying vec3 vV; varying vec3 vP; varying vec3 vO;
+void main(){
+  float tear = 0.0;
+  if (uTearW > 0.0) {
+    float d = abs(vO.z - uTearZ);
+    float inX = step(uTearX, vO.x);                 // partial: only the part of the cross-section x > uTearX
+    if (d < uTearW && inX > 0.5) discard;
+    tear = inX * (1.0 - smoothstep(uTearW, uTearW + 18.0, d));
+  }
+  float f = pow(1.0 - abs(dot(normalize(vN), normalize(vV))), 2.2);
+  float ln = uLines * smoothstep(0.86, 1.0, fract(vO.z * 0.08));
+  float sc = uScan > -1e4 ? exp(-pow((vP.y - uScan) * 3.0, 2.0)) : 0.0;
+  vec3 col = uCol * (uBase + f * uRim + ln) + vec3(0.6,1.0,1.0) * sc * 0.3;
+  col = mix(col, vec3(1.0,0.16,0.2) * (1.4 + f), uHeat * (0.55 + 0.45 * f));
+  col += vec3(1.0, 0.25, 0.2) * tear * 2.2;
+  float a = uAlpha * (uBase + f * uRim + ln + sc * .25 + tear);
+  gl_FragColor = vec4(col * a, 1.0);
+}`;
+function holo(col, o = {}) {
+  return new THREE.ShaderMaterial({
+    vertexShader: VS, fragmentShader: FS, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
+    uniforms: {
+      uCol: { value: new THREE.Color(col) }, uBase: { value: o.base ?? .08 }, uRim: { value: o.rim ?? .9 }, uAlpha: { value: o.alpha ?? .55 },
+      uLines: { value: o.lines ?? .25 }, uScan: { value: -1e5 }, uTime: { value: 0 }, uTearZ: { value: 0 }, uTearW: { value: 0 }, uTearX: { value: -1e4 },
+      uHeat: { value: 0 }, uHip: { value: 0 }, uKnee: { value: 0 }, uDrop: { value: 0 }, uMode: { value: o.mode ?? 0 },
+      uHipC: { value: new THREE.Vector3(-88, -78, 815) }, uKneeC: { value: new THREE.Vector3(-82, -82, 368) },
+    }
+  });
+}
+const PARTS = {   // name: [mode, kind]
+  hip: [0, 'bone'], sacrum: [0, 'bone'], femur: [1, 'bone'], patella: [1, 'bone'], tibia: [2, 'bone'], fibula: [2, 'bone'],
+  glute_max: [5, 'mus'], glute_med: [0, 'mus'], tfl: [0, 'mus'], adductor_mag: [5, 'mus'], vastus_lat: [1, 'mus'], vastus_med: [1, 'mus'],
+  rectus_fem: [3, 'mus'], sartorius: [3, 'mus'], gracilis: [3, 'mus'], gastroc_med: [2, 'mus'],
+  semitendinosus: [3, 'ham'], semimembranosus: [3, 'ham'], bf_long: [3, 'ham'], bf_short: [4, 'ham'],
+};
+async function loadLeg() {
+  const L = new OBJLoader(); const g = new THREE.Group(); const mats = {};
+  await Promise.all(Object.keys(PARTS).map(async (k) => {
+    const txt = await (await fetch(`/bp3d/mesh/${k}_0.obj`)).text(); const o = L.parse(txt);
+    const [mode, kind] = PARTS[k];
+    const m = kind === 'bone' ? holo('#bfeaff', { base: .05, rim: .75, alpha: .5, lines: .0, mode })
+      : kind === 'ham' ? holo('#ff3b46', { base: .22, rim: 1.1, alpha: .75, lines: .35, mode })
+        : holo('#2fc8ff', { base: .035, rim: .7, alpha: .42, lines: .18, mode });
+    o.traverse(c => { if (c.isMesh) { c.geometry.computeVertexNormals(); c.material = m; c.frustumCulled = false; } });
+    mats[k] = m; g.add(o);
+  }));
+  // mm, z-up -> scene units (1 = 100 mm), y-up; anterior (-y) faces +z
+  g.scale.setScalar(.01); g.rotation.x = -Math.PI / 2; g.position.set(.8, -4.6, -.75);
+  return { g, mats };
+}
+function allMats(f) { for (const k in S.mats) f(S.mats[k], k); }
+function ham(k) { return PARTS[k][1] === 'ham'; }
+// JS copy of the rig to place labels on moving geometry
+function rig(p, mode, hip, knee) {
+  const rx = (v, c, a) => { const q = [v[0] - c[0], v[1] - c[1], v[2] - c[2]]; const cs = Math.cos(a), sn = Math.sin(a); return [q[0] + c[0], q[1] * cs - q[2] * sn + c[1], q[1] * sn + q[2] * cs + c[2]]; };
+  const hc = [-88, -78, 815], kc = [-82, -82, 368]; const z = p[2];
+  const ss = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+  let wp = 0, wt = 0, ws = 0;
+  if (mode === 3) { wp = ss(640, 740, z); ws = 1 - ss(340, 470, z); wt = Math.max(0, 1 - wp - ws); }
+  else if (mode === 2) { wt = ss(360, 400, z); ws = 1 - wt; } else if (mode === 1) { wp = ss(780, 850, z); wt = 1 - wp; } else wp = 1;
+  const pt = rx(p, hc, hip), ps = rx(rx(p, kc, knee), hc, hip);
+  return [0, 1, 2].map(i => p[i] * wp + pt[i] * wt + ps[i] * ws);
+}
+function toScreen(mm) {   // mm point (already rigged) -> pixel
+  camera.updateMatrixWorld(); S.g.updateMatrixWorld(); const v = new THREE.Vector3(...mm); S.g.localToWorld(v); v.project(camera);
+  return [(v.x + 1) / 2 * W, (1 - v.y) / 2 * H, v.z];
+}
+function label(id, html, cls = 'lab') { let e = document.getElementById(id); if (!e) { e = $(`<div id="${id}" class="${cls}"></div>`); OV.appendChild(e); } if (e._h !== html) { e.innerHTML = html; e._h = html; } return e; }
+function line(id) { let e = document.getElementById(id); if (!e) { e = document.createElementNS('http://www.w3.org/2000/svg', 'polyline'); e.id = id; e.setAttribute('fill', 'none'); e.setAttribute('stroke', '#3df2ff'); e.setAttribute('stroke-width', 2.5); SVG.appendChild(e); } return e; }
+function callout(id, mm, title, sub, side, y, a, col = '#3df2ff') {   // label at screen (side x, y) with a leader to the 3D anchor
+  const [px, py] = toScreen(mm); const e = label(id, `<b style="font-size:${S.fs}px;color:${col === '#3df2ff' ? '#fff' : col}">${title}</b><span style="font-size:${S.fs * .62}px;opacity:.85">${sub}</span>`);
+  const lx = side < 0 ? S.pad : W - S.pad; e.style.opacity = a; e.style.top = (y - S.fs * .9) + 'px';
+  if (side < 0) { e.style.left = lx + 'px'; e.style.right = ''; e.style.textAlign = 'left'; } else { e.style.right = S.pad + 'px'; e.style.left = ''; e.style.textAlign = 'right'; }
+  const r = e.getBoundingClientRect(); const ex = side < 0 ? lx + r.width + 14 : W - S.pad - r.width - 14;
+  const l = line(id + 'l'); const k = Math.min(1, a * 1.5);
+  const mx = ex + (px - ex) * .35 * k, x2 = ex + (px - ex) * k, y2 = y + (py - y) * k;
+  l.setAttribute('points', `${ex},${y} ${mx},${y} ${x2},${y2}`); l.setAttribute('stroke', col); l.style.opacity = a;
+  let d = document.getElementById(id + 'd'); if (!d) { d = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); d.id = id + 'd'; d.setAttribute('r', 7); d.setAttribute('fill', col); SVG.appendChild(d); }
+  d.setAttribute('cx', x2); d.setAttribute('cy', y2); d.style.opacity = a > .6 ? 1 : 0;
+}
+function chip(id, txt, x, y, size, a = 1, anchor = 'l') {
+  const e = label(id, txt, 'chip'); e.style.fontSize = size + 'px'; e.style.opacity = a;
+  if (anchor === 'l') { e.style.left = x + 'px'; } else if (anchor === 'r') { e.style.right = (W - x) + 'px'; } else { e.style.left = (x - e.getBoundingClientRect().width / 2) + 'px'; }
+  e.style.top = y + 'px'; return e;
+}
+function bigtxt(id, txt, x, y, size, a = 1, col = '#fff') {
+  const e = label(id, txt, 'big'); e.style.fontSize = size + 'px'; e.style.opacity = a; e.style.color = col;
+  e.style.left = (x - e.getBoundingClientRect().width / 2) + 'px'; e.style.top = (y - size / 2) + 'px'; return e;
+}
+const ease = x => { x = Math.min(1, Math.max(0, x)); return 1 - Math.pow(1 - x, 3); };
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const fade = (t, a, b, r = .4) => clamp((t - a) / r) * clamp((b - t) / r);
+
+function dust(n = 500, spread = [14, 14, 10]) {
+  const g = new THREE.BufferGeometry(); const p = new Float32Array(n * 3); let s = 7;
+  const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < n * 3; i += 3) { p[i] = (rnd() - .5) * spread[0]; p[i + 1] = (rnd() - .5) * spread[1]; p[i + 2] = (rnd() - .5) * spread[2]; }
+  g.setAttribute('position', new THREE.BufferAttribute(p, 3));
+  const m = new THREE.PointsMaterial({ color: '#7fe9ff', size: 2.2, sizeAttenuation: false, transparent: true, opacity: .45, blending: THREE.AdditiveBlending, depthWrite: false });
+  return new THREE.Points(g, m);
+}
+function floorRing(r = 2.2) {
+  const g = new THREE.Group();
+  for (const [rr, op] of [[r, .5], [r * .72, .3], [r * 1.25, .18]]) {
+    const m = new THREE.Mesh(new THREE.RingGeometry(rr, rr + .025, 128), new THREE.MeshBasicMaterial({ color: '#3df2ff', transparent: true, opacity: op, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, depthWrite: false }));
+    m.rotation.x = -Math.PI / 2; g.add(m);
+  }
+  const grid = new THREE.GridHelper(16, 32, '#1b6c85', '#0e3a4a'); grid.material.transparent = true; grid.material.opacity = .35; grid.position.y = -.01; g.add(grid);
+  return g;
+}
+function credit(txt) { const e = chip('cr', txt, 34, S.split ? 26 : 70, S.split ? 20 : 22, .75); }
+
+// ======================================================= scenes
+const SC = {};
+// gait: phase 0..1 -> [hipFlex(deg), kneeFlex(deg)]; late swing (phase ~.3) = hip flexed, knee near straight = hamstring at full stretch
+function gait(ph) {
+  ph = ((ph % 1) + 1) % 1;
+  const hip = 25 + 45 * Math.sin(2 * Math.PI * (ph - .05));
+  let knee = 12 + 8 * Math.max(0, Math.sin(2 * Math.PI * (ph - .45) * 1.25));
+  const sw = (ph + .2) % 1;                 // swing window: phase .8 -> .35 (sw 0 -> .55)
+  if (sw < .55) knee = Math.max(knee, 8 + 122 * Math.pow(Math.sin(Math.PI * sw / .55), 1.4) * (sw < .4 ? 1 : 1 - (sw - .4) / .15 * .0));
+  return [hip, knee];
+}
+function setPose(hip, knee) { allMats(m => { m.uniforms.uHip.value = -hip * Math.PI / 180; m.uniforms.uKnee.value = knee * Math.PI / 180; }); }
+
+SC.orbit = { // full leg hologram, slow orbit, hamstrings glowing, three labelled
+  async init(o) {
+    const L = await loadLeg(); S.g = L.g; S.mats = L.mats; scene.add(S.g); scene.add(floorRing(1.8)); S.d = dust(); scene.add(S.d);
+    camera.fov = S.split ? 34 : 30; camera.updateProjectionMatrix();
+  },
+  frame(t) {
+    const az = Math.PI + .9 * Math.sin(t * .22) + (S.o.spin ?? 0) * t;   // start from behind (hamstrings visible)
+    const r = S.split ? 13 : 13.5, h = S.split ? .8 : 1.2;
+    if (S.split) { S.g.rotation.set(-Math.PI / 2, 0, 0); }
+    camera.position.set(Math.sin(az) * r, h, Math.cos(az) * r); camera.lookAt(0, S.split ? 1.3 : .95, 0);
+    if (S.split) camera.up.set(0, 1, 0);
+    allMats((m, k) => { m.uniforms.uScan.value = 4.4 - ((t * .9) % 2.2) * 4.4; if (ham(k)) m.uniforms.uHeat.value = .25 + .2 * Math.sin(t * 4); });
+    S.d.rotation.y = t * .03;
+    const a = clamp((t - .6) / .6);
+    const y0 = S.split ? 260 : 620, dy = S.split ? 170 : 230;
+    callout('c1', [-50, -60, 600], 'SEMITENDINOSUS', 'inner hamstring', -1, y0, a * (S.o.labels ?? 1), '#ff5a64');
+    callout('c2', [-40, -70, 520], 'SEMIMEMBRANOSUS', 'inner hamstring', -1, y0 + dy, clamp((t - 1.1) / .6) * (S.o.labels ?? 1), '#ff5a64');
+    callout('c3', [-95, -45, 560], 'BICEPS FEMORIS', 'outer hamstring', 1, y0 + dy * .5, clamp((t - 1.6) / .6) * (S.o.labels ?? 1), '#ff5a64');
+    chip('t1', '// BIO-SCAN · HAMSTRING COMPLEX', 34, S.split ? 60 : 110, S.split ? 22 : 26, .9);
+    credit('3D: BodyParts3D © DBCLS · CC BY-SA 2.1 JP');
+  }
+};
+SC.grades = { // grade 1 / 2 / 3 on the long head of biceps femoris, back view close-up
+  async init(o) { await SC.orbit.init(o); },
+  frame(t) {
+    const SD = S.o.segdur ?? 4; const seg = S.o.only ? S.o.only - 1 : Math.min(2, Math.floor(t / SD)); const u = S.o.only ? t : t - seg * SD;
+    const az = Math.PI + .35 * Math.sin(t * .3) - .25;
+    const r = S.split ? 5.4 : 8.2; camera.position.set(Math.sin(az) * r, .9, Math.cos(az) * r); camera.lookAt(-.35, .8, 0);
+    const W_ = [5, 9, 34][seg], X_ = [-82, -95, -1e4][seg];
+    allMats((m, k) => {
+      const on = k === 'bf_long';
+      m.uniforms.uTearZ.value = 560; m.uniforms.uTearW.value = on ? W_ * ease(u / .8) : 0; m.uniforms.uTearX.value = X_;
+      m.uniforms.uDrop.value = 0;
+      if (ham(k)) m.uniforms.uHeat.value = on ? .35 + .25 * Math.sin(t * 6) : 0.05;
+      m.uniforms.uAlpha.value = ham(k) ? (on ? .9 : .45) : (PARTS[k][1] === 'bone' ? .35 : .22);
+      m.uniforms.uScan.value = -1e5;
+    });
+    const names = [['GRADE 1', 'STRAIN · FEW FIBRES DAMAGED'], ['GRADE 2', 'PARTIAL TEAR'], ['GRADE 3', 'COMPLETE TEAR']];
+    for (let i = 0; i < 3; i++) {
+      const a = i === seg ? clamp(u / .35) : 0;
+      callout('g' + i, [-92, -45, 560], names[i][0], names[i][1], 1, S.split ? 300 : 700, a, ['#ffb02e', '#ff6a3a', '#ff2a3a'][i]);
+    }
+    // grade ladder
+    for (let i = 0; i < 3; i++) chip('gl' + i, `${i <= seg ? '■' : '□'} ${i + 1}`, 34, (S.split ? 120 : 170) + i * (S.split ? 40 : 52), S.split ? 30 : 38, i === seg ? 1 : .45);
+    chip('t1', '// TEAR SEVERITY', 34, S.split ? 60 : 110, S.split ? 22 : 26, .9);
+    credit('3D: BodyParts3D © DBCLS · CC BY-SA 2.1 JP');
+  }
+};
+SC.avulsion = { // proximal avulsion: tendons pull off the sit bone and recoil
+  async init(o) { await SC.orbit.init(o); S.sp = sparks(); scene.add(S.sp.p); },
+  frame(t) {
+    const az = Math.PI - .5 + .12 * t; const r = S.split ? 6.2 : 8.6;
+    camera.position.set(Math.sin(az) * r, 1.6, Math.cos(az) * r); camera.lookAt(-.2, 1.9, 0);
+    const k = ease((t - 1.6) / .5); const shake = t > 1.6 && t < 2.1 ? Math.sin(t * 90) * .05 * (1 - (t - 1.6) / .5) : 0;
+    camera.position.x += shake;
+    allMats((m, kk) => {
+      m.uniforms.uDrop.value = ham(kk) && kk !== 'bf_short' ? 42 * k : 0; m.uniforms.uTearW.value = 0;
+      m.uniforms.uHeat.value = ham(kk) ? (t < 1.6 ? .15 + .1 * Math.sin(t * 8) : .7 + .3 * Math.sin(t * 9)) : 0;
+      if (kk === 'hip') m.uniforms.uHeat.value = t > 1.6 ? .35 * (1 - clamp((t - 2.2) / 2)) : 0;
+      m.uniforms.uAlpha.value = ham(kk) ? .85 : (kk === 'hip' ? .75 : PARTS[kk][1] === 'bone' ? .35 : .18);
+    });
+    S.sp.update(t - 1.6, toWorld([-60, -40, 750]));
+    const a = clamp((t - 2.0) / .4);
+    callout('a1', [-75, -30, 765], 'ISCHIAL TUBEROSITY', '"sit bone" · hamstring origin', -1, S.split ? 230 : 560, clamp((t - .3) / .5));
+    callout('a2', [-55, -50, 700], 'PROXIMAL AVULSION', 'tendon pulled off the bone', 1, S.split ? 520 : 900, a, '#ff2a3a');
+    chip('t1', '// WORST CASE', 34, S.split ? 60 : 110, S.split ? 22 : 26, .9);
+    credit('3D: BodyParts3D © DBCLS · CC BY-SA 2.1 JP');
+  }
+};
+function toWorld(mm) { const v = new THREE.Vector3(...mm); S.g.localToWorld(v); return v; }
+function sparks(n = 260) {
+  const g = new THREE.BufferGeometry(); const p = new Float32Array(n * 3); const vel = []; let s = 3; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < n; i++) vel.push([(rnd() - .5) * 2.4, (rnd() - .2) * 2.2, (rnd() - .5) * 2.4, .4 + rnd() * .9]);
+  g.setAttribute('position', new THREE.BufferAttribute(p, 3));
+  const m = new THREE.PointsMaterial({ color: '#ff5040', size: 5, sizeAttenuation: false, transparent: true, opacity: 1, blending: THREE.AdditiveBlending, depthWrite: false });
+  const pts = new THREE.Points(g, m);
+  return { p: pts, update(tt, c) {
+    for (let i = 0; i < n; i++) { const [vx, vy, vz, life] = vel[i]; const a = tt > 0 && tt < life ? 1 : 0; const q = Math.max(0, tt);
+      p[i * 3] = c.x + vx * q * .6; p[i * 3 + 1] = c.y + vy * q * .6 - 1.2 * q * q; p[i * 3 + 2] = c.z + vz * q * .6; if (!a) p[i * 3 + 1] = -99; }
+    g.attributes.position.needsUpdate = true; m.opacity = clamp(1.2 - tt * .7); } };
+}
+SC.stretch = { // sprint swing in slow motion; hamstring heats up as it lengthens, max at late swing
+  async init(o) { await SC.orbit.init(o); },
+  frame(t) {
+    const ph = t * (S.o.rate ?? .32) + .55; const [hip, knee] = gait(ph); setPose(hip, knee);
+    // hamstring length proxy: hip flexion + knee extension
+    const st = clamp((hip * .9 + (90 - knee) * .6 - 10) / 95);
+    const az = -Math.PI / 2 + (S.o.az ?? -.3); const r = S.split ? 22 : 25;
+    camera.position.set(Math.sin(az) * r, 2.2, Math.cos(az) * r); camera.lookAt(0, S.split ? 1.2 : 1.0, 1.2);
+    allMats((m, k) => { if (ham(k)) { m.uniforms.uHeat.value = Math.pow(st, 1.6); m.uniforms.uAlpha.value = .8; } else m.uniforms.uAlpha.value = PARTS[k][1] === 'bone' ? .8 : .75; m.uniforms.uScan.value = -1e5; });
+    // meter
+    const mh = S.split ? 520 : 760, mx = W - 90, my = S.split ? 200 : 520;
+    let bar = document.getElementById('bar');
+    if (!bar) { bar = $(`<div id="bar" style="position:absolute;width:26px;border:2px solid #3df2ff;border-radius:4px;box-shadow:0 0 14px rgba(61,242,255,.5)"><div id="fill" style="position:absolute;left:3px;right:3px;bottom:3px;border-radius:2px"></div></div>`); OV.appendChild(bar); }
+    bar.style.left = mx + 'px'; bar.style.top = my + 'px'; bar.style.height = mh + 'px';
+    const f = document.getElementById('fill'); f.style.height = (st * (mh - 6)) + 'px';
+    f.style.background = st > .8 ? '#ff2a3a' : st > .55 ? '#ffb02e' : '#3df2ff'; f.style.boxShadow = `0 0 18px ${st > .8 ? '#ff2a3a' : '#3df2ff'}`;
+    chip('ml', 'HAMSTRING<br>LENGTH', mx + 26, my - (S.split ? 62 : 74), S.split ? 18 : 22, .9, 'r');
+    chip('t1', '// SPRINT STRIDE · SLOW MOTION', 34, S.split ? 60 : 110, S.split ? 22 : 26, .9);
+    const pk = st > .8 ? 1 : 0; callout('s1', rig([-90, -40, 520], 3, -hip * Math.PI / 180, knee * Math.PI / 180), 'FULL STRETCH', 'leg reaching out at top speed', -1, S.split ? 600 : 1180, pk, '#ff2a3a');
+    credit('3D: BodyParts3D © DBCLS · CC BY-SA 2.1 JP');
+  }
+};
+SC.fatigue = { // "listen to your body": leg scan with a fatigue readout climbing into the red
+  async init(o) { await SC.orbit.init(o); },
+  frame(t) {
+    const az = Math.PI + .5 + .1 * t; const r = S.split ? 8.4 : 12.5;
+    camera.position.set(Math.sin(az) * r, .4, Math.cos(az) * r); camera.lookAt(0, .3, 0);
+    const lv = clamp(t / (S.o.dur ?? 7)) * .95;
+    allMats((m, k) => { m.uniforms.uScan.value = 4.4 - ((t * .9) % 2.2) * 4.4; if (PARTS[k][1] !== 'bone') { m.uniforms.uHeat.value = lv * (ham(k) ? 1 : .55) * (.75 + .25 * Math.sin(t * 7)); } });
+    const segs = 12; let html = '';
+    for (let i = 0; i < segs; i++) { const on = i / segs < lv; const c = i > 8 ? '#ff2a3a' : i > 5 ? '#ffb02e' : '#3df2ff'; html += `<span style="display:inline-block;width:${S.split ? 30 : 40}px;height:${S.split ? 20 : 26}px;margin-right:6px;background:${on ? c : 'transparent'};border:2px solid ${c};box-shadow:${on ? '0 0 12px ' + c : 'none'}"></span>`; }
+    const e = chip('fb', html, W / 2, S.split ? 820 : 1220, 10, 1, 'c');
+    chip('fl', 'FATIGUE', W / 2 - (S.split ? 270 : 340), S.split ? 780 : 1170, S.split ? 22 : 26, .9, 'l');
+    chip('t1', '// RECOVERY STATUS', 34, S.split ? 60 : 110, S.split ? 22 : 26, .9);
+    credit('3D: BodyParts3D © DBCLS · CC BY-SA 2.1 JP');
+  }
+};
+
+// ---------------- muscle fibre bundle (fast-twitch rebuild)
+SC.fibers = {
+  async init(o) {
+    const g = new THREE.Group(); S.fib = [];
+    const geo = new THREE.CylinderGeometry(.045, .045, 1, 8, 1, true);
+    let s = 11; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+    for (let i = 0; i < 70; i++) {
+      const a = rnd() * Math.PI * 2, rr = Math.sqrt(rnd()) * 1.05; const x = Math.cos(a) * rr, y = Math.sin(a) * rr;
+      const fast = rnd() < .62;
+      for (const side of [-1, 1]) {
+        const m = new THREE.MeshBasicMaterial({ color: fast ? '#ff4250' : '#3df2ff', transparent: true, opacity: .2, blending: THREE.AdditiveBlending, depthWrite: false });
+        const c = new THREE.Mesh(geo, m); c.rotation.z = Math.PI / 2; c.position.set(side * 2.1, y, x); c.scale.set(1, 4.0, 1); g.add(c);
+        S.fib.push({ c, m, side, fast, d: rnd(), x: side * 2.1 });
+      }
+    }
+    // the gap zone
+    const ring = new THREE.Mesh(new THREE.TorusGeometry(1.25, .015, 8, 96), new THREE.MeshBasicMaterial({ color: '#3df2ff', transparent: true, opacity: .6, blending: THREE.AdditiveBlending }));
+    ring.rotation.y = Math.PI / 2; g.add(ring); const r2 = ring.clone(); r2.position.x = 4.3; g.add(r2); const r3 = ring.clone(); r3.position.x = -4.3; g.add(r3);
+    scene.add(g); S.g = g; S.d = dust(600); scene.add(S.d);
+    camera.fov = 32; camera.updateProjectionMatrix();
+  },
+  frame(t) {
+    const az = .7 + .08 * t; const r = S.split ? 12.5 : 17;
+    camera.position.set(Math.sin(az) * r * .55, 1.6 + .1 * t, Math.cos(az) * r); camera.lookAt(0, 0, 0);
+    S.g.rotation.x = t * .12;
+    const grow = clamp((t - .8) / 4.5);
+    for (const f of S.fib) {
+      const k = clamp((grow - f.d * .5) / .5); const len = .25 + .75 * ease(k); // fibres grow across the gap toward the middle
+      f.c.scale.y = 4.0 * len * .5 + 2.0; f.c.position.x = f.side * (4.3 - (f.c.scale.y) / 2);
+      f.m.opacity = f.fast ? .12 + .3 * ease(k) * (.8 + .2 * Math.sin(t * 6 + f.d * 9)) : .14;
+    }
+    S.d.rotation.y = t * .04;
+    chip('t1', '// MUSCLE FIBRE REBUILD', 34, S.split ? 60 : 110, S.split ? 22 : 26, .9);
+    const lg = `<span style="color:#ff4250">■</span> FAST-TWITCH (TYPE II)<br><span style="color:#3df2ff">■</span> SLOW-TWITCH (TYPE I)`;
+    chip('lg', lg, 34, S.split ? 760 : 1180, S.split ? 22 : 28, clamp((t - .5) / .5));
+  }
+};
+
+// ---------------- hologram runner + track
+function runner() {
+  const m = new THREE.MeshBasicMaterial({ color: '#7ff3ff', transparent: true, opacity: .85, blending: THREE.AdditiveBlending, depthWrite: false });
+  const wire = new THREE.MeshBasicMaterial({ color: '#3df2ff', wireframe: true, transparent: true, opacity: .35, blending: THREE.AdditiveBlending, depthWrite: false });
+  const part = (r, l) => { const g = new THREE.Group(); const a = new THREE.Mesh(new THREE.CapsuleGeometry(r, l, 6, 12), m); const b = new THREE.Mesh(new THREE.CapsuleGeometry(r * 1.25, l, 4, 8), wire); a.position.y = -l / 2; b.position.y = -l / 2; g.add(a, b); return g; };
+  const R = new THREE.Group(); const pelvis = new THREE.Group(); R.add(pelvis); pelvis.position.y = .95;
+  const torso = part(.13, .45); torso.rotation.z = Math.PI; torso.position.y = .02; pelvis.add(torso);
+  const head = new THREE.Mesh(new THREE.SphereGeometry(.11, 16, 12), m); head.position.y = .72; pelvis.add(head);
+  const legs = [], arms = [];
+  for (const s of [-1, 1]) {
+    const th = part(.075, .38); th.position.set(0, 0, s * .1); pelvis.add(th); const sh = part(.06, .36); sh.position.y = -.47; th.add(sh);
+    legs.push([th, sh]);
+    const ua = part(.05, .24); ua.position.set(0, .58, s * .2); pelvis.add(ua); const fa = part(.045, .22); fa.position.y = -.31; ua.add(fa); arms.push([ua, fa]);
+  }
+  R.userData = { pelvis, legs, arms, mats: [m, wire], torso };
+  R.pose = (ph) => {
+    for (let i = 0; i < 2; i++) {
+      const [hp, kn] = gait(ph + i * .5); legs[i][0].rotation.z = hp * Math.PI / 180; legs[i][1].rotation.z = -kn * Math.PI / 180;
+      const sw = Math.sin(2 * Math.PI * (ph + i * .5 + .5 - .05)); arms[i][0].rotation.z = sw * .9; arms[i][1].rotation.z = 1.4 + .3 * sw;
+    }
+    pelvis.position.y = .93 + .04 * Math.abs(Math.sin(2 * Math.PI * ph)); torso.rotation.z = Math.PI - .18;
+  };
+  return R;
+}
+function textSprite(txt, size = 64, col = '#ffffff', w = 512, h = 128) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d');
+  x.font = `900 ${size}px Orb`; x.fillStyle = col; x.textAlign = 'center'; x.textBaseline = 'middle'; x.shadowColor = '#3df2ff'; x.shadowBlur = 16; x.fillText(txt, w / 2, h / 2);
+  const t = new THREE.CanvasTexture(c); t.anisotropy = 8; return t;
+}
+function track(len = 170, lanes = 4) {
+  const g = new THREE.Group(); const lw = 1.22;
+  const base = new THREE.Mesh(new THREE.PlaneGeometry(len + 40, lanes * lw + 6), new THREE.MeshBasicMaterial({ color: '#081a26' }));
+  base.rotation.x = -Math.PI / 2; base.position.x = len / 2; g.add(base);
+  const lm = new THREE.LineBasicMaterial({ color: '#7ff3ff', transparent: true, opacity: .9 });
+  for (let i = 0; i < lanes; i++) { const f = new THREE.Mesh(new THREE.PlaneGeometry(len + 40, lw - .08), new THREE.MeshBasicMaterial({ color: i % 2 ? '#0d2a3a' : '#0a2232' })); f.rotation.x = -Math.PI / 2; f.position.set(len / 2, .005, -lanes * lw / 2 + (i + .5) * lw); g.add(f); }
+  for (let i = 0; i <= lanes; i++) { const z = -lanes * lw / 2 + i * lw; const gg = new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-20, .01, z), new THREE.Vector3(len + 20, .01, z)]); g.add(new THREE.Line(gg, lm)); }
+  const grid = new THREE.GridHelper(400, 200, '#0f4256', '#0a2a38'); grid.position.y = -.02; grid.material.transparent = true; grid.material.opacity = .5; g.add(grid);
+  return g;
+}
+SC.track150 = { // a 150 m rep: the pull 10 m before the line
+  async init(o) {
+    camera.fov = S.split ? 40 : 42; camera.updateProjectionMatrix(); camera.far = 600; camera.updateProjectionMatrix();
+    scene.add(track(160)); S.R = runner(); S.R.position.z = .61; scene.add(S.R); S.d = dust(900, [120, 20, 60]); scene.add(S.d);
+    S.marks = {};
+    for (const d of [0, 50, 100, 140, 150]) {
+      const col = d === 150 ? '#ffffff' : d === 140 ? '#ff4250' : '#3df2ff';
+      const ln = new THREE.Mesh(new THREE.PlaneGeometry(.12, 4 * 1.22), new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: d === 140 ? .0 : .9, blending: THREE.AdditiveBlending }));
+      ln.rotation.x = -Math.PI / 2; ln.position.set(d, .02, 0); scene.add(ln); S.marks[d] = ln;
+      const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: textSprite(d === 150 ? 'FINISH' : d + ' M', 70, col), transparent: true, opacity: d === 140 ? 0 : .95, depthWrite: false }));
+      sp.scale.set(4, 1, 1); sp.position.set(d, 1.2, -3.4); scene.add(sp); S.marks[d + 's'] = sp;
+    }
+    S.trail = []; for (let i = 0; i < 0; i++) { const r = runner(); r.userData.mats.forEach(m => { m.opacity = .12 * (1 - i / 5); }); r.position.z = .61; scene.add(r); S.trail.push(r); }
+  },
+  frame(t) {
+    // distance vs time over the clip: accelerate, cruise at speed, pull at 140
+    const T = S.o.dur ?? 10; const tp = T * .78;                     // pull moment
+    const x = (tt) => { const v = S.o.jog ? 3.4 : 10.2; const a = 1.15; return tt < a ? .5 * v / a * tt * tt : v * (tt - a / 2); };
+    const s0 = 140 - x(tp) * (S.o.speed ?? 1);       // pick the start so 140 m lands at tp
+    let d = s0 + x(Math.min(t, tp)) * (S.o.speed ?? 1); const GR = S.o.jog ? 1.35 : 2.3; let ph = t * GR;
+    const pulled = t > tp && !S.o.nopull; if (pulled) { const q = t - tp; d += Math.min(2.2, 3.2 * q - 1.6 * q * q); ph = tp * GR + Math.min(.4, q * .8); } else if (t > tp) { d = s0 + x(t) * (S.o.speed ?? 1); }
+    S.R.position.x = d; S.R.pose(ph);
+    S.R.userData.mats[0].color.set(pulled ? '#ff4a55' : '#7ff3ff'); S.R.userData.mats[1].color.set(pulled ? '#ff2a3a' : '#3df2ff');
+    if (pulled) { const q = t - tp; S.R.userData.legs[0][0].rotation.z = .2; S.R.userData.legs[0][1].rotation.z = -1.6 * ease(q / .4); S.R.userData.pelvis.position.y = .93 - .25 * ease(q / .8); S.R.userData.torso.rotation.z = Math.PI - .18 - .35 * ease(q / .6); }
+    S.trail.forEach((r, i) => { const tt = Math.max(0, t - (i + 1) * .05); const dd = s0 + x(Math.min(tt, tp)) * (S.o.speed ?? 1); r.position.x = Math.min(dd, d); r.pose(tt * 2.3); r.visible = !pulled; });
+    // camera: low tracking shot from the side and slightly ahead, then swings round at the pull
+    const k = pulled ? ease((t - tp) / 1.2) : 0;
+    camera.position.set(d + 4.5 - 1.5 * k, 2.6 + .8 * k, 7.5 + 1.5 * k); camera.lookAt(d + 1.2, .9, 0);
+    const show = S.o.nopull ? 0 : clamp((t - (tp - 1.4)) / .3);
+    S.marks[140].material.opacity = .9 * show; S.marks['140s'].material.opacity = show;
+    S.marks['140s'].material.map = S.marks['140s'].material.map;
+    if (!S.m140) { S.marks['140s'].material.map = textSprite('10 M TO GO', 96, '#ff4250', 1024, 128); S.marks['140s'].scale.set(3.2, .4, 1); S.m140 = 1; }
+    chip('t1', S.o.jog ? '// SLOW JOG' : S.o.nopull ? '// TOP-END SPEED' : '// 150 M REP', 34, S.split ? 60 : 110, S.split ? 22 : 26, .9);
+    const dist = Math.min(150, Math.max(0, d)).toFixed(0);
+    if (!S.o.nopull) bigtxt('dd', `${dist}<span style="font-size:.4em"> M</span>`, W / 2, S.split ? 150 : 330, S.split ? 90 : 130, 1, pulled ? '#ff4a55' : '#fff');
+    if (pulled) { const e = bigtxt('pl', 'PULLED AT 140 M', W / 2, S.split ? 780 : 1220, S.split ? 70 : 92, clamp((t - tp - .3) / .3), '#ff4a55'); }
+  }
+};
+SC.accels = { // return-to-run ladder: 5 m x5 -> 10 m -> 50 m -> 100 m
+  async init(o) {
+    camera.fov = 42; camera.far = 600; camera.updateProjectionMatrix();
+    scene.add(track(110)); S.R = runner(); S.R.position.z = .61; scene.add(S.R); S.d = dust(900, [120, 20, 60]); scene.add(S.d);
+    S.marks = {};
+    for (const d of [5, 10, 50, 100]) {
+      const ln = new THREE.Mesh(new THREE.PlaneGeometry(.14, 4 * 1.22), new THREE.MeshBasicMaterial({ color: '#3df2ff', transparent: true, opacity: .25, blending: THREE.AdditiveBlending }));
+      ln.rotation.x = -Math.PI / 2; ln.position.set(d, .02, 0); scene.add(ln);
+      const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: textSprite(d + ' M', 80, '#ffffff'), transparent: true, opacity: .35, depthWrite: false }));
+      sp.scale.set(4, 1, 1); sp.position.set(d, 1.0, -3.4); scene.add(sp); S.marks[d] = [ln, sp];
+    }
+  },
+  frame(t) {
+    const steps = [[5, 'WEEK 1 · 5 M ACCELS ×5'], [10, '10 M ACCELS'], [50, '50 M'], [100, '100 M']];
+    const ST = S.o.steps ?? [0, 1, 2, 3].map(j => j * (S.o.dur ?? 12) / 4); let i = 0; for (let j = 0; j < 4; j++) if (t >= ST[j]) i = j; const T = Math.min(4, (ST[i + 1] ?? (ST[i] + 4)) - ST[i]); const u = (t - ST[i]) / T; const dist = steps[i][0];
+    const run = clamp((u - .12) / .7); const d = dist * (run < 1 ? Math.pow(run, 1.5) : 1);
+    S.R.position.x = d; S.R.pose(t * (1.2 + .3 * i));
+    for (const k of [5, 10, 50, 100]) { const on = k <= dist; S.marks[k][0].material.opacity = on ? .95 : .2; S.marks[k][1].material.opacity = on ? 1 : .3; S.marks[k][0].material.color.set(k === dist ? '#ffe11a' : '#3df2ff'); }
+    camera.position.set(d - 3.5, 2.6, 7.5); camera.lookAt(d + 1.5, .8, 0);
+    // ladder chips
+    for (let j = 0; j < 4; j++) chip('l' + j, `${j < i ? '✓' : j === i ? '▶' : '·'} ${['5 M ×5', '10 M', '50 M', '100 M'][j]}`, 34, (S.split ? 120 : 220) + j * (S.split ? 46 : 60), S.split ? 30 : 40, j === i ? 1 : j < i ? .75 : .35);
+    chip('t1', '// RETURN-TO-RUN LADDER', 34, S.split ? 60 : 110, S.split ? 22 : 26, .9);
+  }
+};
+SC.days = { // one day can break you: a grid of days, one cracks red, the rest stretch out as the comeback
+  async init(o) {
+    camera.fov = 35; camera.updateProjectionMatrix(); S.tiles = []; const g = new THREE.Group();
+    const cols = S.split ? 11 : 7, rows = S.split ? 7 : 13;
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+      const m = new THREE.MeshBasicMaterial({ color: '#3df2ff', transparent: true, opacity: .25, blending: THREE.AdditiveBlending, depthWrite: false });
+      const e = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(.9, .9, .12)), new THREE.LineBasicMaterial({ color: '#3df2ff', transparent: true, opacity: .7 }));
+      const b = new THREE.Mesh(new THREE.BoxGeometry(.86, .86, .1), m); b.add(e); b.position.set((c - (cols - 1) / 2) * 1.05, ((rows - 1) / 2 - r) * 1.05, 0); g.add(b); S.tiles.push({ b, m, e, r, c, i: r * cols + c });
+    }
+    S.cols = cols; scene.add(g); S.g = g; S.d = dust(500); scene.add(S.d);
+  },
+  frame(t) {
+    const r = S.split ? 17 : 27; camera.position.set(Math.sin(t * .05 - .3) * 4, -2 + t * .1, r); camera.lookAt(0, 0, 0);
+    const n = S.tiles.length; const bad = Math.floor(S.tiles.length / 2);
+    for (const T of S.tiles) {
+      const fill = clamp((t - .3 - T.i * .012) / .3);
+      if (T.i === bad) {
+        const hit = clamp((t - 2.0) / .2); T.m.color.set(hit > 0 ? '#ff2a3a' : '#3df2ff'); T.m.opacity = .25 + .6 * hit; T.e.material.color.set(hit > 0 ? '#ff2a3a' : '#3df2ff');
+        T.b.scale.setScalar(1 + .25 * Math.sin(Math.min(1, hit) * Math.PI)); T.b.rotation.z = .2 * hit; T.b.position.z = .6 * hit;
+      } else if (T.i > bad) {
+        const k = clamp((t - 2.6 - (T.i - bad) * .03) / .3); T.m.color.set(k > 0 ? '#ffb02e' : '#3df2ff'); T.m.opacity = .05 + .1 * k; T.e.material.opacity = .25 + .3 * (1 - k);
+      } else { T.m.opacity = .25 * fill; T.e.material.opacity = .7 * fill; }
+    }
+    S.d.rotation.y = t * .03;
+    chip('t1', '// 1 DAY TO GET HURT', 34, S.split ? 60 : 110, S.split ? 22 : 26, .9);
+  }
+};
+SC.gauge = { // effort dial: high-quality crash-out vs over-exerting
+  async init(o) {
+    camera.fov = 35; camera.updateProjectionMatrix(); const g = new THREE.Group();
+    const arc = (a0, a1, col, r0 = 3, r1 = 3.6) => { const m = new THREE.Mesh(new THREE.RingGeometry(r0, r1, 96, 1, a0, a1 - a0), new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: .75, blending: THREE.AdditiveBlending, side: THREE.DoubleSide, depthWrite: false })); g.add(m); return m; };
+    S.zA = arc(Math.PI * .28, Math.PI, '#3df2ff'); S.zB = arc(0, Math.PI * .26, '#ff2a3a');
+    for (let i = 0; i <= 20; i++) { const a = Math.PI * i / 20; const l = new THREE.Mesh(new THREE.PlaneGeometry(.04, i % 5 ? .25 : .5), new THREE.MeshBasicMaterial({ color: '#bff6ff' })); l.position.set(Math.cos(a) * 4.0, Math.sin(a) * 4.0, 0); l.rotation.z = a - Math.PI / 2; g.add(l); }
+    const nd = new THREE.Mesh(new THREE.PlaneGeometry(.12, 3.4), new THREE.MeshBasicMaterial({ color: '#ffffff' })); nd.position.y = 1.7; S.nd = new THREE.Group(); S.nd.add(nd); g.add(S.nd);
+    const hub = new THREE.Mesh(new THREE.CircleGeometry(.3, 32), new THREE.MeshBasicMaterial({ color: '#3df2ff' })); g.add(hub);
+    g.position.y = S.split ? -1.2 : 0; scene.add(g); S.g = g; S.d = dust(500); scene.add(S.d);
+  },
+  frame(t) {
+    camera.position.set(Math.sin(t * .08) * 1.5, .5, S.split ? 11.5 : 17); camera.lookAt(0, S.split ? -.2 : 0, 0);
+    const T = S.o.dur ?? 9; const ph = t / T;
+    let v = ph < .45 ? .55 + .15 * ease(ph / .3) : .7 + .3 * ease((ph - .45) / .25);   // needle 0 (left) .. 1 (right)
+    v += .012 * Math.sin(t * 25) * (v > .8 ? 2 : .5);
+    S.nd.rotation.z = (Math.PI / 2) - v * Math.PI;
+    const red = v > .74; S.zB.material.opacity = red ? .6 + .4 * Math.sin(t * 12) ** 2 : .45; S.zA.material.opacity = red ? .35 : .85;
+    const y = S.split ? 800 : 1180;
+    bigtxt('a', 'HIGH-QUALITY WORK', S.split ? W * .3 : W / 2, y, S.split ? 40 : 56, red ? .4 : 1, '#3df2ff');
+    bigtxt('b', 'OVER-EXERTING', S.split ? W * .72 : W / 2, S.split ? y : y + 90, S.split ? 40 : 56, red ? 1 : .4, '#ff4a55');
+    chip('t1', '// EFFORT', 34, S.split ? 60 : 110, S.split ? 22 : 26, .9);
+  }
+};
+SC.timeline = { // the comeback: injury -> back running (wk 3) -> first meet (wk 4)
+  async init(o) {
+    camera.fov = 35; camera.updateProjectionMatrix(); const g = new THREE.Group(); S.g = g;
+    const lm = new THREE.MeshBasicMaterial({ color: '#3df2ff', transparent: true, opacity: .8, blending: THREE.AdditiveBlending });
+    S.bar = new THREE.Mesh(new THREE.BoxGeometry(1, .06, .06), lm); g.add(S.bar);
+    S.nodes = []; for (let i = 0; i <= 4; i++) { const n = new THREE.Mesh(new THREE.SphereGeometry(i === 0 || i >= 3 ? .26 : .14, 24, 16), new THREE.MeshBasicMaterial({ color: i === 0 ? '#ff2a3a' : i >= 3 ? '#ffe11a' : '#3df2ff', transparent: true, opacity: 0 })); n.position.x = (i - 2) * 2.4; g.add(n); S.nodes.push(n); }
+    if (!S.split) g.rotation.z = -Math.PI / 2; else g.scale.setScalar(.62);
+    scene.add(g); S.d = dust(500); scene.add(S.d);
+  },
+  frame(t) {
+    camera.position.set(Math.sin(t * .07) * 1.2, 1.4, S.split ? 10.8 : 14); camera.lookAt(S.split ? 0 : 1.2, S.split ? -.1 : 0, 0);
+    const p = clamp((t - .3) / (S.o.dur ? S.o.dur * .7 : 5.5)); const L = 9.6 * p; S.bar.scale.x = Math.max(.001, L); S.bar.position.x = -4.8 + L / 2;
+    const txt = [['WEEK 0', 'GRADE 2 TEAR'], ['WK 1', ''], ['WK 2', ''], ['WEEK 3', 'BACK RUNNING'], ['WEEK 4', 'FIRST MEET']];
+    S.nodes.forEach((n, i) => {
+      const on = p >= i / 4 - .001; n.material.opacity = on ? 1 : .15; n.scale.setScalar(on ? 1 + .3 * Math.max(0, 1 - (p - i / 4) * 8) : 1);
+      camera.updateMatrixWorld(); const v = n.position.clone(); S.g.localToWorld(v); v.project(camera); const x = (v.x + 1) / 2 * W, y = (1 - v.y) / 2 * H;
+      const big = i === 0 || i >= 3;
+      if (S.split) {
+        chip('w' + i, txt[i][0], x, y + (i % 2 ? 40 : -110) - (big ? 0 : -30), big ? 30 : 20, on ? 1 : .3, 'c');
+        if (txt[i][1]) { const e = chip('x' + i, txt[i][1], x, y + (i % 2 ? 90 : -70), 22, on ? 1 : 0, 'c'); e.style.color = i === 0 ? '#ff6a72' : '#ffe11a'; }
+      } else {
+        chip('w' + i, txt[i][0], x + 60, y - 30, big ? 44 : 28, on ? 1 : .3, 'l');
+        if (txt[i][1]) { const e = chip('x' + i, txt[i][1], x + 60, y + 24, 30, on ? 1 : 0, 'l'); e.style.color = i === 0 ? '#ff6a72' : '#ffe11a'; }
+      }
+    });
+    chip('t1', '// THE COMEBACK', 34, S.split ? 60 : 110, S.split ? 22 : 26, .9);
+  }
+};
+
+window.init = async (o) => {
+  S.o = o; W = o.w; H = o.h; S.split = H < 1200; S.fs = S.split ? 34 : 44; S.pad = S.split ? 40 : 46;
+  const st = document.getElementById('stage'); st.style.width = W + 'px'; st.style.height = H + 'px';
+  OV = document.getElementById('ov'); SVG = document.getElementById('svg');
+  renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true }); renderer.setPixelRatio(1); renderer.setSize(W, H);
+  renderer.setClearColor(0x000000, 0); st.insertBefore(renderer.domElement, OV);
+  scene = new THREE.Scene(); camera = new THREE.PerspectiveCamera(32, W / H, .1, 200);
+  await document.fonts.load('900 40px Orb'); await document.fonts.load('40px Mono'); await document.fonts.load('40px MB');
+  await SC[o.scene].init(o); return 'ok';
+};
+window.frame = (t) => { SC[S.o.scene].frame(t); renderer.render(scene, camera); return 1; };
+</script></body></html>
