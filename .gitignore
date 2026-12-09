@@ -11,3 +11,7 @@ projects/*/broll/
 projects/*/raw
 projects/*/work
 projects/*/broll
+projects/*/build/
+projects/*/cover/v2/*.png
+projects/*/cover/v2/hall.jpg
+projects/*/cover/v2/yard.jpg
