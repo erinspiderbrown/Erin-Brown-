@@ -23,4 +23,4 @@ Photos via Wikimedia Commons (credited on screen):
 Videos via Dailymotion (credited on screen): SPEEDHUB.eu x8qrpvf (data center 4K), Northern Ireland World x9r61yw (SERC graduation 2025), Veuer x7z1g5f (student loan forgiveness), Mountain West Network x6fj75u (2018 NCAA Indoor preview).
 
 3D shots: original, made for this video (three.js).
-Cover photo: Mark Zuckerberg at TechCrunch Disrupt 2012, TechCrunch / CC BY 2.0.
+Cover photo (cover/v2/t2.html, option 2, chosen Dec 9): 2018 NCAA Division I Indoor Track and Field Championships, College Station TX (Robert Grant, Texas A&M; Steven Solomon, Duke), by jenaragon94 (Flickr) via Wikimedia Commons, CC BY 2.0: https://commons.wikimedia.org/wiki/File:2018_NCAA_Division_I_Indoor_Track_and_Field_Championships_(25855589257).jpg
