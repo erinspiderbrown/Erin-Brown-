@@ -3,6 +3,8 @@
 **Title:** Going to College to Learn Is the Biggest Mistake 🎓
 **Caption:** Going to College to Learn Is the Biggest Mistake 🎓 Go to network and build something. #college #studentathlete #track #trackandfield #studentdebt #networking
 
+**Posted (Dec 9, 2026):** YouTube Short https://www.youtube.com/watch?v=lMbfZe6E6As · Instagram trial reel (SS_PERFORMANCE) https://www.instagram.com/reel/DgtvM-hS2Er/ · Facebook Page reel id 1067298746408286 · TikTok delivered via vidIQ (public; no link returned) · Dropbox /TikTok Exports/college_network_tiktok.mp4 + thumbs (content_hash verified). Cover: option 2 (`cover/v2/t2.html`, NCAA 2018 indoor photo).
+
 Style: FUTURE (`python3 editor/future.py plan.json`) with cinematic B-roll and five procedural 3D shots (three.js + bloom, rendered headless by `editor/three3d/render3d.js`; no AI generation, no credits): network globe (full-screen), cash towers, graduation cap, AI chip, hourglass. Scene sources in `3d/*.mjs`.
 
 ## Voice
