@@ -41,3 +41,17 @@ FUTURE style (`editor/future.py`), 5:02, cinematic: the owner's face on top, unt
   - "meeting" → "meet"
   - "10, 35 and 100" → "10.35 in 100"
 - **His YouTube "Erin Brown hamstring recovery" video:** not found in his channel's RSS feed (only the last 15 uploads), so it isn't used. If he sends it, it can go in.
+
+## Delivery and posts (Dec 9, 2026; auto-posted on all 4 platforms, using the social copy)
+- **Exports:**
+  - HQ: `exports/hamstring_tiktok_hq.mp4`, 5:02, 389 MB, SSIM 0.994, −14.2 LUFS, peak −2.5 dBFS
+  - Social copy: `exports/hamstring_social.mp4`, 256 MB, max 7.2 Mbps so it stays under the 299 MB upload cap (the cover is the first 0.1 s)
+  - Covers: `exports/thumbnails/hamstring_thumb.jpg` (3:4) and `_thumb_916.jpg`
+- **Dropbox** /TikTok Exports/: both covers delivered, content hashes verified.
+  - **The video is NOT in Dropbox yet.** `DROPBOX_SAVE_URL` now answers "invalid URL" for every GitHub LFS media link, including the NXN one that worked on Dec 7.
+  - Download it from GitHub, or it can go through a Dropbox upload session later.
+- **YouTube** (@theerinbrowntv): https://www.youtube.com/watch?v=bqN_0X59O0o
+  - At 5:02 it's a regular video, not a Short (Shorts max out at 3:00).
+- **Instagram trial reel** (@e.diamondz, SS_PERFORMANCE auto-share): https://www.instagram.com/reel/DgtxiE4tsqz/
+- **Facebook Page** E.Diamondz reel: https://www.facebook.com/reel/1190337583556237/ (ready, no copyright matches)
+- **TikTok** (Erin Spider Brown): delivered through vidIQ, but no link was returned.
