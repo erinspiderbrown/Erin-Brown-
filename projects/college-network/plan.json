@@ -727,10 +727,10 @@
  ],
  "poll": {
   "t": 146.4,
-  "question": "COLLEGE: CLASSES|OR CONNECTIONS?",
+  "question": "COLLEGE: CLASS|OR NETWORK?",
   "options": [
-   "CLASSES",
-   "CONNECTIONS"
+   "CLASS",
+   "NETWORK"
   ]
  },
  "output": "out/college_network_future.mp4"

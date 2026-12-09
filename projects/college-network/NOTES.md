@@ -25,4 +25,4 @@ Style: FUTURE (`python3 editor/future.py plan.json`) with cinematic B-roll and f
 
 ## Captions
 - Swears masked in captions only (audio untouched). "work you to debt" -> "DEATH", "it what you intend" -> "WITH WHAT".
-- Poll: "COLLEGE: CLASSES OR CONNECTIONS?"
+- Poll: "COLLEGE: CLASS OR NETWORK?"
