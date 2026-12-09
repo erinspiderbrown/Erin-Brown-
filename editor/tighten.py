@@ -12,10 +12,11 @@ log = subprocess.run(['ffmpeg', '-i', src, '-af', f'silencedetect=noise={noise}d
                      capture_output=True, text=True).stderr
 st = [float(x) for x in re.findall(r'silence_start: ([\d.]+)', log)]
 en = [float(x) for x in re.findall(r'silence_end: ([\d.]+)', log)]
-cuts = [(a + PAD, b - PAD) for a, b in zip(st, en) if b - a - 2 * PAD > 0.08]
+FR = 30.0   # snap every cut to the 30 fps frame grid so each piece's audio and video lengths match (no lip-sync drift)
+cuts = [(round((a + PAD) * FR) / FR, round((b - PAD) * FR) / FR) for a, b in zip(st, en) if b - a - 2 * PAD > 0.08]
 ranges, s = [], 0.0
 for a, b in cuts: ranges.append((s, a)); s = b
-ranges.append((s, dur))
+ranges.append((s, int(dur * FR) / FR))
 def remap(t):
     acc = 0
     for a, b in ranges:
@@ -26,13 +27,14 @@ def remap(t):
 W = json.load(open(wj))
 for w in W: w['s'], w['e'] = round(remap(w['s']), 3), round(remap(w['e']), 3)
 json.dump(W, open(out_w, 'w'))
-fc = []
-for i, (a, b) in enumerate(ranges):
-    fc.append(f"[0:v]trim={a:.3f}:{b:.3f},setpts=PTS-STARTPTS[v{i}]")
-    fc.append(f"[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.015,afade=t=out:st={b-a-0.015:.3f}:d=0.015[a{i}]")
-fc.append(''.join(f'[v{i}][a{i}]' for i in range(len(ranges))) + f'concat=n={len(ranges)}:v=1:a=1[cv][ca]')
-r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-filter_complex', ';'.join(fc), '-map', '[cv]', '-map', '[ca]',
-                    '-c:v', 'libx264', '-crf', '10', '-preset', 'fast', '-c:a', 'pcm_s24le', out_v], capture_output=True, text=True)
+# Low-memory cut (Dec 2026: a 5-min take ran out of memory as one big trim/concat graph, and per-piece encodes drifted
+# ~0.2 s out of sync): one streaming pass with select/aselect over the frame-aligned ranges keeps audio and video exact.
+# The joints sit inside pauses (pad of breath on each side), so no fades are needed.
+expr = '+'.join(f'between(t,{a:.4f},{b - 0.0005:.4f})' for a, b in ranges)
+r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src,
+                    '-vf', f"select='{expr}',setpts=N/FRAME_RATE/TB", '-af', f"aselect='{expr}',asetpts=N/SR/TB",
+                    '-c:v', 'libx264', '-crf', '10', '-preset', 'fast', '-color_primaries', 'bt709', '-color_trc', 'bt709',
+                    '-colorspace', 'bt709', '-c:a', 'pcm_s24le', out_v], capture_output=True, text=True)
 if r.returncode: sys.exit(r.stderr[-2000:])
 new = sum(b - a for a, b in ranges)
 print(f'{dur:.2f}s -> {new:.2f}s ({len(cuts)} pauses cut)')
