@@ -1,0 +1,737 @@
+{
+ "face": "work/face_tight.mov",
+ "words": "work/words_final.json",
+ "duration": 150.8,
+ "emph": [
+  "college",
+  "track",
+  "mistake",
+  "learn",
+  "class",
+  "iq",
+  "stem",
+  "law",
+  "medical",
+  "ai",
+  "waste",
+  "money",
+  "networking",
+  "useless",
+  "network",
+  "business",
+  "broke",
+  "debt",
+  "million-dollar",
+  "internships",
+  "89",
+  "dead",
+  "build",
+  "die"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "br/vid_graduation_ceremony_vertical.mp4",
+   "ss": 40,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 3.5,
+   "src": "br/vid_ncaa_indoor_track_mw.mp4",
+   "ss": 63,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "scan",
+   "crop": [
+    420,
+    60,
+    1080,
+    960
+   ]
+  },
+  {
+   "t": 6.6,
+   "src": "br/library_students_studying.jpg",
+   "ss": 0,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 9.0,
+   "src": "br/vid_ncaa_indoor_track_mw.mp4",
+   "ss": 20,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo",
+   "crop": [
+    420,
+    60,
+    1080,
+    960
+   ]
+  },
+  {
+   "t": 12.5,
+   "src": "br/harvard_yard_autumn.jpg",
+   "ss": 0,
+   "focus": [
+    0.65,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 15.1,
+   "src": "br/lecture_hall_portrait_innopolis.jpg",
+   "ss": 0,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 18.6,
+   "src": "br/lecture_hall_brown.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 22.1,
+   "src": "3d/cap.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 25.3,
+   "src": "br/vid_ncaa_indoor_track_mw.mp4",
+   "ss": 56,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel",
+   "crop": [
+    420,
+    60,
+    1080,
+    960
+   ]
+  },
+  {
+   "t": 29.6,
+   "src": "br/lecture_hall_kane120_b.jpg",
+   "ss": 0,
+   "focus": [
+    0.4,
+    0.5
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 34.3,
+   "src": "br/stanford_gates_cs_building.jpg",
+   "ss": 0,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 38.8,
+   "src": "br/vid_student_loan_forgiveness.mp4",
+   "ss": 61.5,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel",
+   "crop": [
+    420,
+    40,
+    1170,
+    1040
+   ]
+  },
+  {
+   "t": 42.9,
+   "src": "br/lecture_hall_berkeley_wheeler.jpg",
+   "ss": 0,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 45.2,
+   "src": "br/robot_welding_line.jpg",
+   "ss": 0,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 47.3,
+   "src": "3d/ai.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 50.5,
+   "src": "3d/debt.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 54.5,
+   "src": "3d/hourglass.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 57.8,
+   "src": "br/harvard_yard_building_portrait.jpg",
+   "ss": 0,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 61.5,
+   "src": "3d/network.mp4",
+   "ss": 1.5,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 64.4,
+   "src": "br/lecture_hall_portrait_innopolis.jpg",
+   "ss": 0,
+   "focus": [
+    0.4,
+    0.35
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 68.3,
+   "src": "br/vid_student_loan_forgiveness.mp4",
+   "ss": 36,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "scan",
+   "crop": [
+    420,
+    40,
+    1170,
+    1040
+   ]
+  },
+  {
+   "t": 70.3,
+   "src": "br/vid_student_loan_forgiveness.mp4",
+   "ss": 72,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut",
+   "crop": [
+    420,
+    40,
+    1170,
+    1040
+   ]
+  },
+  {
+   "t": 73.0,
+   "src": "br/stanford_main_quad.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 77.5,
+   "src": "br/lecture_hall_berkeley_wheeler.jpg",
+   "ss": 0,
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 82.5,
+   "src": "br/dorm_room_single_portrait.jpg",
+   "ss": 0,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 86.9,
+   "src": "3d/network.mp4",
+   "ss": 2.0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 90.6,
+   "src": "br/brin_page_schmidt_2008.jpg",
+   "ss": 0,
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 94.5,
+   "src": "br/vid_student_loan_forgiveness.mp4",
+   "ss": 42,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "scan",
+   "crop": [
+    420,
+    40,
+    1170,
+    1040
+   ]
+  },
+  {
+   "t": 97.3,
+   "src": "br/robot_welding_line.jpg",
+   "ss": 0,
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 102.5,
+   "src": "br/library_students_studying.jpg",
+   "ss": 0,
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 105.9,
+   "src": "br/coworking_space.jpg",
+   "ss": 0,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 109.0,
+   "src": "br/handshake_office.jpg",
+   "ss": 0,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 113.0,
+   "src": "br/zuckerberg_2009.jpg",
+   "ss": 0,
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 116.2,
+   "src": "br/lecture_hall_brown.jpg",
+   "ss": 0,
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 118.6,
+   "src": "3d/debt.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 123.5,
+   "src": "br/vid_student_loan_forgiveness.mp4",
+   "ss": 68,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel",
+   "crop": [
+    420,
+    40,
+    1170,
+    1040
+   ]
+  },
+  {
+   "t": 126.5,
+   "src": "br/harvard_yard_aerial.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 129.0,
+   "src": "3d/hourglass.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 134.0,
+   "src": "br/vid_student_loan_forgiveness.mp4",
+   "ss": 76,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel",
+   "crop": [
+    420,
+    40,
+    1170,
+    1040
+   ]
+  },
+  {
+   "t": 137.4,
+   "src": "br/vid_graduation_ceremony_vertical.mp4",
+   "ss": 90,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 142.0,
+   "src": "br/coworking_space.jpg",
+   "ss": 0,
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 144.0,
+   "src": "br/lecture_hall_kane120_b.jpg",
+   "ss": 0,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 146.0,
+   "src": "3d/cap.mp4",
+   "ss": 0.5,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo"
+  }
+ ],
+ "punches": [],
+ "stats": [
+  {
+   "t": 9.4,
+   "dur": 3.0,
+   "value": "554,298",
+   "label": "NCAA STUDENT-ATHLETES",
+   "sub": "2024\u201325 \u00b7 NCAA"
+  },
+  {
+   "t": 73.4,
+   "dur": 2.1,
+   "value": "$12,290/YR",
+   "label": "PUBLIC 4-YEAR TUITION (IN-STATE)",
+   "sub": "2026\u201327 \u00b7 COLLEGE BOARD"
+  },
+  {
+   "t": 75.6,
+   "dur": 1.9,
+   "value": "$46,350/YR",
+   "label": "PRIVATE 4-YEAR TUITION",
+   "sub": "2026\u201327 \u00b7 COLLEGE BOARD"
+  },
+  {
+   "t": 91.0,
+   "dur": 3.2,
+   "value": "1995",
+   "label": "PAGE & BRIN MET AT STANFORD",
+   "sub": "GOOGLE INC. FOUNDED SEPT 1998"
+  },
+  {
+   "t": 113.4,
+   "dur": 2.8,
+   "value": "FEB 4, 2004",
+   "label": "FACEBOOK LAUNCHED IN A HARVARD DORM",
+   "sub": "ZUCKERBERG + 4 HARVARD CLASSMATES"
+  },
+  {
+   "t": 119.2,
+   "dur": 3.4,
+   "value": "$1.66 TRILLION",
+   "label": "US STUDENT LOAN DEBT",
+   "sub": "Q3 2026 \u00b7 NEW YORK FED"
+  },
+  {
+   "t": 124.0,
+   "dur": 2.4,
+   "value": "42.3 MILLION",
+   "label": "FEDERAL STUDENT LOAN BORROWERS",
+   "sub": "JUNE 2026 \u00b7 FEDERAL STUDENT AID"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 3.5,
+   "text": "VIDEO: NORTHERN IRELAND WORLD"
+  },
+  {
+   "t0": 3.5,
+   "t1": 6.6,
+   "text": "VIDEO: MOUNTAIN WEST NETWORK"
+  },
+  {
+   "t0": 9.0,
+   "t1": 12.5,
+   "text": "VIDEO: MOUNTAIN WEST NETWORK"
+  },
+  {
+   "t0": 12.5,
+   "t1": 15.1,
+   "text": "PHOTO: NINA R \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 15.1,
+   "t1": 18.6,
+   "text": "PHOTO: WWELNUR \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 18.6,
+   "t1": 22.1,
+   "text": "PHOTO: KENNETH C. ZIRKEL \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 25.3,
+   "t1": 29.6,
+   "text": "VIDEO: MOUNTAIN WEST NETWORK"
+  },
+  {
+   "t0": 29.6,
+   "t1": 34.3,
+   "text": "PHOTO: ATOMIC TACO \u00b7 CC BY-SA 2.0"
+  },
+  {
+   "t0": 34.3,
+   "t1": 38.8,
+   "text": "PHOTO: FRANK SCHULENBURG \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 38.8,
+   "t1": 42.9,
+   "text": "VIDEO: VEUER"
+  },
+  {
+   "t0": 42.9,
+   "t1": 45.2,
+   "text": "PHOTO: GABRIEL CLASSON \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 45.2,
+   "t1": 47.3,
+   "text": "PHOTO: AKOMKOVA \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 57.8,
+   "t1": 61.5,
+   "text": "PHOTO: JULES VERNE TIMES TWO \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 64.4,
+   "t1": 68.3,
+   "text": "PHOTO: WWELNUR \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 68.3,
+   "t1": 73.0,
+   "text": "VIDEO: VEUER"
+  },
+  {
+   "t0": 73.0,
+   "t1": 77.5,
+   "text": "PHOTO: STEVE JURVETSON \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 77.5,
+   "t1": 82.5,
+   "text": "PHOTO: GABRIEL CLASSON \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 90.6,
+   "t1": 94.5,
+   "text": "PHOTO: JOI ITO \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 94.5,
+   "t1": 97.3,
+   "text": "VIDEO: VEUER"
+  },
+  {
+   "t0": 97.3,
+   "t1": 102.5,
+   "text": "PHOTO: AKOMKOVA \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 105.9,
+   "t1": 109.0,
+   "text": "PHOTO: GAZA SKY GEEKS \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 109.0,
+   "t1": 113.0,
+   "text": "PHOTO: PERZON SEO \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 113.0,
+   "t1": 116.2,
+   "text": "PHOTO: SILVERISDEAD \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 116.2,
+   "t1": 118.6,
+   "text": "PHOTO: KENNETH C. ZIRKEL \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 123.5,
+   "t1": 126.5,
+   "text": "VIDEO: VEUER"
+  },
+  {
+   "t0": 126.5,
+   "t1": 129.0,
+   "text": "PHOTO: NICK ALLEN \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 134.0,
+   "t1": 137.4,
+   "text": "VIDEO: VEUER"
+  },
+  {
+   "t0": 137.4,
+   "t1": 142.0,
+   "text": "VIDEO: NORTHERN IRELAND WORLD"
+  },
+  {
+   "t0": 142.0,
+   "t1": 144.0,
+   "text": "PHOTO: GAZA SKY GEEKS \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 144.0,
+   "t1": 146.0,
+   "text": "PHOTO: ATOMIC TACO \u00b7 CC BY-SA 2.0"
+  }
+ ],
+ "poll": {
+  "t": 146.4,
+  "question": "COLLEGE: CLASSES|OR CONNECTIONS?",
+  "options": [
+   "CLASSES",
+   "CONNECTIONS"
+  ]
+ },
+ "output": "out/college_network_future.mp4"
+}
