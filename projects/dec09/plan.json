@@ -1,0 +1,335 @@
+{
+ "face": "work/face_final.mov",
+ "words": "work/words_tight.json",
+ "duration": 79.42,
+ "output": "out/batten_4x4.mp4",
+ "emph": [
+  "batten",
+  "instagram",
+  "shares",
+  "22.9",
+  "200",
+  "4x4",
+  "7",
+  "3:26",
+  "49",
+  "52's",
+  "53's",
+  "51's",
+  "college",
+  "months",
+  "ago?",
+  "crazy"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "raw/ph/batten_meet_curry.jpg",
+   "ss": 0,
+   "focus": [
+    0.56,
+    0.4
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 3.8,
+   "src": "raw/ph/owner_2.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 7.3,
+   "src": "raw/ph/owner_4.png",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 15.6,
+   "src": "fx/engage.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 21.8,
+   "src": "raw/dm/xajyiba.mp4",
+   "ss": 30,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "pixel",
+   "crop": [
+    600,
+    180,
+    1395,
+    1240
+   ]
+  },
+  {
+   "t": 25.6,
+   "src": "../new-dec05/raw/yt/drake.mp4",
+   "ss": 34,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "cut",
+   "crop": [
+    300,
+    100,
+    1012,
+    900
+   ]
+  },
+  {
+   "t": 28.3,
+   "src": "raw/ph/owner_1.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 36.9,
+   "src": "raw/ph/owner_3.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 40.9,
+   "src": "raw/dm/x7tsdlu.mp4",
+   "ss": 4,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "cut",
+   "crop": [
+    600,
+    60,
+    900,
+    800
+   ]
+  },
+  {
+   "t": 44.7,
+   "src": "raw/ph/owner_2.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 46.3,
+   "src": "fx/track3d.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 52.9,
+   "src": "raw/dm/x7tsdlu.mp4",
+   "ss": 84,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "scan",
+   "crop": [
+    600,
+    60,
+    900,
+    800
+   ]
+  },
+  {
+   "t": 56.3,
+   "src": "../new-dec05/raw/yt/drake.mp4",
+   "ss": 22.6,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "cut",
+   "crop": [
+    300,
+    100,
+    1012,
+    900
+   ]
+  },
+  {
+   "t": 58.3,
+   "src": "../new-dec05/raw/yt/drake.mp4",
+   "ss": 40,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "pixel",
+   "crop": [
+    300,
+    100,
+    1012,
+    900
+   ]
+  },
+  {
+   "t": 62.0,
+   "src": "fx/compare.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 67.2,
+   "src": "raw/dm/x7tsdlu.mp4",
+   "ss": 20,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "scan",
+   "crop": [
+    600,
+    60,
+    900,
+    800
+   ]
+  },
+  {
+   "t": 71.9,
+   "src": "raw/dm/xajyiba.mp4",
+   "ss": 112,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "cut",
+   "crop": [
+    600,
+    180,
+    1395,
+    1240
+   ]
+  },
+  {
+   "t": 73.8,
+   "src": "fx/history.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "pixel",
+   "full": true
+  },
+  {
+   "t": 77.7,
+   "src": "raw/ph/owner_3.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "scan"
+  }
+ ],
+ "stats": [
+  {
+   "t": 0.5,
+   "dur": 3.1,
+   "value": "D-III",
+   "label": "BATTEN UNIVERSITY · VIRGINIA BEACH",
+   "sub": "FORMERLY VIRGINIA WESLEYAN"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 3.7,
+   "text": "PHOTO: BATTEN ATHLETICS"
+  },
+  {
+   "t0": 3.8,
+   "t1": 7.2,
+   "text": "GRAPHIC: @MARLINSXCTF"
+  },
+  {
+   "t0": 7.3,
+   "t1": 15.5,
+   "text": "@MARLINSXCTF · INSTAGRAM"
+  },
+  {
+   "t0": 21.8,
+   "t1": 25.5,
+   "text": "ERFURT INDOOR 2025"
+  },
+  {
+   "t0": 25.6,
+   "t1": 28.2,
+   "text": "DRAKE RELAYS · RUNNERSPACE"
+  },
+  {
+   "t0": 28.3,
+   "t1": 33.4,
+   "text": "GRAPHIC: @MARLINSXCTF"
+  },
+  {
+   "t0": 40.9,
+   "t1": 44.6,
+   "text": "EUROPEAN CHAMPS 2014 · 4×400"
+  },
+  {
+   "t0": 52.9,
+   "t1": 56.2,
+   "text": "EUROPEAN CHAMPS 2014 · 4×400"
+  },
+  {
+   "t0": 56.3,
+   "t1": 61.9,
+   "text": "DRAKE RELAYS · RUNNERSPACE"
+  },
+  {
+   "t0": 67.2,
+   "t1": 71.8,
+   "text": "EUROPEAN CHAMPS 2014 · 4×400"
+  },
+  {
+   "t0": 71.9,
+   "t1": 73.7,
+   "text": "ERFURT INDOOR 2025"
+  }
+ ]
+}
