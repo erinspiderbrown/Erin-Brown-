@@ -1,0 +1,254 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat Black,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H50000000,0,0,0,0,100,100,1,0,1,6,3,5,40,40,0,1
+Style: CapC,Montserrat ExtraBold,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,0,0,0,0,100,100,1,0,1,4,4,5,40,40,0,1
+Style: Gfx,Arial,10,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+Style: Num,Anton,170,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,1,0,0,0,1
+Style: Unit,Bebas Neue,96,&H001E23E8&,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,2,0,1,0,0,1,0,0,0,1
+Style: Label,Montserrat ExtraBold,34,&H00D8D8D8,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,5,0,1,0,0,7,0,0,0,1
+Style: Rank,Anton,96,&H00140C08,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+Style: Name,Anton,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,1,0,1,0,0,4,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 5,0:00:00.00,0:00:00.64,CapC,,0,0,0,,{\an5\pos(540,1420)}LOT
+Dialogue: 5,0:00:00.64,0:00:00.82,CapC,,0,0,0,,{\an5\pos(540,1420)}LOT OF
+Dialogue: 5,0:00:00.82,0:00:01.06,CapC,,0,0,0,,{\an5\pos(540,1420)}LOT OF PEOPLE
+Dialogue: 5,0:00:01.06,0:00:01.42,CapC,,0,0,0,,{\an5\pos(540,1420)}FINNA
+Dialogue: 5,0:00:01.42,0:00:01.70,CapC,,0,0,0,,{\an5\pos(540,1420)}FINNA START
+Dialogue: 5,0:00:01.70,0:00:02.04,CapC,,0,0,0,,{\an5\pos(540,1420)}FINNA START RUNNING
+Dialogue: 5,0:00:02.04,0:00:02.38,CapC,,0,0,0,,{\an5\pos(540,1420)}TRACK
+Dialogue: 5,0:00:02.38,0:00:02.64,CapC,,0,0,0,,{\an5\pos(540,1420)}TRACK MEETS
+Dialogue: 5,0:00:02.64,0:00:03.06,CapC,,0,0,0,,{\an5\pos(540,1420)}TRACK MEETS AND
+Dialogue: 5,0:00:03.06,0:00:03.26,CapC,,0,0,0,,{\an5\pos(540,1420)}LET
+Dialogue: 5,0:00:03.26,0:00:03.44,CapC,,0,0,0,,{\an5\pos(540,1420)}LET ME
+Dialogue: 5,0:00:03.44,0:00:03.66,CapC,,0,0,0,,{\an5\pos(540,1420)}LET ME TELL
+Dialogue: 5,0:00:03.66,0:00:03.84,CapC,,0,0,0,,{\an5\pos(540,1420)}YOU
+Dialogue: 5,0:00:03.84,0:00:04.04,CapC,,0,0,0,,{\an5\pos(540,1420)}YOU HOW
+Dialogue: 5,0:00:04.04,0:00:04.22,CapC,,0,0,0,,{\an5\pos(540,1420)}YOU HOW YOU
+Dialogue: 5,0:00:04.22,0:00:04.42,CapC,,0,0,0,,{\an5\pos(540,1420)}KNOW
+Dialogue: 5,0:00:04.42,0:00:04.60,CapC,,0,0,0,,{\an5\pos(540,1420)}KNOW IF
+Dialogue: 5,0:00:04.60,0:00:04.80,CapC,,0,0,0,,{\an5\pos(540,1420)}KNOW IF YOU
+Dialogue: 5,0:00:04.80,0:00:04.94,CapC,,0,0,0,,{\an5\pos(540,1420)}GONNA
+Dialogue: 5,0:00:04.94,0:00:05.16,CapC,,0,0,0,,{\an5\pos(540,1420)}GONNA BE
+Dialogue: 5,0:00:05.16,0:00:05.42,CapC,,0,0,0,,{\an5\pos(540,1420)}GONNA BE {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}ROLLED{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:05.42,0:00:05.58,CapC,,0,0,0,,{\an5\pos(540,960)}IF
+Dialogue: 5,0:00:05.58,0:00:05.72,CapC,,0,0,0,,{\an5\pos(540,960)}IF YOU
+Dialogue: 5,0:00:05.72,0:00:05.90,CapC,,0,0,0,,{\an5\pos(540,960)}IF YOU HAVE
+Dialogue: 5,0:00:05.90,0:00:06.10,CapC,,0,0,0,,{\an5\pos(540,960)}NO
+Dialogue: 5,0:00:06.10,0:00:06.34,CapC,,0,0,0,,{\an5\pos(540,960)}NO CLUE
+Dialogue: 5,0:00:06.34,0:00:07.05,CapC,,0,0,0,,{\an5\pos(540,960)}NO CLUE IF
+Dialogue: 5,0:00:07.05,0:00:07.25,CapC,,0,0,0,,{\an5\pos(540,960)}YOU
+Dialogue: 5,0:00:07.25,0:00:07.43,CapC,,0,0,0,,{\an5\pos(540,960)}YOU A
+Dialogue: 5,0:00:07.43,0:00:07.63,CapC,,0,0,0,,{\an5\pos(540,960)}YOU A GUY
+Dialogue: 5,0:00:07.63,0:00:08.01,CapC,,0,0,0,,{\an5\pos(540,960)}UP
+Dialogue: 5,0:00:08.01,0:00:08.69,CapC,,0,0,0,,{\an5\pos(540,960)}UP AT
+Dialogue: 5,0:00:08.69,0:00:09.15,CapC,,0,0,0,,{\an5\pos(540,960)}UP AT {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}NIGHT{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:09.15,0:00:09.89,CapC,,0,0,0,,{\an5\pos(540,960)}THE
+Dialogue: 5,0:00:09.89,0:00:10.41,CapC,,0,0,0,,{\an5\pos(540,960)}THE {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}NIGHT{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:10.41,0:00:10.75,CapC,,0,0,0,,{\an5\pos(540,960)}THE {\fnAnton\fs118\c&H3DC8FF&}NIGHT{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} BEFORE
+Dialogue: 5,0:00:10.75,0:00:10.91,CapC,,0,0,0,,{\an5\pos(540,960)}THE
+Dialogue: 5,0:00:10.91,0:00:11.11,CapC,,0,0,0,,{\an5\pos(540,960)}THE MEET
+Dialogue: 5,0:00:11.11,0:00:11.37,CapC,,0,0,0,,{\an5\pos(540,960)}THE MEET TWO
+Dialogue: 5,0:00:11.37,0:00:11.55,CapC,,0,0,0,,{\an5\pos(540,960)}THREE
+Dialogue: 5,0:00:11.55,0:00:11.83,CapC,,0,0,0,,{\an5\pos(540,960)}THREE DAYS
+Dialogue: 5,0:00:11.83,0:00:12.13,CapC,,0,0,0,,{\an5\pos(540,960)}THREE DAYS BEFORE
+Dialogue: 5,0:00:12.13,0:00:12.27,CapC,,0,0,0,,{\an5\pos(540,960)}THE
+Dialogue: 5,0:00:12.27,0:00:12.55,CapC,,0,0,0,,{\an5\pos(540,960)}THE MEET
+Dialogue: 5,0:00:12.55,0:00:13.01,CapC,,0,0,0,,{\an5\pos(540,960)}THE MEET YOU
+Dialogue: 5,0:00:13.01,0:00:13.39,CapC,,0,0,0,,{\an5\pos(540,960)}CHECKING
+Dialogue: 5,0:00:13.39,0:00:13.71,CapC,,0,0,0,,{\an5\pos(540,960)}CHECKING {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}HEAT{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:13.71,0:00:14.11,CapC,,0,0,0,,{\an5\pos(540,960)}CHECKING {\fnAnton\fs118\c&H3DC8FF&}HEAT{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}SHEETS{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:14.11,0:00:14.31,CapC,,0,0,0,,{\an5\pos(540,960)}AND
+Dialogue: 5,0:00:14.31,0:00:14.43,CapC,,0,0,0,,{\an5\pos(540,960)}AND YOU
+Dialogue: 5,0:00:14.43,0:00:14.71,CapC,,0,0,0,,{\an5\pos(540,960)}AND YOU LOOKING
+Dialogue: 5,0:00:14.71,0:00:14.91,CapC,,0,0,0,,{\an5\pos(540,960)}AT
+Dialogue: 5,0:00:14.91,0:00:15.15,CapC,,0,0,0,,{\an5\pos(540,960)}AT PEOPLE
+Dialogue: 5,0:00:15.15,0:00:15.59,CapC,,0,0,0,,{\an5\pos(540,960)}AT PEOPLE TIMES
+Dialogue: 5,0:00:15.59,0:00:15.79,CapC,,0,0,0,,{\an5\pos(540,960)}AND
+Dialogue: 5,0:00:15.79,0:00:16.11,CapC,,0,0,0,,{\an5\pos(540,960)}AND SHIT
+Dialogue: 5,0:00:16.11,0:00:16.77,CapC,,0,0,0,,{\an5\pos(540,1420)}AND SHIT JUST
+Dialogue: 5,0:00:16.77,0:00:17.01,CapC,,0,0,0,,{\an5\pos(540,1420)}KNOW
+Dialogue: 5,0:00:17.01,0:00:17.39,CapC,,0,0,0,,{\an5\pos(540,1420)}KNOW IT'S
+Dialogue: 5,0:00:17.39,0:00:17.65,CapC,,0,0,0,,{\an5\pos(540,1420)}KNOW IT'S {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}OVER{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:17.65,0:00:17.81,CapC,,0,0,0,,{\an5\pos(540,1420)}WITH
+Dialogue: 5,0:00:17.81,0:00:18.17,CapC,,0,0,0,,{\an5\pos(540,1420)}WITH BEFORE
+Dialogue: 5,0:00:18.17,0:00:18.31,CapC,,0,0,0,,{\an5\pos(540,1420)}WITH BEFORE IT
+Dialogue: 5,0:00:18.31,0:00:18.45,CapC,,0,0,0,,{\an5\pos(540,1420)}EVEN
+Dialogue: 5,0:00:18.45,0:00:19.09,CapC,,0,0,0,,{\an5\pos(540,1420)}EVEN {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}STARTS{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:19.46,0:00:19.72,CapC,,0,0,0,,{\an5\pos(540,1420)}I'M
+Dialogue: 5,0:00:19.72,0:00:19.82,CapC,,0,0,0,,{\an5\pos(540,960)}I'M GONNA
+Dialogue: 5,0:00:19.82,0:00:19.96,CapC,,0,0,0,,{\an5\pos(540,960)}I'M GONNA BE
+Dialogue: 5,0:00:19.96,0:00:20.20,CapC,,0,0,0,,{\an5\pos(540,960)}HONEST
+Dialogue: 5,0:00:20.20,0:00:20.38,CapC,,0,0,0,,{\an5\pos(540,960)}HONEST WITH
+Dialogue: 5,0:00:20.38,0:00:20.72,CapC,,0,0,0,,{\an5\pos(540,960)}HONEST WITH YOU
+Dialogue: 5,0:00:20.72,0:00:21.00,CapC,,0,0,0,,{\an5\pos(540,960)}I
+Dialogue: 5,0:00:21.00,0:00:21.18,CapC,,0,0,0,,{\an5\pos(540,960)}I USED
+Dialogue: 5,0:00:21.18,0:00:21.34,CapC,,0,0,0,,{\an5\pos(540,960)}I USED TO
+Dialogue: 5,0:00:21.34,0:00:21.48,CapC,,0,0,0,,{\an5\pos(540,960)}BE
+Dialogue: 5,0:00:21.48,0:00:21.64,CapC,,0,0,0,,{\an5\pos(540,960)}BE ONE
+Dialogue: 5,0:00:21.64,0:00:21.74,CapC,,0,0,0,,{\an5\pos(540,960)}BE ONE OF
+Dialogue: 5,0:00:21.74,0:00:21.92,CapC,,0,0,0,,{\an5\pos(540,960)}THESE
+Dialogue: 5,0:00:21.92,0:00:22.32,CapC,,0,0,0,,{\an5\pos(540,960)}THESE GUYS
+Dialogue: 5,0:00:22.32,0:00:22.36,CapC,,0,0,0,,{\an5\pos(540,960)}I
+Dialogue: 5,0:00:22.36,0:00:22.58,CapC,,0,0,0,,{\an5\pos(540,960)}I REMEMBER
+Dialogue: 5,0:00:22.58,0:00:22.78,CapC,,0,0,0,,{\an5\pos(540,960)}I REMEMBER MY
+Dialogue: 5,0:00:22.78,0:00:23.08,CapC,,0,0,0,,{\an5\pos(540,960)}{\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}FIRST{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:23.08,0:00:23.26,CapC,,0,0,0,,{\an5\pos(540,960)}{\fnAnton\fs118\c&H3DC8FF&}FIRST{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}YEAR{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:23.26,0:00:23.48,CapC,,0,0,0,,{\an5\pos(540,960)}{\fnAnton\fs118\c&H3DC8FF&}FIRST{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} {\fnAnton\fs118\c&H3DC8FF&}YEAR{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} RUNNING
+Dialogue: 5,0:00:23.48,0:00:23.90,CapC,,0,0,0,,{\an5\pos(540,960)}TRACK
+Dialogue: 5,0:00:23.90,0:00:24.60,CapC,,0,0,0,,{\an5\pos(540,960)}TRACK I'M
+Dialogue: 5,0:00:24.60,0:00:24.86,CapC,,0,0,0,,{\an5\pos(540,960)}TRACK I'M CHECKING
+Dialogue: 5,0:00:24.86,0:00:25.06,CapC,,0,0,0,,{\an5\pos(540,960)}THE
+Dialogue: 5,0:00:25.06,0:00:25.24,CapC,,0,0,0,,{\an5\pos(540,960)}THE {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}HEAT{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:25.24,0:00:25.58,CapC,,0,0,0,,{\an5\pos(540,960)}THE {\fnAnton\fs118\c&H3DC8FF&}HEAT{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}SHEETS{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:25.58,0:00:25.90,CapC,,0,0,0,,{\an5\pos(540,960)}LOOKING
+Dialogue: 5,0:00:25.90,0:00:26.12,CapC,,0,0,0,,{\an5\pos(540,960)}LOOKING UP
+Dialogue: 5,0:00:26.12,0:00:26.64,CapC,,0,0,0,,{\an5\pos(540,960)}LOOKING UP EVERYBODY
+Dialogue: 5,0:00:26.64,0:00:26.82,CapC,,0,0,0,,{\an5\pos(540,960)}IN
+Dialogue: 5,0:00:26.82,0:00:27.02,CapC,,0,0,0,,{\an5\pos(540,960)}IN MY
+Dialogue: 5,0:00:27.02,0:00:27.42,CapC,,0,0,0,,{\an5\pos(540,960)}IN MY {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}HEAT{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:27.42,0:00:27.90,CapC,,0,0,0,,{\an5\pos(540,960)}LIKE
+Dialogue: 5,0:00:27.90,0:00:28.12,CapC,,0,0,0,,{\an5\pos(540,960)}LIKE OH
+Dialogue: 5,0:00:28.12,0:00:28.20,CapC,,0,0,0,,{\an5\pos(540,960)}I
+Dialogue: 5,0:00:28.20,0:00:28.26,CapC,,0,0,0,,{\an5\pos(540,960)}I MEAN
+Dialogue: 5,0:00:28.26,0:00:28.40,CapC,,0,0,0,,{\an5\pos(540,960)}I MEAN THIS
+Dialogue: 5,0:00:28.40,0:00:28.54,CapC,,0,0,0,,{\an5\pos(540,960)}GUY
+Dialogue: 5,0:00:28.54,0:00:28.68,CapC,,0,0,0,,{\an5\pos(540,960)}GUY JUST
+Dialogue: 5,0:00:28.68,0:00:28.94,CapC,,0,0,0,,{\an5\pos(540,960)}GUY JUST RAN
+Dialogue: 5,0:00:28.94,0:00:29.20,CapC,,0,0,0,,{\an5\pos(540,960)}THIS
+Dialogue: 5,0:00:29.20,0:00:29.68,CapC,,0,0,0,,{\an5\pos(540,960)}THIS {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}PR{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:29.68,0:00:30.80,CapC,,0,0,0,,{\an5\pos(540,960)}THIS {\fnAnton\fs118\c&H3DC8FF&}PR{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} BUT
+Dialogue: 5,0:00:30.80,0:00:31.02,CapC,,0,0,0,,{\an5\pos(540,960)}THEN
+Dialogue: 5,0:00:31.02,0:00:31.24,CapC,,0,0,0,,{\an5\pos(540,960)}THEN I
+Dialogue: 5,0:00:31.24,0:00:31.72,CapC,,0,0,0,,{\an5\pos(540,960)}THEN I REALIZED
+Dialogue: 5,0:00:31.72,0:00:32.22,CapC,,0,0,0,,{\an5\pos(540,960)}THAT
+Dialogue: 5,0:00:32.22,0:00:32.67,CapC,,0,0,0,,{\an5\pos(540,960)}THAT IF
+Dialogue: 5,0:00:32.67,0:00:32.85,CapC,,0,0,0,,{\an5\pos(540,960)}THAT IF I
+Dialogue: 5,0:00:32.85,0:00:33.05,CapC,,0,0,0,,{\an5\pos(540,960)}WANT
+Dialogue: 5,0:00:33.05,0:00:33.19,CapC,,0,0,0,,{\an5\pos(540,960)}WANT TO
+Dialogue: 5,0:00:33.19,0:00:33.43,CapC,,0,0,0,,{\an5\pos(540,960)}WANT TO STOP
+Dialogue: 5,0:00:33.43,0:00:33.69,CapC,,0,0,0,,{\an5\pos(540,960)}BEING
+Dialogue: 5,0:00:33.69,0:00:34.07,CapC,,0,0,0,,{\an5\pos(540,960)}BEING {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}ROLLED{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:34.07,0:00:34.37,CapC,,0,0,0,,{\an5\pos(540,960)}BEING {\fnAnton\fs118\c&H3DC8FF&}ROLLED{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} I
+Dialogue: 5,0:00:34.37,0:00:34.65,CapC,,0,0,0,,{\an5\pos(540,1420)}GOTTA
+Dialogue: 5,0:00:34.65,0:00:34.97,CapC,,0,0,0,,{\an5\pos(540,1420)}GOTTA STOP
+Dialogue: 5,0:00:34.97,0:00:35.29,CapC,,0,0,0,,{\an5\pos(540,1420)}GOTTA STOP WORRYING
+Dialogue: 5,0:00:35.29,0:00:35.55,CapC,,0,0,0,,{\an5\pos(540,1420)}ABOUT
+Dialogue: 5,0:00:35.55,0:00:35.79,CapC,,0,0,0,,{\an5\pos(540,1420)}ABOUT ALL
+Dialogue: 5,0:00:35.79,0:00:36.03,CapC,,0,0,0,,{\an5\pos(540,1420)}ABOUT ALL THESE
+Dialogue: 5,0:00:36.03,0:00:36.39,CapC,,0,0,0,,{\an5\pos(540,1420)}OTHER
+Dialogue: 5,0:00:36.39,0:00:36.87,CapC,,0,0,0,,{\an5\pos(540,1420)}OTHER MOTHERFUCKERS
+Dialogue: 5,0:00:36.87,0:00:37.01,CapC,,0,0,0,,{\an5\pos(540,1420)}OTHER MOTHERFUCKERS AND
+Dialogue: 5,0:00:37.01,0:00:37.19,CapC,,0,0,0,,{\an5\pos(540,1420)}WORRY
+Dialogue: 5,0:00:37.19,0:00:37.37,CapC,,0,0,0,,{\an5\pos(540,1420)}WORRY ABOUT
+Dialogue: 5,0:00:37.37,0:00:37.61,CapC,,0,0,0,,{\an5\pos(540,1420)}WORRY ABOUT MY
+Dialogue: 5,0:00:37.61,0:00:38.01,CapC,,0,0,0,,{\an5\pos(540,1420)}GODDAMN
+Dialogue: 5,0:00:38.01,0:00:38.41,CapC,,0,0,0,,{\an5\pos(540,1420)}GODDAMN {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}SELF{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:38.41,0:00:38.87,CapC,,0,0,0,,{\an5\pos(540,1420)}GODDAMN {\fnAnton\fs118\c&H3DC8FF&}SELF{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} TO
+Dialogue: 5,0:00:38.87,0:00:39.03,CapC,,0,0,0,,{\an5\pos(540,960)}THE
+Dialogue: 5,0:00:39.03,0:00:39.19,CapC,,0,0,0,,{\an5\pos(540,960)}THE POINT
+Dialogue: 5,0:00:39.19,0:00:39.33,CapC,,0,0,0,,{\an5\pos(540,960)}THE POINT WHERE
+Dialogue: 5,0:00:39.33,0:00:39.49,CapC,,0,0,0,,{\an5\pos(540,960)}I
+Dialogue: 5,0:00:39.49,0:00:39.71,CapC,,0,0,0,,{\an5\pos(540,960)}I GOT
+Dialogue: 5,0:00:39.71,0:00:40.03,CapC,,0,0,0,,{\an5\pos(540,960)}I GOT TO
+Dialogue: 5,0:00:40.03,0:00:40.47,CapC,,0,0,0,,{\an5\pos(540,960)}I
+Dialogue: 5,0:00:40.87,0:00:41.13,CapC,,0,0,0,,{\an5\pos(540,960)}AIN'T
+Dialogue: 5,0:00:41.13,0:00:41.31,CapC,,0,0,0,,{\an5\pos(540,960)}AIN'T CHECK
+Dialogue: 5,0:00:41.31,0:00:41.51,CapC,,0,0,0,,{\an5\pos(540,960)}AIN'T CHECK THE
+Dialogue: 5,0:00:41.51,0:00:41.69,CapC,,0,0,0,,{\an5\pos(540,960)}{\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}HEAT{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:41.69,0:00:41.89,CapC,,0,0,0,,{\an5\pos(540,960)}{\fnAnton\fs118\c&H3DC8FF&}HEAT{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} SHEET
+Dialogue: 5,0:00:41.89,0:00:42.07,CapC,,0,0,0,,{\an5\pos(540,960)}{\fnAnton\fs118\c&H3DC8FF&}HEAT{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} SHEET IN
+Dialogue: 5,0:00:42.07,0:00:42.67,CapC,,0,0,0,,{\an5\pos(540,960)}YEARS
+Dialogue: 5,0:00:42.75,0:00:43.01,CapC,,0,0,0,,{\an5\pos(540,960)}I
+Dialogue: 5,0:00:43.01,0:00:43.23,CapC,,0,0,0,,{\an5\pos(540,960)}I JUST
+Dialogue: 5,0:00:43.23,0:00:43.65,CapC,,0,0,0,,{\an5\pos(540,960)}I JUST ASK
+Dialogue: 5,0:00:43.65,0:00:44.13,CapC,,0,0,0,,{\an5\pos(540,960)}SOMEBODY
+Dialogue: 5,0:00:44.13,0:00:44.35,CapC,,0,0,0,,{\an5\pos(540,960)}SOMEBODY OR
+Dialogue: 5,0:00:44.35,0:00:44.63,CapC,,0,0,0,,{\an5\pos(540,960)}SOMEBODY OR ASK
+Dialogue: 5,0:00:44.63,0:00:44.87,CapC,,0,0,0,,{\an5\pos(540,960)}MY
+Dialogue: 5,0:00:44.87,0:00:45.11,CapC,,0,0,0,,{\an5\pos(540,960)}MY {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}COACH{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:45.11,0:00:45.33,CapC,,0,0,0,,{\an5\pos(540,960)}MY {\fnAnton\fs118\c&H3DC8FF&}COACH{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} WHAT
+Dialogue: 5,0:00:45.33,0:00:45.59,CapC,,0,0,0,,{\an5\pos(540,960)}{\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}LANE{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:45.59,0:00:45.85,CapC,,0,0,0,,{\an5\pos(540,960)}{\fnAnton\fs118\c&H3DC8FF&}LANE{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} I'M
+Dialogue: 5,0:00:45.85,0:00:46.01,CapC,,0,0,0,,{\an5\pos(540,960)}{\fnAnton\fs118\c&H3DC8FF&}LANE{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} I'M IN
+Dialogue: 5,0:00:46.01,0:00:46.25,CapC,,0,0,0,,{\an5\pos(540,960)}OR
+Dialogue: 5,0:00:46.25,0:00:46.79,CapC,,0,0,0,,{\an5\pos(540,960)}OR JUST
+Dialogue: 5,0:00:46.79,0:00:47.47,CapC,,0,0,0,,{\an5\pos(540,960)}OR JUST ASK
+Dialogue: 5,0:00:47.47,0:00:47.89,CapC,,0,0,0,,{\an5\pos(540,960)}I
+Dialogue: 5,0:00:47.89,0:00:48.01,CapC,,0,0,0,,{\an5\pos(540,960)}I DON'T
+Dialogue: 5,0:00:48.01,0:00:48.15,CapC,,0,0,0,,{\an5\pos(540,960)}I DON'T KNOW
+Dialogue: 5,0:00:48.15,0:00:48.29,CapC,,0,0,0,,{\an5\pos(540,960)}I
+Dialogue: 5,0:00:48.29,0:00:48.49,CapC,,0,0,0,,{\an5\pos(540,960)}I MIGHT
+Dialogue: 5,0:00:48.49,0:00:48.65,CapC,,0,0,0,,{\an5\pos(540,960)}I MIGHT GO
+Dialogue: 5,0:00:48.65,0:00:48.77,CapC,,0,0,0,,{\an5\pos(540,960)}LOOK
+Dialogue: 5,0:00:48.77,0:00:48.91,CapC,,0,0,0,,{\an5\pos(540,960)}LOOK AT
+Dialogue: 5,0:00:48.91,0:00:49.03,CapC,,0,0,0,,{\an5\pos(540,960)}LOOK AT IT
+Dialogue: 5,0:00:49.03,0:00:49.09,CapC,,0,0,0,,{\an5\pos(540,960)}SEE
+Dialogue: 5,0:00:49.09,0:00:49.25,CapC,,0,0,0,,{\an5\pos(540,960)}SEE WHAT
+Dialogue: 5,0:00:49.25,0:00:49.53,CapC,,0,0,0,,{\an5\pos(540,960)}SEE WHAT {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}LANE{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:49.53,0:00:49.81,CapC,,0,0,0,,{\an5\pos(540,960)}I'M
+Dialogue: 5,0:00:49.81,0:00:50.25,CapC,,0,0,0,,{\an5\pos(540,960)}I'M IN
+Dialogue: 5,0:00:50.25,0:00:51.00,CapC,,0,0,0,,{\an5\pos(540,960)}I'M IN BUT
+Dialogue: 5,0:00:51.34,0:00:51.82,CapC,,0,0,0,,{\an5\pos(540,960)}OTHER
+Dialogue: 5,0:00:51.82,0:00:52.04,CapC,,0,0,0,,{\an5\pos(540,960)}OTHER THAN
+Dialogue: 5,0:00:52.04,0:00:52.60,CapC,,0,0,0,,{\an5\pos(540,960)}OTHER THAN THAT
+Dialogue: 5,0:00:52.60,0:00:53.14,CapC,,0,0,0,,{\an5\pos(540,960)}Y'ALL
+Dialogue: 5,0:00:53.14,0:00:53.60,CapC,,0,0,0,,{\an5\pos(540,960)}Y'ALL TRIPPING
+Dialogue: 5,0:00:53.60,0:00:54.04,CapC,,0,0,0,,{\an5\pos(540,960)}Y'ALL TRIPPING IF
+Dialogue: 5,0:00:54.04,0:00:54.22,CapC,,0,0,0,,{\an5\pos(540,1420)}YOUR
+Dialogue: 5,0:00:54.22,0:00:54.42,CapC,,0,0,0,,{\an5\pos(540,1420)}YOUR ASS
+Dialogue: 5,0:00:54.42,0:00:54.58,CapC,,0,0,0,,{\an5\pos(540,1420)}YOUR ASS IS
+Dialogue: 5,0:00:54.58,0:00:54.78,CapC,,0,0,0,,{\an5\pos(540,1420)}UP
+Dialogue: 5,0:00:54.78,0:00:55.12,CapC,,0,0,0,,{\an5\pos(540,1420)}UP CHECKING
+Dialogue: 5,0:00:55.12,0:00:55.38,CapC,,0,0,0,,{\an5\pos(540,1420)}UP CHECKING {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}HEAT{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:55.38,0:00:55.70,CapC,,0,0,0,,{\an5\pos(540,1420)}{\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}SHEETS{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:00:55.70,0:00:55.88,CapC,,0,0,0,,{\an5\pos(540,1420)}{\fnAnton\fs118\c&H3DC8FF&}SHEETS{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} AND
+Dialogue: 5,0:00:55.88,0:00:56.20,CapC,,0,0,0,,{\an5\pos(540,1420)}{\fnAnton\fs118\c&H3DC8FF&}SHEETS{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} AND YOU'RE
+Dialogue: 5,0:00:56.20,0:00:56.30,CapC,,0,0,0,,{\an5\pos(540,1420)}SENDING
+Dialogue: 5,0:00:56.30,0:00:56.50,CapC,,0,0,0,,{\an5\pos(540,1420)}SENDING IT
+Dialogue: 5,0:00:56.50,0:00:56.64,CapC,,0,0,0,,{\an5\pos(540,1420)}SENDING IT IN
+Dialogue: 5,0:00:56.64,0:00:56.78,CapC,,0,0,0,,{\an5\pos(540,1420)}YOUR
+Dialogue: 5,0:00:56.78,0:00:57.14,CapC,,0,0,0,,{\an5\pos(540,1420)}YOUR TEAM
+Dialogue: 5,0:00:57.14,0:00:57.46,CapC,,0,0,0,,{\an5\pos(540,1420)}YOUR TEAM GROUP
+Dialogue: 5,0:00:57.46,0:00:57.82,CapC,,0,0,0,,{\an5\pos(540,1420)}CHASING
+Dialogue: 5,0:00:57.82,0:00:58.18,CapC,,0,0,0,,{\an5\pos(540,1420)}CHASING Y'ALL
+Dialogue: 5,0:00:58.18,0:00:58.36,CapC,,0,0,0,,{\an5\pos(540,1420)}CHASING Y'ALL UP
+Dialogue: 5,0:00:58.36,0:00:58.76,CapC,,0,0,0,,{\an5\pos(540,960)}STALKING
+Dialogue: 5,0:00:58.76,0:00:58.98,CapC,,0,0,0,,{\an5\pos(540,960)}STALKING THAT
+Dialogue: 5,0:00:58.98,0:00:59.50,CapC,,0,0,0,,{\an5\pos(540,960)}STALKING THAT MOTHERFUCKER
+Dialogue: 5,0:00:59.50,0:00:59.68,CapC,,0,0,0,,{\an5\pos(540,960)}AT
+Dialogue: 5,0:00:59.68,0:01:00.16,CapC,,0,0,0,,{\an5\pos(540,960)}AT NIGHTTIME
+Dialogue: 5,0:01:00.16,0:01:00.68,CapC,,0,0,0,,{\an5\pos(540,960)}AT NIGHTTIME IS
+Dialogue: 5,0:01:00.68,0:01:01.50,CapC,,0,0,0,,{\an5\pos(540,960)}{\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}GG'S{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:01:01.50,0:01:01.74,CapC,,0,0,0,,{\an5\pos(540,960)}{\fnAnton\fs118\c&H3DC8FF&}GG'S{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} GET
+Dialogue: 5,0:01:01.74,0:01:01.96,CapC,,0,0,0,,{\an5\pos(540,960)}{\fnAnton\fs118\c&H3DC8FF&}GG'S{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100} GET READY
+Dialogue: 5,0:01:01.96,0:01:02.16,CapC,,0,0,0,,{\an5\pos(540,960)}FOR
+Dialogue: 5,0:01:02.16,0:01:02.44,CapC,,0,0,0,,{\an5\pos(540,960)}FOR NEXT
+Dialogue: 5,0:01:02.44,0:01:02.74,CapC,,0,0,0,,{\an5\pos(540,960)}FOR NEXT MEET
+Dialogue: 5,0:01:02.74,0:01:03.04,CapC,,0,0,0,,{\an5\pos(540,960)}YOU
+Dialogue: 5,0:01:03.04,0:01:03.22,CapC,,0,0,0,,{\an5\pos(540,960)}YOU READY
+Dialogue: 5,0:01:03.22,0:01:03.44,CapC,,0,0,0,,{\an5\pos(540,960)}YOU READY FOR
+Dialogue: 5,0:01:03.44,0:01:03.66,CapC,,0,0,0,,{\an5\pos(540,960)}NEXT
+Dialogue: 5,0:01:03.66,0:01:04.00,CapC,,0,0,0,,{\an5\pos(540,960)}NEXT WEEK
+Dialogue: 5,0:01:04.00,0:01:04.36,CapC,,0,0,0,,{\an5\pos(540,960)}NEXT WEEK YOU
+Dialogue: 5,0:01:04.36,0:01:04.50,CapC,,0,0,0,,{\an5\pos(540,960)}READY
+Dialogue: 5,0:01:04.50,0:01:04.68,CapC,,0,0,0,,{\an5\pos(540,960)}READY FOR
+Dialogue: 5,0:01:04.68,0:01:04.92,CapC,,0,0,0,,{\an5\pos(540,960)}READY FOR NEXT
+Dialogue: 5,0:01:04.92,0:01:05.22,CapC,,0,0,0,,{\an5\pos(540,960)}MONTH
+Dialogue: 5,0:01:05.22,0:01:05.52,CapC,,0,0,0,,{\an5\pos(540,960)}MONTH YOU
+Dialogue: 5,0:01:05.52,0:01:05.70,CapC,,0,0,0,,{\an5\pos(540,960)}MONTH YOU READY
+Dialogue: 5,0:01:05.70,0:01:05.90,CapC,,0,0,0,,{\an5\pos(540,960)}FOR
+Dialogue: 5,0:01:05.90,0:01:06.18,CapC,,0,0,0,,{\an5\pos(540,960)}FOR NEXT
+Dialogue: 5,0:01:06.18,0:01:06.52,CapC,,0,0,0,,{\an5\pos(540,960)}FOR NEXT {\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}YEAR{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}
+Dialogue: 5,0:01:06.52,0:01:07.08,CapC,,0,0,0,,{\an5\pos(540,1420)}GET
+Dialogue: 5,0:01:07.08,0:01:07.52,CapC,,0,0,0,,{\an5\pos(540,1420)}GET READY
+Dialogue: 5,0:01:07.52,0:01:07.86,CapC,,0,0,0,,{\an5\pos(540,1420)}GET READY FOR
+Dialogue: 5,0:01:07.86,0:01:08.98,CapC,,0,0,0,,{\an5\pos(540,1420)}{\fnAnton\fs118\c&H3DC8FF&\fscx60\fscy60\t(0,90,\fscx118\fscy118)\t(90,170,\fscx100\fscy100)}2028{\fnMontserrat ExtraBold\fs76\c&HFFFFFF&\fscx100\fscy100}

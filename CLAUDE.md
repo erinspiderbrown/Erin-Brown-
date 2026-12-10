@@ -3,9 +3,18 @@
 This repo holds the editing setup for the owner's TikTok sports/track videos. The tools are in `editor/` (see `editor/README.md`), and the house defaults are in `editor/style.json`.
 
 ## Hard rules
+- **Talking head: no edits except the vintage dark-edge vignette (owner, Dec 5, 2026: "It seems like the quality is being lowered of my talking head videos … Don't put any type of editing unless it's just a vintage edit, making the outsides darker … don't edit the talking head videos, making them appear lower quality when the video is uploaded").**
+  - Crop and downscale only (never enlarge), then the vignette. No grade, sharpen, denoise, glow, scan lines, punch-in zooms or shake on his face (`punches` are ignored by vivid.py/future.py). Captions may sit on top of it.
+  - Colour: read and write BT.709 and tag the files (vivid.py/future.py do this); never convert his footage through BT.601, which shifts his skin tones.
+  - Upload copy (`editor/social_cover.sh`): CRF 16, up to 20 Mbps, keeps the master's colour matrix. The old 6 Mbps cap was what made his face look soft after upload: on the marathon video it kept only ~61% of the face detail, vs ~95% now.
 - **Length:** the final video is **at least 61 seconds** (1:01).
 - **B-roll quality:** B-roll and photos must be **1080p or higher** on the short side. If something isn't, flag it to the owner and don't silently use it.
   - Never use sub-1080p footage full-screen. If the owner wants it used, keep it in the split and AI-upscale it first with `editor/upscale.py` (Real-ESRGAN general-x4v3; CPU, about 8 s per frame).
+  - **Upscales must not look blurry or distorted (owner, Nov 23, 2026, all videos, all chats):** make them just good enough to meet the 1080 rule, no more.
+    - Always upscale from the original resolution. Never shrink a clip first to save time: that throws real detail away and comes out blurry.
+    - Scale only to the size the slot needs (e.g. 1440×1280 for the top slot, 1080×960 for the split), not beyond.
+    - `upscale.py` mixes the AI result with a plain resize of the original (`UPSCALE_BLEND`, default 0.6), so faces, hair and text keep their real texture instead of a waxy, smeared AI look. Don't push it to 1.0.
+    - Check a full-resolution frame of every upscaled photo and clip (face, hands, text) before it goes in. If it still looks smeared or soft, flag it to the owner instead of using it.
 - **Full-screen B-roll covers the whole 9:16 frame.** No letterboxing, blurred fill or blank space. Use `focus` to keep the action in the crop.
 - **Use the owner's original voice audio, untouched, on every video.** The default is `voice_chain: "original"`.
   - No EQ, no compression, no noise reduction: the owner said processing made his voice "weird / muffled" and "took the bass out".
@@ -25,7 +34,7 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
 
 ## Style
 - **Layout:** talking head on top, B-roll on the bottom most of the time, switching to full-screen B-roll for big moments.
-- **Face look:** no color grade on the talking head; the owner disliked the reddish look from the old contrast and saturation grade. Keep only the dark edges: `face_grade: "vignette=PI/6"` in `style.json`.
+- **Face look (owner, Nov 18, 2026): don't alter the talking head's quality at all.** It's already high quality. The only thing allowed on it is the dark-edge vignette (`face_grade: "vignette=PI/6"`): no sharpening/unsharp, no denoise, no contrast, saturation or colour grade. `build.py` drops any other filter put in `face_grade`. (He first disliked the reddish look from the old contrast and saturation grade, then on Nov 18 said the unsharp should not have been added either.)
 - **Seam:** a clear separation between the face and the B-roll, but soft: `seam_style: "soft"` gives a clean edge with a soft shadow band and a faint 2 px hairline.
   - The face must **not** blend or dissolve into the B-roll; the owner rejected `"blend"`.
   - No bold or colored divider line either; the owner rejected the red line.
@@ -39,6 +48,12 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - **Epic mode** (`"transition_style": "epic"`, opt-in only): split B-roll swaps rotate through swipe, zoom, glitch and whip-up/down on the bottom half. It's not the default; the default is the Yohan Blake / Tebogo mix below.
   - Keep them varied, never the same transition twice in a row. Motion blur peaks briefly at the cut so both shots stay sharp.
 - **Captions:** word-by-word, all caps, Montserrat Black, sitting on the seam. Highlights alternate red `#E8231E` and yellow `#FFE11A`.
+- **No big text that just repeats the captions** (owner, 25 Nov 2026, after the Yaseen Abdalla video: "I don't like on the videos where the subtitles are there and then they put like big subtitles just replicating the same subtitles on the screen. Take away that for all future videos"; repeated 1 Dec 2026 after the IShowSpeed passport and December-peak videos still had them: "Put in the new editing style for these videos into all the TikTok editing chats").
+  - The word-by-word captions are the only text that says what he's saying. No `slam` or `keyword` whose text is his words at that moment, or a paraphrase of them (e.g. "BE FULLY AFRICAN", "CRABS IN A BUCKET", "SEASON OVER", "NO BUSINESS", "IT'S OVER", "TAG THEM BELOW", "JUST SHOW UP").
+  - Big on-screen text must add something the captions don't: a checked number, a result, a date, a place or a name (`board`, `data` counter/bars, `pin`, `stopwatch`, `calendar`, `flow` of real steps, `podcast` badge, the end `poll`).
+  - This overrides the `slam`/`keyword` density in the Yohan Blake format below: fill those beats with data graphics, B-roll changes, full-screen cuts and punch-in zooms instead. A `slam` is only for a checked fact ("4TH PLACE", "20.79"), never for his line.
+  - Before rendering, read every `slam`/`keyword` in the plan against the transcript and delete any that echo it.
+  - Applies to v2 FX titles and cards too (`title_card`, `parallax`/`freeze_pop` titles, `result_card` events): a card's big text must be a name, checked number, date or result, not his line (e.g. not "230 LB CLEAN" over him saying it; "BORN 2006" over "she's like 20" is fine).
 - **Sound effects: few, quiet, spaced out.** The owner dislikes random loud sounds mid-sentence. `build.py` and the `style.json` defaults enforce this:
   - **Off:** `graphic_sfx: false`, so graphics and animations make no sound (no stamp thuds, pops, ticks or clicks).
   - **Off:** `hit_sfx: false`, so there are no bass hits. `"hit": true` on a segment only picks the flash/shake transition.
@@ -69,6 +84,8 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - `board`: records board; rows of `event`, `value` and optional `tag`, with `times` landing each row on the word
   - `track`: one lap of a track with a clock counting to `value` (open 400 times)
   - `neon`: glowing neon sign that flickers on (`text` with `|` for line breaks, `sub`, `icon`: bolt/plus/question/flame/check/arrow, `color`, `color2`, `frame`)
+  - `raceplan`: a 400 m lap where a strategy's zones (`zones` of `from`/`to` metres, `label`, `color`) fill in as a runner dot goes round; the time stays "?" until `reveal`
+  - `engage`: social action buttons (`items` of `icon` like/comment/repost/share/save plus `label`) light up on the spoken word (`times`), each with a "+1"; no counts are shown
   - `scoreboard`: clean LED stadium scoreboard (`title`, `clock`, `rows` of `place`, `name`, `team`, `time`; `hi` row glows). Use it to recreate a blurry real scoreboard, with the real times only.
   - `battery`: neon batteries draining (`rows` of `label`, `to` 0–1, `color`, `end` text). Illustrative only, never a measured value.
 - **Never invent data.** Don't fake stats or poll percentages. If a value is interpreted (e.g. "23 mid" → 23.5), say so to the owner.
@@ -79,19 +96,68 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
   - As of Nov 2026 the owner's Higgsfield account is on the free plan with 10 credits. Its 1080p models need the Basic plan or higher, and the only clips 10 credits cover are 720p, which breaks the 1080p rule. Until that changes, hand-build animations as `motion` graphics.
   - Clips go in as `type: "clip"` overlays: keyed with `key: "green"`/`"black"`, as alpha video, or full-frame as a B-roll segment.
 
-## Default editing method: the Yohan Blake edit
+## Current house style (owner, Dec 5, 2026): FUTURE (`editor/future.py`)
+**This is the primary editing style for every TikTok, in every TikTok editing chat** (owner, Dec 5, 2026: "move this editing style to the primary editing style for these TikTok videos, push it into every chat"). It replaces VIVID, v2 cinematic and Yohan Blake as the default; their fact-checking, voice, posting and no-caption-echo rules still apply.
+The owner rejected VIVID after one video ("I don't like the editing style. Revert back to the original or do something futuristic"), picked "Futuristic (new)", and approved the test: "I like it. I feel like the overlay on the bottom shouldn't be as much. Don't make the transition noises too repetitive. Find other B-roll footage online that's relevant … that can sometime even take over the full screen." First video: `projects/marathon/`.
+- Same plan format and layout as VIVID (talking head top half, B-roll bottom half, exact hard split, captions on the lower part of his shot), run with `python3 editor/future.py plan.json`.
+- **Captions (owner, Dec 5, 2026: "just make it regular white words that's popping up versus the futuristic colors and it glitching. I don't like that. That's doing too much"; "make them a bit smaller where they fit the full screen, because some of those are going outside of the frame"):** plain white Montserrat Black with a thin black outline and soft drop shadow, each word pops in (quick scale-up), key words only slightly bigger and still white. No decode/glitch, no glow, no coloured or gradient fill. Sizes 58/68 px in the split, 52/60 px on full-screen shots; a line is scaled down to fit 920 px so it never leaves the frame. Applies to every chat.
+- **Bottom overlay kept light:** gentle cool grade (colour 0.9, faint blue shadows), very faint scan lines, thin small cyan corner brackets only. No REC timer or other HUD clutter.
+- **Transitions:** scan line, pixel dissolve, hologram flicker (plain cuts mixed in).
+- **SFX:** synth set (sweep, data chirp, holo pad, glass ping, air swish, low pulse), chosen per transition, never the same sound twice in a row, at least 4 s apart, every third split transition silent.
+- **Full-screen takeovers:** a shot with `"full": true` fills the frame (sharp vertical video or high-res photo only); captions drop to the lower third, stats move up. `"crop": [x,y,w,h]` pre-crops a source (e.g. to drop burned-in news captions).
+- **B-roll:** find real, relevant footage online for what he talks about: news clips from Dailymotion (search API + yt-dlp, best height), Wikimedia Commons photos. Credit sources on screen (small mono credit, top-right of the B-roll) and in CREDITS.md.
+- **Stats:** plain white number (same caption type, no decode/glow) with mono label/sub-line, low on the B-roll half (off faces), checked facts only; fitted to width.
+- **Cover:** subject photo as a glowing card (or clean cut-out) over the blurred scene photo, Orbitron headline (`projects/marathon/cover/make_cover.py`).
+
+## Previous house style (Dec 4–5, 2026, rejected Dec 5): VIVID (`editor/vivid.py`)
+The owner said viewers call his edits "Claude edits": the fonts, colours, transitions and text boxes all look generic ("the orange color, the text box below, all that looks Claude made"). He rejected three mock-up looks (track broadcast, cut-and-paste zine, 16mm doc), kept "the talking head covers the full top", asked for "vibrant colors, edits, transitions, sound effects", then: "the split … not precise" and "the captions in the middle … I want them … at the top [half], at the bottom [of it], not merging in between the split screen". First video in this style: `projects/indoor-200/`.
+- **Layout:** talking head full-width on the top half (1080×960 intermediate), B-roll on the bottom half; an exact 50/50 split with a hard edge: no shadow band, no line, nothing crossing it.
+- **Captions:** no boxes, no orange theme. Dela Gothic One, 2–3 words, each word pops in with a bounce, white with a black outline and a hard coloured shadow that rotates per phrase (cyan #00E5FF, magenta #FF2D95, lime #B6FF00, sun #FFD600, violet #8C52FF). Key words bigger with a pink→orange→yellow fill. They sit on the lower part of the talking head and never cross the split.
+- **B-roll:** saturated (+32% colour, +10% contrast), slow push on photos. Low-res clips stay in the bottom half (upscaled per the upscale rule).
+- **Transitions:** rotate colour slice (pink/cyan/lime bands sweep), RGB glitch punch-zoom, light streak; a plain cut now and then. Never the same twice in a row.
+- **Sound:** original synthesized SFX on each transition (whoosh / glitch zap / shimmer) and a soft pop on stat pops and the poll, at least 2.5 s apart, under the voice. No stock library sounds.
+- **Graphics:** stat pops (big gradient number + small white label, no box) on the B-roll half for checked numbers only; small credit with a gradient underline; end poll in the same type. Still no big text repeating the captions.
+- **Face:** untouched except the vignette; quick punch-ins with a tiny settle shake on big lines.
+- **Cover:** his/the subject's real photo, cut-out with a white rim and pink/cyan hard shadows over the blurred photo, Dela Gothic headline + gradient number (`projects/indoor-200/cover/make_cover.py`).
+- Setup on a fresh machine: `pip install faster-whisper "opencv-contrib-python-headless<5" "rembg[cpu]"`, Dela Gothic One font (setup.sh), FSRCNN model (setup.sh); fast upscaler `editor/upscale_fsrcnn.py`.
+- The v2 cinematic and Yohan Blake sections below are previous styles; their fact-checking, voice, posting and story rules still apply.
+
+## Default editing method (from Nov 17, 2026): the v2 cinematic style
+**Every TikTok chat uses this style** (owner, Dec 1, 2026: "apply this editing style to all of my TikTok chats"; the first "TikTok editing" chat had kept the Yohan Blake style and switched on Dec 1).
+The owner said viewers called the old edits "regular Claude editing" with "stickers slapping on the screen" and asked to go "higher and more complex". He approved the Gift Bright test (`projects/gift-bright/`, `exports/gift_bright_v2style_test_hq.mp4`) and chose this style for the next video. **Use it for every video unless he asks for the old one.** It overrides the sticker-density and split-screen parts of the Yohan Blake method below; the fact-checking, story-arc, sound and voice rules still apply.
+- **Layout (owner, Nov 17, 2026):** full-screen B-roll, FX shots and cards for the big moments. **Whenever it's back on the talking head, it's a split:** face on top, a high-quality photo or video underneath. No full-screen talking head (the `"face"` segment type exists but isn't used). Sub-1080 footage still stays in the split (AI-upscaled); render FX of it at `"frame": [1080, 960]` in `fx.json`.
+- **FX shots** (`editor/cinefx.py`, driven by a project `fx.json`; each renders a finished 1080×1920 clip used as a `"nograde": true` full segment):
+  - `freeze_pop`: the action freezes, the athlete is cut out with a white outline and glow, the background darkens and drifts, and the name/time sits above or behind them, with a gold sub-line.
+  - `text_behind`: per-frame cutout, so a big title sits behind the moving athlete.
+  - `parallax`: 2.5D push on a photo (athlete layer and background move separately); `subj_scale` < 1 leaves room for a title above the head.
+  - `ramp`: real time into motion-interpolated slow motion.
+  - `map_africa` (or similar maps): countries light up on the spoken word.
+  - `progression`: numbers card (e.g. age 14 → age 15), times count **up**.
+  - Keep titles clear of the head (check a frame); titles go above or behind the subject, never hidden.
+- **No stickers:** no stamp/keyword/board/poll graphics by default (`"graphics": []`).
+- **Captions:** `"caption_style": "cine"`: clean white Montserrat ExtraBold phrases that build word by word; key words (names, places, times, the punchline) in `caption_emph` punch in bigger in Anton gold (`caption_accent` `#FFC83D`). Lower third on full-screen shots, on the seam in the split; `cap_y` per segment moves them off on-screen labels.
+- **Grade:** B-roll gets `broll_grade` (gentle contrast, warm highs, cool shadows, light vignette, **light** grain only: heavy grain turns to mush after TikTok's re-encode). The owner's face is never touched beyond the vignette: no unsharp, no grade (see Face look).
+- **Transitions:** set per segment, mostly hard `cut`s, with a whip, zoom or glitch at act changes. No flash on every full-screen cut (`"flash": false`).
+- **Sound:** the voice is untouched. Only a couple of quiet hits (via `meme_sfx`), on the freeze frames.
+- **Watermarks:** remove burned-in repost text from clips (`delogo`) before using them.
+
+## Previous default editing method: the Yohan Blake edit
 **This is the default way to edit every TikTok from now on.** The owner reconfirmed this on Nov 6, 2026: every TikTok should match the Tebogo vs Lyles edit (`exports/tebogo_lyles_tiktok.mp4`, built in this style) unless he asks for something different.
 - **No neon theme.** The owner rejected the neon look from the 30-second test and Breaking 21 edits: no `neon`/`battery` graphics, no neon caption colors, no per-video "epic" transition or sound overrides. Use the house red/yellow captions and this style's graphics. The owner called `exports/yohan_blake_tiktok.mp4` "perfect" and "probably the best video". Its plan is `projects/yohan-blake/plan.json` and its notes are in `projects/yohan-blake/NOTES.md`. Copy its structure, pacing, graphics and transitions unless the owner asks for something different.
 - **Graphics and transitions:** the owner said both were "on point". Keep the same mix and density:
   - The auto-picked viral transitions, with no per-segment overrides.
-  - A graphic on almost every beat (name tags, keywords, stamps, boards, bars, counters, a poll).
+  - A graphic on almost every beat (keywords, stamps, boards, bars, counters, a poll).
+  - **No name tags.** The owner rejected the red-box `name` graphic (Nov 11, 2026) for every video; `name_tags: false` in `style.json` makes `build.py` skip them. Introduce a person with a `keyword`, the captions, or the `podcast` mic badge for a guest clip.
   - Don't thin them out or swap in new styles without asking.
+- **Footage rights (owner, Nov 12, 2026):** for TikTok edits, use the real footage: broadcast race clips, news packages, interviews and athlete profiles, cut in as B-roll and soundbites. Don't use it in anything made for YouTube; YouTube versions need licensed or the owner's own footage. Credit the sources in `CREDITS.md`.
+  - Where to get it from the cloud session: Dailymotion mirrors a lot of athlete profiles and interviews (search its API, download with yt-dlp), and some news sites embed downloadable video (NBC News, Fox News, ABC13).
+  - YouTube, FloTrack and MileSplit block downloads here. Don't try to get around that; list those clips in `footage_wanted.md` for the owner to drop in Dropbox.
 - **Pull relevant historical media online whenever the owner's footage doesn't cover the story.** That means photos of the athletes, races and moments being discussed. Use it even when he sends B-roll, if a moment he talks about isn't covered. See "When the owner sends only a talking head" below for sources and rules.
 - **Story arc:** build the edit as an argument with a payoff.
-  1. **Hook (0–15 s):** the subject full-screen with a name tag, the claim as a `keyword` ("ALWAYS 2ND TO BOLT?"), a `stamp` on the punchline ("BIGGEST LIE"), and `bubbles` for "what people say online".
+  1. **Hook (0–15 s):** the subject full-screen, the claim as a `keyword` ("ALWAYS 2ND TO BOLT?"), a `stamp` on the punchline ("BIGGEST LIE"), and `bubbles` for "what people say online".
   2. **Context:** what's true about the subject, shown as data (an all-time `board`, a `pin` for where it happened, a `stamp` for the twist, e.g. "NOT A CHAMPIONSHIP").
   3. **Turn:** cut to full-screen on the key fact, with a `data` counter.
-  4. **The real story:** a name tag for each new person, then a `board` listing the evidence, one row landing on each spoken item (`times`).
+  4. **The real story:** each new person introduced in the voice/captions (or a `keyword`), then a `board` listing the evidence, one row landing on each spoken item (`times`).
   5. **Callback:** full-screen with the claim stamped again ("WRONG ERA?" → "LIE").
   6. **Proof:** actual results for each event the owner names (`bars` with real times, the subject's place in the name), with a stamp on each verdict ("4TH PLACE", "4TH AGAIN").
   7. **Ending:** `poll` on the core question ("BORN IN THE WRONG ERA? YES / NO").
@@ -103,8 +169,9 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
 - **Facts on screen:** the owner's claims are backed by real, checked numbers: official times and places, all-time ranks. Never invent data. List every added fact in the project NOTES, and tell the owner where his wording differs from the record.
 - **When the owner sends only a talking head:**
   - Pull B-roll from Wikimedia Commons: freely licensed photos of the athletes and races, ≥2800 px.
+  - Generic scene B-roll (stadiums, passports, cash, indoor tracks) can come from Pexels through `vidiq_find_broll` (1 credit; vertical 1080×1920+ files work full-screen). Avoid Olympic race footage (IOC rights).
     - Search by category and by file name.
-    - Download slowly, because Commons rate-limits.
+    - Download slowly, because Commons rate-limits. When upload.wikimedia.org returns 429, fetch the API's `iiurlwidth=1920` thumb from the Composio workbench and pull it down via `upload_local_file`.
     - Bake in EXIF orientation, and cap photos at 3200 px for render speed.
   - Write `CREDITS.md` (CC BY / CC BY-SA need a caption credit) and tell the owner the caption line.
   - YouTube race footage can't be downloaded from the cloud session (bot check; don't try to get around it). List the official uploads in `footage_wanted.md` so the owner can send them; they'd go in the bottom half.
@@ -132,12 +199,27 @@ This repo holds the editing setup for the owner's TikTok sports/track videos. Th
    - Keep it under about 70 characters so it isn't cut off in the Shorts feed. One emoji at most.
    - No claim the video doesn't back up.
    - Put it at the top of the project's `NOTES.md` and give it to the owner with the finished video.
-8. **Make a 3:4 thumbnail** (1080×1440 JPG, the TikTok profile-grid cover size; the owner said 9:16 was too big) for every video, saved to `exports/thumbnails/<video>_thumb.jpg` and delivered to Dropbox with the video.
-   - Simple and high quality, from real photos only: no AI-generated images, nothing that looks AI.
-   - One or two strong faces or expressions (e.g. the two people in the conflict, top and bottom with the house soft seam), with photos used at native resolution and never enlarged, plus a light contrast/color grade.
-   - Few words, if any: at most one or two in Anton (e.g. "OPOSSUM?").
-   - Check the crops so faces, hands and gestures aren't cut off or covered by the text.
-   - Example: `projects/tebogo-lyles/thumbnail.py`.
+7b. **Send it to the owner's TikTok and Instagram** (set up Nov 12, 2026) through the vidIQ connector, once he approves the video:
+   - **Track videos** (every chat) go to the TikTok account **"Erin Spider Brown"** (`platformAccountId` `_000ssAV0cJxYmcJ0XSxwm8rgS87rI5_tVPx`).
+   - **GTA videos** (the GTA chat) go to TikTok **"6starfiles"** (`_000q3uBIYM4vO1HWm18pq2_3BVJbWI6uGec`). Never mix the two.
+   - **Cover thumbnail on every upload (owner, Nov 12, 2026):** neither upload API takes a cover image, so build the upload copy with `editor/social_cover.sh <export> <thumb.jpg> <out> [bitrate]`. It puts the 9:16 cover as the first 0.1 s, which TikTok and Instagram use as the cover; the audio is copied untouched. Upload that copy, not the bare export.
+   - **Track videos also go to Instagram @e.diamondz as a Trial Reel** (`vidiq_instagram_publish_reel`, account `29211548525143718`, `trialParams.graduationStrategy: "MANUAL"`, so he decides when to share it to followers; no AI label). Instagram takes at most 299 MB and 15 min, so upload a ~5 Mbps copy if the export is bigger.
+   - **YouTube Shorts too (owner, Nov 13, 2026):** every TikTok video also goes to his main YouTube channel **The Erin Brown** (`UCiMHg3V2Q414zFIjb8PyTcg`) as a Short, using **the TikTok cut as-is**, news footage included. He chose this over the stock-only YouTube versions after being told about the copyright-claim risk; this overrides the "not for YouTube" line in Footage rights. Title = the video title + " #Shorts", category 17 (Sports). Ask him the privacy (he chose public for the NIL Short).
+   - **Facebook Page too:** API-posted Instagram reels don't trigger Instagram's auto-share to Facebook, and trial reels go to non-followers only, so every Instagram video is also posted straight to his Facebook Page **E.Diamondz** (id `506309812910570`). vidIQ has no Facebook Page connected; post through the Composio facebook connection (account "Erin EDiamondz Brown") with `FACEBOOK_PUBLISH_PAGE_REEL` (`page_id`, `file_url` = the export's public GitHub LFS/raw URL, `description` = title plus hashtags, `video_state: PUBLISHED`). Before posting, check `FACEBOOK_LIST_PAGE_REELS` for a reel of the same length, so the same video isn't posted twice (another chat had to delete 6 duplicates on Nov 17).
+   - Upload the export with `vidiq_video_upload` (`localFile` for files over 299 MB), then `vidiq_social_post_draft_create`. The caption is the title plus a few hashtags.
+   - Owner's settings: `privacyLevel: PUBLIC_TO_EVERYONE` (**public**; owner, Nov 13, 2026: "make sure when you post the videos on TikTok that they're public and not private"), `allowComment: true`, `musicUsageConfirmed: true` (he accepted TikTok's terms).
+   - **Standing approval (owner, Nov 17, 2026): "post it to TikTok, YouTube Shorts, Instagram trial reels, as well as Facebook. And do that for every TikTok that you create."** Once a video is finished and checked, post it to all four without asking again: TikTok public, YouTube Short public, Instagram trial reel (MANUAL), Facebook Page. Use the title plus hashtags as the caption, and send him the links. If he has asked to review a video first, wait for that.
+   - **Reconfirmed (owner, Nov 24, 2026): "When a video is done, post automatically. You don't have to ask for my permission anymore. Just go ahead and post on all platforms."** Never stop to ask before posting a finished video. Post right away: if vidIQ suggests a later TikTok time for pacing, ignore it and post now (he asked for "right now" when one was scheduled on Nov 18).
+   - Check `vidiq_social_post_status` until it's `completed`.
+8. **Make a cover thumbnail** for every video in the style of the covers the owner currently uses (he sent examples on Nov 10, 2026, and rejected a split close-up and a plain photo with Anton text).
+   - **Format:** 9:16, 1080×1920 JPG, saved to `exports/thumbnails/<video>_thumb.jpg`. Also save a 3:4 grid crop (`_thumb_3x4.jpg`), with everything important inside it. Deliver both to Dropbox with the video.
+   - **Photos (owner, Nov 18, 2026):** official, high-quality photos of the athletes in the story only, e.g. press photos from the news articles (their lead images, at the largest size the site serves) or race photos he sends. **No screen grabs from videos, and never the owner himself.** Make it a designed graphic, not a plain photo.
+   - **Design (owner, Nov 18, 2026: "the font sucks, the coloring sucks… make it eye-catching and high quality"):** magazine-poster layout, typeset in HTML and rendered with Playwright (see `projects/eat-some-food/cover/`). That means a cinematic grade with film grain, a small tracked kicker, a giant condensed headline *behind* the cut-out athlete, a clean skewed red slab for the key fact, and a gold quote line. No clip-art arrows or brush swipes on these.
+   - **Background:** one sharp, full-bleed real photo (no AI images). The subject is cut out (rembg `u2net_human_seg`) and graded punchy, and the background is slightly blurred and darkened.
+   - **Headline:** a big, bold, slanted headline in Montserrat Black: a white line over a yellow-gradient line, black stroke, drop shadow, with a tapered red brush swipe under it (e.g. "THE NEXT / BOLT?", "NO ARMS / NO LIMITS").
+   - **Extras when they help the story:** a circle inset with a white/red ring and glow, a short red label tag, and a curved red arrow with a white outline pointing at the subject.
+   - **Checks:** photos at native resolution, never enlarged. Faces, hands and gestures must not be cut off or covered.
+   - **Example:** `projects/matthew-boling/thumbnail.py`.
 - **Exports too big for GitHub's 100 MB limit at full quality** go through Git LFS (`exports/*_hq.mp4`). Measure SSIM against the master and keep it at 0.98 or higher, rather than squeezing under 100 MB and losing quality.
 
 ## Setup in a fresh session
