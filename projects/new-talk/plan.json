@@ -1,0 +1,653 @@
+{
+ "face": "work/face_tight.mov",
+ "words": "work/words_final.json",
+ "duration": 120.2,
+ "punches": [],
+ "emph": [
+  "johnson",
+  "maddest",
+  "angry",
+  "9.79",
+  "1988",
+  "olympics",
+  "record",
+  "9.9",
+  "9.8",
+  "suspended",
+  "celebrate",
+  "kick",
+  "big",
+  "huge",
+  "biggest",
+  "world",
+  "pinnacle",
+  "bolt",
+  "2008",
+  "2012",
+  "insane",
+  "eight",
+  "six",
+  "failed",
+  "ruined",
+  "two",
+  "caught",
+  "gold",
+  "medal",
+  "better",
+  "talented",
+  "never",
+  "bitter",
+  "forgive",
+  "eternity"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "br/vid_seoul88_cfr.mp4",
+   "ss": 84.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 2.9,
+   "src": "br/img_jamsil_stadium_2022.jpg",
+   "ss": 0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "full": true
+  },
+  {
+   "t": 6.5,
+   "src": "br/vid_pagina12_escandalo_johnson.mp4",
+   "ss": 166,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    470,
+    0,
+    600,
+    533
+   ]
+  },
+  {
+   "t": 9.5,
+   "src": "br/vid_seoul88_cfr.mp4",
+   "ss": 52.5,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 13.1,
+   "src": "br/vid_seoul88_cfr.mp4",
+   "ss": 90.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 17.2,
+   "src": "3d/wrchart.mp4",
+   "ss": 0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 22.7,
+   "src": "br/vid_seoul88_cfr.mp4",
+   "ss": 224.5,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 26.1,
+   "src": "br/vid_pagina12_johnson_heroe_villano.mp4",
+   "ss": 291,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    100,
+    20,
+    562,
+    500
+   ]
+  },
+  {
+   "t": 29.8,
+   "src": "3d/molecule.mp4",
+   "ss": 0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 34.6,
+   "src": "br/vid_seoul88_cfr.mp4",
+   "ss": 290,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 38.7,
+   "src": "br/vid_pagina12_johnson_heroe_villano.mp4",
+   "ss": 297,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    380,
+    20,
+    562,
+    500
+   ]
+  },
+  {
+   "t": 41.2,
+   "src": "br/vid_francetv_record_de_la_honte.mp4",
+   "ss": 19,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    352,
+    0,
+    1215,
+    1080
+   ]
+  },
+  {
+   "t": 43.9,
+   "src": "br/vid_lemonde_lewis_vs_johnson.mp4",
+   "ss": 105,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    300,
+    0,
+    700,
+    622
+   ]
+  },
+  {
+   "t": 46.3,
+   "src": "br/vid_francetv_record_de_la_honte.mp4",
+   "ss": 15,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    420,
+    0,
+    1215,
+    1080
+   ]
+  },
+  {
+   "t": 49.6,
+   "src": "br/vid_seoul88_cfr.mp4",
+   "ss": 73,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 52.7,
+   "src": "br/img_jamsil_stadium_opening_1984.jpg",
+   "ss": 0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "full": true
+  },
+  {
+   "t": 56.7,
+   "src": "br/vid_pagina12_escandalo_johnson.mp4",
+   "ss": 14,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    60,
+    0,
+    600,
+    533
+   ]
+  },
+  {
+   "t": 60.6,
+   "src": "br/img_bolt_lightning_pose_portrait.jpg",
+   "ss": 0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "full": true
+  },
+  {
+   "t": 64.5,
+   "src": "br/vid_bolt_beijing2008_3wr.mp4",
+   "ss": 6,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 65.6,
+   "src": "br/vid_bolt_london2012_963.mp4",
+   "ss": 6.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 68.6,
+   "src": "br/vid_lemonde_lewis_vs_johnson.mp4",
+   "ss": 115,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    380,
+    60,
+    520,
+    462
+   ]
+  },
+  {
+   "t": 72.4,
+   "src": "3d/lanes.mp4",
+   "ss": 0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "full": true
+  },
+  {
+   "t": 77.9,
+   "src": "br/vid_seoul88_cfr.mp4",
+   "ss": 188,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 80.9,
+   "src": "br/vid_seoul88_cfr.mp4",
+   "ss": 46.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 83.1,
+   "src": "br/vid_pagina12_escandalo_johnson.mp4",
+   "ss": 224,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    120,
+    0,
+    600,
+    533
+   ]
+  },
+  {
+   "t": 87.8,
+   "src": "br/vid_pagina12_johnson_heroe_villano.mp4",
+   "ss": 53,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    150,
+    20,
+    562,
+    500
+   ]
+  },
+  {
+   "t": 92.2,
+   "src": "3d/medal.mp4",
+   "ss": 0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 97.3,
+   "src": "br/img_carl_lewis_1984_trials.jpg",
+   "ss": 0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "full": true
+  },
+  {
+   "t": 101.2,
+   "src": "br/vid_pagina12_escandalo_johnson.mp4",
+   "ss": 88,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    330,
+    0,
+    600,
+    533
+   ]
+  },
+  {
+   "t": 103.4,
+   "src": "br/vid_afp_johnson_returns_seoul.mp4",
+   "ss": 10,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    420,
+    0,
+    600,
+    533
+   ]
+  },
+  {
+   "t": 107.4,
+   "src": "br/vid_pagina12_johnson_heroe_villano.mp4",
+   "ss": 72,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "crop": [
+    359,
+    20,
+    562,
+    500
+   ]
+  },
+  {
+   "t": 111.4,
+   "src": "br/vid_seoul88_cfr.mp4",
+   "ss": 183.5,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 114.0,
+   "src": "br/vid_seoul88_cfr.mp4",
+   "ss": 298,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  }
+ ],
+ "stats": [
+  {
+   "t": 14.4,
+   "dur": 2.7,
+   "value": "9.79",
+   "label": "OLYMPIC 100M FINAL \u00b7 SEOUL",
+   "sub": "SEPT 24, 1988 \u00b7 WIND +1.1"
+  },
+  {
+   "t": 26.4,
+   "dur": 3.2,
+   "value": "3 DAYS LATER",
+   "label": "IOC STRIPPED HIS GOLD",
+   "sub": "POSITIVE TEST: STANOZOLOL"
+  },
+  {
+   "t": 61.6,
+   "dur": 2.8,
+   "value": "9.69",
+   "label": "BOLT \u00b7 BEIJING 2008 FINAL",
+   "sub": "WORLD RECORD AT THE TIME"
+  },
+  {
+   "t": 65.6,
+   "dur": 2.6,
+   "value": "9.63",
+   "label": "BOLT \u00b7 LONDON 2012 FINAL",
+   "sub": "OLYMPIC RECORD"
+  },
+  {
+   "t": 81.7,
+   "dur": 2.9,
+   "value": "2 OF 8",
+   "label": "NEVER LINKED TO DOPING",
+   "sub": "CALVIN SMITH \u00b7 ROBSON DA SILVA"
+  },
+  {
+   "t": 98.0,
+   "dur": 3.1,
+   "value": "3 STIMULANTS",
+   "label": "LEWIS \u00b7 POSITIVE AT 1988 TRIALS",
+   "sub": "USOC RULED IT INADVERTENT"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 2.9,
+   "text": "VIDEO: SEOUL 1988 OLYMPIC BROADCAST"
+  },
+  {
+   "t0": 2.9,
+   "t1": 6.5,
+   "text": "PHOTO: JEONG SEOLAH \u00b7 CC0"
+  },
+  {
+   "t0": 6.5,
+   "t1": 9.5,
+   "text": "VIDEO: \"EL ESC\u00c1NDALO BEN JOHNSON\""
+  },
+  {
+   "t0": 9.5,
+   "t1": 13.1,
+   "text": "VIDEO: SEOUL 1988 OLYMPIC BROADCAST"
+  },
+  {
+   "t0": 13.1,
+   "t1": 17.2,
+   "text": "VIDEO: SEOUL 1988 OLYMPIC BROADCAST"
+  },
+  {
+   "t0": 22.7,
+   "t1": 26.1,
+   "text": "VIDEO: SEOUL 1988 OLYMPIC BROADCAST"
+  },
+  {
+   "t0": 26.1,
+   "t1": 29.8,
+   "text": "VIDEO: TVN 24 HORAS (CHILE)"
+  },
+  {
+   "t0": 34.6,
+   "t1": 38.7,
+   "text": "VIDEO: SEOUL 1988 OLYMPIC BROADCAST"
+  },
+  {
+   "t0": 38.7,
+   "t1": 41.2,
+   "text": "VIDEO: TVN 24 HORAS (CHILE)"
+  },
+  {
+   "t0": 41.2,
+   "t1": 43.9,
+   "text": "VIDEO: FRANCE TV SPORT"
+  },
+  {
+   "t0": 43.9,
+   "t1": 46.3,
+   "text": "VIDEO: LE MONDE"
+  },
+  {
+   "t0": 46.3,
+   "t1": 49.6,
+   "text": "VIDEO: KBS VIA FRANCE TV SPORT"
+  },
+  {
+   "t0": 49.6,
+   "t1": 52.7,
+   "text": "VIDEO: SEOUL 1988 OLYMPIC BROADCAST"
+  },
+  {
+   "t0": 52.7,
+   "t1": 56.7,
+   "text": "PHOTO: SEOUL MUSEUM OF HISTORY \u00b7 KOGL"
+  },
+  {
+   "t0": 56.7,
+   "t1": 60.6,
+   "text": "VIDEO: \"EL ESC\u00c1NDALO BEN JOHNSON\""
+  },
+  {
+   "t0": 60.6,
+   "t1": 64.5,
+   "text": "PHOTO: BRUNEL UNIVERSITY \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 64.5,
+   "t1": 65.6,
+   "text": "VIDEO: OLYMPIC BROADCAST"
+  },
+  {
+   "t0": 65.6,
+   "t1": 68.6,
+   "text": "VIDEO: OLYMPIC BROADCAST"
+  },
+  {
+   "t0": 68.6,
+   "t1": 72.4,
+   "text": "VIDEO: LE MONDE"
+  },
+  {
+   "t0": 77.9,
+   "t1": 80.9,
+   "text": "VIDEO: SEOUL 1988 OLYMPIC BROADCAST"
+  },
+  {
+   "t0": 80.9,
+   "t1": 83.1,
+   "text": "VIDEO: SEOUL 1988 OLYMPIC BROADCAST"
+  },
+  {
+   "t0": 83.1,
+   "t1": 87.8,
+   "text": "VIDEO: \"EL ESC\u00c1NDALO BEN JOHNSON\""
+  },
+  {
+   "t0": 87.8,
+   "t1": 92.2,
+   "text": "VIDEO: TVN 24 HORAS (CHILE)"
+  },
+  {
+   "t0": 97.3,
+   "t1": 101.2,
+   "text": "PHOTO: JOE KENNEDY / LA TIMES \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 101.2,
+   "t1": 103.4,
+   "text": "VIDEO: \"EL ESC\u00c1NDALO BEN JOHNSON\""
+  },
+  {
+   "t0": 103.4,
+   "t1": 107.4,
+   "text": "VIDEO: AFP"
+  },
+  {
+   "t0": 107.4,
+   "t1": 111.4,
+   "text": "VIDEO: TVN 24 HORAS (CHILE)"
+  },
+  {
+   "t0": 111.4,
+   "t1": 114.0,
+   "text": "VIDEO: SEOUL 1988 OLYMPIC BROADCAST"
+  }
+ ],
+ "poll": {
+  "t": 114.0,
+  "question": "BEN JOHNSON:|CHEATER OR SCAPEGOAT?",
+  "options": [
+   "CHEATER",
+   "SCAPEGOAT"
+  ]
+ },
+ "output": "out/ben_johnson_future.mp4"
+}
