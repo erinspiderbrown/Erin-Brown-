@@ -1,0 +1,666 @@
+{
+ "face": "work/face_final.mov",
+ "words": "words_final.json",
+ "duration": 173.27,
+ "output": "out/carl_lewis_master.mp4",
+ "emph": [
+  "carl",
+  "lewis",
+  "lewis.",
+  "greatest",
+  "history.",
+  "package",
+  "gold",
+  "medals",
+  "marketing",
+  "tupac",
+  "music",
+  "close.",
+  "cowboys,",
+  "cowboys",
+  "valuable",
+  "franchise",
+  "world.",
+  "google",
+  "football.",
+  "bulls",
+  "jordan",
+  "basketball.",
+  "huge",
+  "million",
+  "dollar",
+  "lifetime",
+  "bread"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 3.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 3.4,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 78.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 7.7,
+   "src": "broll/dm/x60s4ft.mp4",
+   "ss": 30.0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 12.4,
+   "src": "broll/dm/x60s4ft.mp4",
+   "ss": 58.0,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 15.2,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 61.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 17.5,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 216.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 19.7,
+   "src": "broll/r3d/medals_full.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 24.6,
+   "src": "broll/r3d/resume_split.mp4",
+   "ss": 0,
+   "trans": "pixel"
+  },
+  {
+   "t": 29.1,
+   "src": "broll/r3d/goldbars_full.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 36.2,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 78.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 37.4,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 114.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 42.2,
+   "src": "broll/dm/x85fb7o.mp4",
+   "ss": 16.5,
+   "crop": [
+    160,
+    0,
+    960,
+    630
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 45.6,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 66.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 48.1,
+   "src": "broll/dm/x7vkavb.mp4",
+   "ss": 45.0,
+   "crop": [
+    280,
+    60,
+    1000,
+    660
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 51.6,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 120.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 54.8,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 122.5,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 56.8,
+   "src": "broll/dm/x7vkavb.mp4",
+   "ss": 70.0,
+   "crop": [
+    280,
+    60,
+    1000,
+    660
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 60.4,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 114.5,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 64.0,
+   "src": "broll/dm/x60s4ft.mp4",
+   "ss": 141.0,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 67.3,
+   "src": "broll/dm/x60s4ft.mp4",
+   "ss": 252.0,
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 73.1,
+   "src": "broll/dm/x60s4ft.mp4",
+   "ss": 85.0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 75.8,
+   "src": "broll/dm/x85fb7o.mp4",
+   "ss": 20.0,
+   "crop": [
+    160,
+    0,
+    960,
+    630
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 76.8,
+   "src": "broll/r3d/resume_full.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 79.9,
+   "src": "broll/img/knights.jpg",
+   "focus": [
+    0.27,
+    0.4
+   ],
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 83.9,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 216.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 85.1,
+   "src": "broll/dm/x60s4ft.mp4",
+   "ss": 175.0,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 89.2,
+   "src": "broll/dm/x60s4ft.mp4",
+   "ss": 33.0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 90.8,
+   "src": "broll/dm/x60s4ft.mp4",
+   "ss": 116.0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 92.8,
+   "src": "broll/r3d/goldbars_full.mp4",
+   "ss": 1.5,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 99.5,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 228.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 102.3,
+   "src": "broll/dm/x60s4ft.mp4",
+   "ss": 255.0,
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 104.0,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 84.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 107.6,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 55.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 110.6,
+   "src": "broll/r3d/draft_nfl_full.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 114.5,
+   "src": "broll/img/att_inside.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 120.6,
+   "src": "broll/r3d/value_full.mp4",
+   "ss": 0,
+   "trans": "pixel",
+   "full": true
+  },
+  {
+   "t": 132.0,
+   "src": "broll/r3d/draft_nfl_split.mp4",
+   "ss": 1.5,
+   "trans": "holo"
+  },
+  {
+   "t": 136.6,
+   "src": "broll/r3d/draft_nba_full.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 141.6,
+   "src": "broll/img/hakeem_jordan.jpg",
+   "focus": [
+    0.31,
+    0.5
+   ],
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 146.1,
+   "src": "broll/r3d/draft_both_split.mp4",
+   "ss": 0,
+   "trans": "holo"
+  },
+  {
+   "t": 150.5,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 72.5,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 155.0,
+   "src": "broll/dm/x60s4ft.mp4",
+   "ss": 265.0,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 159.3,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 127.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 162.5,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 186.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 165.6,
+   "src": "broll/r3d/medals_full.mp4",
+   "ss": 4.5,
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 168.2,
+   "src": "broll/dm/x9gs6e4.mp4",
+   "ss": 78.0,
+   "crop": [
+    0,
+    300,
+    1080,
+    960
+   ],
+   "trans": "holo"
+  }
+ ],
+ "stats": [
+  {
+   "t": 89.4,
+   "dur": 3.2,
+   "value": "9.86",
+   "label": "100 M WORLD RECORD",
+   "sub": "Tokyo World Championships \u00b7 Aug 25, 1991"
+  },
+  {
+   "t": 104.4,
+   "dur": 3.0,
+   "value": "4 GOLDS",
+   "label": "LA 1984 OLYMPICS",
+   "sub": "100 m \u00b7 200 m \u00b7 long jump \u00b7 4\u00d7100 m"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "text": "Brut \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 3.4,
+   "t1": 7.7,
+   "text": "Brut \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 7.7,
+   "t1": 15.2,
+   "text": "Tokyo 1991 broadcast \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 15.2,
+   "t1": 19.7,
+   "text": "Brut \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 36.2,
+   "t1": 42.2,
+   "text": "Brut \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 42.2,
+   "t1": 45.6,
+   "text": "NBC Palm Springs \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 45.6,
+   "t1": 48.1,
+   "text": "Brut \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 48.1,
+   "t1": 51.6,
+   "text": "The Star \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 51.6,
+   "t1": 56.8,
+   "text": "Brut \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 56.8,
+   "t1": 60.4,
+   "text": "The Star \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 60.4,
+   "t1": 64.0,
+   "text": "Brut \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 64.0,
+   "t1": 75.8,
+   "text": "Tokyo 1991 broadcast \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 75.8,
+   "t1": 76.8,
+   "text": "NBC Palm Springs \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 79.9,
+   "t1": 83.9,
+   "text": "Photo: SSG Charles Brock, U.S. Army \u00b7 public domain"
+  },
+  {
+   "t0": 83.9,
+   "t1": 85.1,
+   "text": "Brut \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 85.1,
+   "t1": 92.8,
+   "text": "Tokyo 1991 broadcast \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 99.5,
+   "t1": 102.3,
+   "text": "Brut \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 102.3,
+   "t1": 104.0,
+   "text": "Tokyo 1991 broadcast \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 104.0,
+   "t1": 107.6,
+   "text": "Brut \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 107.6,
+   "t1": 110.6,
+   "text": "Brut \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 114.5,
+   "t1": 120.6,
+   "text": "Photo: EvanTech10 \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 141.6,
+   "t1": 146.1,
+   "text": "Photo: United Press International \u00b7 public domain"
+  },
+  {
+   "t0": 150.5,
+   "t1": 155.0,
+   "text": "Brut \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 155.0,
+   "t1": 159.3,
+   "text": "Tokyo 1991 broadcast \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 159.3,
+   "t1": 162.5,
+   "text": "Brut \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 162.5,
+   "t1": 165.6,
+   "text": "Brut \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 168.2,
+   "t1": 173.27,
+   "text": "Brut \u00b7 via Dailymotion"
+  }
+ ],
+ "poll": {
+  "t": 168.4,
+  "question": "GREATEST EVER?|LEWIS OR BOLT?",
+  "options": [
+   "LEWIS",
+   "BOLT"
+  ]
+ }
+}

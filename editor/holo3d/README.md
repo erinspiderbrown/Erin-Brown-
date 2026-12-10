@@ -30,3 +30,10 @@ Serve the root with `python3 -m http.server 8765 --bind 127.0.0.1`.
 | `days` | Grid of days |
 | `gauge` | Effort dial |
 | `timeline` | Week 0 → week 4 |
+| `medals` | Nine Olympic gold medals popping in, grouped by Games (Carl Lewis video) |
+| `goldbars` | Most Olympic track & field golds, 3D bars with "TIED" |
+| `draft` | 1984 NFL / NBA draft cards (`only`: `nfl`/`nba`; `note`, `noteAt`) |
+| `value` | Franchise values (Forbes 2026) |
+| `resume` | Four career-number pillars |
+
+Full-screen scenes can set `vo` (a view offset in px) to lift the content clear of the FUTURE caption band at y≈1480. `fitD(w, h)` gives the camera distance that fits a w×h world box in the frame.
