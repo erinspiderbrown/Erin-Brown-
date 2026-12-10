@@ -12,7 +12,7 @@ plan keys:
   face        1080x960 talking-head video (A-roll incl. any inserts), 30 fps; its audio is the voice
   words       [{w,s,e}] caption words on the A-roll timeline;  emph: [lowercase key words]
   duration    seconds
-  shots       [{t, src, ss=0, focus=[.5,.4], trans='slice'|'glitch'|'streak'|'cut'}]  bottom-half B-roll (image or video)
+  shots       [{t, src, ss=0, focus=[.5,.4], trans='scan'|'pixel'|'holo'|'cut', full, crop, nograde}]  (nograde: skip the B-roll grade, for rendered graphics)  bottom-half B-roll (image or video)
   top_over    [{t0, t1, src, ss=0, focus}]  replace the TOP half (e.g. a guest/announcer insert shows the race there)
   punches     [t, ...]  quick punch-in + settle shake on the face
   stats       [{t, dur, value, label, sub}]  big number pop on the bottom half (checked facts only)
@@ -158,14 +158,15 @@ def main(pp):
         hh = H if s.get('full') else BH
         if src.lower().endswith(IMG):
             key = (src, hh, tuple(s.get('focus', (.5, .4))))
-            if key not in photos: photos[key] = vivid(cover(Image.open(src).convert('RGB'), W, hh, *s.get('focus', (.5, .4))))
+            if key not in photos:
+                ph = cover(Image.open(src).convert('RGB'), W, hh, *s.get('focus', (.5, .4))); photos[key] = ph if s.get('nograde') else vivid(ph)
             im = photos[key]; z = 1 + .07 * min(1, max(0, (t - s['t']) / max(.1, t1 - s['t'])))
             cw, ch = int(W / z), int(hh / z)
             return im.crop(((W - cw) // 2, (hh - ch) // 2, (W - cw) // 2 + cw, (hh - ch) // 2 + ch)).resize((W, hh), Image.BILINEAR)
         if k not in streams:
             if s.get('crop'):   # pre-crop [x,y,w,h] of the source (e.g. drop burned-in captions) before cover-scaling
                 x_, y_, w_, h_ = s['crop']; streams[k] = Stream(src, s.get('ss', 0), W, hh, (.5, .5), vf_pre=f'crop={w_}:{h_}:{x_}:{y_}')
-            else: streams[k] = Stream(src, s.get('ss', 0), W, hh, s.get('focus', (.5, .4)))
+            else: streams[k] = Stream(src, s.get('ss', 0), W, hh, s.get('focus', (.5, .4)), grade=not s.get('nograde'))
         st = streams[k]
         if t >= s['t'] or st.last is None: return st.next()
         return st.last
