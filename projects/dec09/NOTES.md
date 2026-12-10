@@ -29,3 +29,10 @@ B-roll: Batten Athletics / @marlinsxctf graphics, European Athletics (Zurich 201
 ## B-roll notes
 - Generic race footage is women's (Zurich 2014 4×400, Erfurt 2025 800) used as atmosphere for a men's story; watermarks/score boxes cropped out.
 - vidIQ B-roll search was out of credits and Wikimedia Commons was rate-limited, so no other high-res photos were added.
+
+## Posted (Dec 10, 2026)
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7717509758072130847
+- YouTube Short: https://www.youtube.com/watch?v=xazSUqANEfI
+- Instagram trial reel: https://www.instagram.com/reel/DgwLENygjcf/
+- Facebook Page reel: video_id 1995863368051441
+- Dropbox: /TikTok Exports/batten_4x4.mp4 + covers (content_hash verified)
