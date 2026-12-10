@@ -53,5 +53,13 @@
 - **"Million dollar checks for a race in the 80s" / "lifetime deals":** no checked figures, so no numbers on screen.
 - **The drafts:** Lewis himself called them "ceremonial picks", and the Bulls pick was in the 10th round. The video says "drafted", which is true.
 
-## Delivery
-(filled in after posting)
+## Delivery (Dec 10, 2026)
+- **Exports:** `exports/carl_lewis_tiktok_hq.mp4` (2:53, CRF 16, SSIM 0.991 vs the master, −14.1 LUFS) and `exports/carl_lewis_social.mp4` (cover as the first frame).
+- **Covers:** `exports/thumbnails/carl_lewis_thumb.jpg` (3:4) and `carl_lewis_thumb_916.jpg` (9:16).
+- **YouTube Short:** https://www.youtube.com/watch?v=pe8GLeUiROY
+- **Instagram trial reel** (SS_PERFORMANCE): https://www.instagram.com/reel/DgwO2sDBBpz/
+- **Facebook Page reel:** https://www.facebook.com/reel/1936523110564037/ (copyright check clear; still processing at the time of writing)
+- **TikTok:** delivered by vidIQ; no post URL returned.
+- **Dropbox `/TikTok Exports/`:**
+  - Both covers saved, `content_hash` verified.
+  - The video failed: DROPBOX_SAVE_URL returns `invalid_url` for the GitHub LFS URL and for a Google Cloud Storage URL alike (the same failure as on the hamstring video).
