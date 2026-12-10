@@ -21,3 +21,11 @@
 - "Buff guys never amount to anything": opinion. Exceptions: Usain Bolt (listed 207 lb, 6'5") and Fred Kerley (205 lb) are heavy but tall.
 - "150 pounds, 5'10"": the owner's target build, not a stat. Van Niekerk (154 lb, 6'0") is the closest elite example in the chart.
 - No figure was found for Gout Gout that sources agree on, so he's left off the chart.
+
+## Delivered (Dec 10, 2026)
+- Export: `exports/elastic_sprinters_tiktok_hq.mp4` (114.1 s, 1080×1920/30, SSIM 0.991 vs master, −14.0 LUFS, −2.2 dBFS peak). Upload copy with cover: `exports/elastic_sprinters_upload_hq.mp4`.
+- Dropbox `/TikTok Exports/`: video, thumb, 3:4 thumb; content_hash verified (3f37bea1…c40d, 32173df9…1141, 521d2b34…dcd9). The video went through an upload session: DROPBOX_SAVE_URL returned `invalid_url` for every video link today.
+- YouTube Short: https://www.youtube.com/watch?v=rnKPwURQOYs
+- Facebook Page reel: video_id 1705277338002994
+- TikTok (public): https://www.tiktok.com/@erinspiderbrown/video/7717514684307344670
+- Instagram trial reel (MANUAL): https://www.instagram.com/reel/DgwNSxjqngJ/
