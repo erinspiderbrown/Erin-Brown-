@@ -21,3 +21,5 @@ projects/*/3d/*.ttf
 projects/*/3d/*.mp4
 projects/new-talk/src/
 projects/new-talk/work/*.mov
+projects/bolt-super-spikes/vo/raw_*
+projects/bolt-super-spikes/cover/bolt_cut2.png

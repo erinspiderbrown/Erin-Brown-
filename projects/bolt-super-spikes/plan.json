@@ -1,0 +1,939 @@
+{
+ "face": "work/top.mov",
+ "words": "work/words_final.json",
+ "duration": 342.91,
+ "punches": [],
+ "emph": [
+  "9.58",
+  "9.42",
+  "9.52",
+  "9.51",
+  "9.54",
+  "9.75",
+  "9.79",
+  "9.5",
+  "12.27",
+  "41",
+  ".146",
+  "4.64",
+  ".81",
+  "20",
+  "49",
+  "19",
+  "five",
+  "hamstring",
+  "hamstrings",
+  "bolt",
+  "bolt's",
+  "puma",
+  "foam",
+  "carbon",
+  "prime",
+  "12.09",
+  "45.80",
+  "2017",
+  "faster",
+  "weaker",
+  "hurt",
+  "hundredths",
+  "ghost"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "../new-talk/br/img_bolt_lightning_pose_portrait.jpg",
+   "full": true,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 3.2,
+   "src": "br/vid_p12_lyles_100m_paris.mp4",
+   "ss": 1.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1920,
+    1010
+   ]
+  },
+  {
+   "t": 9.0,
+   "src": "br/vid_p12_lyles_100m_paris.mp4",
+   "ss": 88.8,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1920,
+    1010
+   ]
+  },
+  {
+   "t": 14.4,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 0.2,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "t": 18.5,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 47.2,
+   "trans": "cut",
+   "focus": [
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "t": 21.0,
+   "src": "br/vid_puma_bolt_gowild_vertical.mp4",
+   "ss": 5.2,
+   "full": true,
+   "trans": "holo"
+  },
+  {
+   "t": 24.6,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 52.2,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "t": 27.6,
+   "src": "br/vid_seville_silesia_2026.mp4",
+   "ss": 123.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 33.63,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 100.0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 39.38,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 50.5,
+   "trans": "cut",
+   "focus": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "t": 44.5,
+   "src": "br/vid_puma_bolt_train_ad_clean.mp4",
+   "ss": 4.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "t": 49.5,
+   "src": "../new-talk/br/vid_bolt_958_berlin.mp4",
+   "ss": 16.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 56.2,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 56.2,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 61.0,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 0.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.65
+   ]
+  },
+  {
+   "t": 66.4,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 109.0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 70.4,
+   "src": "br/vid_ceylon_wch2025_100m_final.mp4",
+   "ss": 262.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 75.81,
+   "src": "../new-talk/br/vid_bolt_958_berlin.mp4",
+   "ss": 14.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 86.0,
+   "src": "../new-talk/br/vid_bolt_958_berlin.mp4",
+   "ss": 36.5,
+   "trans": "cut",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "t": 90.0,
+   "src": "../new-talk/br/vid_bolt_london2012_963.mp4",
+   "ss": 2.0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 95.0,
+   "src": "../new-talk/br/img_bolt_london2012_wide.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 100.0,
+   "src": "../new-talk/br/vid_bolt_958_berlin.mp4",
+   "ss": 21.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 103.97,
+   "src": "br/vid_puma_bolt_gowild_vertical.mp4",
+   "ss": 13.0,
+   "full": true,
+   "trans": "scan"
+  },
+  {
+   "t": 107.6,
+   "src": "br/vid_seville_silesia_2026.mp4",
+   "ss": 123.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 113.0,
+   "src": "br/vid_p12_lyles_100m_paris.mp4",
+   "ss": 0.5,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1920,
+    1010
+   ]
+  },
+  {
+   "t": 119.0,
+   "src": "br/vid_ceylon_wch2025_100m_final.mp4",
+   "ss": 291.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 125.0,
+   "src": "br/vid_seville_silesia_2026.mp4",
+   "ss": 229.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 131.0,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 51.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 136.5,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 108.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 142.74,
+   "src": "../new-talk/br/vid_bolt_958_berlin.mp4",
+   "ss": 36.5,
+   "trans": "cut",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "t": 148.0,
+   "src": "../new-talk/br/img_bolt_2012_brussels_portrait.jpg",
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t": 154.0,
+   "src": "../new-talk/br/img_bolt_beijing2008_finish.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 161.69,
+   "src": "br/vid_puma_bolt_gowild_vertical.mp4",
+   "ss": 0.0,
+   "full": true,
+   "trans": "holo"
+  },
+  {
+   "t": 164.8,
+   "src": "br/vid_puma_bolt_train_ad_clean.mp4",
+   "ss": 6.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 169.5,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 47.2,
+   "trans": "cut",
+   "focus": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "t": 175.0,
+   "src": "../new-talk/br/img_bolt_london2012_portrait.jpg",
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t": 181.4,
+   "src": "br/vid_puma_bolt_gowild_vertical.mp4",
+   "ss": 6.2,
+   "full": true,
+   "trans": "scan"
+  },
+  {
+   "t": 185.0,
+   "src": "../new-talk/br/img_bolt_2012_lausanne_finish.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 189.68,
+   "src": "br/vid_p12_lyles_100m_paris.mp4",
+   "ss": 101.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1920,
+    1010
+   ]
+  },
+  {
+   "t": 196.0,
+   "src": "br/vid_ptv_thompson_silesia.mp4",
+   "ss": 43.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 201.5,
+   "src": "br/vid_p12_lyles_100m_paris.mp4",
+   "ss": 152.0,
+   "trans": "pixel",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1920,
+    1010
+   ]
+  },
+  {
+   "t": 207.0,
+   "src": "br/vid_seville_silesia_2026.mp4",
+   "ss": 210.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 213.0,
+   "src": "br/vid_ceylon_wch2025_100m_final.mp4",
+   "ss": 303.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 219.0,
+   "src": "br/vid_seville_silesia_2026.mp4",
+   "ss": 130.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 225.0,
+   "src": "br/vid_ceylon_wch2025_100m_final.mp4",
+   "ss": 370.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 230.72,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 0.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.65
+   ]
+  },
+  {
+   "t": 237.72,
+   "src": "3d/ghost.mp4",
+   "ss": 0.0,
+   "full": true,
+   "trans": "scan",
+   "nograde": true
+  },
+  {
+   "t": 267.96,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 0.2,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.7
+   ]
+  },
+  {
+   "t": 274.0,
+   "src": "br/vid_puma_bolt_train_ad_clean.mp4",
+   "ss": 9.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "t": 279.0,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 109.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "t": 284.5,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 12.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 290.0,
+   "src": "br/vid_f24_hitech_shoes.mp4",
+   "ss": 36.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 296.2,
+   "src": "br/vid_ceylon_wch2025_100m_final.mp4",
+   "ss": 345.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 299.45,
+   "src": "../new-talk/br/img_bolt_beijing2008_celebration.jpg",
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t": 300.4,
+   "src": "br/vid_i24_bolt_injury_london2017.mp4",
+   "ss": 22.4,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1920,
+    860
+   ]
+  },
+  {
+   "t": 305.0,
+   "src": "br/vid_i24_bolt_injury_london2017.mp4",
+   "ss": 35.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "crop": [
+    0,
+    0,
+    1920,
+    860
+   ]
+  },
+  {
+   "t": 310.0,
+   "src": "br/vid_puma_bolt_train_ad_clean.mp4",
+   "ss": 18.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 316.31,
+   "src": "br/vid_seville_silesia_2026.mp4",
+   "ss": 152.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 321.0,
+   "src": "br/vid_puma_bolt_gowild_vertical.mp4",
+   "ss": 14.0,
+   "full": true,
+   "trans": "scan"
+  },
+  {
+   "t": 325.0,
+   "src": "br/vid_p12_lyles_100m_paris.mp4",
+   "ss": 1.0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1920,
+    1010
+   ]
+  },
+  {
+   "t": 331.0,
+   "src": "../new-talk/br/img_bolt_lightning_pose_portrait.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  }
+ ],
+ "stats": [
+  {
+   "t": 73.4,
+   "dur": 2.8,
+   "value": "20 MM",
+   "label": "MAX SOLE \u00b7 SPRINT SPIKES",
+   "sub": "WORLD ATHLETICS RULE \u00b7 JULY 2020"
+  },
+  {
+   "t": 304.846,
+   "dur": 3.2,
+   "value": "LONDON 2017",
+   "label": "BOLT\u2019S LAST RACE \u00b7 4\u00d7100M FINAL",
+   "sub": "PULLED UP \u00b7 HAMSTRING"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 3.2,
+   "text": "PHOTO: BRUNEL UNIVERSITY \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 3.2,
+   "t1": 14.4,
+   "text": "VIDEO: PARIS 2024 \u00b7 CLARO SPORTS / P\u00c1GINA12"
+  },
+  {
+   "t0": 14.4,
+   "t1": 21.0,
+   "text": "VIDEO: FRANCE 24"
+  },
+  {
+   "t0": 21.0,
+   "t1": 24.6,
+   "text": "VIDEO: PUMA \u00b7 GO WILD"
+  },
+  {
+   "t0": 24.6,
+   "t1": 27.6,
+   "text": "VIDEO: FRANCE 24"
+  },
+  {
+   "t0": 27.6,
+   "t1": 33.63,
+   "text": "VIDEO: SILESIA DL 2026 \u00b7 DIAMOND LEAGUE FEED"
+  },
+  {
+   "t0": 33.63,
+   "t1": 44.5,
+   "text": "VIDEO: FRANCE 24"
+  },
+  {
+   "t0": 44.5,
+   "t1": 49.5,
+   "text": "VIDEO: PUMA \u00b7 TRAIN AD 2015"
+  },
+  {
+   "t0": 49.5,
+   "t1": 56.2,
+   "text": "VIDEO: BERLIN 2009 \u00b7 SPORTS.FR"
+  },
+  {
+   "t0": 56.2,
+   "t1": 70.4,
+   "text": "VIDEO: FRANCE 24"
+  },
+  {
+   "t0": 70.4,
+   "t1": 75.81,
+   "text": "VIDEO: TOKYO 2025 WORLDS BROADCAST"
+  },
+  {
+   "t0": 75.81,
+   "t1": 90.0,
+   "text": "VIDEO: BERLIN 2009 \u00b7 SPORTS.FR"
+  },
+  {
+   "t0": 90.0,
+   "t1": 95.0,
+   "text": "VIDEO: LONDON 2012 OLYMPIC BROADCAST"
+  },
+  {
+   "t0": 95.0,
+   "t1": 100.0,
+   "text": "PHOTO: TAB59 \u00b7 CC BY-SA 2.0"
+  },
+  {
+   "t0": 100.0,
+   "t1": 103.97,
+   "text": "VIDEO: BERLIN 2009 \u00b7 SPORTS.FR"
+  },
+  {
+   "t0": 103.97,
+   "t1": 107.6,
+   "text": "VIDEO: PUMA \u00b7 GO WILD"
+  },
+  {
+   "t0": 107.6,
+   "t1": 113.0,
+   "text": "VIDEO: SILESIA DL 2026 \u00b7 DIAMOND LEAGUE FEED"
+  },
+  {
+   "t0": 113.0,
+   "t1": 119.0,
+   "text": "VIDEO: PARIS 2024 \u00b7 CLARO SPORTS / P\u00c1GINA12"
+  },
+  {
+   "t0": 119.0,
+   "t1": 125.0,
+   "text": "VIDEO: TOKYO 2025 WORLDS BROADCAST"
+  },
+  {
+   "t0": 125.0,
+   "t1": 131.0,
+   "text": "VIDEO: SILESIA DL 2026 \u00b7 DIAMOND LEAGUE FEED"
+  },
+  {
+   "t0": 131.0,
+   "t1": 142.74,
+   "text": "VIDEO: FRANCE 24"
+  },
+  {
+   "t0": 142.74,
+   "t1": 148.0,
+   "text": "VIDEO: BERLIN 2009 \u00b7 SPORTS.FR"
+  },
+  {
+   "t0": 148.0,
+   "t1": 154.0,
+   "text": "PHOTO: ARIAN ZWEGERS \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 154.0,
+   "t1": 161.69,
+   "text": "PHOTO: BOB DENARO \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 161.69,
+   "t1": 164.8,
+   "text": "VIDEO: PUMA \u00b7 GO WILD"
+  },
+  {
+   "t0": 164.8,
+   "t1": 169.5,
+   "text": "VIDEO: PUMA \u00b7 TRAIN AD 2015"
+  },
+  {
+   "t0": 169.5,
+   "t1": 175.0,
+   "text": "VIDEO: FRANCE 24"
+  },
+  {
+   "t0": 175.0,
+   "t1": 181.4,
+   "text": "PHOTO: NICK WEBB \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 181.4,
+   "t1": 185.0,
+   "text": "VIDEO: PUMA \u00b7 GO WILD"
+  },
+  {
+   "t0": 185.0,
+   "t1": 189.68,
+   "text": "PHOTO: LUDOVIC P\u00c9RON \u00b7 CC BY-SA 3.0"
+  },
+  {
+   "t0": 189.68,
+   "t1": 196.0,
+   "text": "VIDEO: PARIS 2024 \u00b7 CLARO SPORTS / P\u00c1GINA12"
+  },
+  {
+   "t0": 196.0,
+   "t1": 201.5,
+   "text": "VIDEO: PTV PHILIPPINES"
+  },
+  {
+   "t0": 201.5,
+   "t1": 207.0,
+   "text": "VIDEO: PARIS 2024 \u00b7 CLARO SPORTS / P\u00c1GINA12"
+  },
+  {
+   "t0": 207.0,
+   "t1": 213.0,
+   "text": "VIDEO: SILESIA DL 2026 \u00b7 DIAMOND LEAGUE FEED"
+  },
+  {
+   "t0": 213.0,
+   "t1": 219.0,
+   "text": "VIDEO: TOKYO 2025 WORLDS BROADCAST"
+  },
+  {
+   "t0": 219.0,
+   "t1": 225.0,
+   "text": "VIDEO: SILESIA DL 2026 \u00b7 DIAMOND LEAGUE FEED"
+  },
+  {
+   "t0": 225.0,
+   "t1": 230.72,
+   "text": "VIDEO: TOKYO 2025 WORLDS BROADCAST"
+  },
+  {
+   "t0": 230.72,
+   "t1": 237.72,
+   "text": "VIDEO: FRANCE 24"
+  },
+  {
+   "t0": 267.96,
+   "t1": 274.0,
+   "text": "VIDEO: FRANCE 24"
+  },
+  {
+   "t0": 274.0,
+   "t1": 279.0,
+   "text": "VIDEO: PUMA \u00b7 TRAIN AD 2015"
+  },
+  {
+   "t0": 279.0,
+   "t1": 296.2,
+   "text": "VIDEO: FRANCE 24"
+  },
+  {
+   "t0": 296.2,
+   "t1": 299.45,
+   "text": "VIDEO: TOKYO 2025 WORLDS BROADCAST"
+  },
+  {
+   "t0": 299.45,
+   "t1": 300.4,
+   "text": "PHOTO: RICHARD GILES \u00b7 CC BY-SA 2.0"
+  },
+  {
+   "t0": 300.4,
+   "t1": 310.0,
+   "text": "VIDEO: I24NEWS \u00b7 LONDON 2017"
+  },
+  {
+   "t0": 310.0,
+   "t1": 316.31,
+   "text": "VIDEO: PUMA \u00b7 TRAIN AD 2015"
+  },
+  {
+   "t0": 316.31,
+   "t1": 321.0,
+   "text": "VIDEO: SILESIA DL 2026 \u00b7 DIAMOND LEAGUE FEED"
+  },
+  {
+   "t0": 321.0,
+   "t1": 325.0,
+   "text": "VIDEO: PUMA \u00b7 GO WILD"
+  },
+  {
+   "t0": 325.0,
+   "t1": 331.0,
+   "text": "VIDEO: PARIS 2024 \u00b7 CLARO SPORTS / P\u00c1GINA12"
+  },
+  {
+   "t0": 331.0,
+   "t1": 342.91,
+   "text": "PHOTO: BRUNEL UNIVERSITY \u00b7 CC BY 2.0"
+  }
+ ],
+ "poll": {
+  "t": 335.81,
+  "question": "PRIME BOLT IN SUPER SPIKES:|UNDER 9.50?",
+  "options": [
+   "YES",
+   "NO"
+  ]
+ },
+ "output": "out/bolt_super_spikes_future.mp4"
+}
