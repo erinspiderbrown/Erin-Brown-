@@ -695,10 +695,11 @@
   },
   {
    "t": 257.58,
-   "src": "broll/cards/comments_shatter.mp4",
+   "src": "broll/cards/comments_shatter_full.mp4",
    "ss": 0,
    "trans": "holo",
-   "nograde": true
+   "nograde": true,
+   "full": true
   },
   {
    "t": 272.8,
