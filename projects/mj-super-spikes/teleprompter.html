@@ -1,0 +1,148 @@
+<title>Michael Johnson Script</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+:root{
+  --bg:#0b0d10; --panel:#14171c; --line:#262b33; --fg:#f3f1ec; --muted:#9aa1ab; --accent:#ffc83d; --guide:rgba(255,200,61,.14);
+  --read:"Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ui:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --size:44px;
+  color-scheme:dark;
+}
+html,body{height:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--ui);display:flex;flex-direction:column;overflow:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--panel);z-index:10}
+header{background:var(--panel);border-bottom:1px solid var(--line);padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:8px}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top h1{font-size:15px;margin:0;letter-spacing:.06em;text-transform:uppercase;font-weight:700}
+.top h1 b{color:var(--accent)}
+.meta{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}
+.chip{flex:0 0 auto;font:600 13px var(--ui);color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:999px;padding:6px 11px;cursor:pointer;white-space:nowrap}
+.chip[aria-current="true"]{color:var(--bg);background:var(--accent);border-color:var(--accent)}
+.chip.done::after{content:" ✓";color:var(--accent)}
+.chip[aria-current="true"].done::after{color:var(--bg)}
+button:focus-visible,.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main{flex:1;min-height:0;overflow-y:auto;position:relative;scroll-behavior:auto}
+.col{max-width:34ch;margin:0 auto;padding-block:30vh 60vh;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));font-family:var(--read);font-size:var(--size);line-height:1.42}
+.col .label{font:700 14px var(--ui);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:.6em}
+.col .file{font:500 13px var(--ui);color:var(--muted);margin-bottom:1.4em;letter-spacing:.02em}
+.col p{margin:0 0 .9em;text-wrap:pretty}
+.guide{position:fixed;left:0;right:0;top:38%;height:calc(var(--size)*1.5);background:var(--guide);border-block:1px solid rgba(255,200,61,.35);pointer-events:none;z-index:1}
+.help{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:1.2em;font:400 15px/1.5 var(--ui);color:var(--muted)}
+.help strong{color:var(--fg)}
+.help ul{margin:.4em 0 0;padding-left:1.1em}
+footer{background:var(--panel);border-top:1px solid var(--line);padding-top:10px;padding-bottom:calc(10px + env(safe-area-inset-bottom,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap}
+footer button{font:700 15px var(--ui);color:var(--fg);background:#1c2027;border:1px solid var(--line);border-radius:10px;padding:10px 14px;cursor:pointer;min-width:44px}
+footer button.go{background:var(--accent);border-color:var(--accent);color:#14100b;min-width:110px}
+.grp{display:flex;align-items:center;gap:6px}
+.grp span{color:var(--muted);font-size:12px;letter-spacing:.06em;text-transform:uppercase;min-width:52px;text-align:center;font-variant-numeric:tabular-nums}
+footer button.rec{background:#c8102e;border-color:#c8102e;color:#fff;min-width:120px}
+#takes{background:var(--panel);border-top:1px solid var(--line);padding:8px max(16px,env(safe-area-inset-left,0px));display:flex;gap:8px;align-items:center;flex-wrap:wrap;font:500 13px var(--ui);color:var(--muted);max-height:30vh;overflow:auto}
+#takes .take{display:flex;align-items:center;gap:6px;background:#1c2027;border:1px solid var(--line);border-radius:10px;padding:4px 8px}
+#takes audio{height:30px;max-width:200px}
+#takes button{font:600 12px var(--ui);color:var(--fg);background:transparent;border:1px solid var(--line);border-radius:8px;padding:4px 8px;cursor:pointer}
+#status{color:var(--fg)}
+@media (max-width:520px){:root{--size:32px}.guide{top:34%}}
+</style>
+
+<header>
+  <div class="top"><h1>Michael Johnson · <b>In Super Spikes</b></h1><span class="meta" id="meta"></span></div>
+  <nav class="chips" id="chips" aria-label="Script parts"></nav>
+</header>
+<div class="guide" aria-hidden="true"></div>
+<main id="main"><div class="col" id="col"></div></main>
+<div id="takes" aria-live="polite"><span id="status">Takes for this part show up here.</span></div>
+<footer>
+  <button id="prev" aria-label="Previous part">◀</button>
+  <div class="grp"><button id="slower" aria-label="Scroll slower">−</button><span id="spd">Speed 3</span><button id="faster" aria-label="Scroll faster">+</button></div>
+  <button id="rec" class="rec">⬆ Add take</button><input id="pick" type="file" accept="audio/*,.m4a,.mp4,.webm,video/mp4,video/webm,video/quicktime,.mov" hidden>
+  <button id="play" class="go">▶ Scroll</button>
+  <div class="grp"><button id="smaller" aria-label="Smaller text">A−</button><span id="sz">Text</span><button id="bigger" aria-label="Bigger text">A+</button></div>
+  <button id="next" aria-label="Next part">▶</button>
+</footer>
+<script>
+const SECS = [{"title": "Hook", "paras": ["If prime Michael Johnson had the super spikes these guys are wearing right now, he might own the 200 world record over Usain Bolt, and he might be the first man ever to run under 43 seconds in the 400. And I know that sounds crazy, but I ran the numbers and y'all gonna see.", "Now mind you, Michael Johnson ran 19.32 in 1996. That's thirty years ago. And it took twenty-six years and the best shoes ever made for an American to beat it, and Noah Lyles only beat it by one hundredth. One. The clock literally said 19.32 first and then it switched to 19.31. And who was standing right there on the track commentating for the BBC? Michael Johnson."], "n": 1}, {"title": "Who He Was 1", "paras": ["Now for the young people that don't know, Michael Johnson ran different from everybody. He ran straight up, like a board, short quick steps, no big knee drive like they teach you. Coaches would tell you that's wrong. And he went out and broke the 200 world record twice in five weeks.", "At the Olympic trials in Atlanta he ran 19.66 and broke the world record. Then he came back to the same track at the Olympics and ran 19.32. He took a third of a second off the world record, which is unheard of. People be fighting over hundredths. He took thirty-four hundredths. And his second 100 meters in that race was 9.20. Nine-two. And he did it in gold spikes that Nike said weighed about three ounces. And he pulled his hamstring doing it, and he had to miss the four-by-four."], "n": 2}, {"title": "Who He Was 2", "paras": ["And then in 1999 at Worlds in Seville, he ran 43.18 in the 400 and broke Butch Reynolds' world record that been sitting there for eleven years. 21.22 at the 200, and he still came home in 11.52. And he was 31 years old. Thirty-one."], "n": 3}, {"title": "What The Shoes Actually Do 1", "paras": ["Now let's talk about these spikes, because people act like they magic. I run in them, I've ran sub 46 in the 400 in them, so I know the feeling. It's foam and a carbon plate and you feel like you bouncing. But what does the data say?", "So scientists took the top 100 guys in every sprint event and compared the times from before the super spikes came out to after. In the men's 200, the times dropped about half a percent. And for the top 20 guys, almost one percent."], "n": 4}, {"title": "What The Shoes Actually Do 2", "paras": ["So I took Michael Johnson's 19.32 and I gave him that. Half a percent puts him around 19.22. That's the third fastest time ever, faster than Lyles. And if you give him the top 20 number, the one percent, he runs 19.14. That's faster than Bolt's 19.19. Now I'm not saying that's what he would have ran, that's just math. But think about it. A guy running straight up, in 1996, on a track from 1996, running 19.32, and you hand him today's shoes? I don't know, man."], "n": 5}, {"title": "The 400 Twist 1", "paras": ["Now here's the part that surprised me. Remember that same study? In the men's 400, they couldn't find a real difference. The 200 got faster, the 100 got faster, the women got way faster. The men's 400? Basically nothing.", "And look at the results. Super spikes been out since about 2020. That's six seasons. And nobody in super spikes has ran faster than Michael Johnson ran in 1999. Nobody. The fastest anybody done it this year was 43.38, Samuel Ogazi at NCAAs, and then Kebinatshipi ran 43.39 in Budapest. That's still two tenths behind a man who ran it twenty-seven years ago in some gold shoes."], "n": 6}, {"title": "The 400 Twist 2", "paras": ["The only person faster than him ever is Wayde van Niekerk with 43.03, and that was 2016, before the super spikes even came out.", "So, would the shoes help Michael Johnson in the 400? If you give him the same half a percent as the 200, he runs 42.9-something. First man under 43. But if the study is right and the 400 don't really get a boost, then he's still 43.1-something and still faster than everybody running today. Either way he's still cooking all these boys."], "n": 7}, {"title": "My Take", "paras": ["And this is what I mean when I say y'all sleep on the old heads. Everybody talks about Bolt, and Bolt is the greatest sprinter ever, I'm not gonna argue that. But Michael Johnson won the 200 and the 400 at the same Olympics. Ain't nobody done that since. And the 400 is the one race where the shoes don't really save you. That last 100 meters, it don't care what's on your feet. You either got it or you don't.", "So I feel like prime Michael Johnson in today's spikes, in a 200, is running 19.1, 19.2, and he's got a real chance at Bolt's record. And in the 400, I got him at 42-high. Bottom line."], "n": 8}, {"title": "Outro", "paras": ["But maybe I'm tripping. Y'all let me know down below in the comments. Prime Michael Johnson in super spikes: is he breaking 43? Yes or no. Until next time, I'm out."], "n": 9}];
+const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const fileName = s => `mj_${String(s.n).padStart(2,"0")}_${slug(s.title)}`;
+const store = { get(k,d){try{const v=localStorage.getItem("mj1_"+k);return v==null?d:JSON.parse(v)}catch(e){return d}}, set(k,v){try{localStorage.setItem("mj1_"+k,JSON.stringify(v))}catch(e){}} };
+let cur = Math.min(store.get("cur",0), SECS.length-1), speed = store.get("speed",3), size = store.get("size",0);
+let playing=false, raf=0, last=0, acc=0, lock=null;
+let db=null, assets=null, downloads=null, takes=[];
+const $ = id => document.getElementById(id);
+const main=$("main"), col=$("col");
+const esc = t => String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+function words(s){return s.paras.join(" ").split(/\s+/).length}
+function render(){
+  const s=SECS[cur];
+  const help = cur===0 ? `<div class="help"><strong>How to record</strong><ul>
+    <li>Quiet room with soft things around you. A closet or a parked car works great.</li>
+    <li>Start a new recording on your phone (voice memo, or camera if you want the talking head), then come back here and tap <strong>▶ Scroll</strong>.</li>
+    <li>Read the part, stop the recording, then tap <strong>⬆ Add take</strong> and pick it. It saves here and I pick it up.</li>
+    <li>Mess up? Pause, then say the line again. I cut the bad take.</li>
+    <li>Change any words that don't sound like you; just say it your way.</li>
+    <li>Re-record a part as many times as you want; I use the newest take. If a file won't add, send it in the chat or drop it in Dropbox.</li></ul></div>` : "";
+  col.innerHTML = help + `<div class="label">Part ${s.n} of ${SECS.length} · ${esc(s.title)}</div><div class="file">Phone backup name: ${fileName(s)}</div>` +
+    s.paras.map(p=>`<p>${esc(p)}</p>`).join("");
+  main.scrollTop=0; acc=0;
+  const doneParts=new Set(takes.map(t=>t.part));
+  [...$("chips").children].forEach((c,i)=>{c.setAttribute("aria-current", i===cur ? "true":"false"); c.classList.toggle("done", doneParts.has(SECS[i].n));});
+  $("chips").children[cur].scrollIntoView({block:"nearest",inline:"center"});
+  const total=SECS.reduce((a,x)=>a+words(x),0);
+  $("meta").textContent = `${words(s)} words · about ${Math.max(1,Math.round(words(s)/150*60))} s · whole script about ${Math.round(total/150)} min`;
+  store.set("cur",cur); renderTakes();
+}
+function renderTakes(msg){
+  const box=$("takes"); const mine=takes.filter(t=>t.part===SECS[cur].n).sort((a,b)=>b.at-a.at);
+  const status = msg || (!db||!assets ? "Saving takes needs this page opened in Claude (signed in). You can still read and scroll." : mine.length ? `${mine.length} take${mine.length>1?"s":""} saved for this part (newest first). I use the newest.` : "No takes yet for this part.");
+  box.innerHTML = `<span id="status">${esc(status)}</span>` + mine.map(t=>`<span class="take"><audio controls preload="none" src="/_blob/${esc(t.asset)}"></audio><span>${Math.round(t.secs||0)} s</span>${downloads?`<button data-save="${esc(t.asset)}">Save to phone</button>`:""}</span>`).join("");
+}
+$("takes").onclick=async e=>{ const id=e.target.dataset?.save; if(!id||!downloads) return;
+  const t=takes.find(x=>x.asset===id); try{ const b=await (await fetch("/_blob/"+id)).blob(); await downloads.save({filename:`${fileName(SECS.find(s=>s.n===t.part))}.${(t.type||"").includes("mp4")?"m4a":"webm"}`, data:b}); }catch(err){ renderTakes("Couldn't save that file."); } };
+function chips(){ $("chips").innerHTML = SECS.map((s,i)=>`<button class="chip" data-i="${i}">${s.n}. ${esc(s.title)}</button>`).join(""); $("chips").onclick=e=>{const b=e.target.closest(".chip"); if(b){stop(); cur=+b.dataset.i; render();}}; }
+function applySize(){ const base = innerWidth<=520 ? 32 : 44; document.documentElement.style.setProperty("--size", (base + size*4) + "px"); $("sz").textContent = "Text " + (size>=0?"+":"") + size; store.set("size",size); }
+function applySpeed(){ $("spd").textContent = "Speed " + speed; store.set("speed",speed); }
+function tick(t){ if(!playing) return; const dt = last ? (t-last)/1000 : 0; last=t; acc += dt * (12 + speed*9); if(acc>=1){ const n=Math.floor(acc); main.scrollTop += n; acc-=n; } if(main.scrollTop+main.clientHeight >= main.scrollHeight-2){ stop(); return; } raf=requestAnimationFrame(tick); }
+async function play(){ playing=true; last=0; $("play").textContent="❚❚ Pause"; raf=requestAnimationFrame(tick); try{ lock = await navigator.wakeLock?.request("screen"); }catch(e){} }
+function stop(){ playing=false; cancelAnimationFrame(raf); $("play").textContent="▶ Scroll"; try{ lock?.release(); }catch(e){} lock=null; }
+async function addTake(file){
+  if(!file) return;
+  const part=SECS[cur].n, title=SECS[cur].title;
+  if(!assets||!db){ renderTakes("Saving takes needs this page opened in Claude, signed in. Send the file in the chat instead."); return; }
+  const name=(file.name||"").toLowerCase(), t=(file.type||"").toLowerCase();
+  const kind = /webm/.test(t)||name.endsWith(".webm") ? "video/webm" : (/mp4|m4a|aac|quicktime/.test(t)||/\.(m4a|mp4|aac|mov)$/.test(name)) ? "video/mp4" : null;
+  if(!kind){ renderTakes("That file type can't be stored here ("+(t||name||"unknown")+"). Send it in the chat instead."); return; }
+  let secs=0; try{ secs=await new Promise(r=>{const a=new Audio(); a.preload="metadata"; a.onloadedmetadata=()=>r(isFinite(a.duration)?a.duration:0); a.onerror=()=>r(0); a.src=URL.createObjectURL(file);}); }catch(e){}
+  renderTakes("Saving take…");
+  try{
+    const up=await assets.upload(file,{type:kind});
+    await db.collection("takes").add({part, title, asset:up.id, type:kind, file:file.name||"", secs:Math.round(secs*10)/10, at:Date.now()});
+    renderTakes(`Saved${secs?` (${Math.round(secs)} s)`:""}. Next part when you're ready.`);
+  }catch(e){ renderTakes("Couldn't save that file ("+(e?.code||"error")+"). Send it in the chat instead."); }
+}
+$("pick").onchange=e=>{ const f=e.target.files?.[0]; e.target.value=""; addTake(f); };
+$("rec").onclick=()=> $("pick").click();
+$("play").onclick=()=> playing?stop():play();
+$("prev").onclick=()=>{ if(cur>0){stop();cur--;render();} };
+$("next").onclick=()=>{ if(cur<SECS.length-1){stop();cur++;render();} };
+$("faster").onclick=()=>{ speed=Math.min(10,speed+1); applySpeed(); };
+$("slower").onclick=()=>{ speed=Math.max(1,speed-1); applySpeed(); };
+$("bigger").onclick=()=>{ size=Math.min(6,size+1); applySize(); };
+$("smaller").onclick=()=>{ size=Math.max(-4,size-1); applySize(); };
+addEventListener("keydown",e=>{ if(e.target.closest("input,textarea")) return;
+  if(e.code==="Space"){e.preventDefault(); playing?stop():play();}
+  else if(e.key==="ArrowRight"){ $("next").click(); } else if(e.key==="ArrowLeft"){ $("prev").click(); }
+  else if(e.key==="ArrowUp"){ $("faster").click(); } else if(e.key==="ArrowDown"){ $("slower").click(); } });
+addEventListener("resize",applySize);
+main.addEventListener("wheel",()=>{ if(playing) stop(); },{passive:true});
+main.addEventListener("touchstart",()=>{ if(playing) stop(); },{passive:true});
+chips(); applySize(); applySpeed(); render();
+(async()=>{
+  try{ downloads = await window.claude?.use("downloads"); }catch(e){}
+  try{ assets = await window.claude?.use("assets"); }catch(e){}
+  try{ db = await window.claude?.use("db"); }catch(e){}
+  if(db){ db.collection("takes").onSnapshot(s=>{ takes=s.docs.map(d=>({id:d.id,...d.data()})); render(); }, ()=>renderTakes("Couldn't load saved takes.")); }
+  else renderTakes();
+})();
+</script>

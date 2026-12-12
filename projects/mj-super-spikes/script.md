@@ -50,3 +50,5 @@ But maybe I'm tripping. Y'all let me know down below in the comments. Prime Mich
 - "**Ain't nobody done that since**" (200 + 400 at the same Olympics): he's still the only man to win both at one Games.
 - "**Super spikes since about 2020**": World Athletics set the 20 mm spike rule in July 2020, and the Nike Maxfly was everywhere at the Tokyo Olympics in 2021.
 - The 19.14 / 19.22 / 42.9 numbers are **our math**, and they'll be labelled that way on screen.
+
+Teleprompter: https://claude.ai/artifact/WKXpw1inTXrcyMLVNxoRyH (takes upload to its `takes` collection)
