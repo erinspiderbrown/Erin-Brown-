@@ -19,8 +19,11 @@ At the Olympic trials in Atlanta he ran 19.66 and broke the world record. Then h
 
 And then in 1999 at Worlds in Seville, he ran 43.18 in the 400 and broke Butch Reynolds' world record that been sitting there for eleven years. 21.22 at the 200, and he still came home in 11.52. And he was 31 years old. Thirty-one.
 
+**[PERSPECTIVE]** (added Dec 12 so the voiceover runs past 5:00)
+And let me put that in perspective. That 19.32 stood as the world record for twelve years. Nobody touched it until Usain Bolt ran 19.30 in Beijing in 2008, and he only beat it by two hundredths. And at those same Olympics in Atlanta, before he even ran the 200, he already won the 400 in 43.49, an Olympic record. Then in 2000, he ran 30.85 in the 300, the fastest anybody ever ran it at the time. So this man had the speed for the 200 and the strength for the 400 at the same time. That's why I'm saying, you put today's spikes on him, it's a problem.
+
 **[WHAT THE SHOES ACTUALLY DO]**
-Now let's talk about these spikes, because people act like they magic. I run in them, I've ran sub 46 in the 400 in them, so I know the feeling. It's foam and a carbon plate and you feel like you bouncing. But what does the data say?
+Now let's talk about these spikes, because people act like they magic. I run in them, and I've ran sub 46 in the 400, so I know the feeling. It's foam and a carbon plate and you feel like you bouncing. But what does the data say?
 
 So scientists took the top 100 guys in every sprint event and compared the times from before the super spikes came out to after. In the men's 200, the times dropped about half a percent. And for the top 20 guys, almost one percent.
 
@@ -52,3 +55,9 @@ But maybe I'm tripping. Y'all let me know down below in the comments. Prime Mich
 - The 19.14 / 19.22 / 42.9 numbers are **our math**, and they'll be labelled that way on screen.
 
 Teleprompter: https://claude.ai/artifact/WKXpw1inTXrcyMLVNxoRyH (takes upload to its `takes` collection)
+
+## Voiceover (Dec 12, 2026)
+Voiced by his ElevenLabs professional clone "Erin Brown Real" (`eleven_v4_turbo`, stability 0.45, similarity 1.0, style 0), with no accent tag and normal spelling (`tts_parts.json`).
+- Picked by testing 7 settings and models on part 1 against his real takes (resemblyzer speaker similarity; real takes vs each other 0.967–0.985). Two takes per part; picked on similarity and on a Whisper word check.
+- `vo/tone_match_eq.txt` matches the clone's tone to his real phone recordings (similarity 0.928 → 0.939).
+- Pace about 195 wpm, in line with his real 176–197 wpm. Picks are in `vo/timeline.json`. Total 5:20.

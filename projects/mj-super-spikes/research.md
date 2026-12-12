@@ -13,6 +13,10 @@ Checked 12 Dec 2026. Only what's here goes on screen or in the script.
 | Born 13 Sep 1967, so he was **31** in Seville. | Wikipedia / USATF bio |
 | The 19.32 stood as the **American record for 26 years** until Noah Lyles ran **19.31** at the Eugene Worlds on 21 Jul 2022. The clock first showed 19.32, then changed to 19.31. Johnson was there commentating for the BBC. | NPR: https://www.npr.org/2022/07/22/1112894950/noah-lyles-record-200-world-championships ; LetsRun; WA report |
 
+| Atlanta 1996: Johnson won the **400 in 43.49**, an Olympic record (beat Quincy Watts' 43.50 by 0.01), on 29 Jul, before the 200. | Wikipedia 1996 men's 400 / Olympedia records |
+| The 19.32 stood **12 years** until Bolt ran **19.30** in Beijing (20 Aug 2008), 0.02 faster. | World Athletics 2008 news; SI; NPR |
+| 300 m **30.85**, Pretoria, 24 Mar 2000: a world best at the time (van Niekerk later ran 30.81 in 2017). | Wikipedia career-achievements list |
+
 ## The lists now (end of 2026)
 - **200 m all-time:** Bolt 19.19 (2009), Blake 19.26 (2011), Lyles 19.31 (2022), **Johnson 19.32 (1996)**.
 - **200 m 2026 world lead:** Kenny Bednarek **19.52**, Budapest, 13 Sep 2026 (NBC Sports results).
