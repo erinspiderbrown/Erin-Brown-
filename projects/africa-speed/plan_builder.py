@@ -60,7 +60,7 @@ for i, s in enumerate(shots):
     txt = NEWS_C if src == NEWS else ACM_C if src == ACM else AFP_C if src == AFP else '@erinspiderbrown · TikTok 2025' if src == TT else 'WIRED / Sports Illustrated · via Dailymotion' if src == ASH else 'USA TODAY Sports · via Dailymotion' if src == OJI else None
     if txt: credits.append(dict(t0=s['t'], t1=t1, text=txt))
 credits.append(dict(t0=segs['ve']['t0'], t1=segs['ve']['t1'], text='Top: Veuer · via Dailymotion'))
-credits.append(dict(t0=round(sa['t0'] + 3.8, 3), t1=sa['t1'], text='Top: WIRED / Sports Illustrated · via Dailymotion'))
+# WIRED/SI is credited while its footage fills both halves (sa.t0 to +3.8 s); a 'Top:' credit would sit on the caveat cards
 plan = dict(
     face='work/face_final.mov', words='words_final.json', duration=dur, output='out/africa_speed_master.mp4',
     emph=['australia', 'african', 'africans', 'genetically', 'superior', 'superior.', 'science.', 'speed,', 'gout', 'racism,', 'racist',

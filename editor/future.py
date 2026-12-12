@@ -335,7 +335,9 @@ def main(pp):
             for j, (opt, col) in enumerate(zip(pl['options'], (PAL[2], PAL[1]))):
                 s2 = back_out((age - .25 - j * .12) / .22)
                 if s2 <= .05: continue
-                L = word_layer(opt, 110, col, False); L = L.resize((max(1, int(L.width * s2)), max(1, int(L.height * s2))))
+                L = word_layer(opt, 110, col, False)
+                if L.width > W * .44: L = L.resize((int(W * .44), int(L.height * W * .44 / L.width)), Image.LANCZOS)   # long options (e.g. ENVIRONMENT) never collide
+                L = L.resize((max(1, int(L.width * s2)), max(1, int(L.height * s2))))
                 c.paste(L, (int(W * (.27 + .46 * j) - L.width / 2), SEAM + 470 - L.height // 2), L)
             tw = d.textlength('COMMENT BELOW', font=fsmall); d.text(((W - tw) / 2, SEAM + 640), 'COMMENT BELOW', font=fsmall, fill=(255, 255, 255), stroke_width=4, stroke_fill=(0, 0, 0))
         enc.stdin.write(c.tobytes())
