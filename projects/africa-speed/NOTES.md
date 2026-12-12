@@ -47,4 +47,8 @@ Length 5:17 (FUTURE style). Hashtag #5MinutePlus per the owner. 5+ minutes, so Y
 - Dropbox: `/TikTok Exports/africa_speed_tiktok_hq.mp4`, content_hash verified.
 
 ## Posts
-(waiting on the cover: needs a sharp Gout Gout photo; Commons blocks downloads from the cloud session)
+Posted Dec 12, 2026 (social copy `exports/africa_speed_tiktok_social.mp4`, commit f3a5204, cover as the first 0.1 s):
+- YouTube "The Erin Brown": https://www.youtube.com/watch?v=UIYhATkoyyQ — regular video (5+ min), uploaded PRIVATE with the 16:9 thumbnail `exports/thumbnails/africa_speed_thumb_169.jpg`, category 17. The owner switches it to Members in YouTube Studio.
+- TikTok "Erin Spider Brown": PUBLIC_TO_EVERYONE, comments on — delivered (vidIQ "completed", no link returned; publication 07317bf1)
+- Instagram @e.diamondz trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/Dg3NkbDoMx8/
+- Facebook Page E.Diamondz reel: https://www.facebook.com/reel/2276455300417348/ (video_id 2276455300417348)
