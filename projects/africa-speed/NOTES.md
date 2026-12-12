@@ -42,5 +42,9 @@ Length 5:17 (FUTURE style). Hashtag #5MinutePlus per the owner. 5+ minutes, so Y
 - USA TODAY clip: cropped to keep its burned-in quotes and banners out.
 - The ElevenLabs account still had ~67k characters (Dec 12); only the second take per section failed, so one take each was used.
 
+## Delivery
+- GitHub: `exports/africa_speed_tiktok_hq.mp4` (LFS, 434 MB, CRF 16, SSIM 0.994 vs master, −14.6 LUFS), commit 419252f.
+- Dropbox: `/TikTok Exports/africa_speed_tiktok_hq.mp4`, content_hash verified.
+
 ## Posts
-(filled in after posting)
+(waiting on the cover: needs a sharp Gout Gout photo; Commons blocks downloads from the cloud session)
