@@ -21,7 +21,7 @@ SEG = [
     (B1['t1'] + .2, '3d/spike.mp4', 0.0, ('3d',)),
     (57.4, 'br/vid_puma_bolt_train_ad_clean.mp4', 9.3, ('land', .5)),
     (60.6, NT + 'vid_bolt_958_berlin.mp4', 21.0, ('land', .5)),
-    (66.2, 'br/vid_puma_bolt_gowild_vertical.mp4', 13.0, ('vert', .1)),
+    (66.2, 'br/vid_puma_bolt_gowild_vertical.mp4', 8.4, ('vert', .15)),
     (70.2, '3d/spike.mp4', 5.0, ('3d',)),
     (TL[4]['t0'] - .1, '3d/splits.mp4', 0.0, ('3d',)),
     (TL[5]['t0'] - .1, '3d/studies.mp4', 0.0, ('3d',)),
@@ -34,7 +34,7 @@ SEG = [
     (TL[11]['t0'] + 37.4, 'br/vid_puma_bolt_train_ad_clean.mp4', 20.0, ('land', .6)),
     (TL[11]['t0'] + 40.4, 'br/vid_puma_bolt_gowild_vertical.mp4', 5.0, ('vert', .12)),
     (TL[14]['t0'] - .1, NT + 'vid_bolt_958_berlin.mp4', 14.0, ('land', .5)),
-    (TL[14]['t0'] + 10.0, 'br/vid_puma_bolt_gowild_vertical.mp4', 0.0, ('vert', .05)),
+    (TL[14]['t0'] + 10.0, 'br/vid_puma_bolt_gowild_vertical.mp4', 8.6, ('vert', .15)),
     (TL[14]['t0'] + 14.0, 'br/vid_puma_bolt_gowild_vertical.mp4', 7.0, ('vert', .05)),
     (TL[14]['t0'] + 18.0, NT + 'vid_bolt_958_berlin.mp4', 36.2, ('land', .45)),
 ]

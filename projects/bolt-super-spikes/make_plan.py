@@ -24,7 +24,7 @@ S = [
     F(t=24.6, src=F24, ss=52.2, trans='scan', focus=[.5, .6]),
     F(t=27.6, src=SEV, ss=123.5, trans='cut', focus=[.5, .5]),
     # ---- owner's 30-second-test bite ----
-    F(t=TL[1]['t0'], src=F24, ss=100.0, trans='pixel', focus=[.5, .5]),
+    F(t=TL[1]['t0'], src=F24, ss=110.0, trans='pixel', focus=[.5, .5]),
     # ---- what a super spike is ----
     F(t=TL[2]['t0'] + .2, src=F24, ss=50.5, trans='cut', focus=[.6, .5]),
     F(t=44.5, src=TRN, ss=4.0, trans='scan', focus=[.5, .6]),
@@ -40,7 +40,7 @@ S = [
     F(t=95.0, src=IMG('img_bolt_london2012_wide.jpg'), trans='cut', focus=[.5, .5]),
     F(t=100.0, src=BER, ss=21.0, trans='holo', focus=[.5, .5]),
     # ---- what the studies say (top: chart) ----
-    F(t=TL[5]['t0'] - .1, src=GOW, ss=13.0, full=True, trans='scan'),
+    F(t=TL[5]['t0'] - .1, src=GOW, ss=8.4, full=True, trans='scan'),
     F(t=107.6, src=SEV, ss=123.5, trans='cut', focus=[.5, .5]),
     F(t=113.0, src=P12, ss=0.5, trans='pixel', focus=[.5, .5]),
     F(t=119.0, src=CEY, ss=291.0, trans='cut', focus=[.5, .5]),
@@ -49,9 +49,9 @@ S = [
     F(t=136.5, src=F24, ss=108.0, trans='scan', focus=[.5, .5]),
     # ---- the projection (top: number line) ----
     F(t=TL[6]['t0'] - .1, src=BER, ss=36.5, trans='cut', focus=[.45, .5]),
-    F(t=148.0, src=IMG('img_bolt_2012_brussels_portrait.jpg'), trans='pixel', focus=[.5, .3]),
+    F(t=148.0, src=IMG('img_bolt_beijing2008_prep.jpg'), trans='pixel', focus=[.5, .35]),
     F(t=154.0, src=IMG('img_bolt_beijing2008_finish.jpg'), trans='cut', focus=[.5, .4]),
-    F(t=TL[7]['t0'] - .1, src=GOW, ss=0.0, full=True, trans='holo'),
+    F(t=TL[7]['t0'] - .1, src=IMG('img_bolt_2012_brussels_portrait.jpg'), full=True, trans='holo', focus=[.5, .35]),
     F(t=164.8, src=TRN, ss=6.0, trans='scan', focus=[.5, .5]),
     F(t=169.5, src=F24, ss=47.2, trans='cut', focus=[.6, .5]),
     F(t=175.0, src=IMG('img_bolt_london2012_portrait.jpg'), trans='pixel', focus=[.5, .3]),
@@ -82,7 +82,7 @@ S = [
     F(t=310.0, src=TRN, ss=18.0, trans='scan', focus=[.5, .5]),
     # ---- ending ----
     F(t=TL[14]['t0'] - .1, src=SEV, ss=152.0, trans='holo', focus=[.5, .5]),
-    F(t=321.0, src=GOW, ss=14.0, full=True, trans='scan'),
+    F(t=321.0, src=IMG('img_bolt_2012_lausanne_finish.jpg'), full=True, trans='scan', focus=[.5, .4]),
     F(t=325.0, src=P12, ss=1.0, trans='pixel', focus=[.5, .5]),
     F(t=331.0, src=IMG('img_bolt_lightning_pose_portrait.jpg'), trans='cut', focus=[.5, .3]),
 ]
@@ -97,6 +97,7 @@ CRED = {BER: 'VIDEO: BERLIN 2009 · SPORTS.FR', P12: 'VIDEO: PARIS 2024 · CLARO
         IMG('img_bolt_lightning_pose_portrait.jpg'): 'PHOTO: BRUNEL UNIVERSITY · CC BY 2.0',
         IMG('img_bolt_2012_brussels_portrait.jpg'): 'PHOTO: ARIAN ZWEGERS · CC BY 2.0',
         IMG('img_bolt_beijing2008_finish.jpg'): 'PHOTO: BOB DENARO · CC BY 2.0',
+        IMG('img_bolt_beijing2008_prep.jpg'): 'PHOTO: BRYAN ALLISON · CC BY-SA 2.0',
         IMG('img_bolt_london2012_portrait.jpg'): 'PHOTO: NICK WEBB · CC BY 2.0',
         IMG('img_bolt_london2012_wide.jpg'): 'PHOTO: TAB59 · CC BY-SA 2.0',
         IMG('img_bolt_london2012_roll.jpg'): 'PHOTO: WIKIMEDIA COMMONS · CC BY-SA',

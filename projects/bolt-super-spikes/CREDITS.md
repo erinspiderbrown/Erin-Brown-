@@ -15,9 +15,10 @@
 | Usain Bolt 2012 Olympics 1 | Nick Webb | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Usain_Bolt_2012_Olympics_1.jpg |
 | Usain Bolt 2012 Olympics 4 | Tab59 | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Usain_Bolt_2012_Olympics_4.jpg |
 | Athletissima 2012 – Usain Bolt (arrivée) | Ludovic Péron | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Athletissima_2012_-_Usain_Bolt_(arriv%C3%A9e).jpg |
+| Usain Bolt (Beijing 2008, preparing) | Bryan Allison | CC BY-SA 2.0 | see `../new-talk/br/_meta.json` |
 | Usain Bolt Olympics Celebration | Richard Giles | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Usain_Bolt_Olympics_Celebration.jpg |
 
-Caption line: `Photos: Brunel University, Arian Zwegers, Bob Denaro, Nick Webb (CC BY 2.0); Tab59, Richard Giles (CC BY-SA 2.0); Ludovic Péron (CC BY-SA 3.0) via Wikimedia Commons`
+Caption line: `Photos: Brunel University, Arian Zwegers, Bob Denaro, Nick Webb (CC BY 2.0); Tab59, Richard Giles, Bryan Allison (CC BY-SA 2.0); Ludovic Péron (CC BY-SA 3.0) via Wikimedia Commons`
 
 ## Video (Dailymotion; TikTok use under the house footage rules)
 | File | Source | Page |

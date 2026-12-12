@@ -131,7 +131,7 @@
   {
    "t": 33.63,
    "src": "br/vid_f24_hitech_shoes.mp4",
-   "ss": 100.0,
+   "ss": 110.0,
    "trans": "pixel",
    "focus": [
     0.5,
@@ -260,7 +260,7 @@
   {
    "t": 103.97,
    "src": "br/vid_puma_bolt_gowild_vertical.mp4",
-   "ss": 13.0,
+   "ss": 8.4,
    "full": true,
    "trans": "scan"
   },
@@ -342,11 +342,11 @@
   },
   {
    "t": 148.0,
-   "src": "../new-talk/br/img_bolt_2012_brussels_portrait.jpg",
+   "src": "../new-talk/br/img_bolt_beijing2008_prep.jpg",
    "trans": "pixel",
    "focus": [
     0.5,
-    0.3
+    0.35
    ]
   },
   {
@@ -360,10 +360,13 @@
   },
   {
    "t": 161.69,
-   "src": "br/vid_puma_bolt_gowild_vertical.mp4",
-   "ss": 0.0,
+   "src": "../new-talk/br/img_bolt_2012_brussels_portrait.jpg",
    "full": true,
-   "trans": "holo"
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.35
+   ]
   },
   {
    "t": 164.8,
@@ -633,10 +636,13 @@
   },
   {
    "t": 321.0,
-   "src": "br/vid_puma_bolt_gowild_vertical.mp4",
-   "ss": 14.0,
+   "src": "../new-talk/br/img_bolt_2012_lausanne_finish.jpg",
    "full": true,
-   "trans": "scan"
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.4
+   ]
   },
   {
    "t": 325.0,
@@ -794,7 +800,7 @@
   {
    "t0": 148.0,
    "t1": 154.0,
-   "text": "PHOTO: ARIAN ZWEGERS \u00b7 CC BY 2.0"
+   "text": "PHOTO: BRYAN ALLISON \u00b7 CC BY-SA 2.0"
   },
   {
    "t0": 154.0,
@@ -804,7 +810,7 @@
   {
    "t0": 161.69,
    "t1": 164.8,
-   "text": "VIDEO: PUMA \u00b7 GO WILD"
+   "text": "PHOTO: ARIAN ZWEGERS \u00b7 CC BY 2.0"
   },
   {
    "t0": 164.8,
@@ -914,7 +920,7 @@
   {
    "t0": 321.0,
    "t1": 325.0,
-   "text": "VIDEO: PUMA \u00b7 GO WILD"
+   "text": "PHOTO: LUDOVIC P\u00c9RON \u00b7 CC BY-SA 3.0"
   },
   {
    "t0": 325.0,
