@@ -64,3 +64,6 @@ Why this exists: viewers said the 5-minute Bolt super-spikes script "sounded AI"
 ## Before / after (Bolt opener)
 - **Before (sounded AI):** "Nine point five eight. Dat number been sittin' at da top of da all-time list since August two thousand nine in Berlin, and in all da years since, nobody even got within a tenth of it."
 - **After (his voice):** "If prime Usain Bolt had the super spikes these guys wear today, he might be running 9.4-something, and I'm not even playing. Now 9.58 been the world record since 2009 and nobody's even got within a tenth of it, and mind you, everybody in the world is running in these new spikes now."
+
+## Clone voice: write it the YouTube-doc way (owner, Dec 12, 2026)
+The plain-English MJ clone take (eleven_v4_turbo, no tag) "sounds robotic … AI … too proper". For anything the CLONE says, use the YouTube chat's voice C recipe (CLAUDE.md, Long-form section) and its script style: short parts, dialect spelled out ("da", "dat", "dey", "dis", "den", "'bout", "runnin'"), dropped "is/are" ("he still forty-three one-somethin'"), numbers as words. The guide above still applies to scripts he reads himself on the teleprompter. Example: `projects/mj-super-spikes/parts_c.json`.
