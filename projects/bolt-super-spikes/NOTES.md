@@ -42,4 +42,4 @@
 - YouTube (The Erin Brown, public): https://www.youtube.com/watch?v=idY3u-rndE4 (5:43 is over the 3-minute Shorts limit, so it posts as a regular video; no #Shorts tag).
 - TikTok (Erin Spider Brown, public): delivered via vidIQ.
 - Facebook Page E.Diamondz reel: video id 2242884853327021.
-- Instagram @e.diamondz trial reel (SS_PERFORMANCE): container 18654161080012738.
+- Instagram @e.diamondz trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/Dg1B5uksfSY/
