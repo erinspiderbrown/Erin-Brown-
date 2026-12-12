@@ -25,3 +25,6 @@ On-screen credits appear top-right of the B-roll (FUTURE style).
 
 ## 3D
 - holo3d scenes (helix, popbars, paper, twitch, shatter), built in-house with three.js.
+
+## Thumbnail
+- Photo: "Bislett Games 2026 - intervjusonen (Gout Gout)" by Ssu, Wikimedia Commons, CC BY-SA 4.0 (background softened, colour warmed, text added).
