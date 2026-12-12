@@ -35,3 +35,11 @@
 - PUMA training ad: the uploader's "MusiqueDePub.com" watermark was removed for the edit; grey-wall shots where it still showed are not used.
 - FYI News clip not used (burned captions). Thompson 9.75 race only exists at 480p, so it's not used (below the 1080p rule); the official upload is in `footage_wanted.md`.
 - No super-spike launch films on Dailymotion; listed in `footage_wanted.md`.
+
+## Delivered / posted (Dec 12, 2026)
+- Export: `exports/bolt_super_spikes_tiktok_hq.mp4` (LFS, 292 MB, SSIM 0.993 vs master), Dropbox `/TikTok Exports/` (content_hash verified), thumbnails too.
+- Upload copy with cover frame: `exports/bolt_super_spikes_social_hq.mp4` (LFS); Instagram copy ~5.5 Mbps (241 MB).
+- YouTube (The Erin Brown, public): https://www.youtube.com/watch?v=idY3u-rndE4 (5:43 is over the 3-minute Shorts limit, so it posts as a regular video; no #Shorts tag).
+- TikTok (Erin Spider Brown, public): delivered via vidIQ.
+- Facebook Page E.Diamondz reel: video id 2242884853327021.
+- Instagram @e.diamondz trial reel (SS_PERFORMANCE): container 18654161080012738.
