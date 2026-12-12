@@ -10,12 +10,14 @@ def look(im):
     im = ImageEnhance.Color(im).enhance(1.10)
     r, g, b = im.split(); r = r.point(lambda v: min(255, int(v * 1.03))); b = b.point(lambda v: int(v * .97))
     return Image.merge('RGB', (r, g, b))
-def photo(box, size):
+def photo(box, size, bgblur=14, erode=False):
     im = src.crop(box)
     m = remove(im, session=new_session('u2net_human_seg'), only_mask=True).convert('L')
     # keep only him: the person whose mask covers the crop centre column
-    m = m.point(lambda v: 255 if v > 140 else 0).filter(ImageFilter.GaussianBlur(3))
-    bg = im.filter(ImageFilter.GaussianBlur(14))
+    m = m.point(lambda v: 255 if v > 140 else 0)
+    if erode: m = m.filter(ImageFilter.MinFilter(3))
+    m = m.filter(ImageFilter.GaussianBlur(3))
+    bg = im.filter(ImageFilter.GaussianBlur(bgblur))
     out = Image.composite(im, bg, m)
     return look(out.resize(size, Image.LANCZOS)), m.resize(size)
 def hook(lines, W, maxw):
@@ -52,3 +54,13 @@ def build(box, size, ty, out, maxw):
     c.convert('RGB').save(out, quality=95); print('wrote', out, size)
 build((1014, 0, 2634, 2880), (1080, 1920), -10, 'cover/thumb_916.jpg', 840)          # 9:16 (1620x2880 crop, downscaled)
 build((1014, 0, 2634, 2160), (1080, 1440), -20, 'cover/thumb_34.jpg', 700)       # 3:4: top 3/4 of the same framing
+# 16:9 YouTube thumbnail (long-form upload): wider crop, hook on the left over the softened crowd, him on the right
+def build_wide(box, size, out):
+    c, _ = photo(box, size, 8, True); c = c.convert('RGBA')
+    sh = Image.new('L', size, 0); d = ImageDraw.Draw(sh)
+    for x in range(int(size[0] * .55)): d.line([(x, 0), (x, size[1])], fill=int(110 * (1 - x / (size[0] * .55))))
+    dark = Image.new('RGBA', size, (0, 0, 0, 255)); dark.putalpha(sh); c.alpha_composite(dark)
+    T = hook([[('IS', W_), ('IT', W_)], [('IN', W_), ('THE', W_)], [('GENES?', R_)]], int(size[0] * .4), int(size[0] * .36))
+    c.alpha_composite(T, (-40, (size[1] - T.height) // 2)); c.convert('RGB').save(out, quality=95); print('wrote', out, size)
+if __name__ == '__main__':
+    build_wide((0, 300, 2700, 1819), (1920, 1080), 'cover/thumb_169.jpg')
