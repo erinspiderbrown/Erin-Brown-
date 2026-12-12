@@ -28,4 +28,5 @@ Style: FUTURE (`python3 editor/future.py plan.json`). A-roll order per owner: cl
 - Export: `exports/jordan_anthony_jj_tiktok_hq.mp4` (LFS, CRF 20, SSIM 0.987 vs master, −13.9 LUFS, 2:10). Dropbox `/TikTok Exports/` (hash verified) + thumbnails.
 - YouTube Short: https://www.youtube.com/watch?v=GcqZD_9XgR8
 - Facebook Page reel: video id 3048029402201284
-- TikTok (Erin Spider Brown, public) and Instagram trial reel (SS_PERFORMANCE) submitted.
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7718458656152505613
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/Dg2wgYDzvCq/
