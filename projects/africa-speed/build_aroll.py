@@ -1,6 +1,6 @@
 """A-roll for the Africa / sprint-genetics video (Dec 2026): 1080x960 top half + the voice track, as one file.
 Segments: 7News report, the owner's take (Neanderthal / "road ass" lines cut), ElevenLabs science narration (Erin Brown 2026,
-eleven_v4, voice_chain original), Veuer (Epstein), the owner's 2025 comment-reading TikTok, Gout Gout's 200 m record call.
+eleven_v4, voice_chain original), Veuer (Epstein), the owner's 2025 comment-reading TikTok, Gout Gout's 200 m record call, plus two scientists (Ashley, Ojiambo) for the other side.
 Every source is loudness-matched to -14 LUFS; the owner's take goes through the house polish chain first (voice.py).
 No upscaling: crops are native or plain fit-to-slot scaling only.  python3 build_aroll.py  -> work/face_final.mov, work/segs.json"""
 import json, os, re, subprocess
@@ -9,11 +9,14 @@ MAIN = 'raw/files/Video Dec 12 2026, 8 53 43 AM.mov'
 NEWS = 'raw/files/Video Dec 12 2026, 8 38 52 AM.mp4'
 VEU, GOUT, TT = 'broll/dm/x4ovc0o.mp4', 'broll/dm/x9agycy.mp4', 'broll/tt/7495817363477007659.mp4'
 VO = 'broll/vo/'
+ASH, OJI = 'broll/sci/x38wuit.mp4', 'broll/sci/x4ok94t.mp4'   # WIRED/SI (Dr. Euan Ashley, Stanford), USA TODAY Sports (Dr. Robert Ojiambo, Moi Univ.)
 VF = {
     'main': 'crop=2430:2160:665:0,scale=1080:960:flags=lanczos',
     'news': 'crop=810:720:235:0,scale=1080:960:flags=lanczos',
     'wide': 'crop=1215:1080:352:0,scale=1080:960:flags=lanczos',
     'tt': 'crop=1080:960:0:760',
+    'ash': 'crop=1215:1080:150:0,scale=1080:960:flags=lanczos',
+    'oji': 'crop=968:860:20:0,scale=1080:960:flags=lanczos',   # keeps clear of the burned-in quote (right) and FACTOR banner (bottom)
 }
 # name, kind, src, in, out, video-filter key (None = dark card), gap after (s)
 SEGS = [
@@ -25,7 +28,10 @@ SEGS = [
     ('v1', 'vo', VO + 's1.mp3', 0.0, 29.39, None, .5),
     ('v2', 'vo', VO + 's2.mp3', 0.0, 23.41, None, .5),
     ('v3', 'vo', VO + 's3.mp3', 0.0, 9.3, None, 3.2),
-    ('v4', 'vo', VO + 's4.mp3', 0.0, 15.31, None, .2),
+    # 'both sides' from real scientists instead of AI narration (owner, Dec 12: use the AI voice as little as possible)
+    ('sa', 'ext', ASH, 11.55, 26.98, 'ash', .25),
+    ('so1', 'ext', OJI, 114.8, 122.42, 'oji', 0),
+    ('so2', 'ext', OJI, 141.55, 142.42, 'oji', .3),
     ('ve', 'ext', VEU, 28.85, 60.3, 'wide', .2),
     ('m3', 'main', MAIN, 72.45, 84.42, 'main', 0),
     ('m4', 'main', MAIN, 104.75, 121.5, 'main', .3),

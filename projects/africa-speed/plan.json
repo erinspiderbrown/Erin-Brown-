@@ -1,7 +1,7 @@
 {
  "face": "work/face_final.mov",
  "words": "words_final.json",
- "duration": 308.31,
+ "duration": 317.27,
  "output": "out/africa_speed_master.mp4",
  "emph": [
   "australia",
@@ -24,6 +24,10 @@
   "thirty-eight",
   "fourteen",
   "puzzle.",
+  "genome.",
+  "training.",
+  "environment.",
+  "genes.",
   "jamaica,",
   "epstein,",
   "sprinting.",
@@ -449,14 +453,32 @@
    "full": true
   },
   {
-   "t": 163.2,
-   "src": "broll/r3d/paper_caveat.mp4",
-   "ss": 0,
-   "trans": "pixel",
-   "full": true
+   "t": 161.6,
+   "src": "broll/sci/x38wuit.mp4",
+   "ss": 27.2,
+   "trans": "pixel"
   },
   {
-   "t": 177.11,
+   "t": 165.4,
+   "src": "broll/r3d/paper_caveat_split.mp4",
+   "ss": 0,
+   "trans": "holo",
+   "nograde": true
+  },
+  {
+   "t": 177.28,
+   "src": "broll/sci/x4ok94t.mp4",
+   "ss": 131.0,
+   "crop": [
+    0,
+    0,
+    1920,
+    820
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 186.07,
    "src": "broll/dm/x5rptyl.mp4",
    "ss": 0.5,
    "focus": [
@@ -466,7 +488,7 @@
    "trans": "scan"
   },
   {
-   "t": 182.0,
+   "t": 190.96,
    "src": "broll/dm/x5rptyl.mp4",
    "ss": 72.0,
    "focus": [
@@ -476,7 +498,7 @@
    "trans": "cut"
   },
   {
-   "t": 186.8,
+   "t": 195.76,
    "src": "broll/dm/x5rptyl.mp4",
    "ss": 20.0,
    "focus": [
@@ -486,7 +508,7 @@
    "trans": "pixel"
   },
   {
-   "t": 191.5,
+   "t": 200.46,
    "src": "broll/dm/x5rptyl.mp4",
    "ss": 112.0,
    "focus": [
@@ -496,7 +518,7 @@
    "trans": "cut"
   },
   {
-   "t": 196.5,
+   "t": 205.46,
    "src": "broll/dm/x5rptyl.mp4",
    "ss": 66.0,
    "focus": [
@@ -506,7 +528,7 @@
    "trans": "holo"
   },
   {
-   "t": 201.5,
+   "t": 210.46,
    "src": "broll/dm/x5rptyl.mp4",
    "ss": 8.0,
    "focus": [
@@ -516,7 +538,7 @@
    "trans": "cut"
   },
   {
-   "t": 205.0,
+   "t": 213.96,
    "src": "broll/dm/x5rptyl.mp4",
    "ss": 128.0,
    "focus": [
@@ -526,7 +548,7 @@
    "trans": "pixel"
   },
   {
-   "t": 208.76,
+   "t": 217.72,
    "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
    "ss": 64.0,
    "crop": [
@@ -542,7 +564,7 @@
    "trans": "cut"
   },
   {
-   "t": 213.0,
+   "t": 221.96,
    "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
    "ss": 92.0,
    "crop": [
@@ -558,7 +580,7 @@
    "trans": "holo"
   },
   {
-   "t": 216.6,
+   "t": 225.56,
    "src": "broll/dm/x9agycy.mp4",
    "ss": 33.0,
    "crop": [
@@ -574,7 +596,7 @@
    "trans": "cut"
   },
   {
-   "t": 220.73,
+   "t": 229.69,
    "src": "broll/dm/x9agycy.mp4",
    "ss": 6.0,
    "crop": [
@@ -590,7 +612,7 @@
    "trans": "pixel"
   },
   {
-   "t": 224.5,
+   "t": 233.46,
    "src": "broll/dm/x9agycy.mp4",
    "ss": 21.0,
    "crop": [
@@ -606,7 +628,7 @@
    "trans": "cut"
   },
   {
-   "t": 227.6,
+   "t": 236.56,
    "src": "broll/tt/7495817363477007659.mp4",
    "ss": 72.0,
    "crop": [
@@ -618,7 +640,7 @@
    "trans": "holo"
   },
   {
-   "t": 230.2,
+   "t": 239.16,
    "src": "broll/dm/x9agycy.mp4",
    "ss": 36.0,
    "crop": [
@@ -634,7 +656,7 @@
    "trans": "cut"
   },
   {
-   "t": 234.0,
+   "t": 242.96,
    "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
    "ss": 100.0,
    "crop": [
@@ -650,7 +672,7 @@
    "trans": "pixel"
   },
   {
-   "t": 237.78,
+   "t": 246.74,
    "src": "broll/tt/7495817363477007659.mp4",
    "ss": 85.0,
    "crop": [
@@ -662,7 +684,7 @@
    "trans": "scan"
   },
   {
-   "t": 246.4,
+   "t": 255.36,
    "src": "broll/dm/x9agycy.mp4",
    "ss": 10.0,
    "crop": [
@@ -678,7 +700,7 @@
    "trans": "cut"
   },
   {
-   "t": 251.6,
+   "t": 260.56,
    "src": "broll/dm/x9agycy.mp4",
    "ss": 39.0,
    "crop": [
@@ -694,7 +716,7 @@
    "trans": "pixel"
   },
   {
-   "t": 257.58,
+   "t": 266.54,
    "src": "broll/cards/comments_shatter_full.mp4",
    "ss": 0,
    "trans": "holo",
@@ -702,7 +724,7 @@
    "full": true
   },
   {
-   "t": 272.8,
+   "t": 281.76,
    "src": "broll/dm/x9agycy.mp4",
    "ss": 47.0,
    "crop": [
@@ -718,7 +740,7 @@
    "trans": "cut"
   },
   {
-   "t": 277.6,
+   "t": 286.56,
    "src": "broll/dm/x9agycy.mp4",
    "ss": 57.0,
    "crop": [
@@ -734,7 +756,7 @@
    "trans": "pixel"
   },
   {
-   "t": 282.6,
+   "t": 291.56,
    "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
    "ss": 80.0,
    "crop": [
@@ -750,7 +772,7 @@
    "trans": "cut"
   },
   {
-   "t": 286.2,
+   "t": 295.16,
    "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
    "ss": 92.0,
    "crop": [
@@ -766,7 +788,7 @@
    "trans": "holo"
   },
   {
-   "t": 289.41,
+   "t": 298.37,
    "src": "broll/dm/x9agycy.mp4",
    "ss": 40.0,
    "crop": [
@@ -782,7 +804,7 @@
    "trans": "scan"
   },
   {
-   "t": 295.0,
+   "t": 303.96,
    "src": "broll/dm/x9agycy.mp4",
    "ss": 51.0,
    "crop": [
@@ -798,7 +820,7 @@
    "trans": "cut"
   },
   {
-   "t": 301.61,
+   "t": 310.57,
    "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
    "ss": 44.0,
    "crop": [
@@ -814,7 +836,7 @@
    "trans": "pixel"
   },
   {
-   "t": 304.3,
+   "t": 313.26,
    "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
    "ss": 20.0,
    "crop": [
@@ -839,7 +861,21 @@
    "sub": "Australian record \u00b7 Ostrava, 24 June 2025"
   },
   {
-   "t": 295.3,
+   "t": 161.9,
+   "dur": 3.4,
+   "value": "DR. EUAN ASHLEY",
+   "label": "STANFORD \u00b7 MEDICINE & GENETICS",
+   "sub": "The Elite Study"
+  },
+  {
+   "t": 177.58,
+   "dur": 3.6,
+   "value": "DR. ROBERT OJIAMBO",
+   "label": "PHYSIOLOGY \u00b7 MOI UNIVERSITY",
+   "sub": "Eldoret, Kenya"
+  },
+  {
+   "t": 304.26,
    "dur": 3.6,
    "value": "20.04",
    "label": "AGE 16 \u00b7 ALL SCHOOLS, BRISBANE",
@@ -953,143 +989,158 @@
    "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
   },
   {
-   "t0": 177.11,
-   "t1": 182.0,
+   "t0": 161.6,
+   "t1": 165.4,
+   "text": "WIRED / Sports Illustrated \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 177.28,
+   "t1": 186.07,
+   "text": "USA TODAY Sports \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 186.07,
+   "t1": 190.96,
    "text": "AFP \u00b7 via Dailymotion"
   },
   {
-   "t0": 182.0,
-   "t1": 186.8,
+   "t0": 190.96,
+   "t1": 195.76,
    "text": "AFP \u00b7 via Dailymotion"
   },
   {
-   "t0": 186.8,
-   "t1": 191.5,
+   "t0": 195.76,
+   "t1": 200.46,
    "text": "AFP \u00b7 via Dailymotion"
   },
   {
-   "t0": 191.5,
-   "t1": 196.5,
+   "t0": 200.46,
+   "t1": 205.46,
    "text": "AFP \u00b7 via Dailymotion"
   },
   {
-   "t0": 196.5,
-   "t1": 201.5,
+   "t0": 205.46,
+   "t1": 210.46,
    "text": "AFP \u00b7 via Dailymotion"
   },
   {
-   "t0": 201.5,
-   "t1": 205.0,
+   "t0": 210.46,
+   "t1": 213.96,
    "text": "AFP \u00b7 via Dailymotion"
   },
   {
-   "t0": 205.0,
-   "t1": 208.76,
+   "t0": 213.96,
+   "t1": 217.72,
    "text": "AFP \u00b7 via Dailymotion"
   },
   {
-   "t0": 208.76,
-   "t1": 213.0,
+   "t0": 217.72,
+   "t1": 221.96,
    "text": "7NEWS Adelaide \u00b7 via Dailymotion"
   },
   {
-   "t0": 213.0,
-   "t1": 216.6,
+   "t0": 221.96,
+   "t1": 225.56,
    "text": "7NEWS Adelaide \u00b7 via Dailymotion"
   },
   {
-   "t0": 216.6,
-   "t1": 220.73,
+   "t0": 225.56,
+   "t1": 229.69,
    "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
   },
   {
-   "t0": 220.73,
-   "t1": 224.5,
+   "t0": 229.69,
+   "t1": 233.46,
    "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
   },
   {
-   "t0": 224.5,
-   "t1": 227.6,
+   "t0": 233.46,
+   "t1": 236.56,
    "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
   },
   {
-   "t0": 227.6,
-   "t1": 230.2,
+   "t0": 236.56,
+   "t1": 239.16,
    "text": "@erinspiderbrown \u00b7 TikTok 2025"
   },
   {
-   "t0": 230.2,
-   "t1": 234.0,
+   "t0": 239.16,
+   "t1": 242.96,
    "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
   },
   {
-   "t0": 234.0,
-   "t1": 237.78,
+   "t0": 242.96,
+   "t1": 246.74,
    "text": "7NEWS Adelaide \u00b7 via Dailymotion"
   },
   {
-   "t0": 237.78,
-   "t1": 246.4,
+   "t0": 246.74,
+   "t1": 255.36,
    "text": "@erinspiderbrown \u00b7 TikTok 2025"
   },
   {
-   "t0": 246.4,
-   "t1": 251.6,
+   "t0": 255.36,
+   "t1": 260.56,
    "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
   },
   {
-   "t0": 251.6,
-   "t1": 257.58,
+   "t0": 260.56,
+   "t1": 266.54,
    "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
   },
   {
-   "t0": 272.8,
-   "t1": 277.6,
+   "t0": 281.76,
+   "t1": 286.56,
    "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
   },
   {
-   "t0": 277.6,
-   "t1": 282.6,
+   "t0": 286.56,
+   "t1": 291.56,
    "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
   },
   {
-   "t0": 282.6,
-   "t1": 286.2,
+   "t0": 291.56,
+   "t1": 295.16,
    "text": "7NEWS Adelaide \u00b7 via Dailymotion"
   },
   {
-   "t0": 286.2,
-   "t1": 289.41,
+   "t0": 295.16,
+   "t1": 298.37,
    "text": "7NEWS Adelaide \u00b7 via Dailymotion"
   },
   {
-   "t0": 289.41,
-   "t1": 295.0,
+   "t0": 298.37,
+   "t1": 303.96,
    "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
   },
   {
-   "t0": 295.0,
-   "t1": 301.61,
+   "t0": 303.96,
+   "t1": 310.57,
    "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
   },
   {
-   "t0": 301.61,
-   "t1": 304.3,
+   "t0": 310.57,
+   "t1": 313.26,
    "text": "7NEWS Adelaide \u00b7 via Dailymotion"
   },
   {
-   "t0": 304.3,
-   "t1": 308.31,
+   "t0": 313.26,
+   "t1": 317.27,
    "text": "7NEWS Adelaide \u00b7 via Dailymotion"
   },
   {
-   "t0": 177.11,
-   "t1": 208.76,
+   "t0": 186.07,
+   "t1": 217.72,
    "text": "Top: Veuer \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 165.4,
+   "t1": 177.28,
+   "text": "Top: WIRED / Sports Illustrated \u00b7 via Dailymotion"
   }
  ],
  "poll": {
-  "t": 302.0,
+  "t": 310.96,
   "question": "WHAT MAKES ELITE SPRINTERS?|GENES OR ENVIRONMENT?",
   "options": [
    "GENES",
