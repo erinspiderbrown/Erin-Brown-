@@ -34,7 +34,7 @@ shots = [
     G(230.2, 36.0, 'cut', .45), N(234.0, 100.0, 'pixel'),
     # his 2025 comment-reading TikTok (top: him), cards underneath while he reads them
     dict(t=237.78, src=TT, ss=85.0, crop=[0, 0, 1080, 960], trans='scan'), G(246.4, 10.0, 'cut'), G(251.6, 39.0, 'pixel', .45),
-    dict(t=257.58, src='broll/cards/comments.mp4', ss=0, trans='holo', nograde=True), G(272.8, 47.0, 'cut', .45),
+    dict(t=257.58, src='broll/cards/comments_shatter.mp4', ss=0, trans='holo', nograde=True), G(272.8, 47.0, 'cut', .45),
     G(277.6, 57.0, 'pixel', .45), N(282.6, 80.0, 'cut'), N(286.2, 92.0, 'holo'),
     # the record run (top: ACM race), payoff + poll
     G(289.41, 40.0, 'scan', .45), G(295.0, 51.0, 'cut', .45), N(301.61, 44.0, 'pixel'), N(304.3, 20.0, 'cut'),
