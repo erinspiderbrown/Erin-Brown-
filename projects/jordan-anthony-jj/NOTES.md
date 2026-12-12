@@ -23,3 +23,9 @@ Style: FUTURE (`python3 editor/future.py plan.json`). A-roll order per owner: cl
 - Coach clip 720×1280 (bottom half only). Netanyahu meme is 576×394, soft, used because the owner asked for it.
 - L'Équipe Toruń slideshow (Dailymotion, 1080p) cropped to avoid its logo and French captions; HYPEBEAST Bromell clip (720p); Helen Keller 1904 (Library of Congress, public domain).
 - No Jordan Anthony race video obtainable from the cloud session (see footage_wanted.md).
+
+## Delivery (12 Dec 2026)
+- Export: `exports/jordan_anthony_jj_tiktok_hq.mp4` (LFS, CRF 20, SSIM 0.987 vs master, −13.9 LUFS, 2:10). Dropbox `/TikTok Exports/` (hash verified) + thumbnails.
+- YouTube Short: https://www.youtube.com/watch?v=GcqZD_9XgR8
+- Facebook Page reel: video id 3048029402201284
+- TikTok (Erin Spider Brown, public) and Instagram trial reel (SS_PERFORMANCE) submitted.
