@@ -9,7 +9,12 @@ Alternatives:
 **Caption:** Only 26 Europeans Have Ever Broken 10 Seconds… USA Has 83 😭 #trackandfield #sprinting #100m #europe #trackszn
 Credits: photos World Athletics; footage L'Équipe, beIN Sports, Paris 2024, Beijing 2015, Wochit, Jukin Media.
 
-**Status: NOT posted.** Owner said "Don't post it" (Dec 10, after the Batten video went out); waiting for his OK.
+**Status: POSTED Dec 12, 2026** (owner: "Post the video"), with the v2 simple photo cover as the first frame.
+- TikTok (public): https://www.tiktok.com/@erinspiderbrown/video/7718460061483420941
+- YouTube Short (public): https://www.youtube.com/watch?v=1hKdvdOGRM4
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/Dg2xHFoPNuq/
+- Facebook Page reel: video_id 1189019750140932
+- Cover: v2 = one full-bleed World Athletics photo (Tokyo 2021 final), `cover/cover_simple.py`; owner asked for "simple, not a screen grab, doesn't look AI".
 
 ## Edit
 - FUTURE style, 96.4 s after tightening (raw 105.0 s, 27 pauses cut).
