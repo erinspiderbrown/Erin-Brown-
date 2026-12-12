@@ -1,0 +1,301 @@
+{
+ "face": "work/aroll.mov",
+ "words": "work/words_final.json",
+ "duration": 130.56,
+ "emph": [
+  "jordan",
+  "anthony",
+  "netanyahu",
+  "helen",
+  "keller",
+  "plane",
+  "delusion",
+  "peak",
+  "70%",
+  "jj",
+  "johnson",
+  "60",
+  "greatest",
+  "6.64",
+  "6.51",
+  "trayvon",
+  "bromell",
+  "6.4",
+  "gap",
+  "6.9",
+  "6.8",
+  "crash",
+  "lyles",
+  "usatf",
+  "bottom"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "raw/clip_jj.mp4",
+   "ss": 0.0,
+   "trans": "cut"
+  },
+  {
+   "t": 1.4,
+   "src": "raw/meme_netanyahu.mov",
+   "ss": 0.0,
+   "trans": "cut"
+  },
+  {
+   "t": 6.06,
+   "src": "br/dm_xa2txv8.mp4",
+   "ss": 1.0,
+   "crop": [
+    600,
+    0,
+    720,
+    640
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 8.2,
+   "src": "br/commons_helen_keller_1904_profile.jpg",
+   "full": true,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 16.42,
+   "src": "br/dm_xa2txv8.mp4",
+   "ss": 23.0,
+   "crop": [
+    560,
+    130,
+    720,
+    640
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 21.08,
+   "src": "raw/clip_jj.mp4",
+   "ss": 1.75,
+   "trans": "cut"
+  },
+  {
+   "t": 52.78,
+   "src": "br/dm_xa2txv8.mp4",
+   "ss": 12.8,
+   "crop": [
+    880,
+    120,
+    720,
+    640
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 53.9,
+   "src": "gfx/tape.mp4",
+   "nograde": true,
+   "trans": "holo"
+  },
+  {
+   "t": 63.1,
+   "src": "br/dm_xa2txv8.mp4",
+   "ss": 17.0,
+   "crop": [
+    600,
+    130,
+    720,
+    640
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 65.9,
+   "src": "gfx/seasons.mp4",
+   "nograde": true,
+   "trans": "pixel"
+  },
+  {
+   "t": 74.3,
+   "src": "br/dm_x6qtb1v.mp4",
+   "ss": 100.0,
+   "trans": "scan"
+  },
+  {
+   "t": 78.0,
+   "src": "gfx/h2h.mp4",
+   "nograde": true,
+   "trans": "holo"
+  },
+  {
+   "t": 89.2,
+   "src": "gfx/race.mp4",
+   "nograde": true,
+   "trans": "pixel"
+  },
+  {
+   "t": 104.0,
+   "src": "br/dm_xa2txv8.mp4",
+   "ss": 25.5,
+   "crop": [
+    560,
+    130,
+    720,
+    640
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 107.8,
+   "src": "br/dm_xa2txv8.mp4",
+   "ss": 1.2,
+   "crop": [
+    600,
+    0,
+    720,
+    640
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 114.46,
+   "src": "raw/clip_jj.mp4",
+   "ss": 37.55,
+   "trans": "cut"
+  },
+  {
+   "t": 120.06,
+   "src": "raw/shot_results_2026.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 124.5,
+   "src": "br/dm_xa2txv8.mp4",
+   "ss": 17.5,
+   "crop": [
+    600,
+    130,
+    720,
+    640
+   ],
+   "trans": "pixel"
+  }
+ ],
+ "top_over": [
+  {
+   "t0": 0.0,
+   "t1": 1.4,
+   "src": "br/dm_xa2txv8.mp4",
+   "ss": 4.5,
+   "crop": [
+    600,
+    0,
+    720,
+    640
+   ]
+  },
+  {
+   "t0": 1.4,
+   "t1": 6.06,
+   "src": "br/dm_xa2txv8.mp4",
+   "ss": 11.0,
+   "crop": [
+    880,
+    120,
+    720,
+    640
+   ]
+  },
+  {
+   "t0": 21.08,
+   "t1": 30.08,
+   "src": "gfx/ja2026.mp4",
+   "nograde": true
+  },
+  {
+   "t0": 30.08,
+   "t1": 35.0,
+   "src": "br/dm_xa2txv8.mp4",
+   "ss": 17.0,
+   "crop": [
+    600,
+    130,
+    720,
+    640
+   ]
+  },
+  {
+   "t0": 35.0,
+   "t1": 43.0,
+   "src": "br/dm_xa2txv8.mp4",
+   "ss": 22.2,
+   "crop": [
+    560,
+    130,
+    720,
+    640
+   ]
+  },
+  {
+   "t0": 43.0,
+   "t1": 52.78,
+   "src": "gfx/jprofile.mp4",
+   "nograde": true
+  },
+  {
+   "t0": 114.46,
+   "t1": 120.06,
+   "src": "gfx/usatf.mp4",
+   "nograde": true
+  }
+ ],
+ "stats": [],
+ "credits": [
+  {
+   "t0": 6.06,
+   "t1": 8.2,
+   "text": "PHOTO: L'ÉQUIPE"
+  },
+  {
+   "t0": 8.4,
+   "t1": 16.4,
+   "text": "PHOTO: LIBRARY OF CONGRESS"
+  },
+  {
+   "t0": 16.6,
+   "t1": 21.0,
+   "text": "PHOTO: L'ÉQUIPE"
+  },
+  {
+   "t0": 74.4,
+   "t1": 78.0,
+   "text": "VIDEO: HYPEBEAST"
+  },
+  {
+   "t0": 104.1,
+   "t1": 114.4,
+   "text": "PHOTOS: L'ÉQUIPE"
+  },
+  {
+   "t0": 120.1,
+   "t1": 124.4,
+   "text": "WORLD ATHLETICS"
+  }
+ ],
+ "poll": {
+  "t": 126.0,
+  "question": "WHO WINS|THE 60?",
+  "options": [
+   "JORDAN ANTHONY",
+   "J JOHNSON"
+  ]
+ },
+ "output": "out/jordan_anthony_jj_future.mp4"
+}

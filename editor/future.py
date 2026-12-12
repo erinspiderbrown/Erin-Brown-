@@ -164,8 +164,8 @@ def main(pp):
             return im.crop(((W - cw) // 2, (hh - ch) // 2, (W - cw) // 2 + cw, (hh - ch) // 2 + ch)).resize((W, hh), Image.BILINEAR)
         if k not in streams:
             if s.get('crop'):   # pre-crop [x,y,w,h] of the source (e.g. drop burned-in captions) before cover-scaling
-                x_, y_, w_, h_ = s['crop']; streams[k] = Stream(src, s.get('ss', 0), W, hh, (.5, .5), vf_pre=f'crop={w_}:{h_}:{x_}:{y_}')
-            else: streams[k] = Stream(src, s.get('ss', 0), W, hh, s.get('focus', (.5, .4)))
+                x_, y_, w_, h_ = s['crop']; streams[k] = Stream(src, s.get('ss', 0), W, hh, (.5, .5), grade=not s.get('nograde'), vf_pre=f'crop={w_}:{h_}:{x_}:{y_}')
+            else: streams[k] = Stream(src, s.get('ss', 0), W, hh, s.get('focus', (.5, .4)), grade=not s.get('nograde'))
         st = streams[k]
         if t >= s['t'] or st.last is None: return st.next()
         return st.last
@@ -249,7 +249,7 @@ def main(pp):
         fr = face.next()
         ov = next((o for o in tops if o['t0'] <= t < o['t1']), None)
         if ov:
-            if ov['st'] is None: ov['st'] = Stream(ov['src'], ov.get('ss', 0), W, SEAM, ov.get('focus', (.5, .5)))
+            if ov['st'] is None: ov['st'] = Stream(ov['src'], ov.get('ss', 0), W, SEAM, ov.get('focus', (.5, .5)), grade=not ov.get('nograde'), vf_pre=('crop={2}:{3}:{0}:{1}'.format(*ov['crop']) if ov.get('crop') else None))
             fr = ov['st'].next()
         else:
             pz = 0
