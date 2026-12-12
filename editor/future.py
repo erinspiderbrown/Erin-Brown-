@@ -164,7 +164,7 @@ def main(pp):
             return im.crop(((W - cw) // 2, (hh - ch) // 2, (W - cw) // 2 + cw, (hh - ch) // 2 + ch)).resize((W, hh), Image.BILINEAR)
         if k not in streams:
             if s.get('crop'):   # pre-crop [x,y,w,h] of the source (e.g. drop burned-in captions) before cover-scaling
-                x_, y_, w_, h_ = s['crop']; streams[k] = Stream(src, s.get('ss', 0), W, hh, (.5, .5), vf_pre=f'crop={w_}:{h_}:{x_}:{y_}')
+                x_, y_, w_, h_ = s['crop']; streams[k] = Stream(src, s.get('ss', 0), W, hh, s.get('focus', (.5, .5)), vf_pre=f'crop={w_}:{h_}:{x_}:{y_}')
             else: streams[k] = Stream(src, s.get('ss', 0), W, hh, s.get('focus', (.5, .4)))
         st = streams[k]
         if t >= s['t'] or st.last is None: return st.next()

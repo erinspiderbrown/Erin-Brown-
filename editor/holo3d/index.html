@@ -687,6 +687,130 @@ SC.resume = { // the full package: four pillars rising with checked numbers
   }
 };
 
+
+// ======================================================= Africa / sprint-genetics video (Dec 2026)
+SC.helix = { // rotating DNA double helix; one base pair lights up as the named variant
+  async init(o) { S.vo = o.vo ?? 120;
+    camera.fov = 30; camera.updateProjectionMatrix(); S.d = dust(700, [16, 22, 10]); scene.add(S.d);
+    const g = new THREE.Group(); const N = 46, turn = 10, R = .95, dy = .19; S.hiK = Math.floor(N / 2);
+    const sph = new THREE.SphereGeometry(.085, 14, 10);
+    const mA = new THREE.MeshBasicMaterial({ color: '#3df2ff', transparent: true, opacity: .9, blending: THREE.AdditiveBlending, depthWrite: false });
+    const mB = new THREE.MeshBasicMaterial({ color: '#7a5cff', transparent: true, opacity: .9, blending: THREE.AdditiveBlending, depthWrite: false });
+    const mR = new THREE.MeshBasicMaterial({ color: '#9eeeff', transparent: true, opacity: .35, blending: THREE.AdditiveBlending, depthWrite: false });
+    S.hiM = new THREE.MeshBasicMaterial({ color: '#ff3b46', transparent: true, opacity: 1, blending: THREE.AdditiveBlending, depthWrite: false });
+    const pts = [[], []];
+    for (let i = 0; i < N; i++) {
+      const a = i / turn * Math.PI * 2, y = (i - N / 2) * dy;
+      const p1 = new THREE.Vector3(Math.cos(a) * R, y, Math.sin(a) * R), p2 = new THREE.Vector3(Math.cos(a + Math.PI) * R, y, Math.sin(a + Math.PI) * R);
+      pts[0].push(p1); pts[1].push(p2);
+      const hi = i === S.hiK; const s1 = new THREE.Mesh(sph, hi ? S.hiM : mA), s2 = new THREE.Mesh(sph, hi ? S.hiM : mB); s1.position.copy(p1); s2.position.copy(p2); g.add(s1, s2);
+      const len = p1.distanceTo(p2); const rung = new THREE.Mesh(new THREE.CylinderGeometry(hi ? .05 : .025, hi ? .05 : .025, len, 8), hi ? S.hiM : mR);
+      rung.position.copy(p1.clone().add(p2).multiplyScalar(.5)); rung.lookAt(p2); rung.rotateX(Math.PI / 2); g.add(rung);
+      if (hi) S.hiP = rung.position.clone();
+    }
+    for (const [k, col] of [[0, '#3df2ff'], [1, '#7a5cff']]) {
+      const c = new THREE.CatmullRomCurve3(pts[k]); const tube = new THREE.Mesh(new THREE.TubeGeometry(c, 300, .03, 8), new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: .55, blending: THREE.AdditiveBlending, depthWrite: false })); g.add(tube);
+    }
+    const glow = new THREE.Mesh(new THREE.SphereGeometry(.5, 24, 16), new THREE.MeshBasicMaterial({ color: '#ff3b46', transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false })); glow.position.copy(S.hiP); g.add(glow); S.glow = glow;
+    g.rotation.z = .18; scene.add(g); S.g = g;
+  },
+  frame(t) {
+    const z = ease((t - .3) / 4.5); const r = (S.split ? 9.5 : 13) - z * (S.split ? 3.2 : 4.5);
+    camera.position.set(Math.sin(t * .05) * .8, -.2 * z, r); camera.lookAt(0, 0, 0);
+    S.g.rotation.y = t * .55; S.d.rotation.y = t * .03;
+    const on = clamp((t - (S.o.hiAt ?? 1.6)) / .5); const pulse = .6 + .4 * Math.sin(t * 7);
+    S.hiM.opacity = .25 + .75 * on * pulse; S.glow.material.opacity = .22 * on * pulse; S.glow.scale.setScalar(.6 + .6 * on);
+    camera.updateMatrixWorld(); S.g.updateMatrixWorld(); const v = S.hiP.clone(); S.g.localToWorld(v); v.project(camera);
+    const px = (v.x + 1) / 2 * W, py = (1 - v.y) / 2 * H; const side = 1, ly = S.split ? 170 : 520;
+    const e = label('gene', `<b style="font-size:${S.split ? 52 : 74}px;color:#ff5a64">${S.o.gene || 'ACTN3'}</b><span style="font-size:${S.split ? 24 : 32}px;opacity:.9">${S.o.sub || ''}</span>`);
+    e.style.opacity = on; e.style.right = S.pad + 'px'; e.style.left = ''; e.style.textAlign = 'right'; e.style.top = ly + 'px';
+    const rr = e.getBoundingClientRect(); const ex = W - S.pad - rr.width / 2, ey = ly + rr.height + 10; const l = line('genel'); l.setAttribute('stroke', '#ff5a64'); l.style.opacity = on;
+    l.setAttribute('points', `${ex},${ey} ${ex},${ey + (py - ey) * .5} ${px + (ex - px) * (1 - on)},${ey + (py - ey) * on}`);
+    chip('t1', S.o.title || '// DNA SCAN', 34, S.split ? 26 : 110, S.split ? 22 : 26, .9);
+    if (S.o.src) chip('src', S.o.src, 34, S.split ? 58 : 150, S.split ? 16 : 20, .6);
+  }
+};
+SC.popbars = { // generic population bars: rows [name, value, highlight, sub]; o.unit, o.max, o.title, o.src, o.dec
+  async init(o) { S.vo = o.vo ?? 250;
+    lights(); camera.fov = 32; camera.updateProjectionMatrix(); S.d = dust(500); scene.add(S.d); scene.add(floorRing(3.0));
+    S.R = o.rows; const n = S.R.length; const B = bars3d(S.R, o.max, { bw: n > 3 ? .9 : 1.1, sp: n > 3 ? 1.3 : 1.55 }); S.B = B; scene.add(B.g); B.g.position.y = S.split ? -1.7 : -1.6;
+  },
+  frame(t) {
+    const n = S.R.length; const wid = n * (n > 3 ? 1.3 : 1.55) + .6;
+    const az = .25 - .04 * t; const r = S.split ? fitD(wid, 6.0) : fitD(wid, 7.6);
+    camera.position.set(Math.sin(az) * r, S.split ? 1.4 : 2.0, Math.cos(az) * r); camera.lookAt(0, S.split ? .35 : 1.6, 0);
+    const sc = (S.split ? 3.2 : 5.0) / S.o.max;
+    S.B.out.forEach(({ b, x, r }, i) => {
+      const p = ease((t - .4 - i * (S.o.per ?? .3)) / 1.8); const h = Math.max(.001, r[1] * sc * p); b.scale.y = h; b.position.y = h / 2;
+      camera.updateMatrixWorld(); const top = new THREE.Vector3(x, h + .2, 0); S.B.g.localToWorld(top); top.project(camera);
+      const v = (r[1] * p).toFixed(S.o.dec ?? 0);
+      bigtxt('v' + i, (r[4] || '') + v + (S.o.unit ?? '%'), (top.x + 1) / 2 * W, (1 - top.y) / 2 * H - (S.split ? 26 : 40), S.split ? 48 : 72, p > 0 ? 1 : 0, r[2] ? '#ff6a72' : '#fff');
+      const bot = new THREE.Vector3(x, -.05, .5); S.B.g.localToWorld(bot); bot.project(camera);
+      chip('n' + i, `<b style="font-family:Orb;font-size:1.2em;color:${r[2] ? '#ff8a90' : '#e8fbff'}">${r[0]}</b><br>${r[3] || ''}`, (bot.x + 1) / 2 * W, (1 - bot.y) / 2 * H + 16, S.split ? 16 : 21, 1, 'c').style.textAlign = 'center';
+    });
+    chip('t1', S.o.title, 34, S.split ? 26 : 110, S.split ? 22 : 26, .9);
+    chip('src', S.o.src || '', 34, S.split ? 58 : 150, S.split ? 16 : 20, .6);
+  }
+};
+function paperTex(p) {
+  return canTex(1000, 1300, (x, w, h) => {
+    x.fillStyle = '#f4f7fa'; x.fillRect(0, 0, w, h);
+    x.fillStyle = '#0d2233'; x.fillRect(0, 0, w, 120); x.fillStyle = '#3df2ff'; x.fillRect(0, 120, w, 6);
+    x.fillStyle = '#fff'; x.textBaseline = 'middle'; x.font = '700 40px Mono'; x.fillText(p.journal, 50, 62); x.textAlign = 'right'; x.fillText(p.year, w - 50, 62); x.textAlign = 'left';
+    const wrap = (txt, font, y, lh, col, maxw = w - 100, x0 = 50) => { x.font = font; x.fillStyle = col; let line = ''; for (const wd of txt.split(' ')) { const tl = line ? line + ' ' + wd : wd; if (x.measureText(tl).width > maxw) { x.fillText(line, x0, y); y += lh; line = wd; } else line = tl; } x.fillText(line, x0, y); return y + lh; };
+    let y = 220; y = wrap(p.title, '800 62px MB', y, 74, '#0d1a24'); y += 10;
+    y = wrap(p.authors, '600 34px Mono', y, 44, '#3a5566'); y += 30;
+    x.fillStyle = '#d6e2ea'; x.fillRect(50, y, w - 100, 3); y += 60;
+    x.font = '700 30px Mono'; x.fillStyle = '#7a8b96'; x.fillText('FINDING', 50, y); y += 60;
+    for (const f of p.find) { x.fillStyle = '#e8231e'; x.fillRect(50, y - 22, 12, 44); y = wrap(f, '700 44px MB', y, 56, '#0d1a24', w - 140, 84); y += 20; }
+    x.fillStyle = 'rgba(13,34,51,.06)'; for (let i = 0; i < 9; i++) x.fillRect(50, h - 260 + i * 26, (w - 100) * (.55 + .4 * ((i * 37) % 10) / 10), 12);
+  });
+}
+SC.paper = { // research papers float in one after another; o.papers [{journal, year, title, authors, find:[..]}], o.per
+  async init(o) { S.vo = o.vo ?? 160;
+    lights(); camera.fov = 30; camera.updateProjectionMatrix(); S.d = dust(600); scene.add(S.d);
+    S.P = o.papers.map((p, i) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(3.0, 3.9), new THREE.MeshStandardMaterial({ map: paperTex(p), roughness: .6, emissive: '#ffffff', emissiveIntensity: .35, emissiveMap: paperTex(p), side: THREE.DoubleSide }));
+      const edge = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(3.04, 3.94)), new THREE.LineBasicMaterial({ color: '#3df2ff' })); m.add(edge);
+      m.userData = { i }; scene.add(m); return m; });
+  },
+  frame(t) {
+    const r = S.split ? fitD(4.0, 4.4) : fitD(3.6, 5.0); camera.position.set(0, 0, r); camera.lookAt(0, 0, 0);
+    const per = S.o.per ?? 3.2;
+    S.P.forEach(m => { const i = m.userData.i; const u = (t - .2 - i * per) / .7, out = (t - .2 - (i + 1) * per) / .6;
+      const last = i === S.P.length - 1; const k = ease(u), ko = last ? 0 : ease(out);
+      m.position.set(-ko * 1.2 + (1 - k) * 2.5, (1 - k) * -.4, -i * .02 - ko * 2.5 + (1 - k) * -3);
+      m.rotation.set(.04 * Math.sin(t * .7), (1 - k) * -1.2 + ko * .9 + .08 * Math.sin(t * .5), (1 - k) * .1 - ko * .06);
+      m.visible = u > 0 && ko < .999; m.material.opacity = 1; });
+    chip('t1', S.o.title || '// THE RESEARCH', 34, S.split ? 26 : 110, S.split ? 22 : 26, .9);
+  }
+};
+SC.twitch = { // muscle cross-section: fast-twitch (red) vs slow-twitch (cyan) fibres, optional two-panel compare
+  async init(o) { S.vo = o.vo ?? 200;
+    camera.fov = 30; camera.updateProjectionMatrix(); S.d = dust(500); scene.add(S.d);
+    const panels = o.panels || [{ name: '', fast: .6 }]; S.pan = [];
+    let s = 5; const rnd = () => (s = (s * 16807) % 2147483647) / 2147483647;
+    const geo = new THREE.CylinderGeometry(.065, .065, 1, 12, 1, false);
+    panels.forEach((pn, j) => { const g = new THREE.Group(); const fib = [];
+      for (let i = 0; i < 160; i++) { const a = rnd() * Math.PI * 2, rr = Math.sqrt(rnd()) * 1.15; const fast = rnd() < pn.fast;
+        const m = new THREE.MeshBasicMaterial({ color: fast ? '#ff4250' : '#3df2ff', transparent: true, opacity: .0, blending: THREE.AdditiveBlending, depthWrite: false });
+        const c = new THREE.Mesh(geo, m); c.position.set(Math.cos(a) * rr, Math.sin(a) * rr, 0); c.rotation.x = Math.PI / 2; c.scale.y = .5; g.add(c); fib.push({ m, fast, d: rnd() }); }
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(1.25, .02, 8, 96), new THREE.MeshBasicMaterial({ color: '#e8fbff', transparent: true, opacity: .7, blending: THREE.AdditiveBlending })); g.add(ring);
+      g.position.x = panels.length > 1 ? (j - .5) * 2.9 : 0; scene.add(g); S.pan.push({ g, fib, pn }); });
+  },
+  frame(t) {
+    const two = S.pan.length > 1; const r = S.split ? fitD(two ? 6.4 : 3.4, 3.4) : fitD(two ? 6.2 : 3.4, 5.5);
+    camera.position.set(Math.sin(t * .12) * 1.5, .9, r); camera.lookAt(0, 0, 0); S.d.rotation.y = t * .04;
+    S.pan.forEach(({ g, fib, pn }, j) => { g.rotation.y = .2 * Math.sin(t * .3); g.rotation.x = -.1;
+      fib.forEach(f => { const k = ease((t - .3 - f.d * 1.2) / .6); f.m.opacity = (f.fast ? .5 : .35) * k * (f.fast ? .85 + .15 * Math.sin(t * 6 + f.d * 20) : 1); });
+      camera.updateMatrixWorld(); const v = new THREE.Vector3(0, -1.55, 0); g.localToWorld(v); v.project(camera);
+      if (pn.name) chip('pn' + j, `<b style="font-family:Orb;font-size:1.25em;color:#e8fbff">${pn.name}</b>${pn.sub ? '<br>' + pn.sub : ''}`, (v.x + 1) / 2 * W, (1 - v.y) / 2 * H + 10, S.split ? 17 : 22, clamp((t - .8) / .5), 'c').style.textAlign = 'center'; });
+    const lg = `<span style="color:#ff4250">■</span> FAST-TWITCH (TYPE II) · power &amp; speed<br><span style="color:#3df2ff">■</span> SLOW-TWITCH (TYPE I) · endurance`;
+    chip('lg', lg, 34, S.split ? 150 : 1240, S.split ? 19 : 26, clamp((t - .5) / .5));
+    chip('t1', S.o.title || '// MUSCLE FIBRE TYPES', 34, S.split ? 26 : 110, S.split ? 22 : 26, .9);
+    if (S.o.src) chip('src', S.o.src, 34, S.split ? 58 : 150, S.split ? 16 : 20, .6);
+  }
+};
+
 window.init = async (o) => {
   S.o = o; W = o.w; H = o.h; S.split = H < 1200; S.fs = S.split ? 34 : 44; S.pad = S.split ? 40 : 46;
   const st = document.getElementById('stage'); st.style.width = W + 'px'; st.style.height = H + 'px';

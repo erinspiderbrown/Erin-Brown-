@@ -1,0 +1,1098 @@
+{
+ "face": "work/face_final.mov",
+ "words": "words_final.json",
+ "duration": 308.31,
+ "output": "out/africa_speed_master.mp4",
+ "emph": [
+  "australia",
+  "african",
+  "africans",
+  "genetically",
+  "superior",
+  "superior.",
+  "science.",
+  "speed,",
+  "gout",
+  "racism,",
+  "racist",
+  "twenty-three",
+  "fast-twitch",
+  "thirty",
+  "forty",
+  "eighteen",
+  "one",
+  "thirty-eight",
+  "fourteen",
+  "puzzle.",
+  "jamaica,",
+  "epstein,",
+  "sprinting.",
+  "comments",
+  "human.",
+  "guarantee.",
+  "country.",
+  "untapped",
+  "talent."
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 16.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 4.6,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 24.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 8.6,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 36.5,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 12.6,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 4.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 17.0,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 52.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 21.2,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 0.5,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.62,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 25.4,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 16.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 29.2,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 44.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 33.0,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 64.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 40.6,
+   "src": "broll/r3d/helix_actn3.mp4",
+   "ss": 3.0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 43.15,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 48.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 47.4,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 28.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 51.6,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 76.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 56.0,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 84.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 60.0,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 68.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 64.3,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 96.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 69.0,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 27.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 73.0,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 39.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 76.6,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 9.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 79.35,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 12.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 85.7,
+   "src": "broll/r3d/twitch_ama.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 90.2,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 18.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.4,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 92.8,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 30.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 95.3,
+   "src": "broll/r3d/paper_ama.mp4",
+   "ss": 0,
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 108.9,
+   "src": "broll/r3d/twitch_ama.mp4",
+   "ss": 2.0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 118.0,
+   "src": "broll/r3d/quote_ama.mp4",
+   "ss": 1.0,
+   "trans": "pixel",
+   "full": true
+  },
+  {
+   "t": 125.19,
+   "src": "broll/r3d/helix_actn3.mp4",
+   "ss": 0,
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 133.9,
+   "src": "broll/r3d/pop_actn3.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 149.1,
+   "src": "broll/r3d/paper_galnt.mp4",
+   "ss": 0,
+   "trans": "pixel",
+   "full": true
+  },
+  {
+   "t": 152.1,
+   "src": "broll/r3d/helix_galnt.mp4",
+   "ss": 2.0,
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 153.3,
+   "src": "broll/r3d/pop_galnt.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 158.4,
+   "src": "broll/r3d/paper_galnt.mp4",
+   "ss": 7.6,
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 163.2,
+   "src": "broll/r3d/paper_caveat.mp4",
+   "ss": 0,
+   "trans": "pixel",
+   "full": true
+  },
+  {
+   "t": 177.11,
+   "src": "broll/dm/x5rptyl.mp4",
+   "ss": 0.5,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 182.0,
+   "src": "broll/dm/x5rptyl.mp4",
+   "ss": 72.0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 186.8,
+   "src": "broll/dm/x5rptyl.mp4",
+   "ss": 20.0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 191.5,
+   "src": "broll/dm/x5rptyl.mp4",
+   "ss": 112.0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 196.5,
+   "src": "broll/dm/x5rptyl.mp4",
+   "ss": 66.0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 201.5,
+   "src": "broll/dm/x5rptyl.mp4",
+   "ss": 8.0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 205.0,
+   "src": "broll/dm/x5rptyl.mp4",
+   "ss": 128.0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 208.76,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 64.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 213.0,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 92.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 216.6,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 33.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 220.73,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 6.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 224.5,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 21.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 227.6,
+   "src": "broll/tt/7495817363477007659.mp4",
+   "ss": 72.0,
+   "crop": [
+    0,
+    0,
+    1080,
+    960
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 230.2,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 36.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 234.0,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 100.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 237.78,
+   "src": "broll/tt/7495817363477007659.mp4",
+   "ss": 85.0,
+   "crop": [
+    0,
+    0,
+    1080,
+    960
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 246.4,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 10.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 251.6,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 39.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 257.58,
+   "src": "broll/cards/comments.mp4",
+   "ss": 0,
+   "trans": "holo",
+   "nograde": true
+  },
+  {
+   "t": 272.8,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 47.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 277.6,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 57.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 282.6,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 80.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 286.2,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 92.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 289.41,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 40.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 295.0,
+   "src": "broll/dm/x9agycy.mp4",
+   "ss": 51.0,
+   "crop": [
+    0,
+    60,
+    1920,
+    960
+   ],
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 301.61,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 44.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 304.3,
+   "src": "raw/files/Video Dec 12 2026, 8 38 52 AM.mp4",
+   "ss": 20.0,
+   "crop": [
+    0,
+    30,
+    1280,
+    690
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "cut"
+  }
+ ],
+ "stats": [
+  {
+   "t": 73.4,
+   "dur": 3.4,
+   "value": "20.02",
+   "label": "GOUT GOUT \u00b7 200 M",
+   "sub": "Australian record \u00b7 Ostrava, 24 June 2025"
+  },
+  {
+   "t": 295.3,
+   "dur": 3.6,
+   "value": "20.04",
+   "label": "AGE 16 \u00b7 ALL SCHOOLS, BRISBANE",
+   "sub": "broke Peter Norman's 20.06 from 1968 \u00b7 Dec 2024"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 4.6,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 4.6,
+   "t1": 8.6,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 8.6,
+   "t1": 12.6,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 12.6,
+   "t1": 17.0,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 17.0,
+   "t1": 21.2,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 21.2,
+   "t1": 25.4,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 25.4,
+   "t1": 29.2,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 29.2,
+   "t1": 33.0,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 33.0,
+   "t1": 40.6,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 43.15,
+   "t1": 47.4,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 47.4,
+   "t1": 51.6,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 51.6,
+   "t1": 56.0,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 56.0,
+   "t1": 60.0,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 60.0,
+   "t1": 64.3,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 64.3,
+   "t1": 69.0,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 69.0,
+   "t1": 73.0,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 73.0,
+   "t1": 76.6,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 76.6,
+   "t1": 79.35,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 79.35,
+   "t1": 85.7,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 90.2,
+   "t1": 92.8,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 92.8,
+   "t1": 95.3,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 177.11,
+   "t1": 182.0,
+   "text": "AFP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 182.0,
+   "t1": 186.8,
+   "text": "AFP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 186.8,
+   "t1": 191.5,
+   "text": "AFP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 191.5,
+   "t1": 196.5,
+   "text": "AFP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 196.5,
+   "t1": 201.5,
+   "text": "AFP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 201.5,
+   "t1": 205.0,
+   "text": "AFP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 205.0,
+   "t1": 208.76,
+   "text": "AFP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 208.76,
+   "t1": 213.0,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 213.0,
+   "t1": 216.6,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 216.6,
+   "t1": 220.73,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 220.73,
+   "t1": 224.5,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 224.5,
+   "t1": 227.6,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 227.6,
+   "t1": 230.2,
+   "text": "@erinspiderbrown \u00b7 TikTok 2025"
+  },
+  {
+   "t0": 230.2,
+   "t1": 234.0,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 234.0,
+   "t1": 237.78,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 237.78,
+   "t1": 246.4,
+   "text": "@erinspiderbrown \u00b7 TikTok 2025"
+  },
+  {
+   "t0": 246.4,
+   "t1": 251.6,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 251.6,
+   "t1": 257.58,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 272.8,
+   "t1": 277.6,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 277.6,
+   "t1": 282.6,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 282.6,
+   "t1": 286.2,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 286.2,
+   "t1": 289.41,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 289.41,
+   "t1": 295.0,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 295.0,
+   "t1": 301.61,
+   "text": "Footage: ACM / AAP \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 301.61,
+   "t1": 304.3,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 304.3,
+   "t1": 308.31,
+   "text": "7NEWS Adelaide \u00b7 via Dailymotion"
+  },
+  {
+   "t0": 177.11,
+   "t1": 208.76,
+   "text": "Top: Veuer \u00b7 via Dailymotion"
+  }
+ ],
+ "poll": {
+  "t": 302.0,
+  "question": "WHAT MAKES ELITE SPRINTERS?|GENES OR ENVIRONMENT?",
+  "options": [
+   "GENES",
+   "ENVIRONMENT"
+  ]
+ }
+}
