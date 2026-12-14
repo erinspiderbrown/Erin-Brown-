@@ -1,8 +1,11 @@
-# Voice C status (Dec 14, 2026)
-ElevenLabs flow `rFWGmDyTPqPxKNOJY5BU` (Erin Brown Real, eleven_v4, stab 0.35 / sim 0.95, tag on every part).
-The account hit its monthly credit limit (973,624 used) mid-batch. Next reset: **Dec 25, 2026**.
+# Voice C status (LA28 women's 100m)
 
-Have a take that passes accent_gate (24/33): 1a 1b 2b 3a 3a2 4a 5a 5b 6a 6b 8a 8b 8c 9a 9b 10a 10b 10c 11a 11a2 11b 12a 12b 13b
-Need regenerating (9): 2a 3b 5c 7b 8b2 (takes failed the gate) · 4b 7a 10d 13a (never generated)
-About 1,300 characters of text, ~2,500–3,500 credits with 2 takes each and a retry.
-Raw takes: scratchpad la28vo/raw (not committed). Repeats to cut: 1a, 1b, 2b, 8a, 9a.
+- Credits topped up by the owner (Dec 14); all 34 parts now have a take that PASSES `accent_gate.py` and reads clean in Whisper.
+- Picks: `vo/picks.json`; processed parts (repeat-cut, atempo 0.94, match_rhythm): `vo/<label>.mp3`.
+- Rewording vs the approved script (same meaning):
+  - 4b, 8b2 reworded; 8b2 split into 8b2 + 8b3 so each take passes the gate.
+  - 7b: the line "Well, here go da spotlight. Openin' day of da Olympics, in America" failed the voice gate on 13 takes
+    (best 0.823 vs 0.825 threshold), so it was dropped. "First night" is already said in 1a and 6a; 7a ("...Da spotlight.")
+    now runs straight into 7b2 ("And it's all on dem. You can't get no more visible than dat.").
+- `assemble.py`: voice 5:50 (349.7 s), music beds M1–M6 (owner's ElevenLabs score from the Gabby Thomas project) at −30 LUFS, ducked,
+  mix −14.2 LUFS / −0.8 dBTP. Captions: Whisper medium.en + name/number fixes (`SEQ` in assemble.py).
