@@ -12,3 +12,6 @@ projects/*/raw
 projects/*/work
 projects/*/broll
 projects/*/build/
+editor/three3d/node_modules/
+editor/three3d/package*.json
+projects/la28-100m/br/
