@@ -897,164 +897,260 @@ SC.shatter = { // "reading the comments": each comment rises out of a phone as a
   }
 };
 
-// ======================================================= LA28 Coliseum scenes (Dec 2026). Illustrations, not to scale:
-// vertical scale exaggerated so an 11 ft rise reads on a phone; labelled "MODELLED · NOT TO SCALE".
-const ST = { a0: 6.6, b0: 3.5, da: .11, db: .11, rh: .085, rows: 46, low: 14 };   // bowl: semi-axes of the lowest row, step per row, row height
-function ellPts(a, b, y, n = 160) { const p = []; for (let i = 0; i <= n; i++) { const q = i / n * Math.PI * 2; p.push(new THREE.Vector3(Math.cos(q) * a, y, Math.sin(q) * b)); } return p; }
+// ======================================================= LA28 Coliseum scenes (Dec 2026), realistic model.
 function lineMat(col, op = .8) { return new THREE.LineBasicMaterial({ color: col, transparent: true, opacity: op, blending: THREE.AdditiveBlending, depthWrite: false }); }
-function ovalPts(r, half, y, n = 64) {   // 400 m-style oval: two straights (length 2*half) + two semicircles of radius r, x along the long axis
-  const p = [];
-  for (let i = 0; i <= n; i++) { const q = -Math.PI / 2 + Math.PI * i / n; p.push(new THREE.Vector3(half + Math.cos(q) * r, y, Math.sin(q) * r)); }
-  for (let i = 0; i <= n; i++) { const q = Math.PI / 2 + Math.PI * i / n; p.push(new THREE.Vector3(-half + Math.cos(q) * r, y, Math.sin(q) * r)); }
-  p.push(p[0].clone()); return p;
-}
 function ovalShape(r, half) { const s = new THREE.Shape(); s.moveTo(half, -r); s.absarc(half, 0, r, -Math.PI / 2, Math.PI / 2, false); s.lineTo(-half, r); s.absarc(-half, 0, r, Math.PI / 2, Math.PI * 1.5, false); s.lineTo(half, -r); return s; }
-function stadium(o = {}) {   // bowl of elliptical rows; returns handles
-  const g = new THREE.Group(); const rows = [];
-  for (let i = 0; i < ST.rows; i++) {
-    const a = ST.a0 + i * ST.da, b = ST.b0 + i * ST.db, y = i * ST.rh;
-    const m = lineMat(i < ST.low ? '#ffb02e' : '#3df2ff', i % 5 === 0 ? .85 : .42);
-    const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints(ellPts(a, b, y)), m); g.add(l); rows.push({ l, m, i, a, b, y });
-  }
-  // radial aisles
-  for (let k = 0; k < 28; k++) { const q = k / 28 * Math.PI * 2; const P = []; for (let i = 0; i < ST.rows; i += 3) P.push(new THREE.Vector3(Math.cos(q) * (ST.a0 + i * ST.da), i * ST.rh, Math.sin(q) * (ST.b0 + i * ST.db)));
-    g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(P), lineMat('#3df2ff', .18))); }
-  // peristyle end (the arch end, west): a row of arches at the top of one end
-  const top = (ST.rows - 1) * ST.rh, ar = new THREE.Group();
-  for (let k = -6; k <= 6; k++) { const q = Math.PI + k * .045; const x = Math.cos(q) * (ST.a0 + ST.rows * ST.da + .2), z = Math.sin(q) * (ST.b0 + ST.rows * ST.db + .2);
-    const P = []; for (let j = 0; j <= 12; j++) { const u = j / 12 * Math.PI; P.push(new THREE.Vector3(x, top + .25 + Math.sin(u) * .55, z + (Math.cos(u)) * .14)); }
-    ar.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(P), lineMat('#e8fbff', .7))); }
-  g.add(ar);
-  // field (lowered, today's level) = y below row 0
-  const fm = new THREE.MeshBasicMaterial({ color: '#0b5a3a', transparent: true, opacity: .35, side: THREE.DoubleSide, depthWrite: false });
-  const field = new THREE.Mesh(new THREE.ShapeGeometry(new THREE.Shape(ellPts(ST.a0 - .05, ST.b0 - .05, 0, 96).map(p => new THREE.Vector2(p.x, p.z)))), fm);
-  field.rotation.x = Math.PI / 2; field.position.y = -.02; g.add(field);
-  const yard = new THREE.Group(); for (let k = -5; k <= 5; k++) { const L = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(k * .5, 0, -1.4), new THREE.Vector3(k * .5, 0, 1.4)]), lineMat('#c8ffe8', .35)); yard.add(L); } yard.position.y = -.01; g.add(yard);
-  return { g, rows, field, fm, yard };
-}
-function trackOval(y = 0) {   // 8 lanes as lines + red surface
-  const g = new THREE.Group(); const R = 3.35, HF = 3.0, LW = .1;
-  const surf = new THREE.Mesh(new THREE.ShapeGeometry((() => { const s = ovalShape(R + 8 * LW, HF); s.holes.push(new THREE.Path(ovalShape(R, HF).getPoints(64).reverse())); return s; })(), 64),
-    new THREE.MeshBasicMaterial({ color: '#c2412f', transparent: true, opacity: .55, side: THREE.DoubleSide, depthWrite: false }));
-  surf.rotation.x = Math.PI / 2; g.add(surf);
-  const ms = []; for (let k = 0; k <= 8; k++) { const m = lineMat('#ffffff', k === 0 || k === 8 ? .9 : .35); g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(ovalPts(R + k * LW, HF, .005)), m)); ms.push(m); }
-  const inf = new THREE.Mesh(new THREE.ShapeGeometry(ovalShape(R - .02, HF), 64), new THREE.MeshBasicMaterial({ color: '#1f8a4c', transparent: true, opacity: .5, side: THREE.DoubleSide, depthWrite: false }));
-  inf.rotation.x = Math.PI / 2; inf.position.y = -.004; g.add(inf);
-  g.position.y = y; return { g, surf, ms, inf, outA: HF + R + 8 * LW, outB: R + 8 * LW };
-}
-function deckBox(y) {   // the false floor: a thin slab over the bowl bottom, sized to row 14
-  const a = ST.a0 + ST.low * ST.da + .05, b = ST.b0 + ST.low * ST.db + .05;
-  const shape = new THREE.Shape(ellPts(a, b, 0, 96).map(p => new THREE.Vector2(p.x, p.z)));
-  const geo = new THREE.ExtrudeGeometry(shape, { depth: .06, bevelEnabled: false }); geo.rotateX(Math.PI / 2);
-  const m = new THREE.MeshBasicMaterial({ color: '#3df2ff', transparent: true, opacity: .16, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide });
-  const d = new THREE.Mesh(geo, m); const e = new THREE.LineSegments(new THREE.EdgesGeometry(geo, 30), lineMat('#bff6ff', .8)); d.add(e); d.position.y = y; return { d, m, e };
-}
-function stilts(h) {   // grid of steel columns under the deck
-  const g = new THREE.Group(); const a = ST.a0 + ST.low * ST.da, b = ST.b0 + ST.low * ST.db; const m = lineMat('#9fb6c4', .55);
-  for (let x = -a + .3; x < a; x += .55) for (let z = -b + .3; z < b; z += .55) { if ((x * x) / (a * a) + (z * z) / (b * b) > .92) continue;
-    g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(x, 0, z), new THREE.Vector3(x, 1, z)]), m)); }
-  g.userData.m = m; g.scale.y = h; return g;
-}
 function proj(v) { const p = v.clone().project(camera); return [(p.x + 1) / 2 * W, (1 - p.y) / 2 * H]; }
-const RISE = ST.low * ST.rh;   // the deck sits level with row 14 ("11 FT")
 
-SC.coliseum = { // modes: raise | dig | nofit | olympics | fits
+// Units = metres. Modelled, not survey-accurate: an oval single-tier bowl sunk below street level, peristyle arches with the
+// torch at the east end (+x), the press/suite tower on the south side (-z). Today's field is at y = 0; the 1993 renovation
+// lowered it 11 ft and added 14 rows; the LA28 deck sits at y = 3.36 m (11 ft), level with row 14.
+const CO = { n: 2.25, A0: 82, B0: 42, tread: .85, rows: 77, low: 14, rlo: .24, rhi: .45, G: 14 };
+function seRow(i) { return [CO.A0 + i * CO.tread, CO.B0 + i * CO.tread]; }
+function seH(i) { return i <= CO.low ? i * CO.rlo : CO.low * CO.rlo + (i - CO.low) * CO.rhi; }   // height of the top of row i's riser (row index from 1)
+const DECKY = CO.low * CO.rlo;   // 3.36 m = 11 ft
+function sePt(a, b, q) { const c = Math.cos(q), s = Math.sin(q); return [a * Math.sign(c) * Math.pow(Math.abs(c), 2 / CO.n), b * Math.sign(s) * Math.pow(Math.abs(s), 2 / CO.n)]; }
+const SEG = 288;
+function rnd32(seed) { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
+function bowlRows(i0, i1) {   // rows i0..i1-1 (row k: riser at inner edge from seH(k) to seH(k+1), tread out to the next row)
+  const P = [], C = [], R = rnd32(i0 * 977 + 13);
+  const conc = [.72, .71, .68], seatA = [.36, .05, .06], seatB = [.31, .04, .05], aisle = [.62, .61, .58], dark = [.08, .08, .09];
+  const push = (x, y, z, c) => { P.push(x, y, z); C.push(c[0], c[1], c[2]); };
+  for (let k = i0; k < i1; k++) {
+    const [a0, b0] = seRow(k), [a1, b1] = seRow(k + 1); const y0 = seH(k), y1 = seH(k + 1);
+    for (let j = 0; j < SEG; j++) {
+      const q0 = j / SEG * Math.PI * 2, q1 = (j + 1) / SEG * Math.PI * 2;
+      const [x00, z00] = sePt(a0, b0, q0), [x01, z01] = sePt(a0, b0, q1), [x10, z10] = sePt(a1, b1, q0), [x11, z11] = sePt(a1, b1, q1);
+      const isA = j % 12 === 0, vom = (k >= 30 && k <= 33) && (j % 24 === 6 || j % 24 === 7);
+      const shade = .9 + R() * .2; let tc = isA ? aisle : (k % 2 ? seatA : seatB); tc = tc.map(v => v * shade);
+      let rc = vom ? dark : conc.map(v => v * (.92 + R() * .08)); if (vom) tc = dark; else if (!isA) rc = tc.map(v => v * .8);   // seat backs read red from the field
+      // riser (vertical, at the inner edge)
+      push(x00, y0, z00, rc); push(x01, y0, z01, rc); push(x01, y1, z01, rc); push(x00, y0, z00, rc); push(x01, y1, z01, rc); push(x00, y1, z00, rc);
+      // tread (horizontal, to the next row)
+      push(x00, y1, z00, tc); push(x10, y1, z10, tc); push(x11, y1, z11, tc); push(x00, y1, z00, tc); push(x11, y1, z11, tc); push(x01, y1, z01, tc);
+    }
+  }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(C, 3)); g.computeVertexNormals();
+  return g;
+}
+function canTexR(w, h, draw) { const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); draw(x, w, h); const t = new THREE.CanvasTexture(c); t.anisotropy = 8; t.colorSpace = THREE.SRGBColorSpace; return t; }
+const FX = 100, FZ = 56, PPM = 20;   // field textures cover x in [-100,100], z in [-56,56], 20 px per metre
+function fieldTex(kind) {   // 'football' | 'track84' | 'track28' | 'trackonly'
+  return canTexR(FX * 2 * PPM, FZ * 2 * PPM, (x, w, h) => {
+    const X = v => (v + FX) * PPM, Z = v => (v + FZ) * PPM;
+    if (kind !== 'trackonly') { for (let i = 0; i < 40; i++) { x.fillStyle = i % 2 ? '#3f7d32' : '#468a37'; x.fillRect(X(-FX + i * 5), 0, 5 * PPM + 1, h); } }
+    if (kind === 'football') {
+      const L = 109.7, Wd = 48.8; x.strokeStyle = '#f4f4f0'; x.lineWidth = .15 * PPM;
+      x.fillStyle = '#2f6a2a'; x.fillRect(X(-L / 2), Z(-Wd / 2), 9.14 * PPM, Wd * PPM); x.fillRect(X(L / 2 - 9.14), Z(-Wd / 2), 9.14 * PPM, Wd * PPM);
+      x.strokeRect(X(-L / 2), Z(-Wd / 2), L * PPM, Wd * PPM);
+      for (let k = 0; k <= 20; k++) { const xx = -L / 2 + 9.14 + k * 4.572; x.beginPath(); x.moveTo(X(xx), Z(-Wd / 2)); x.lineTo(X(xx), Z(Wd / 2)); x.stroke(); }
+      for (let k = 0; k <= 100; k++) { const xx = -L / 2 + 9.14 + k * .9144; for (const zz of [-Wd / 2 + .3, -3.1, 3.1, Wd / 2 - 1.0]) { x.beginPath(); x.moveTo(X(xx), Z(zz)); x.lineTo(X(xx), Z(zz + .7)); x.stroke(); } }
+      x.font = `900 ${2.2 * PPM}px MB`; x.fillStyle = '#f4f4f0'; x.textAlign = 'center';
+      [10, 20, 30, 40, 50, 40, 30, 20, 10].forEach((n, k) => { const xx = -L / 2 + 9.14 + (k + 1) * 9.144; x.fillText(String(n), X(xx), Z(Wd / 2 - 8)); x.save(); x.translate(X(xx), Z(-Wd / 2 + 8)); x.rotate(Math.PI); x.fillText(String(n), 0, 0); x.restore(); });
+      return;
+    }
+    // 400 m track: inner radius 36.5, straights 84.39, 1.22 m lanes
+    const R = 36.5, HL = 84.39 / 2, LW = 1.22, n = kind === 'track84' ? 8 : 9;
+    const oval = r => { x.beginPath(); x.moveTo(-HL, -r); x.lineTo(HL, -r); x.arc(HL, 0, r, -Math.PI / 2, Math.PI / 2); x.lineTo(-HL, r); x.arc(-HL, 0, r, Math.PI / 2, Math.PI * 1.5); x.closePath(); };
+    x.save(); x.translate(X(0), Z(0)); x.scale(PPM, PPM);
+    const red = kind === 'track84' ? '#a8473a' : '#b8432f';
+    x.fillStyle = red; oval(R + n * LW + .6); x.fill(); x.fillRect(-HL - 18, R, 18, n * LW + .6);              // + home-straight extension for the 100 m start
+    if (kind !== 'trackonly') { x.fillStyle = '#4a8c3a'; oval(R); x.fill(); }
+    if (kind !== 'trackonly') for (let i = 0; i < 16; i++) { x.fillStyle = i % 2 ? 'rgba(0,0,0,.06)' : 'rgba(255,255,255,.04)'; x.fillRect(-HL + i * HL / 8, -R, HL / 8, 2 * R); }
+    x.strokeStyle = '#f7f7f2'; x.lineWidth = .06;
+    for (let k = 0; k <= n; k++) { oval(R + k * LW); x.stroke(); x.beginPath(); x.moveTo(-HL - 18, R + k * LW); x.lineTo(-HL, R + k * LW); x.stroke(); }
+    x.lineWidth = .1; x.beginPath(); x.moveTo(HL, R); x.lineTo(HL, R + n * LW); x.stroke();                          // finish line
+    for (let k = 0; k < n; k++) { x.fillStyle = '#ffffff'; x.font = '900 .8px MB'; x.textAlign = 'center'; x.save(); x.translate(HL + 2.2, R + (k + .55) * LW); x.rotate(-Math.PI / 2); x.fillText(String(k + 1), 0, .3); x.restore(); }
+    // infield events: shot/discus circles + sector at the west end, javelin runway, long-jump pit on the back straight
+    x.strokeStyle = '#f7f7f2'; x.lineWidth = .08; x.beginPath(); x.arc(-HL - 10, 0, 1.25, 0, 7); x.stroke();
+    x.beginPath(); x.moveTo(-HL - 10, 0); x.lineTo(-HL + 40, -12); x.moveTo(-HL - 10, 0); x.lineTo(-HL + 40, 12); x.stroke();
+    x.fillStyle = red; x.fillRect(-30, -R + 2, 45, 1.22); x.fillStyle = '#d8c79a'; x.fillRect(15, -R + 1.4, 9, 2.6);
+    x.restore();
+  });
+}
+function planeTex(tex, A, B, y, opts = {}) {   // superellipse-shaped plane (bowl bottom / deck) with the field texture mapped by world x,z
+  const sh = new THREE.Shape(); for (let j = 0; j <= SEG; j++) { const [px, pz] = sePt(A, B, j / SEG * Math.PI * 2); j ? sh.lineTo(px, pz) : sh.moveTo(px, pz); }
+  const g = new THREE.ShapeGeometry(sh, 2); g.rotateX(Math.PI / 2);
+  const p = g.attributes.position, uv = new Float32Array(p.count * 2); for (let i = 0; i < p.count; i++) { uv[2 * i] = (p.getX(i) + FX) / (2 * FX); uv[2 * i + 1] = 1 - (p.getZ(i) + FZ) / (2 * FZ); }
+  g.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+  const m = new THREE.MeshStandardMaterial({ map: tex, roughness: .95, metalness: 0, transparent: !!opts.transparent, side: THREE.DoubleSide, polygonOffset: true, polygonOffsetFactor: -2 });
+  const mesh = new THREE.Mesh(g, m); mesh.position.y = y; mesh.receiveShadow = true; return mesh;
+}
+function deckSlab() {   // the false floor: 0.6 m slab at row 14's edge, steel columns under it
+  const [A, B] = seRow(CO.low); const sh = new THREE.Shape(); for (let j = 0; j <= SEG; j++) { const [px, pz] = sePt(A - .05, B - .05, j / SEG * Math.PI * 2); j ? sh.lineTo(px, pz) : sh.moveTo(px, pz); }
+  const g = new THREE.ExtrudeGeometry(sh, { depth: .6, bevelEnabled: false, curveSegments: 4 }); g.rotateX(Math.PI / 2);   // extrudes downward from y=0
+  const slab = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ color: '#8d9399', roughness: .7, metalness: .4, side: THREE.DoubleSide })); slab.castShadow = slab.receiveShadow = true;
+  const cols = new THREE.Group(); const cg = new THREE.CylinderGeometry(.18, .18, 1, 8); cg.translate(0, .5, 0); const cm = new THREE.MeshStandardMaterial({ color: '#6f7780', roughness: .5, metalness: .7 });
+  const pos = []; for (let x = -A + 3; x < A - 2; x += 6) for (let z = -B + 3; z < B - 2; z += 6) { const c = Math.pow(Math.abs(x) / A, CO.n) + Math.pow(Math.abs(z) / B, CO.n); if (c < .93) pos.push([x, z]); }
+  const im = new THREE.InstancedMesh(cg, cm, pos.length); const M = new THREE.Matrix4(); pos.forEach(([x, z], i) => { M.makeTranslation(x, 0, z); im.setMatrixAt(i, M); }); im.castShadow = true; cols.add(im);
+  // bracing: a few beams along x under the deck
+  const bm = new THREE.MeshStandardMaterial({ color: '#5d656d', roughness: .5, metalness: .7 });
+  for (let z = -B + 3; z < B - 2; z += 6) { const half = A * Math.pow(Math.max(0, 1 - Math.pow(Math.abs(z) / B, CO.n)), 1 / CO.n) - 3; if (half < 4) continue; const b = new THREE.Mesh(new THREE.BoxGeometry(half * 2, .5, .3), bm); b.position.set(0, -.25, z); cols.add(b); }
+  return { slab, cols, A, B };
+}
+function peristyle() {   // east-end colonnade: big central arch, 6 smaller arches each side, torch on top
+  const g = new THREE.Group(); const top = seH(CO.rows); const xf = seRow(CO.rows)[0] - 6;
+  const sh = new THREE.Shape(); const HW = 52, H0 = top - 8, H1 = top + 17; sh.moveTo(-HW, 0); sh.lineTo(HW, 0); sh.lineTo(HW, H1 - H0); sh.lineTo(-HW, H1 - H0); sh.closePath();
+  const arch = (cx, w, h) => { const p = new THREE.Path(); p.moveTo(cx - w / 2, 0); p.lineTo(cx + w / 2, 0); p.lineTo(cx + w / 2, h - w / 2); p.absarc(cx, h - w / 2, w / 2, 0, Math.PI, false); p.lineTo(cx - w / 2, 0); return p; };
+  sh.holes.push(arch(0, 15, 21)); for (let k = 1; k <= 6; k++) for (const s of [-1, 1]) sh.holes.push(arch(s * (7.5 + 2 + (k - .5) * 7.2), 5, 13));
+  const geo = new THREE.ExtrudeGeometry(sh, { depth: 5, bevelEnabled: false, curveSegments: 10 }); geo.rotateY(Math.PI / 2);
+  const m = new THREE.MeshStandardMaterial({ color: '#d8c6a2', roughness: .85 }); const f = new THREE.Mesh(geo, m); f.position.set(xf, H0, 0); f.castShadow = f.receiveShadow = true; g.add(f);
+  const cap = new THREE.Mesh(new THREE.BoxGeometry(6.5, 1.6, HW * 2 + 2), m); cap.position.set(xf + 2.5, H1 + .8, 0); cap.castShadow = true; g.add(cap);
+  const ped = new THREE.Mesh(new THREE.CylinderGeometry(2.2, 2.8, 6, 20), m); ped.position.set(xf + 2.5, H1 + 4.6, 0); ped.castShadow = true; g.add(ped);
+  const bowl = new THREE.Mesh(new THREE.CylinderGeometry(3.6, 1.6, 2.4, 24), new THREE.MeshStandardMaterial({ color: '#8a7a5c', roughness: .5, metalness: .6 })); bowl.position.set(xf + 2.5, H1 + 8.8, 0); g.add(bowl);
+  const fl = new THREE.Mesh(new THREE.ConeGeometry(2.4, 5, 16), new THREE.MeshBasicMaterial({ color: '#ffb347', transparent: true, opacity: .9 })); fl.position.set(xf + 2.5, H1 + 12.4, 0); g.add(fl); g.userData.flame = fl;
+  return g;
+}
+function pressTower() {   // south-side suite/press tower along the rim
+  const g = new THREE.Group(); const top = seH(CO.rows); const zb = -seRow(CO.rows)[1] + 4;
+  const glass = canTexR(1024, 256, (x, w, h) => { x.fillStyle = '#2b3a48'; x.fillRect(0, 0, w, h); for (let i = 0; i < 4; i++) { x.fillStyle = 'rgba(180,210,230,.35)'; x.fillRect(0, 20 + i * 60, w, 28); } x.fillStyle = 'rgba(0,0,0,.35)'; for (let i = 0; i < w; i += 32) x.fillRect(i, 0, 3, h); });
+  const b = new THREE.Mesh(new THREE.BoxGeometry(130, 24, 16), [new THREE.MeshStandardMaterial({ color: '#c9c4ba' }), new THREE.MeshStandardMaterial({ color: '#c9c4ba' }), new THREE.MeshStandardMaterial({ color: '#d4d0c6' }), new THREE.MeshStandardMaterial({ color: '#c9c4ba' }), new THREE.MeshStandardMaterial({ map: glass, roughness: .2, metalness: .5 }), new THREE.MeshStandardMaterial({ color: '#b9b4aa' })]);
+  b.position.set(-6, top + 6, zb - 6); b.castShadow = b.receiveShadow = true; g.add(b); return g;
+}
+function outerWall() {   // exterior wall from the rim down to street level, with an arcade pattern
+  const [A, B] = seRow(CO.rows); const top = seH(CO.rows), P = [], U = [];
+  const tex = canTexR(2048, 256, (x, w, h) => { x.fillStyle = '#cdbf9f'; x.fillRect(0, 0, w, h); x.fillStyle = '#7d6f57'; for (let i = 0; i < 32; i++) { const cx = i * 64 + 32; x.beginPath(); x.moveTo(cx - 18, h); x.lineTo(cx - 18, 110); x.arc(cx, 110, 18, Math.PI, 0); x.lineTo(cx + 18, h); x.fill(); } x.fillStyle = '#e2d6bb'; x.fillRect(0, 0, w, 26); });
+  tex.wrapS = THREE.RepeatWrapping; tex.repeat.set(9, 1);
+  for (let j = 0; j < SEG; j++) { const q0 = j / SEG * Math.PI * 2, q1 = (j + 1) / SEG * Math.PI * 2; const [x0, z0] = sePt(A, B, q0), [x1, z1] = sePt(A, B, q1);
+    P.push(x0, CO.G, z0, x1, CO.G, z1, x1, top + 1.2, z1, x0, CO.G, z0, x1, top + 1.2, z1, x0, top + 1.2, z0); const u0 = j / SEG, u1 = (j + 1) / SEG; U.push(u0, 0, u1, 0, u1, 1, u0, 0, u1, 1, u0, 1); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(U, 2)); g.computeVertexNormals();
+  const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: tex, roughness: .9, side: THREE.DoubleSide })); m.castShadow = m.receiveShadow = true; return m;
+}
+function surroundings() {   // street-level park around the stadium: lawns, plazas, trees
+  const g = new THREE.Group(); const [A, B] = seRow(CO.rows);
+  const sh = new THREE.Shape(); sh.moveTo(-700, -700); sh.lineTo(700, -700); sh.lineTo(700, 700); sh.lineTo(-700, 700); sh.closePath();
+  const hole = new THREE.Path(); for (let j = 0; j <= SEG; j++) { const [px, pz] = sePt(A - .5, B - .5, -j / SEG * Math.PI * 2); j ? hole.lineTo(px, pz) : hole.moveTo(px, pz); } sh.holes.push(hole);
+  const tex = canTexR(1024, 1024, (x, w, h) => { x.fillStyle = '#6f8a55'; x.fillRect(0, 0, w, h); const R = rnd32(5); for (let i = 0; i < 2500; i++) { x.fillStyle = `rgba(${40 + R() * 40},${70 + R() * 50},${30 + R() * 30},.35)`; x.fillRect(R() * w, R() * h, 6, 6); }
+    x.fillStyle = '#bdb7aa'; x.fillRect(0, 470, w, 84); x.fillRect(470, 0, 84, h); });
+  tex.wrapS = tex.wrapT = THREE.RepeatWrapping; tex.repeat.set(1, 1);
+  const geo = new THREE.ShapeGeometry(sh, 4); geo.rotateX(Math.PI / 2); const p = geo.attributes.position, uv = new Float32Array(p.count * 2); for (let i = 0; i < p.count; i++) { uv[2 * i] = (p.getX(i) + 700) / 1400; uv[2 * i + 1] = (p.getZ(i) + 700) / 1400; } geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+  const gr = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ map: tex, roughness: 1, side: THREE.DoubleSide })); gr.position.y = CO.G; gr.receiveShadow = true; g.add(gr);
+  // concourse ring between the rim and the wall top
+  const plaza = new THREE.Mesh(new THREE.RingGeometry(1, 1, 8), new THREE.MeshStandardMaterial({ color: '#c8c2b6' })); g.add(plaza);
+  const tg = new THREE.SphereGeometry(1, 10, 8), tm = new THREE.MeshStandardMaterial({ color: '#3f6b35', roughness: 1 }); const R = rnd32(9); const N = 260; const im = new THREE.InstancedMesh(tg, tm, N); const M = new THREE.Matrix4();
+  let k = 0; while (k < N) { const x = (R() - .5) * 900, z = (R() - .5) * 900; const c = Math.pow(Math.abs(x) / (A + 25), CO.n) + Math.pow(Math.abs(z) / (B + 25), CO.n); if (c < 1 || (Math.abs(x) < 40 && x > 0) ) continue; const s = 4 + R() * 5; M.compose(new THREE.Vector3(x, CO.G + s * .9, z), new THREE.Quaternion(), new THREE.Vector3(s, s * 1.1, s)); im.setMatrixAt(k++, M); }
+  im.castShadow = true; g.add(im); return g;
+}
+function skyDome() {
+  const m = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, uniforms: {}, vertexShader: 'varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+    fragmentShader: 'varying vec3 vP; void main(){ float h = clamp(vP.y, 0.0, 1.0); vec3 c = mix(vec3(.86,.90,.93), vec3(.33,.55,.82), pow(h, .55)); gl_FragColor = vec4(c, 1.0); }' });
+  return new THREE.Mesh(new THREE.SphereGeometry(1500, 32, 16), m);
+}
+function coliseumWorld(o) {
+  const W0 = {}; renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05; renderer.outputColorSpace = THREE.SRGBColorSpace;
+  scene.add(skyDome()); scene.fog = new THREE.Fog('#dbe4ea', 500, 1400);
+  scene.add(new THREE.HemisphereLight('#dfeefe', '#6b5e4a', .9));
+  const sun = new THREE.DirectionalLight('#fff4e0', 2.4); sun.position.set(-180, 260, 140); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
+  Object.assign(sun.shadow.camera, { left: -200, right: 200, top: 200, bottom: -200, near: 50, far: 700 }); sun.shadow.bias = -.0005; scene.add(sun);
+  const bm = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .92, side: THREE.DoubleSide });
+  W0.lowRows = []; for (let i = 0; i < CO.low; i++) { const m = new THREE.Mesh(bowlRows(i, i + 1), bm); m.receiveShadow = m.castShadow = true; scene.add(m); W0.lowRows.push(m); }
+  const up = new THREE.Mesh(bowlRows(CO.low, CO.rows), bm); up.receiveShadow = up.castShadow = true; scene.add(up); W0.up = up;
+  W0.wall = outerWall(); scene.add(W0.wall); W0.per = peristyle(); scene.add(W0.per); W0.tower = pressTower(); scene.add(W0.tower); W0.sur = surroundings(); scene.add(W0.sur);
+  // rim cap (top concourse)
+  const [Ar, Br] = seRow(CO.rows); const rim = new THREE.Mesh(new THREE.RingGeometry(0, 1, 4), new THREE.MeshBasicMaterial()); rim.visible = false;
+  W0.tex = { football: fieldTex('football'), t84: fieldTex('track84'), t28: fieldTex('track28'), tonly: fieldTex('trackonly') };
+  const [A0, B0] = seRow(0), [A14, B14] = seRow(CO.low);
+  W0.fieldLow = planeTex(W0.tex.football, A0, B0, .02); scene.add(W0.fieldLow);
+  W0.field84 = planeTex(W0.tex.t84, A14, B14, DECKY + .02, { transparent: true }); scene.add(W0.field84);
+  W0.ghost = planeTex(W0.tex.tonly, 100, 56, .06, { transparent: true }); W0.ghost.material.opacity = 0; scene.add(W0.ghost);
+  const D = deckSlab(); W0.deck = new THREE.Group(); W0.deck.add(D.slab); W0.deckTop = planeTex(W0.tex.t28, A14 - .05, B14 - .05, .03, { transparent: true }); W0.deck.add(W0.deckTop); scene.add(W0.deck); W0.cols = D.cols; scene.add(D.cols);
+  // red footprint outline of the 400 m oval (drawn over everything) for the "doesn't fit" beat
+  const ov = []; const R = 36.5 + 9 * 1.22, HL = 42.2; for (let i = 0; i <= 64; i++) { const q = -Math.PI / 2 + Math.PI * i / 64; ov.push(new THREE.Vector3(HL + Math.cos(q) * R, .3, Math.sin(q) * R)); } for (let i = 0; i <= 64; i++) { const q = Math.PI / 2 + Math.PI * i / 64; ov.push(new THREE.Vector3(-HL + Math.cos(q) * R, .3, Math.sin(q) * R)); } ov.push(ov[0].clone());
+  W0.outline = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(ov, true), 400, .9, 6, true), new THREE.MeshBasicMaterial({ color: '#ff2a3a', transparent: true, opacity: 0, depthTest: false })); W0.outline.renderOrder = 10; scene.add(W0.outline);
+  return W0;
+}
+function setDeck(W0, y, trackA) { W0.deck.visible = y > .01; W0.deck.position.y = y; W0.cols.visible = y > .05; W0.cols.scale.y = Math.max(.001, y - .6); W0.deckTop.material.opacity = trackA; W0.deckTop.visible = trackA > .01; }
+
+SC.coliseum = { // modes: raise | dig | nofit | fits | olympics  (o.t0/o.t1/o.t2 = beats; o.view = 'aerial' | 'low' | 'top')
   async init(o) {
-    camera.fov = S.split ? 34 : 38; camera.far = 400; camera.updateProjectionMatrix(); S.d = dust(600, [30, 10, 30]); scene.add(S.d);
-    S.st = stadium(); scene.add(S.st.g); S.m = o.mode || 'raise';
-    S.tr = trackOval(0); scene.add(S.tr.g);
-    S.dk = deckBox(0); scene.add(S.dk.d); S.sl = stilts(.001); scene.add(S.sl);
-    S.dk.d.visible = S.sl.visible = false;
-    if (S.m === 'raise' || S.m === 'fits') { S.tr.g.visible = S.m === 'fits'; S.dk.d.visible = S.sl.visible = true; }
-    if (S.m === 'nofit') { S.tr.g.position.y = .01; }
-    if (S.m === 'olympics') S.tr.g.visible = false;
-    if (S.m === 'dig') { S.tr.g.position.y = RISE; }
+    camera.fov = S.split ? 34 : 40; camera.near = 1; camera.far = 4000; camera.updateProjectionMatrix();
+    S.W = coliseumWorld(o); S.m = o.mode || 'raise'; const Wd = S.W;
+    Wd.field84.visible = S.m === 'dig' || S.m === 'olympics'; setDeck(Wd, 0, 0);
+    if (S.m === 'dig' || S.m === 'olympics') Wd.lowRows.forEach(r => r.visible = false);
+    if (S.m === 'fits') setDeck(Wd, DECKY, 1);
   },
   frame(t) {
-    const sp = S.o.spin ?? 1, r = (S.o.r ?? 1) * (S.split ? 27 : 37), el = S.o.el ?? .6;
-    const q = -.55 + t * .045 * sp; camera.position.set(Math.cos(q) * r * Math.cos(el), r * Math.sin(el) + 1, Math.sin(q) * r * Math.cos(el)); camera.lookAt(0, S.split ? -.2 : -3.2, 0);
-    S.d.rotation.y = t * .02;
-    const R = S.st.rows; let big = null, sub = null, bigc = '#fff', tag = S.o.title;
+    const Wd = S.W, sp = S.o.spin ?? 1, el = S.o.el ?? .58, r = (S.o.r ?? 1) * (S.split ? 400 : 470);
+    const q = (S.o.q0 ?? 2.55) + t * .03 * sp; const lk = S.o.look ?? [0, 0, 0];
+    camera.position.set(Math.cos(q) * r * Math.cos(el), r * Math.sin(el), Math.sin(q) * r * Math.cos(el)); camera.lookAt(lk[0], lk[1], lk[2]);
+    if (!S.split) camera.setViewOffset(W, H, 0, S.o.vo ?? 60, W, H);
+    Wd.per.userData.flame.scale.set(1 + .08 * Math.sin(t * 9), 1 + .15 * Math.sin(t * 7.3), 1);
+    let big = null, sub = null, bigc = '#fff', tag = S.o.title;
     if (S.m === 'raise' || S.m === 'fits') {
-      const T0 = S.o.t0 ?? 1.2, T1 = S.o.t1 ?? 5.2; const u = S.m === 'fits' ? 1 : ease((t - T0) / (T1 - T0)); const y = RISE * u;
-      S.dk.d.position.y = y; S.sl.scale.y = Math.max(.001, y); S.sl.userData.m.opacity = .55 * clamp(u * 3);
-      R.forEach(w => { if (w.i < ST.low) { const cov = w.y <= y + .001; w.m.color.set(cov ? '#ff2a3a' : '#ffb02e'); w.m.opacity = cov ? .12 : .6; } });
-      const tu = S.m === 'fits' ? 1 : clamp((t - T1 - .2) / .8); S.tr.g.visible = tu > 0; S.tr.g.position.y = y + .07; S.tr.surf.material.opacity = .6 * tu; S.tr.inf.material.opacity = .5 * tu; S.tr.ms.forEach(m => m.opacity = (m.opacity > .5 ? .9 : .35) * (tu > 0 ? 1 : 0));
-      S.st.fm.opacity = .35 * (1 - u * .6);
+      const T0 = S.o.t0 ?? 1.2, T1 = S.o.t1 ?? 5.2; const u = S.m === 'fits' ? 1 : ease((t - T0) / (T1 - T0)); const tu = S.m === 'fits' ? 1 : clamp((t - T1 - .1) / .9);
+      setDeck(Wd, DECKY * u, tu);
       if (S.m === 'raise') { const ft = Math.round(11 * u); big = `${ft}<span style="font-size:.45em"> FT</span>`; sub = u < 1 ? 'FALSE FLOOR RISING' : 'FIRST 14 ROWS COVERED'; bigc = u >= 1 ? '#ffe11a' : '#fff'; tag = tag ?? '// LA28 · FALSE FLOOR'; }
-      else tag = tag ?? '// LA28 · 400 M TRACK ON THE DECK';
+      else tag = tag ?? '// LA28 · TRACK ON THE DECK';
     }
-    if (S.m === 'dig') {     // 1993: field dug down 11 ft, track out, 14 rows of seats in
+    if (S.m === 'dig') {
       const T0 = S.o.t0 ?? 1.0, T1 = S.o.t1 ?? 3.6, T2 = S.o.t2 ?? 4.6; const u = ease((t - T0) / (T1 - T0));
-      S.tr.g.position.y = RISE * (1 - u); const out = clamp((t - T0) / .8); S.tr.surf.material.opacity = .6 * (1 - out); S.tr.inf.material.opacity = .5 * (1 - out); S.tr.ms.forEach((m, k) => { m.opacity = (k === 0 || k === 8 ? .9 : .35) * (1 - out); m.color.set(out > 0 ? '#ff2a3a' : '#ffffff'); });
-      S.st.field.position.y = RISE * (1 - u) - .02; S.st.yard.position.y = RISE * (1 - u) - .01;
-      R.forEach(w => { if (w.i < ST.low) { const k = clamp((t - T2 - (ST.low - w.i) * .06) / .25); w.m.opacity = .7 * k; w.m.color.set('#ffb02e'); } });
-      const n = R.filter(w => w.i < ST.low && w.m.opacity > .3).length;
-      if (t < T2) { big = `−${Math.round(11 * u)}<span style="font-size:.45em"> FT</span>`; sub = '1993 · FIELD LOWERED'; }
-      else { big = `${n}<span style="font-size:.45em"> ROWS</span>`; sub = n >= ST.low ? '≈8,000 SEATS ADDED' : 'NEW SEATS'; bigc = '#ffb02e'; }
+      const [A0, B0] = seRow(0), [A14, B14] = seRow(CO.low);
+      Wd.field84.position.y = DECKY * (1 - u) + .02; Wd.field84.scale.set(1 - (1 - A0 / A14) * u, 1, 1 - (1 - B0 / B14) * u);
+      Wd.field84.material.opacity = 1 - clamp((u - .6) / .4); Wd.fieldLow.visible = u > .6;
+      Wd.lowRows.forEach((m, i) => { m.visible = t > T2 + (CO.low - 1 - i) * .07; });
+      const n = Wd.lowRows.filter(m => m.visible).length;
+      if (t < T2) { big = u <= 0 ? '1984' : `−${Math.round(11 * u)}<span style="font-size:.45em"> FT</span>`; sub = u > 0 ? '1993 · FIELD LOWERED, TRACK REMOVED' : '1984 · TRACK AT FIELD LEVEL'; }
+      else { big = `${n}<span style="font-size:.45em"> ROWS</span>`; sub = n >= CO.low ? '≈8,000 SEATS ADDED' : 'NEW SEATS'; bigc = '#ffb02e'; }
       tag = tag ?? '// 1993 RENOVATION';
     }
-    if (S.m === 'nofit') {   // today: the oval runs into the lower rows
-      const pulse = .5 + .5 * Math.sin(t * 5); const k = clamp((t - .8) / .6);
-      S.tr.surf.material.opacity = .55 * k; S.tr.inf.material.opacity = .4 * k; S.tr.ms.forEach((m, j) => { m.opacity = (j === 0 || j === 8 ? .9 : .35) * k; m.color.set(t > 2 ? '#ff2a3a' : '#ffffff'); });
-      R.forEach(w => { if (w.i < ST.low) { w.m.color.set(t > 2 ? '#ff2a3a' : '#ffb02e'); w.m.opacity = t > 2 ? .35 + .5 * pulse : .6; } });
-      big = t > 2 ? 'NO ROOM' : null; sub = t > 2 ? '400 M OVAL VS. THE LOWER ROWS' : null; bigc = '#ff4a55'; tag = tag ?? '// TODAY · FIELD LEVEL';
+    if (S.m === 'nofit') {
+      const k = clamp((t - .8) / .8), pulse = .5 + .5 * Math.sin(t * 5);
+      Wd.ghost.material.opacity = k; Wd.outline.material.opacity = t > 2 ? .5 + .5 * pulse : 0;
+      big = t > 2 ? 'NO ROOM' : null; sub = t > 2 ? 'A 400 M OVAL RUNS INTO THE SEATS' : null; bigc = '#ff4a55'; tag = tag ?? '// TODAY · FIELD LEVEL';
     }
     if (S.m === 'olympics') {
-      const yrs = S.o.years ?? [['1932', .6], ['1984', 1.6], ['2028', 2.6]];
-      yrs.forEach(([y, at], k) => { const a = clamp((t - at) / .35); bigtxt('y' + k, y, W * (.2 + .3 * k), S.split ? H * .16 : H * .62, S.split ? 92 : 120, a, k === 2 ? '#ffe11a' : '#fff'); });
+      (S.o.years ?? [['1932', .6], ['1984', 1.6], ['2028', 2.6]]).forEach(([y, at], k) => { const a = clamp((t - at) / .35); bigtxt('y' + k, y, W * (.2 + .3 * k), S.split ? H * .14 : H * .2, S.split ? 92 : 120, a, k === 2 ? '#ffe11a' : '#fff'); });
       tag = tag ?? '// LA MEMORIAL COLISEUM';
-      if (S.o.sub) { sub = S.o.sub; }
     }
-    if (big !== null) bigtxt('big', big, W / 2, S.split ? H * .15 : H * .6, S.split ? 104 : 150, 1, bigc); else { const e = document.getElementById('big'); if (e) e.style.opacity = 0; }
-    const se = chip('sub', sub || '', W / 2, (S.split ? H * .15 : H * .6) + (S.split ? 62 : 96), S.split ? 26 : 32, sub ? .95 : 0, 'c'); se.style.color = '#e8fbff';
-    chip('t1', tag, 34, S.split ? 26 : 110, S.split ? 22 : 26, .9);
-    chip('mod', 'MODELLED · NOT TO SCALE', W - 34, S.split ? 26 : 110, S.split ? 16 : 19, .55, 'r');
+    const by = S.split ? H * .14 : H * .2;
+    if (big !== null) bigtxt('big', big, W / 2, by, S.split ? 104 : 140, 1, bigc); else { const e = document.getElementById('big'); if (e) e.style.opacity = 0; }
+    const se = chip('sub', sub || '', W / 2, by + (S.split ? 60 : 84), S.split ? 26 : 32, sub ? .95 : 0, 'c'); se.style.color = '#fff'; se.style.textShadow = '0 2px 6px #000,0 0 3px #000';
+    const t1 = chip('t1', tag, 34, S.split ? 26 : 110, S.split ? 22 : 26, .95); t1.style.color = '#fff'; t1.style.textShadow = '0 2px 6px #000';
+    const md = chip('mod', 'MODELLED · NOT TO SCALE', W - 34, S.split ? 26 : 110, S.split ? 16 : 19, .8, 'r'); md.style.color = '#fff'; md.style.textShadow = '0 2px 6px #000';
   }
 };
 
-SC.underfloor = { // cross-section: deck on steel, what goes underneath. o.items [{t, key}] keys: stilts deck track turf warm call lift
+SC.underfloor = { // cutaway along the long axis (z > 0 half removed), close on the north sideline; o.items [{t, key}]: stilts deck track turf warm call lift
   async init(o) {
-    camera.fov = 30; camera.updateProjectionMatrix(); S.d = dust(500, [20, 10, 10]); scene.add(S.d);
-    const g = new THREE.Group(); scene.add(g); S.g = g;
-    // seating rake on both sides (stepped profile), today's field line, deck 11 ft up
-    const FX = 2.6, SX = .14, SY = .2; S.FX = FX; const rake = (sgn) => { const P = []; let x = sgn * FX, y = 0; P.push(new THREE.Vector3(x, y, 0)); for (let i = 0; i < 20; i++) { y += SY; P.push(new THREE.Vector3(x, y, 0)); x += sgn * SX; P.push(new THREE.Vector3(x, y, 0)); } return P; };
-    for (const s of [-1, 1]) { g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(rake(s)), lineMat('#3df2ff', .8))); }
-    S.low = []; for (const s of [-1, 1]) for (let i = 0; i < 14; i++) { const x = s * (FX + i * SX + SX / 2), y = (i + 1) * SY;
-      const m = new THREE.MeshBasicMaterial({ color: '#ffb02e', transparent: true, opacity: .5, blending: THREE.AdditiveBlending, depthWrite: false }); const b = new THREE.Mesh(new THREE.PlaneGeometry(SX * .9, SY * .6), m); b.position.set(x, y - SY * .3, .01); g.add(b); S.low.push(m); }
-    g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(-FX, 0, 0), new THREE.Vector3(FX, 0, 0)]), lineMat('#7fffb0', .7)));
-    const DY = 14 * SY; S.DY = DY; const DW = FX + 14 * SX;
-    const slab = (y, h, col, op, w = DW) => { const m = new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: op, blending: THREE.AdditiveBlending, depthWrite: false }); const b = new THREE.Mesh(new THREE.PlaneGeometry(w * 2, h), m); b.position.set(0, y, .02); g.add(b); const e = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(w * 2, h)), lineMat(col, .9)); b.add(e); return { b, m, e, op }; };
-    S.L = {
-      deck: slab(DY + .09, .18, '#bff6ff', .35), track: slab(DY + .24, .12, '#e0553f', .75), turf: slab(DY + .345, .09, '#2fbf6a', .75, 2.9),
-    };
-    S.col = []; for (let x = -DW + .15; x <= DW - .1; x += .3) { const m = lineMat('#9fb6c4', .7); const l = new THREE.Line(new THREE.BufferGeometry().setFromPoints([new THREE.Vector3(x, 0, 0), new THREE.Vector3(x, DY, 0)]), m); l.scale.y = .001; g.add(l); S.col.push(l); }
-    const room = (x0, x1, col) => { const m = new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: .22, blending: THREE.AdditiveBlending, depthWrite: false }); const b = new THREE.Mesh(new THREE.PlaneGeometry(x1 - x0, DY - .5), m); b.position.set((x0 + x1) / 2, (DY - .5) / 2 + .1, .03); const e = new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.PlaneGeometry(x1 - x0, DY - .5)), lineMat(col, .9)); b.add(e); g.add(b); return { b, m, e }; };
-    S.warm = room(-2.2, -.2, '#3df2ff'); S.call = room(.05, 1.75, '#ffe11a'); S.lift = room(1.98, 2.48, '#ff7a3a');
-    S.LW = 4.45;
+    camera.fov = S.split ? 40 : 46; camera.near = .5; camera.far = 4000; camera.updateProjectionMatrix();
+    S.W = coliseumWorld(o); const Wd = S.W; renderer.localClippingEnabled = true;
+    const ZC = -20; S.ZC = ZC; const cut = [new THREE.Plane(new THREE.Vector3(0, 0, -1), ZC)];
+    const clipIt = o3 => o3.traverse(c => { if (c.material) (Array.isArray(c.material) ? c.material : [c.material]).forEach(m => { m.clippingPlanes = cut; m.clipShadows = true; }); }); clipIt(Wd.deck); clipIt(Wd.cols);
+    Wd.field84.visible = false; Wd.ghost.visible = false; setDeck(Wd, DECKY, 1);
+    // turf as its own layer (infield only) so the build order reads: steel, deck, track, turf
+    const [A14, B14] = seRow(CO.low);
+    Wd.deckTop.material.map = fieldTex('trackonly'); Wd.deckTop.material.needsUpdate = true;
+    const turf = new THREE.Mesh(new THREE.ShapeGeometry(ovalShape(36.4, 42.2), 48), new THREE.MeshStandardMaterial({ color: '#4a8c3a', roughness: 1, clippingPlanes: cut })); turf.rotation.x = Math.PI / 2; turf.position.y = .05; Wd.deck.add(turf); S.turf = turf;
+    const room = (x0, x1, z0, z1, col) => { const g = new THREE.BoxGeometry(x1 - x0, DECKY - 1.0, z1 - z0); const m = new THREE.MeshStandardMaterial({ color: col, transparent: true, opacity: .55, roughness: .6, clippingPlanes: cut });
+      const b = new THREE.Mesh(g, m); b.position.set((x0 + x1) / 2, (DECKY - 1.0) / 2, (z0 + z1) / 2); const e = new THREE.LineSegments(new THREE.EdgesGeometry(g), new THREE.LineBasicMaterial({ color: col, clippingPlanes: cut })); b.add(e); scene.add(b); return { b, m, e }; };
+    S.warm = room(-34, -9, -40, -21, '#46d3ff'); S.call = room(-6, 12, -36, -21, '#ffd23a'); S.lift = room(15, 19, -30, -21, '#ff8a3a');
+    // athletes in the call room: simple seated figures
+    S.ppl = new THREE.Group(); const pm = new THREE.MeshStandardMaterial({ color: '#1d2b3a', clippingPlanes: cut }); for (let i = 0; i < 8; i++) { const p = new THREE.Mesh(new THREE.CapsuleGeometry(.25, .8, 4, 8), pm); p.position.set(-4 + i * 2.1, .7, -24 - (i % 2) * 4); S.ppl.add(p); } scene.add(S.ppl);
   },
   frame(t) {
-    const r = S.split ? fitD(9.6, 4.4) : fitD(9.8, 9); camera.position.set(Math.sin(t * .08) * .5, S.DY * .6 + .3, r); camera.lookAt(0, S.DY * .62 + (S.split ? .15 : -.9), 0);
-    const at = (k) => { const it = (S.o.items || []).find(x => x.key === k); return it ? it.t : 1e9; };
-    const a = (k) => clamp((t - at(k)) / .5);
-    S.col.forEach((l, i) => { l.scale.y = Math.max(.001, ease((t - at('stilts') - i * .025) / .5)); });
-    for (const k of ['deck', 'track', 'turf']) { const L = S.L[k], u = a(k); L.m.opacity = L.op * u; L.e.material.opacity = .9 * u; L.b.position.x = (1 - ease(u)) * (k === 'deck' ? -9 : k === 'track' ? 9 : 0); L.b.position.z = .02 + (k === 'turf' ? (1 - ease(u)) * 4 : 0); }
-    S.low.forEach(m => { m.opacity = a('deck') > 0 ? .5 - .38 * a('deck') : .5; m.color.set(a('deck') > .5 ? '#ff2a3a' : '#ffb02e'); });
-    const room = (R, k, op = .22) => { const u = a(k); R.m.opacity = op * u; R.e.material.opacity = .9 * u; };
-    room(S.warm, 'warm'); room(S.call, 'call');
-    const lu = a('lift'); room(S.lift, 'lift', .28); S.lift.b.position.y = (S.DY - .5) / 2 + .1 + (lu > 0 ? .25 * Math.sin(t * 2) + .2 : 0);
-    const P = (x, y) => { const v = new THREE.Vector3(x, y, 0); S.g.localToWorld(v); return proj(v); };
-    const lab = (id, k, x, y, txt, col, sz) => { const [px, py] = P(x, y); const e = chip(id, txt, px, py - sz / 2, sz, a(k), 'c'); e.style.color = col; e.style.fontFamily = 'Orb'; e.style.fontWeight = 900; };
-    const fs = S.split ? 25 : 30;
-    lab('lw', 'warm', -1.37, S.DY * .42, 'WARM-UP', '#bff6ff', fs); lab('lc', 'call', .9, S.DY * .42, 'CALL ROOM', '#ffe11a', fs);
-    lab('ll', 'lift', 3.6, S.DY * .95, 'LIFT · PROPOSED', '#ff9a5a', fs * .8);
-    lab('ld', 'deck', -3.9, S.DY + .5, 'DECK', '#bff6ff', fs * .8); lab('lt', 'track', 3.4, S.DY + .62, 'TRACK', '#ff8a70', fs * .8); lab('lf', 'turf', 0, S.DY + .85, 'TURF · THROWS', '#7fffb0', fs * .8);
-    lab('ls', 'stilts', 3.75, S.DY * .55, 'STEEL', '#c9d6de', fs * .8);
-    const [hx, hy0] = P(-2.42, 0), [, hy1] = P(-2.42, S.DY); const h = a('stilts');
-    const dl = line('dim'); dl.setAttribute('points', `${hx},${hy0} ${hx},${hy0 + (hy1 - hy0) * h}`); dl.setAttribute('stroke', '#ffe11a'); dl.style.opacity = h;
-    const e = chip('dimt', '11 FT', hx - 14, (hy0 + hy1) / 2 - 18, S.split ? 34 : 40, h, 'r'); e.style.color = '#ffe11a'; e.style.fontFamily = 'Orb';
-    chip('t1', S.o.title ?? '// UNDER THE FALSE FLOOR', 34, S.split ? 26 : 110, S.split ? 22 : 26, .9);
-    chip('mod', 'MODELLED · NOT TO SCALE', W - 34, S.split ? 26 : 110, S.split ? 16 : 19, .55, 'r');
+    const Wd = S.W, it = k => { const x = (S.o.items || []).find(v => v.key === k); return x ? x.t : 1e9; }, a = k => clamp((t - it(k)) / .7);
+    const v = S.o.view ?? 'side';
+    if (v === 'side') { camera.position.set(-16 + t * .5, 7.5, 6); camera.lookAt(-4 + t * .5, 2.6, -40); }
+    const cu = a('stilts'); Wd.cols.scale.y = Math.max(.001, (DECKY - .6) * ease(cu)); Wd.cols.visible = cu > 0;
+    const du = a('deck'); Wd.deck.visible = du > 0; Wd.deck.position.set(-120 * (1 - ease(du)), DECKY, 0);
+    const tu = a('track'); Wd.deckTop.material.opacity = tu; Wd.deckTop.visible = tu > 0;
+    const fu = a('turf'); S.turf.visible = fu > 0; S.turf.position.y = .05 + 12 * (1 - ease(fu));
+    Wd.lowRows.forEach(m => m.visible = true);
+    const rm = (R, k, op = .55) => { const u = a(k); R.b.visible = u > 0; R.m.opacity = op * u; };
+    rm(S.warm, 'warm'); rm(S.call, 'call'); S.ppl.visible = a('call') > .5; rm(S.lift, 'lift', .7);
+    const lu = a('lift'); S.lift.b.position.y = (DECKY - 1) / 2 + (lu > 0 ? 1.2 * (.5 + .5 * Math.sin(t * 1.6)) : 0);
+    const P3 = (x, y, z) => proj(new THREE.Vector3(x, y, z));
+    const lab = (id, k, p, txt, col, sz) => { const [px, py] = P3(...p); const e = chip(id, txt, px, py - sz / 2, sz, a(k), 'c'); e.style.color = col; e.style.fontFamily = 'Orb'; e.style.fontWeight = 900; e.style.textShadow = '0 2px 8px #000,0 0 3px #000'; };
+    const fs = S.split ? 24 : 30;
+    lab('lw', 'warm', [-21, 1.4, -21], 'WARM-UP AREA', '#bff3ff', fs); lab('lc', 'call', [3, 1.6, -21], 'CALL ROOM', '#ffe26a', fs);
+    lab('ll', 'lift', [17, DECKY + 2.4, -21], 'LIFT · PROPOSED', '#ffb07a', fs * .85);
+    lab('ls', 'stilts', [-8, .3, -20.5], 'STEEL COLUMNS', '#e6edf2', fs * .85); lab('ld', 'deck', [-10, DECKY + 1.2, -20.5], 'DECK', '#e6edf2', fs * .85);
+    lab('lt', 'track', [-2, DECKY + 1.4, -48], 'TRACK', '#ffb09a', fs * .85); lab('lf', 'turf', [5, DECKY + 1.6, -30], 'TURF · THROWS', '#a6ffb6', fs * .85);
+    const [hx, hy0] = P3(-12.5, 0, -20.2), [, hy1] = P3(-12.5, DECKY, -20.2); const h = a('stilts');
+    const dl = line('dim'); dl.setAttribute('points', `${hx},${hy0} ${hx},${hy0 + (hy1 - hy0) * h}`); dl.setAttribute('stroke', '#ffe11a'); dl.setAttribute('stroke-width', 4); dl.style.opacity = h;
+    const e = chip('dimt', '11 FT', hx + 12, (hy0 + hy1) / 2 - 20, S.split ? 34 : 40, h, 'l'); e.style.color = '#ffe11a'; e.style.fontFamily = 'Orb'; e.style.textShadow = '0 2px 8px #000';
+    const t1 = chip('t1', S.o.title ?? '// UNDER THE FALSE FLOOR', 34, S.split ? 26 : 110, S.split ? 22 : 26, .95); t1.style.color = '#fff'; t1.style.textShadow = '0 2px 6px #000';
+    const md = chip('mod', 'MODELLED · NOT TO SCALE', W - 34, S.split ? 26 : 110, S.split ? 16 : 19, .8, 'r'); md.style.color = '#fff'; md.style.textShadow = '0 2px 6px #000';
   }
 };
 
