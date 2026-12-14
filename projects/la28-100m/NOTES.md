@@ -5,12 +5,16 @@
 - Alt 2: Julien Alfred vs Sha'Carri vs Melissa: 3 Rounds, 1 Day, LA 2028
 
 **Caption (approved by the owner, Dec 14):** Women Run 3 Rounds of the 100m in ONE Day at the LA 2028 Olympics 😳 #5minuteplus #LA28 #trackandfield #100m #olympics
+- Cover-photo credit line (CC BY / BY-SA need it): Cover photos: Quejaytee (CC BY-SA 4.0), jenaragon94 (CC BY 2.0), Quintin Soloviev (CC BY 4.0) via Wikimedia Commons
+
+**Export:** `exports/la28_womens_100m_hq.mp4` (5:48.7, 1080×1920 30 fps, −14.3 LUFS, CRF 20 slow, Git LFS). Covers: `exports/thumbnails/la28_womens_100m_thumb{,_3x4,_youtube_16x9}.jpg` (Alfred hero, Sha'Carri ring, Coliseum backdrop; `cover/cover.py`).
+**YouTube (5+ min rule):** regular video (not a Short), uploaded PRIVATE with the 16:9 thumbnail; the owner switches it to Members in YouTube Studio.
 
 ## Build
 - Voice C (owner's YouTube-chat clone): `parts.json` → `vo/` (all takes pass `accent_gate.py`) → `assemble.py` (voice, captions, music beds M1–M6 at −30 LUFS ducked, mix −14 LUFS).
 - Top half: procedural three.js scenes in `3d/` (Coliseum fly-in, 1928→2028 timeline, Paris/Tokyo vs LA calendar, men vs women days, SoFi swap + 13 days of track, prime-time clocks, contenders board), rendered with `editor/three3d/render3d.js`, plus real race footage → `build_top.py`.
 - Bottom half + full-screen takeovers: `make_plan.py` → `plan.json` → `editor/future.py`.
-- Full-screen shots: 3D Coliseum rendered natively at 1080×1920, vertical SoFi clip (1080×1920), vertical Essence clip (1080×1920). No landscape footage is used full-screen.
+- Full-screen shots: 3D Coliseum rendered natively at 1080×1920, vertical SoFi clip (1080×1920, stadium only, from 13.5 s), vertical Essence clip (1080×1920). No landscape footage is used full-screen.
 
 ## Facts on screen (all in research.md)
 - Day 1 Sat 15 July 2028, all three women's 100m rounds that day (World Athletics, 12 Nov 2025). Men: semis + final Sun 16 July.
@@ -23,3 +27,9 @@
 ## Wording vs the approved script
 - 7b "Well, here go da spotlight. Openin' day of da Olympics, in America" was dropped: it failed the voice gate on 13 takes. "First night" is already said in 1a and 6a.
 - 4b, 8b2 reworded slightly, and 8b2 split into 8b2 + 8b3, so each take passes the gate. Same meaning.
+
+## Frame-check fixes (Dec 14)
+- The beIN Alfred clip (x93gljq) is an Opta text-panel package ("History Maker", "Amazing Alfred"): removed everywhere; replaced with Diario AS Paris parade footage (cropped clear of the broadcast scoreboxes at 856×760, FSRCNN-upscaled from the original to 1712×1520) and race footage.
+- SoFi full-screen moved off the journalist's face/name banner.
+- 3D timeline label "1928 → 2028 · 100 YEARS" moved to the top so it no longer collides with captions.
+- future.py now closes finished shot decoders (the 102-shot render was OOM-killed).
