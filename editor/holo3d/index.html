@@ -912,28 +912,55 @@ const DECKY = CO.low * CO.rlo;   // 3.36 m = 11 ft
 function sePt(a, b, q) { const c = Math.cos(q), s = Math.sin(q); return [a * Math.sign(c) * Math.pow(Math.abs(c), 2 / CO.n), b * Math.sign(s) * Math.pow(Math.abs(s), 2 / CO.n)]; }
 const SEG = 288;
 function rnd32(seed) { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
-function bowlRows(i0, i1) {   // rows i0..i1-1 (row k: riser at inner edge from seH(k) to seH(k+1), tread out to the next row)
-  const P = [], C = [], R = rnd32(i0 * 977 + 13);
-  const conc = [.72, .71, .68], seatA = [.36, .05, .06], seatB = [.31, .04, .05], aisle = [.62, .61, .58], dark = [.08, .08, .09];
-  const push = (x, y, z, c) => { P.push(x, y, z); C.push(c[0], c[1], c[2]); };
+function canTexR(w, h, draw) { const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); draw(x, w, h); const t = new THREE.CanvasTexture(c); t.anisotropy = 8; t.colorSpace = THREE.SRGBColorSpace; return t; }
+let SEATTEX = null;
+function seatTex() {   // top half: a row of 5 seats seen from above/behind (tread); bottom half: the same seats seen from the front (riser)
+  if (SEATTEX) return SEATTEX;
+  SEATTEX = canTexR(320, 128, (x, w, h) => {
+    x.fillStyle = '#a7a39b'; x.fillRect(0, 0, w, h);
+    for (let i = 0; i < 5; i++) { const sx = i * 64;
+      // tread (v .5..1 = canvas y 0..64; canvas y 0 = back of the tread)
+      x.fillStyle = '#9d998f'; x.fillRect(sx, 40, 64, 24);                                  // legroom
+      x.fillStyle = 'rgba(0,0,0,.35)'; x.fillRect(sx + 6, 34, 52, 8);                       // shadow under the pan
+      x.fillStyle = '#a8222b'; x.fillRect(sx + 6, 16, 52, 20);                              // seat pan
+      x.fillStyle = '#8a1820'; x.fillRect(sx + 5, 2, 54, 15);                               // seat back
+      x.fillStyle = '#b2343b'; x.fillRect(sx + 5, 2, 54, 3);                                // back top highlight
+      x.fillStyle = 'rgba(0,0,0,.45)'; x.fillRect(sx, 0, 5, 40); x.fillRect(sx + 59, 0, 5, 40);   // armrests / gaps
+      // riser (v 0..0.5 = canvas y 64..128): seat fronts above a concrete step
+      x.fillStyle = '#951c24'; x.fillRect(sx + 5, 64, 54, 34); x.fillStyle = '#9e252c'; x.fillRect(sx + 5, 64, 54, 6);
+      x.fillStyle = 'rgba(0,0,0,.5)'; x.fillRect(sx + 5, 96, 54, 10); x.fillRect(sx, 64, 5, 42); x.fillRect(sx + 59, 64, 5, 42);
+      x.fillStyle = '#8f8b83'; x.fillRect(sx, 106, 64, 22);
+    }
+  });
+  SEATTEX.wrapS = THREE.RepeatWrapping; return SEATTEX;
+}
+function bowlRows(i0, i1) {   // rows i0..i1-1. Returns a group: seats (textured, one seat every ~0.5 m) + concrete (aisles, vomitories)
+  const SP = [], SU = [], SC2 = [], CP = [], CC = [], R = rnd32(i0 * 977 + 13);
+  const aisle = [.66, .65, .62], dark = [.06, .06, .07];
+  const pc = (x, y, z, c) => { CP.push(x, y, z); CC.push(c[0], c[1], c[2]); };
+  const ps = (x, y, z, u, v, s) => { SP.push(x, y, z); SU.push(u, v); SC2.push(s, s, s); };
   for (let k = i0; k < i1; k++) {
-    const [a0, b0] = seRow(k), [a1, b1] = seRow(k + 1); const y0 = seH(k), y1 = seH(k + 1);
+    const [a0, b0] = seRow(k), [a1, b1] = seRow(k + 1); const y0 = seH(k), y1 = seH(k + 1); let ucum = 0;
     for (let j = 0; j < SEG; j++) {
       const q0 = j / SEG * Math.PI * 2, q1 = (j + 1) / SEG * Math.PI * 2;
       const [x00, z00] = sePt(a0, b0, q0), [x01, z01] = sePt(a0, b0, q1), [x10, z10] = sePt(a1, b1, q0), [x11, z11] = sePt(a1, b1, q1);
+      const len = Math.hypot(x01 - x00, z01 - z00) / (0.52 * 5);
       const isA = j % 12 === 0, vom = (k >= 30 && k <= 33) && (j % 24 === 6 || j % 24 === 7);
-      const shade = .9 + R() * .2; let tc = isA ? aisle : (k % 2 ? seatA : seatB); tc = tc.map(v => v * shade);
-      let rc = vom ? dark : conc.map(v => v * (.92 + R() * .08)); if (vom) tc = dark; else if (!isA) rc = tc.map(v => v * .8);   // seat backs read red from the field
-      // riser (vertical, at the inner edge)
-      push(x00, y0, z00, rc); push(x01, y0, z01, rc); push(x01, y1, z01, rc); push(x00, y0, z00, rc); push(x01, y1, z01, rc); push(x00, y1, z00, rc);
-      // tread (horizontal, to the next row)
-      push(x00, y1, z00, tc); push(x10, y1, z10, tc); push(x11, y1, z11, tc); push(x00, y1, z00, tc); push(x11, y1, z11, tc); push(x01, y1, z01, tc);
+      if (isA || vom) { const c = vom ? dark : aisle.map(v => v * (.94 + R() * .06));
+        pc(x00, y0, z00, c); pc(x01, y0, z01, c); pc(x01, y1, z01, c); pc(x00, y0, z00, c); pc(x01, y1, z01, c); pc(x00, y1, z00, c);
+        pc(x00, y1, z00, c); pc(x10, y1, z10, c); pc(x11, y1, z11, c); pc(x00, y1, z00, c); pc(x11, y1, z11, c); pc(x01, y1, z01, c);
+        ucum = 0; continue; }
+      const s = .9 + R() * .14, u0 = ucum, u1 = ucum + len; ucum = u1;
+      ps(x00, y0, z00, u0, 0, s); ps(x01, y0, z01, u1, 0, s); ps(x01, y1, z01, u1, .5, s); ps(x00, y0, z00, u0, 0, s); ps(x01, y1, z01, u1, .5, s); ps(x00, y1, z00, u0, .5, s);
+      ps(x00, y1, z00, u0, .5, s); ps(x10, y1, z10, u0, 1, s); ps(x11, y1, z11, u1, 1, s); ps(x00, y1, z00, u0, .5, s); ps(x11, y1, z11, u1, 1, s); ps(x01, y1, z01, u1, .5, s);
     }
   }
-  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(C, 3)); g.computeVertexNormals();
-  return g;
+  const mk = (P, C, U, mat) => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('color', new THREE.Float32BufferAttribute(C, 3)); if (U) g.setAttribute('uv', new THREE.Float32BufferAttribute(U, 2)); g.computeVertexNormals(); const m = new THREE.Mesh(g, mat); m.castShadow = m.receiveShadow = true; return m; };
+  const grp = new THREE.Group();
+  grp.add(mk(SP, SC2, SU, new THREE.MeshStandardMaterial({ map: seatTex(), vertexColors: true, roughness: .8, side: THREE.DoubleSide })));
+  grp.add(mk(CP, CC, null, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .95, side: THREE.DoubleSide })));
+  return grp;
 }
-function canTexR(w, h, draw) { const c = document.createElement('canvas'); c.width = w; c.height = h; const x = c.getContext('2d'); draw(x, w, h); const t = new THREE.CanvasTexture(c); t.anisotropy = 8; t.colorSpace = THREE.SRGBColorSpace; return t; }
 const FX = 100, FZ = 56, PPM = 20;   // field textures cover x in [-100,100], z in [-56,56], 20 px per metre
 function fieldTex(kind) {   // 'football' | 'track84' | 'track28' | 'trackonly'
   return canTexR(FX * 2 * PPM, FZ * 2 * PPM, (x, w, h) => {
@@ -988,63 +1015,116 @@ function deckSlab() {   // the false floor: 0.6 m slab at row 14's edge, steel c
   for (let z = -B + 3; z < B - 2; z += 6) { const half = A * Math.pow(Math.max(0, 1 - Math.pow(Math.abs(z) / B, CO.n)), 1 / CO.n) - 3; if (half < 4) continue; const b = new THREE.Mesh(new THREE.BoxGeometry(half * 2, .5, .3), bm); b.position.set(0, -.25, z); cols.add(b); }
   return { slab, cols, A, B };
 }
-function peristyle() {   // east-end colonnade: big central arch, 6 smaller arches each side, torch on top
-  const g = new THREE.Group(); const top = seH(CO.rows); const xf = seRow(CO.rows)[0] - 6;
-  const sh = new THREE.Shape(); const HW = 52, H0 = top - 8, H1 = top + 17; sh.moveTo(-HW, 0); sh.lineTo(HW, 0); sh.lineTo(HW, H1 - H0); sh.lineTo(-HW, H1 - H0); sh.closePath();
+const STONE = '#d9c7a3';
+function stoneTex(rep = 1) { const t = canTexR(512, 512, (x, w, h) => { x.fillStyle = STONE; x.fillRect(0, 0, w, h); const R = rnd32(3); for (let i = 0; i < 3000; i++) { x.fillStyle = `rgba(${90 + R() * 60},${80 + R() * 50},${60 + R() * 40},${.04 + R() * .06})`; x.fillRect(R() * w, R() * h, 2 + R() * 6, 2 + R() * 6); } x.strokeStyle = 'rgba(80,60,40,.12)'; for (let y = 0; y < h; y += 32) { x.beginPath(); x.moveTo(0, y); x.lineTo(w, y); x.stroke(); } }); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rep, rep); return t; }
+function peristyle() {   // east-end peristyle: tall central arch, a colonnade of smaller arches each side, end pylons, cornice, the Olympic cauldron on top
+  const g = new THREE.Group(); const top = seH(CO.rows); const xf = seRow(CO.rows)[0] - 9;
+  const m = new THREE.MeshStandardMaterial({ color: '#ffffff', map: stoneTex(.12), roughness: .85 });
+  const HW = 56, H0 = top - 10, H1 = top + 18, D = 6;
+  const sh = new THREE.Shape(); sh.moveTo(-HW, 0); sh.lineTo(HW, 0); sh.lineTo(HW, H1 - H0); sh.lineTo(-HW, H1 - H0); sh.closePath();
   const arch = (cx, w, h) => { const p = new THREE.Path(); p.moveTo(cx - w / 2, 0); p.lineTo(cx + w / 2, 0); p.lineTo(cx + w / 2, h - w / 2); p.absarc(cx, h - w / 2, w / 2, 0, Math.PI, false); p.lineTo(cx - w / 2, 0); return p; };
-  sh.holes.push(arch(0, 15, 21)); for (let k = 1; k <= 6; k++) for (const s of [-1, 1]) sh.holes.push(arch(s * (7.5 + 2 + (k - .5) * 7.2), 5, 13));
-  const geo = new THREE.ExtrudeGeometry(sh, { depth: 5, bevelEnabled: false, curveSegments: 10 }); geo.rotateY(Math.PI / 2);
-  const m = new THREE.MeshStandardMaterial({ color: '#d8c6a2', roughness: .85 }); const f = new THREE.Mesh(geo, m); f.position.set(xf, H0, 0); f.castShadow = f.receiveShadow = true; g.add(f);
-  const cap = new THREE.Mesh(new THREE.BoxGeometry(6.5, 1.6, HW * 2 + 2), m); cap.position.set(xf + 2.5, H1 + .8, 0); cap.castShadow = true; g.add(cap);
-  const ped = new THREE.Mesh(new THREE.CylinderGeometry(2.2, 2.8, 6, 20), m); ped.position.set(xf + 2.5, H1 + 4.6, 0); ped.castShadow = true; g.add(ped);
-  const bowl = new THREE.Mesh(new THREE.CylinderGeometry(3.6, 1.6, 2.4, 24), new THREE.MeshStandardMaterial({ color: '#8a7a5c', roughness: .5, metalness: .6 })); bowl.position.set(xf + 2.5, H1 + 8.8, 0); g.add(bowl);
-  const fl = new THREE.Mesh(new THREE.ConeGeometry(2.4, 5, 16), new THREE.MeshBasicMaterial({ color: '#ffb347', transparent: true, opacity: .9 })); fl.position.set(xf + 2.5, H1 + 12.4, 0); g.add(fl); g.userData.flame = fl;
+  sh.holes.push(arch(0, 16, 23)); for (let k = 0; k < 7; k++) for (const s of [-1, 1]) sh.holes.push(arch(s * (12.5 + k * 5.6), 4, 13.5));
+  const geo = new THREE.ExtrudeGeometry(sh, { depth: D, bevelEnabled: false, curveSegments: 12 }); geo.rotateY(Math.PI / 2);
+  const f = new THREE.Mesh(geo, m); f.position.set(xf - D / 2, H0, 0); f.castShadow = f.receiveShadow = true; g.add(f);
+  const box = (w, h, d, x, y, z, mat = m) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); b.position.set(x, y, z); b.castShadow = b.receiveShadow = true; g.add(b); return b; };
+  box(D + 1.6, 1.4, HW * 2 + 1.6, xf, H1 + .7, 0); box(D + .8, .7, HW * 2 + .8, xf, H1 + 1.75, 0);                 // cornice
+  box(D + 1.2, 1, HW * 2, xf, H0 + 15.2, 0);                                                                          // string course over the small arches
+  for (const s of [-1, 1]) { box(D + 2, H1 - H0 + 4, 7, xf, H0 + (H1 - H0 + 4) / 2, s * (HW + 2.5)); box(D + 2.6, 1.2, 7.8, xf, H1 + 4.6, s * (HW + 2.5)); }   // end pylons
+  box(D + 2, 6, 22, xf, H1 + 3, 0);                                                                                  // attic over the central arch
+  const bronze = new THREE.MeshStandardMaterial({ color: '#7d6440', roughness: .45, metalness: .7 });
+  const stem = new THREE.Mesh(new THREE.CylinderGeometry(1.1, 1.8, 6, 16), bronze); stem.position.set(xf, H1 + 9, 0); g.add(stem);
+  const bowl = new THREE.Mesh(new THREE.CylinderGeometry(4.2, 1.4, 3.4, 24, 1, true), bronze); bowl.position.set(xf, H1 + 13.6, 0); g.add(bowl);
+  const fl = new THREE.Mesh(new THREE.ConeGeometry(3, 6.5, 16), new THREE.MeshBasicMaterial({ color: '#ffad3b', transparent: true, opacity: .92 })); fl.position.set(xf, H1 + 18, 0); g.add(fl); g.userData.flame = fl;
   return g;
 }
-function pressTower() {   // south-side suite/press tower along the rim
-  const g = new THREE.Group(); const top = seH(CO.rows); const zb = -seRow(CO.rows)[1] + 4;
-  const glass = canTexR(1024, 256, (x, w, h) => { x.fillStyle = '#2b3a48'; x.fillRect(0, 0, w, h); for (let i = 0; i < 4; i++) { x.fillStyle = 'rgba(180,210,230,.35)'; x.fillRect(0, 20 + i * 60, w, 28); } x.fillStyle = 'rgba(0,0,0,.35)'; for (let i = 0; i < w; i += 32) x.fillRect(i, 0, 3, h); });
-  const b = new THREE.Mesh(new THREE.BoxGeometry(130, 24, 16), [new THREE.MeshStandardMaterial({ color: '#c9c4ba' }), new THREE.MeshStandardMaterial({ color: '#c9c4ba' }), new THREE.MeshStandardMaterial({ color: '#d4d0c6' }), new THREE.MeshStandardMaterial({ color: '#c9c4ba' }), new THREE.MeshStandardMaterial({ map: glass, roughness: .2, metalness: .5 }), new THREE.MeshStandardMaterial({ color: '#b9b4aa' })]);
-  b.position.set(-6, top + 6, zb - 6); b.castShadow = b.receiveShadow = true; g.add(b); return g;
+function pressTower() {   // south side: the suite / press tower sitting over the top of the stands
+  const g = new THREE.Group(); const top = seH(CO.rows); const zb = -seRow(CO.rows)[1] + 10; const L = 150, Dp = 18;
+  const glass = canTexR(1024, 256, (x, w, h) => { const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#7f97a8'); gr.addColorStop(1, '#2b3a46'); x.fillStyle = gr; x.fillRect(0, 0, w, h); x.fillStyle = 'rgba(20,25,30,.8)'; for (let i = 0; i < w; i += 20) x.fillRect(i, 0, 2, h); x.fillStyle = 'rgba(255,255,255,.12)'; for (let i = 0; i < 40; i++) x.fillRect(Math.random() * w, 0, 30, h); });
+  const gm = new THREE.MeshStandardMaterial({ map: glass, roughness: .15, metalness: .6 }), cm = new THREE.MeshStandardMaterial({ color: '#e4e1d9', roughness: .8 });
+  const lv = [[0, 4.2], [4.6, 4.2], [9.2, 4.2], [13.8, 4.2]];
+  lv.forEach(([y, hh], i) => { const gl = new THREE.Mesh(new THREE.BoxGeometry(L - i * 3, hh, Dp - 1), [cm, cm, cm, cm, cm, gm]); gl.position.set(0, top + 3 + y + hh / 2, zb - 6 - i * .8); g.add(gl); gl.castShadow = true;
+    const sl = new THREE.Mesh(new THREE.BoxGeometry(L - i * 3 + 1, .45, Dp + .5), cm); sl.position.set(0, top + 3 + y + hh + .2, zb - 6 - i * .8); sl.castShadow = sl.receiveShadow = true; g.add(sl); });
+  const roof = new THREE.Mesh(new THREE.BoxGeometry(L + 6, .8, Dp + 6), cm); roof.position.set(0, top + 3 + 18.6, zb - 5); roof.castShadow = true; g.add(roof);
+  for (let x = -L / 2 + 4; x <= L / 2 - 4; x += 12) { const c = new THREE.Mesh(new THREE.BoxGeometry(1.2, 3.2, 1.2), cm); c.position.set(x, top + 1.5, zb - 1); g.add(c); }
+  return g;
 }
-function outerWall() {   // exterior wall from the rim down to street level, with an arcade pattern
-  const [A, B] = seRow(CO.rows); const top = seH(CO.rows), P = [], U = [];
-  const tex = canTexR(2048, 256, (x, w, h) => { x.fillStyle = '#cdbf9f'; x.fillRect(0, 0, w, h); x.fillStyle = '#7d6f57'; for (let i = 0; i < 32; i++) { const cx = i * 64 + 32; x.beginPath(); x.moveTo(cx - 18, h); x.lineTo(cx - 18, 110); x.arc(cx, 110, 18, Math.PI, 0); x.lineTo(cx + 18, h); x.fill(); } x.fillStyle = '#e2d6bb'; x.fillRect(0, 0, w, 26); });
-  tex.wrapS = THREE.RepeatWrapping; tex.repeat.set(9, 1);
+function outerWall() {   // the exterior: tan stucco with the ring of tall arched openings, cornice band on top
+  const [A, B] = seRow(CO.rows); const top = seH(CO.rows) + 1.6, P = [], U = [];
+  const tex = canTexR(2048, 512, (x, w, h) => { x.fillStyle = '#d6c4a0'; x.fillRect(0, 0, w, h); const R = rnd32(11); for (let i = 0; i < 4000; i++) { x.fillStyle = `rgba(110,90,60,${R() * .06})`; x.fillRect(R() * w, R() * h, 4, 4); }
+    for (let i = 0; i < 24; i++) { const cx = i * 85.33 + 42.6, aw = 46; const g2 = x.createLinearGradient(0, 120, 0, h); g2.addColorStop(0, '#3a2f24'); g2.addColorStop(1, '#1e1914'); x.fillStyle = g2; x.beginPath(); x.moveTo(cx - aw / 2, h - 40); x.lineTo(cx - aw / 2, 170); x.arc(cx, 170, aw / 2, Math.PI, 0); x.lineTo(cx + aw / 2, h - 40); x.fill();
+      x.strokeStyle = '#efe2c4'; x.lineWidth = 6; x.beginPath(); x.arc(cx, 170, aw / 2 + 5, Math.PI, 0); x.stroke(); x.fillStyle = '#c4b08a'; x.fillRect(cx - 32, h - 40, 64, 40); }
+    x.fillStyle = '#efe4c8'; x.fillRect(0, 0, w, 44); x.fillStyle = 'rgba(0,0,0,.18)'; x.fillRect(0, 44, w, 8); x.fillStyle = '#c9b690'; x.fillRect(0, h - 22, w, 22); });
+  tex.wrapS = THREE.RepeatWrapping; tex.repeat.set(10, 1);
   for (let j = 0; j < SEG; j++) { const q0 = j / SEG * Math.PI * 2, q1 = (j + 1) / SEG * Math.PI * 2; const [x0, z0] = sePt(A, B, q0), [x1, z1] = sePt(A, B, q1);
-    P.push(x0, CO.G, z0, x1, CO.G, z1, x1, top + 1.2, z1, x0, CO.G, z0, x1, top + 1.2, z1, x0, top + 1.2, z0); const u0 = j / SEG, u1 = (j + 1) / SEG; U.push(u0, 0, u1, 0, u1, 1, u0, 0, u1, 1, u0, 1); }
+    P.push(x0, CO.G, z0, x1, CO.G, z1, x1, top, z1, x0, CO.G, z0, x1, top, z1, x0, top, z0); const u0 = j / SEG, u1 = (j + 1) / SEG; U.push(u0, 0, u1, 0, u1, 1, u0, 0, u1, 1, u0, 1); }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(U, 2)); g.computeVertexNormals();
-  const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: tex, roughness: .9, side: THREE.DoubleSide })); m.castShadow = m.receiveShadow = true; return m;
+  const grp = new THREE.Group(); const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: tex, roughness: .9, side: THREE.DoubleSide })); m.castShadow = m.receiveShadow = true; grp.add(m);
+  // rim walkway on top of the last row
+  const sh = new THREE.Shape(); for (let j = 0; j <= SEG; j++) { const [px, pz] = sePt(A + .1, B + .1, j / SEG * Math.PI * 2); j ? sh.lineTo(px, pz) : sh.moveTo(px, pz); }
+  const hole = new THREE.Path(); for (let j = 0; j <= SEG; j++) { const [px, pz] = sePt(A - 2.5, B - 2.5, -j / SEG * Math.PI * 2); j ? hole.lineTo(px, pz) : hole.moveTo(px, pz); } sh.holes.push(hole);
+  const rg = new THREE.ShapeGeometry(sh, 2); rg.rotateX(Math.PI / 2); const rim = new THREE.Mesh(rg, new THREE.MeshStandardMaterial({ color: '#cfc8ba', roughness: .9, side: THREE.DoubleSide })); rim.position.y = top; rim.receiveShadow = true; grp.add(rim);
+  return grp;
 }
-function surroundings() {   // street-level park around the stadium: lawns, plazas, trees
-  const g = new THREE.Group(); const [A, B] = seRow(CO.rows);
-  const sh = new THREE.Shape(); sh.moveTo(-700, -700); sh.lineTo(700, -700); sh.lineTo(700, 700); sh.lineTo(-700, 700); sh.closePath();
+function lightPoles() {   // floodlight standards along the north and south rims
+  const g = new THREE.Group(); const [A, B] = seRow(CO.rows); const top = seH(CO.rows) + 1.6;
+  const pm = new THREE.MeshStandardMaterial({ color: '#8a9096', roughness: .5, metalness: .7 }), lm = new THREE.MeshStandardMaterial({ color: '#f2f4f5', emissive: '#bfc8cc', emissiveIntensity: .25, roughness: .3 });
+  for (const s of [-1, 1]) for (const qx of [-.62, -.3, .3, .62]) { const q = s > 0 ? Math.PI / 2 + qx : -Math.PI / 2 - qx; const [x, z] = sePt(A - 1.2, B - 1.2, q);
+    if (s < 0 && Math.abs(x) < 80) continue;   // the press tower covers the middle of the south rim
+    const p = new THREE.Mesh(new THREE.CylinderGeometry(.45, .7, 26, 10), pm); p.position.set(x, top + 13, z); p.castShadow = true; g.add(p);
+    const bank = new THREE.Mesh(new THREE.BoxGeometry(9, 5, .8), lm); bank.position.set(x, top + 27, z); bank.lookAt(0, top, 0); bank.rotateX(-.35); bank.castShadow = true; g.add(bank); }
+  return g;
+}
+function surroundings() {   // Exposition Park around the stadium: lawns, Figueroa / MLK / Vermont / Exposition, parking, palms and trees; downtown towers on the horizon to the north-north-east
+  const g = new THREE.Group(); const [A, B] = seRow(CO.rows); const SZ = 1800;
+  const tex = canTexR(2048, 2048, (x, w, h) => { const X = v => (v + SZ / 2) / SZ * w, Z = v => (v + SZ / 2) / SZ * h, M = v => v / SZ * w;
+    x.fillStyle = '#7b8f5a'; x.fillRect(0, 0, w, h); const R = rnd32(5); for (let i = 0; i < 6000; i++) { x.fillStyle = `rgba(${50 + R() * 50},${80 + R() * 50},${30 + R() * 30},.25)`; x.fillRect(R() * w, R() * h, 5, 5); }
+    const road = (x0, z0, x1, z1, wd) => { x.fillStyle = '#c9c4ba'; x.fillRect(X(Math.min(x0, x1)) - M(wd / 2 + 4), Z(Math.min(z0, z1)) - M(wd / 2 + 4), M(Math.abs(x1 - x0)) + M(wd + 8), M(Math.abs(z1 - z0)) + M(wd + 8));
+      x.fillStyle = '#3d3f42'; x.fillRect(X(Math.min(x0, x1)) - M(wd / 2), Z(Math.min(z0, z1)) - M(wd / 2), M(Math.abs(x1 - x0)) + M(wd), M(Math.abs(z1 - z0)) + M(wd)); };
+    road(330, -900, 330, 900, 26); road(-470, -900, -470, 900, 22); road(-900, -250, 900, -250, 24); road(-900, 520, 900, 520, 22);   // Figueroa, Vermont, MLK, Exposition
+    // parking lots west and south-west with stall stripes
+    for (const [x0, z0, x1, z1] of [[-440, -220, -230, 120], [-440, 160, -230, 480], [-180, -235, 160, -175]]) { x.fillStyle = '#55585b'; x.fillRect(X(x0), Z(z0), M(x1 - x0), M(z1 - z0)); x.strokeStyle = 'rgba(255,255,255,.55)'; x.lineWidth = 1; for (let xx = x0; xx < x1; xx += 2.7) { x.beginPath(); x.moveTo(X(xx), Z(z0)); x.lineTo(X(xx), Z(z1)); x.stroke(); } x.fillStyle = '#55585b'; for (let zz = z0 + 12; zz < z1; zz += 18) x.fillRect(X(x0), Z(zz), M(x1 - x0), M(6)); }
+    // plaza ring around the stadium
+    x.fillStyle = '#d3cdbf'; x.beginPath(); for (let j = 0; j <= 96; j++) { const [px, pz] = sePt(A + 22, B + 22, j / 96 * Math.PI * 2); j ? x.lineTo(X(px), Z(pz)) : x.moveTo(X(px), Z(pz)); } x.fill();
+    x.fillRect(X(A), Z(-30), M(330 - A), M(60));   // walk from the peristyle out to Figueroa
+  });
+  const sh = new THREE.Shape(); sh.moveTo(-SZ / 2, -SZ / 2); sh.lineTo(SZ / 2, -SZ / 2); sh.lineTo(SZ / 2, SZ / 2); sh.lineTo(-SZ / 2, SZ / 2); sh.closePath();
   const hole = new THREE.Path(); for (let j = 0; j <= SEG; j++) { const [px, pz] = sePt(A - .5, B - .5, -j / SEG * Math.PI * 2); j ? hole.lineTo(px, pz) : hole.moveTo(px, pz); } sh.holes.push(hole);
-  const tex = canTexR(1024, 1024, (x, w, h) => { x.fillStyle = '#6f8a55'; x.fillRect(0, 0, w, h); const R = rnd32(5); for (let i = 0; i < 2500; i++) { x.fillStyle = `rgba(${40 + R() * 40},${70 + R() * 50},${30 + R() * 30},.35)`; x.fillRect(R() * w, R() * h, 6, 6); }
-    x.fillStyle = '#bdb7aa'; x.fillRect(0, 470, w, 84); x.fillRect(470, 0, 84, h); });
-  tex.wrapS = tex.wrapT = THREE.RepeatWrapping; tex.repeat.set(1, 1);
-  const geo = new THREE.ShapeGeometry(sh, 4); geo.rotateX(Math.PI / 2); const p = geo.attributes.position, uv = new Float32Array(p.count * 2); for (let i = 0; i < p.count; i++) { uv[2 * i] = (p.getX(i) + 700) / 1400; uv[2 * i + 1] = (p.getZ(i) + 700) / 1400; } geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+  const geo = new THREE.ShapeGeometry(sh, 4); geo.rotateX(Math.PI / 2); const p = geo.attributes.position, uv = new Float32Array(p.count * 2); for (let i = 0; i < p.count; i++) { uv[2 * i] = (p.getX(i) + SZ / 2) / SZ; uv[2 * i + 1] = 1 - (p.getZ(i) + SZ / 2) / SZ; } geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
   const gr = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ map: tex, roughness: 1, side: THREE.DoubleSide })); gr.position.y = CO.G; gr.receiveShadow = true; g.add(gr);
-  // concourse ring between the rim and the wall top
-  const plaza = new THREE.Mesh(new THREE.RingGeometry(1, 1, 8), new THREE.MeshStandardMaterial({ color: '#c8c2b6' })); g.add(plaza);
-  const tg = new THREE.SphereGeometry(1, 10, 8), tm = new THREE.MeshStandardMaterial({ color: '#3f6b35', roughness: 1 }); const R = rnd32(9); const N = 260; const im = new THREE.InstancedMesh(tg, tm, N); const M = new THREE.Matrix4();
-  let k = 0; while (k < N) { const x = (R() - .5) * 900, z = (R() - .5) * 900; const c = Math.pow(Math.abs(x) / (A + 25), CO.n) + Math.pow(Math.abs(z) / (B + 25), CO.n); if (c < 1 || (Math.abs(x) < 40 && x > 0) ) continue; const s = 4 + R() * 5; M.compose(new THREE.Vector3(x, CO.G + s * .9, z), new THREE.Quaternion(), new THREE.Vector3(s, s * 1.1, s)); im.setMatrixAt(k++, M); }
-  im.castShadow = true; g.add(im); return g;
+  const far = new THREE.Mesh(new THREE.RingGeometry(SZ * .49, 9000, 96, 1), new THREE.MeshStandardMaterial({ color: '#8c8f80', roughness: 1 })); far.rotation.x = -Math.PI / 2; far.position.y = CO.G - .3; g.add(far);
+  const R = rnd32(9); const M4 = new THREE.Matrix4();
+  const clear = (x, z, pad) => Math.pow(Math.abs(x) / (A + pad), CO.n) + Math.pow(Math.abs(z) / (B + pad), CO.n) >= 1;
+  const onRoad = (x, z) => Math.abs(x - 330) < 22 || Math.abs(x + 470) < 20 || Math.abs(z + 250) < 20 || Math.abs(z - 520) < 20 || (x < -225 && x > -445 && z > -225 && z < 485) || (x > -185 && x < 165 && z > -240 && z < -170);
+  // broadleaf trees in the park
+  const tg = new THREE.IcosahedronGeometry(1, 1), tm = new THREE.MeshStandardMaterial({ color: '#46683a', roughness: 1, flatShading: true }); const NT = 420; const ti = new THREE.InstancedMesh(tg, tm, NT);
+  let k = 0, guard = 0; while (k < NT && guard++ < 20000) { const x = (R() - .5) * SZ, z = (R() - .5) * SZ; if (!clear(x, z, 30) || onRoad(x, z) || (Math.abs(z) < 34 && x > 0 && x < 330)) continue; const s = 3.5 + R() * 4.5; M4.compose(new THREE.Vector3(x, CO.G + s * .95, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(0, R() * 6, 0)), new THREE.Vector3(s, s * .9, s)); ti.setMatrixAt(k++, M4); }
+  ti.count = k; ti.castShadow = true; g.add(ti);
+  // palms along Figueroa, MLK and the peristyle walk
+  const pos = []; for (let z = -880; z < 880; z += 16) pos.push([330 + 17, z], [330 - 17, z]); for (let x = -880; x < 880; x += 16) pos.push([x, -250 + 16]); for (let x = A + 20; x < 315; x += 14) pos.push([x, -26], [x, 26]);
+  const trunkG = new THREE.CylinderGeometry(.25, .4, 1, 6); trunkG.translate(0, .5, 0); const crownG = new THREE.ConeGeometry(1, .5, 9, 1, true); crownG.rotateX(Math.PI); 
+  const tri = new THREE.InstancedMesh(trunkG, new THREE.MeshStandardMaterial({ color: '#8a7a62', roughness: 1 }), pos.length), cri = new THREE.InstancedMesh(crownG, new THREE.MeshStandardMaterial({ color: '#3f6a34', roughness: .9, side: THREE.DoubleSide, flatShading: true }), pos.length);
+  pos.forEach(([x, z], i) => { const hgt = 16 + R() * 10; M4.compose(new THREE.Vector3(x, CO.G, z), new THREE.Quaternion(), new THREE.Vector3(1, hgt, 1)); tri.setMatrixAt(i, M4); M4.compose(new THREE.Vector3(x, CO.G + hgt + .2, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(0, R() * 6, 0)), new THREE.Vector3(4.2, 2.2, 4.2)); cri.setMatrixAt(i, M4); });
+  tri.castShadow = cri.castShadow = true; g.add(tri, cri);
+  // downtown LA skyline, ~5 km north-north-east (in haze)
+  const bm = new THREE.MeshStandardMaterial({ color: '#9aa7b2', roughness: .4, metalness: .3 }); const sk = new THREE.Group();
+  const towers = [[0, 0, 335, 40], [60, -30, 310, 36], [-70, 20, 262, 44], [120, 40, 228, 40], [-140, -20, 220, 46], [190, 0, 200, 40], [-30, 90, 190, 42], [30, 80, 175, 38], [-200, 60, 160, 40], [240, 70, 150, 36], [90, 120, 140, 34], [-110, 120, 130, 40], [160, -60, 120, 30], [-250, -40, 110, 36], [300, 20, 100, 30], [-310, 40, 90, 34], [10, -80, 95, 30], [-60, -90, 85, 32]];
+  towers.forEach(([dx, dz, hh, ww]) => { const b = new THREE.Mesh(new THREE.BoxGeometry(ww, hh, ww * .9), bm); b.position.set(dx, CO.G + hh / 2, dz); sk.add(b); });
+  sk.position.set(900, 0, 3200); g.add(sk);
+  return g;
 }
 function skyDome() {
-  const m = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, uniforms: {}, vertexShader: 'varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
-    fragmentShader: 'varying vec3 vP; void main(){ float h = clamp(vP.y, 0.0, 1.0); vec3 c = mix(vec3(.86,.90,.93), vec3(.33,.55,.82), pow(h, .55)); gl_FragColor = vec4(c, 1.0); }' });
-  return new THREE.Mesh(new THREE.SphereGeometry(1500, 32, 16), m);
+  const m = new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false, fog: false, uniforms: {}, vertexShader: 'varying vec3 vP; void main(){ vP = normalize(position); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }',
+    fragmentShader: 'varying vec3 vP; void main(){ float h = clamp(vP.y, 0.0, 1.0); vec3 c = mix(vec3(.85,.88,.90), vec3(.36,.58,.84), pow(h, .5)); gl_FragColor = vec4(c, 1.0); }' });
+  return new THREE.Mesh(new THREE.SphereGeometry(7000, 32, 16), m);
 }
 function coliseumWorld(o) {
   const W0 = {}; renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 1.05; renderer.outputColorSpace = THREE.SRGBColorSpace;
-  scene.add(skyDome()); scene.fog = new THREE.Fog('#dbe4ea', 500, 1400);
+  scene.add(skyDome()); scene.fog = new THREE.Fog('#d6dfe6', 700, 5200);
   scene.add(new THREE.HemisphereLight('#dfeefe', '#6b5e4a', .9));
   const sun = new THREE.DirectionalLight('#fff4e0', 2.4); sun.position.set(-180, 260, 140); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048);
   Object.assign(sun.shadow.camera, { left: -200, right: 200, top: 200, bottom: -200, near: 50, far: 700 }); sun.shadow.bias = -.0005; scene.add(sun);
-  const bm = new THREE.MeshStandardMaterial({ vertexColors: true, roughness: .92, side: THREE.DoubleSide });
-  W0.lowRows = []; for (let i = 0; i < CO.low; i++) { const m = new THREE.Mesh(bowlRows(i, i + 1), bm); m.receiveShadow = m.castShadow = true; scene.add(m); W0.lowRows.push(m); }
-  const up = new THREE.Mesh(bowlRows(CO.low, CO.rows), bm); up.receiveShadow = up.castShadow = true; scene.add(up); W0.up = up;
+  W0.lowRows = []; for (let i = 0; i < CO.low; i++) { const m = bowlRows(i, i + 1); scene.add(m); W0.lowRows.push(m); }
+  const up = bowlRows(CO.low, CO.rows); scene.add(up); W0.up = up; scene.add(lightPoles());
   W0.wall = outerWall(); scene.add(W0.wall); W0.per = peristyle(); scene.add(W0.per); W0.tower = pressTower(); scene.add(W0.tower); W0.sur = surroundings(); scene.add(W0.sur);
   // rim cap (top concourse)
   const [Ar, Br] = seRow(CO.rows); const rim = new THREE.Mesh(new THREE.RingGeometry(0, 1, 4), new THREE.MeshBasicMaterial()); rim.visible = false;
@@ -1053,7 +1133,7 @@ function coliseumWorld(o) {
   W0.fieldLow = planeTex(W0.tex.football, A0, B0, .02); scene.add(W0.fieldLow);
   W0.field84 = planeTex(W0.tex.t84, A14, B14, DECKY + .02, { transparent: true }); scene.add(W0.field84);
   W0.ghost = planeTex(W0.tex.tonly, 100, 56, .06, { transparent: true }); W0.ghost.material.opacity = 0; scene.add(W0.ghost);
-  const D = deckSlab(); W0.deck = new THREE.Group(); W0.deck.add(D.slab); W0.deckTop = planeTex(W0.tex.t28, A14 - .05, B14 - .05, .03, { transparent: true }); W0.deck.add(W0.deckTop); scene.add(W0.deck); W0.cols = D.cols; scene.add(D.cols);
+  const D = deckSlab(); W0.deck = new THREE.Group(); W0.deck.add(D.slab); W0.deckTop = planeTex(W0.tex.t28, A14 - .05, B14 - .05, .1, { transparent: true }); W0.deck.add(W0.deckTop); scene.add(W0.deck); W0.cols = D.cols; scene.add(D.cols);
   // red footprint outline of the 400 m oval (drawn over everything) for the "doesn't fit" beat
   const ov = []; const R = 36.5 + 9 * 1.22, HL = 42.2; for (let i = 0; i <= 64; i++) { const q = -Math.PI / 2 + Math.PI * i / 64; ov.push(new THREE.Vector3(HL + Math.cos(q) * R, .3, Math.sin(q) * R)); } for (let i = 0; i <= 64; i++) { const q = Math.PI / 2 + Math.PI * i / 64; ov.push(new THREE.Vector3(-HL + Math.cos(q) * R, .3, Math.sin(q) * R)); } ov.push(ov[0].clone());
   W0.outline = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(ov, true), 400, .9, 6, true), new THREE.MeshBasicMaterial({ color: '#ff2a3a', transparent: true, opacity: 0, depthTest: false })); W0.outline.renderOrder = 10; scene.add(W0.outline);
@@ -1063,7 +1143,7 @@ function setDeck(W0, y, trackA) { W0.deck.visible = y > .01; W0.deck.position.y 
 
 SC.coliseum = { // modes: raise | dig | nofit | fits | olympics  (o.t0/o.t1/o.t2 = beats; o.view = 'aerial' | 'low' | 'top')
   async init(o) {
-    camera.fov = S.split ? 34 : 40; camera.near = 1; camera.far = 4000; camera.updateProjectionMatrix();
+    camera.fov = S.split ? 34 : 40; camera.near = 6; camera.far = 12000; camera.updateProjectionMatrix();
     S.W = coliseumWorld(o); S.m = o.mode || 'raise'; const Wd = S.W;
     Wd.field84.visible = S.m === 'dig' || S.m === 'olympics'; setDeck(Wd, 0, 0);
     if (S.m === 'dig' || S.m === 'olympics') Wd.lowRows.forEach(r => r.visible = false);
@@ -1076,7 +1156,7 @@ SC.coliseum = { // modes: raise | dig | nofit | fits | olympics  (o.t0/o.t1/o.t2
     camera.position.set(Math.cos(q) * r * Math.cos(el), r * Math.sin(el), Math.sin(q) * r * Math.cos(el)); camera.lookAt(lk[0], lk[1], lk[2]);
     if (!S.split) camera.setViewOffset(W, H, 0, S.o.vo ?? 60, W, H);
     Wd.per.userData.flame.scale.set(1 + .08 * Math.sin(t * 9), 1 + .15 * Math.sin(t * 7.3), 1);
-    let big = null, sub = null, bigc = '#fff', tag = S.o.title;
+    camera.updateMatrixWorld(); let big = null, sub = null, bigc = '#fff', tag = S.o.title;
     if (S.m === 'raise' || S.m === 'fits') {
       const T0 = S.o.t0 ?? 1.2, T1 = S.o.t1 ?? 5.2; const u = S.m === 'fits' ? 1 : ease((t - T0) / (T1 - T0)); const tu = S.m === 'fits' ? 1 : clamp((t - T1 - .1) / .9);
       setDeck(Wd, DECKY * u, tu);
@@ -1113,7 +1193,7 @@ SC.coliseum = { // modes: raise | dig | nofit | fits | olympics  (o.t0/o.t1/o.t2
 
 SC.underfloor = { // cutaway along the long axis (z > 0 half removed), close on the north sideline; o.items [{t, key}]: stilts deck track turf warm call lift
   async init(o) {
-    camera.fov = S.split ? 40 : 46; camera.near = .5; camera.far = 4000; camera.updateProjectionMatrix();
+    camera.fov = S.split ? 40 : 46; camera.near = .5; camera.far = 16000; camera.updateProjectionMatrix();
     S.W = coliseumWorld(o); const Wd = S.W; renderer.localClippingEnabled = true;
     const ZC = -20; S.ZC = ZC; const cut = [new THREE.Plane(new THREE.Vector3(0, 0, -1), ZC)];
     const clipIt = o3 => o3.traverse(c => { if (c.material) (Array.isArray(c.material) ? c.material : [c.material]).forEach(m => { m.clippingPlanes = cut; m.clipShadows = true; }); }); clipIt(Wd.deck); clipIt(Wd.cols);
@@ -1140,7 +1220,7 @@ SC.underfloor = { // cutaway along the long axis (z > 0 half removed), close on 
     const rm = (R, k, op = .55) => { const u = a(k); R.b.visible = u > 0; R.m.opacity = op * u; };
     rm(S.warm, 'warm'); rm(S.call, 'call'); S.ppl.visible = a('call') > .5; rm(S.lift, 'lift', .7);
     const lu = a('lift'); S.lift.b.position.y = (DECKY - 1) / 2 + (lu > 0 ? 1.2 * (.5 + .5 * Math.sin(t * 1.6)) : 0);
-    const P3 = (x, y, z) => proj(new THREE.Vector3(x, y, z));
+    camera.updateMatrixWorld(); const P3 = (x, y, z) => proj(new THREE.Vector3(x, y, z));
     const lab = (id, k, p, txt, col, sz) => { const [px, py] = P3(...p); const e = chip(id, txt, px, py - sz / 2, sz, a(k), 'c'); e.style.color = col; e.style.fontFamily = 'Orb'; e.style.fontWeight = 900; e.style.textShadow = '0 2px 8px #000,0 0 3px #000'; };
     const fs = S.split ? 24 : 30;
     lab('lw', 'warm', [-21, 1.4, -21], 'WARM-UP AREA', '#bff3ff', fs); lab('lc', 'call', [3, 1.6, -21], 'CALL ROOM', '#ffe26a', fs);
