@@ -36,4 +36,9 @@
 See `script.md`: no legal ban on demolition, no "60 m indoor track", and no "thousands of adjustable columns".
 
 ## Posts
-(filled in after posting)
+Posted Dec 14, 2026 (social copy `exports/la28_coliseum_tiktok_social.mp4`, 278 MB, cover as the first 0.1 s; HQ SSIM vs master 0.993):
+- YouTube "The Erin Brown": https://www.youtube.com/watch?v=UJJdiC4GaF4 — regular video (5+ min), uploaded PRIVATE with the 16:9 thumbnail, category 17. The owner switches it to Members, and should tick "Altered or synthetic content" in YouTube Studio (AI illustration shots).
+- TikTok "Erin Spider Brown": PUBLIC_TO_EVERYONE, comments on, AI-generated content disclosure on — delivered (vidIQ "completed", no link returned; publication 3eda4953)
+- Instagram @e.diamondz trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/Dg68lJohkny/
+- Facebook Page E.Diamondz reel: https://www.facebook.com/reel/1317771003875391/ (video_id 1317771003875391, ready)
+- Dropbox `/TikTok Exports/`: HQ, social copy and the three thumbnails; HQ and social content_hash verified.
