@@ -3,7 +3,7 @@
 import { fonts, label, ease, clamp01 } from './lib.mjs';
 export default async function (THREE, { W, H }) {
   await fonts();
-  const T = +(globalThis.SCENE_T || 0);
+  const C = globalThis.COL || {}; const T = +(C.T || globalThis.SCENE_T || 0);
   const scene = new THREE.Scene();
   const sky = new THREE.Mesh(new THREE.SphereGeometry(900, 32, 16), new THREE.ShaderMaterial({ side: THREE.BackSide, depthWrite: false,
     vertexShader: 'varying vec3 p; void main(){ p = normalize(position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }',
@@ -73,7 +73,8 @@ export default async function (THREE, { W, H }) {
     const s1 = mk(a, { size: 100, color: '#ffffff', h: .3 }), s2 = mk(b, { size: 56, font: 'MONO', color: '#5ff6ff', h: .15 });
     s1.position.set(-1.6 + i * 1.6, .88, -6); s2.position.set(-1.6 + i * 1.6, .62, -6); return [s1, s2]; });
   // timing (scene seconds): fly-in 0-7, day card 7-, rounds at 11, 14.5, 18
-  const RT = [11, 14.5, 18];
+  const RT = C.RT || [13.5, 15.3, 17.2];
+  if (H > W) cam.children.forEach(o => { o.scale.multiplyScalar(.5); o.position.x *= .5; o.position.y *= .82; });   // vertical (full-screen) render: shrink HUD to fit
   return { scene, camera: cam, bloom: { strength: .35, radius: .4, threshold: .9 },
     update(t) {
       t += T;
