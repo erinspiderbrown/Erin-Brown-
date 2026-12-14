@@ -1067,6 +1067,7 @@ SC.coliseum = { // modes: raise | dig | nofit | fits | olympics  (o.t0/o.t1/o.t2
     S.W = coliseumWorld(o); S.m = o.mode || 'raise'; const Wd = S.W;
     Wd.field84.visible = S.m === 'dig' || S.m === 'olympics'; setDeck(Wd, 0, 0);
     if (S.m === 'dig' || S.m === 'olympics') Wd.lowRows.forEach(r => r.visible = false);
+    if (S.m === 'dig' || S.m === 'olympics') { const [A14, B14] = seRow(CO.low); const dirt = planeTex(canTexR(8, 8, (x, w, h) => { x.fillStyle = '#7a5a3c'; x.fillRect(0, 0, w, h); }), A14 + .4, B14 + .4, -.05); scene.add(dirt); }
     if (S.m === 'fits') setDeck(Wd, DECKY, 1);
   },
   frame(t) {
