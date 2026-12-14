@@ -21,7 +21,7 @@ export default async function (THREE, { W, H }) {
   const k1 = txt(THREE, scene, '2 DAYS', { size: 70, font: 'MONO', color: '#4fe8ff', h: .38 }, [X(0) - 2.2, 1.15, 0]);
   const h1 = hudOn(THREE, cam, P.t1 || '1928 → 2024 · EVERY OLYMPICS', { size: 96, color: '#ffffff', h: .3 }, 1.62);
   const h1b = hudOn(THREE, cam, P.t1b || "WOMEN'S 100M = 2 DAYS", { size: 96, color: '#4fe8ff', glow: '#4fe8ff', h: .3 }, 1.28);
-  const h2 = hudOn(THREE, cam, P.t2 || 'LA28 · ALL 3 ROUNDS · 1 DAY', { size: 100, color: '#ff4f9a', glow: '#ff4f9a', h: .32 }, -1.5);
+  const h2 = hudOn(THREE, cam, P.t2 || 'LA28 · ALL 3 ROUNDS · 1 DAY', { size: 100, color: '#ff4f9a', glow: '#ff4f9a', h: .32 }, P.y2 ?? -1.5);
   const src = hudOn(THREE, cam, 'OLYMPEDIA · WORLD ATHLETICS', { size: 40, font: 'MONO', color: '#7c8a99', h: .1 }, -1.95);
   const camX = t => { let k = 0; while (k < CAM.length - 1 && t > CAM[k + 1][0]) k++; if (k >= CAM.length - 1) return CAM[k][1];
     const [a, xa] = CAM[k], [b, xb] = CAM[k + 1]; if (t < a) return xa; const u = (t - a) / (b - a); return xa + (xb - xa) * (u * u * (3 - 2 * u)); };

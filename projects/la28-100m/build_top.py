@@ -22,7 +22,7 @@ SEG = [
     (S('7a') + 4.6, VOG, 300.0, ('land', .5)),
     (S('7b2') - .05, SZU, 4.0, ('land', .55)),
     # sec 8: the pushback
-    (S('8a') - .05, ALF, 11.2, ('land', .12)),
+    (S('8a') - .05, 'br/par_up.mp4', 26.0, ('fit',)),
     (S('8a') + 5.6, RTR, 72.0, ('land', .5)),
     (S('8b') - .05, D3 + 'rounds.mp4', 5.6, ('3d',)),
     (S('8b2') - .05, SCW, 9.0, ('land', .5)),
@@ -52,6 +52,7 @@ SEG = [
 def vf(mode):
     if mode[0] == '3d': return 'scale=1080:960'
     if mode[0] == 'land': return f"crop=1215:1080:(iw-1215)*{mode[1]}:0,scale=1080:960:flags=lanczos"
+    if mode[0] == 'fit': return 'scale=1080:960:flags=lanczos'
     if mode[0] == 'vert': return f"crop=1080:960:0:(ih-960)*{mode[1]}"
 
 
