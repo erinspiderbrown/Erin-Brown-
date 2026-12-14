@@ -274,6 +274,8 @@ def main(pp):
             else: cv.paste(FACE_FR, (0, 0)); cv.paste(get(j), (0, SEAM)); hud(cv, SEAM)
             return cv
         k = max(j for j, s in enumerate(shots) if s['t'] <= t) if t >= shots[0]['t'] else 0
+        for j in [j for j in streams if j < k - 1]:      # free finished shots' decoders (long videos ran out of memory)
+            streams.pop(j).close()
         c = None
         for ct, kind, j in cuts:
             u = (t - ct + .18) / .42
