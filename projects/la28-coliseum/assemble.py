@@ -56,7 +56,7 @@ PFIX = {'2b': {'plays': 'place'}, '3a': {'224': '2:24:52.', '-52.': None},
         '3c': {'999': '9.99', '1980': '19.80', '854': '8.54', '37': '37.83', '83': None},
         '4a': {"it's": 'its', 'would': None}, '8a': {'in': ('and', 'area')}, '8d': {'100th': '100'},
         '9a': {'$68': '68,000', ',000': None}, '10b': {'37': '37.58.', '-58.': None},
-        '11c': {'sides': 'side'}, '11d': {'100th': '100', 'about': 'up', 'to': ('out the', 'up'), 'flow.': 'floor.'}}
+        '11c': {'sides': 'side'}, '6b': {'still': 'Steel'}, '11d': {'100th': '100', 'about': 'up', 'to': ('out the', 'up'), 'flow.': 'floor.'}}
 for k, seg in enumerate(raw):
     fx = PFIX.get(LABELS[k], {}); keep = []
     for w in seg:

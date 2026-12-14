@@ -551,11 +551,12 @@ SC.medals = { // all nine Olympic golds, one by one, grouped by Games
   frame(t) {
     const rr = S.split ? fitD(7.4, 5.4) : fitD(5.9, 12.4); camera.position.set(Math.sin(t * .1) * .6 + (S.split ? -.3 : 0), .2 + (S.split ? 0 : -.6), rr); camera.lookAt(S.split ? -.3 : 0, S.split ? .0 : -.6, 0);
     const per = (S.o.per ?? .45), t0 = .4;
-    S.m.forEach(m => { const u = (t - t0 - m.userData.k * per) / .45; const s = u <= 0 ? .001 : back(u); m.scale.setScalar(Math.max(.001, s) * (S.split ? .92 : 1)); m.rotation.y = (1 - ease(u)) * 3.2 + .25 * Math.sin(t * .9 + m.userData.k); m.position.z = (1 - ease(u)) * 2; });
-    const n = S.m.filter(m => t >= t0 + m.userData.k * per + .1).length;
+    const AT = k => S.o.at ? S.o.at[k] : t0 + k * per;
+    S.m.forEach(m => { const u = (t - AT(m.userData.k)) / .45; const s = u <= 0 ? .001 : back(u); m.scale.setScalar(Math.max(.001, s) * (S.split ? .92 : 1)); m.rotation.y = (1 - ease(u)) * 3.2 + .25 * Math.sin(t * .9 + m.userData.k); m.position.z = (1 - ease(u)) * 2; });
+    const n = S.m.filter(m => t >= AT(m.userData.k) + .1).length;
     let ri = 0;
     S.rows.forEach((r, i) => {
-      const first = S.m[ri]; ri += r[2].length; const on = t >= t0 + first.userData.k * per;
+      const first = S.m[ri]; ri += r[2].length; const on = t >= AT(first.userData.k);
       const v = new THREE.Vector3(S.split ? -1.55 : -2.45, first.userData.y, 0); v.project(camera); const x = (v.x + 1) / 2 * W, y = (1 - v.y) / 2 * H;
       let e; if (S.split) e = chip('r' + i, r[0], x, y - 18, 26, on ? 1 : 0, 'r');
       else if (i === 0) { const v2 = new THREE.Vector3(0, first.userData.y + 1.25, 0); v2.project(camera); e = chip('r' + i, r[0], W / 2, (1 - v2.y) / 2 * H - 22, 32, on ? 1 : 0, 'c'); }
@@ -1070,7 +1071,7 @@ SC.cal = { // July 15-24: ten tiles light up, counter to 10 DAYS
   frame(t) {
     const r = S.split ? fitD(10.5, 6.4) : fitD(9.2, 11); camera.position.set(Math.sin(t * .1) * .8, -.3, r); camera.lookAt(0, S.split ? .55 : -.8, 0);
     const per = S.o.per ?? .22; let n = 0;
-    S.T.forEach((T, i) => { const u = clamp((t - .6 - i * per) / .3); if (u > 0) n = i + 1; T.m.opacity = .08 + .3 * u; T.m.color.set(u > 0 ? '#ffe11a' : '#3df2ff'); T.e.material.color.set(u > 0 ? '#ffe11a' : '#3df2ff'); T.e.material.opacity = .5 + .4 * u; T.sp.material.opacity = .5 + .5 * u; T.b.position.z = .5 * Math.sin(Math.min(1, u) * Math.PI); });
+    S.T.forEach((T, i) => { const u = clamp((t - (S.o.start ?? .6) - i * per) / .3); if (u > 0) n = i + 1; T.m.opacity = .08 + .3 * u; T.m.color.set(u > 0 ? '#ffe11a' : '#3df2ff'); T.e.material.color.set(u > 0 ? '#ffe11a' : '#3df2ff'); T.e.material.opacity = .5 + .4 * u; T.sp.material.opacity = .5 + .5 * u; T.b.position.z = .5 * Math.sin(Math.min(1, u) * Math.PI); });
     bigtxt('n', `${n}<span style="font-size:.4em"> DAYS</span>`, W / 2, S.split ? H * .16 : H * .62, S.split ? 104 : 150, n ? 1 : 0, '#ffe11a');
     chip('t1', S.o.title ?? '// JULY 2028 · TRACK & FIELD AT THE COLISEUM', 34, S.split ? 26 : 110, S.split ? 22 : 26, .9);
   }
