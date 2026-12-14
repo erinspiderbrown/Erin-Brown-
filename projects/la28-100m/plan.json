@@ -128,13 +128,13 @@
   },
   {
    "t": 37.73,
-   "src": "br/dm_x93gljq.mp4",
-   "ss": 11.5,
+   "src": "br/dm_x8negvd.mp4",
+   "ss": 50.0,
+   "trans": "cut",
    "focus": [
-    0,
+    0.5,
     0.4
-   ],
-   "trans": "cut"
+   ]
   },
   {
    "t": 41.0,
@@ -148,14 +148,8 @@
   },
   {
    "t": 43.71,
-   "src": "br/dm_x93rrjc.mp4",
-   "ss": 12.0,
-   "crop": [
-    0,
-    70,
-    1920,
-    800
-   ],
+   "src": "br/par_up.mp4",
+   "ss": 4.0,
    "trans": "cut",
    "focus": [
     0.5,
@@ -184,14 +178,8 @@
   },
   {
    "t": 55.14,
-   "src": "br/dm_x93rrjc.mp4",
-   "ss": 60.0,
-   "crop": [
-    0,
-    70,
-    1920,
-    800
-   ],
+   "src": "br/par_up.mp4",
+   "ss": 32.0,
    "trans": "pixel",
    "focus": [
     0.5,
@@ -307,7 +295,7 @@
   {
    "t": 94.1,
    "src": "br/dm_x9pg3ik.mp4",
-   "ss": 6.0,
+   "ss": 13.5,
    "full": true,
    "trans": "cut",
    "focus": [
@@ -514,14 +502,8 @@
   },
   {
    "t": 165.86,
-   "src": "br/dm_x93rrjc.mp4",
-   "ss": 24.0,
-   "crop": [
-    0,
-    70,
-    1920,
-    800
-   ],
+   "src": "br/par_up.mp4",
+   "ss": 18.0,
    "trans": "cut",
    "focus": [
     0.5,
@@ -529,20 +511,10 @@
    ]
   },
   {
-   "t": 168.5,
-   "src": "br/dm_x93gljq.mp4",
-   "ss": 12.5,
-   "focus": [
-    0,
-    0.4
-   ],
-   "trans": "holo"
-  },
-  {
    "t": 171.8,
    "src": "br/dm_x9kwbw8.mp4",
    "ss": 11.0,
-   "trans": "cut",
+   "trans": "holo",
    "focus": [
     0.5,
     0.4
@@ -552,7 +524,7 @@
    "t": 175.3,
    "src": "br/dm_x9kwbw8.mp4",
    "ss": 66.0,
-   "trans": "scan",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -562,7 +534,7 @@
    "t": 179.07,
    "src": "br/dm_x8negvd.mp4",
    "ss": 15.0,
-   "trans": "cut",
+   "trans": "scan",
    "focus": [
     0.5,
     0.4
@@ -572,7 +544,7 @@
    "t": 183.1,
    "src": "br/dm_x9qkyq2.mp4",
    "ss": 100.0,
-   "trans": "pixel",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -582,7 +554,7 @@
    "t": 185.98,
    "src": "br/dm_x8negvd.mp4",
    "ss": 9.5,
-   "trans": "cut",
+   "trans": "pixel",
    "focus": [
     0.5,
     0.4
@@ -592,7 +564,7 @@
    "t": 189.1,
    "src": "br/dm_x91t052.mp4",
    "ss": 60.0,
-   "trans": "holo",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -602,7 +574,7 @@
    "t": 194.03,
    "src": "br/dm_x9qkyq2.mp4",
    "ss": 140.0,
-   "trans": "cut",
+   "trans": "holo",
    "focus": [
     0.5,
     0.4
@@ -612,7 +584,7 @@
    "t": 196.7,
    "src": "br/dm_x91t052.mp4",
    "ss": 200.0,
-   "trans": "scan",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -622,7 +594,7 @@
    "t": 200.4,
    "src": "br/dm_x9kwbw8.mp4",
    "ss": 22.0,
-   "trans": "cut",
+   "trans": "scan",
    "focus": [
     0.5,
     0.4
@@ -632,7 +604,7 @@
    "t": 204.2,
    "src": "br/dm_x9qkyq2.mp4",
    "ss": 36.0,
-   "trans": "pixel",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -642,7 +614,7 @@
    "t": 209.6,
    "src": "br/dm_x91t052.mp4",
    "ss": 120.0,
-   "trans": "cut",
+   "trans": "pixel",
    "focus": [
     0.5,
     0.4
@@ -652,7 +624,7 @@
    "t": 212.0,
    "src": "br/dm_x9qkyq2.mp4",
    "ss": 160.0,
-   "trans": "holo",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -668,7 +640,7 @@
     1920,
     840
    ],
-   "trans": "cut",
+   "trans": "holo",
    "focus": [
     0.5,
     0.4
@@ -678,7 +650,7 @@
    "t": 218.5,
    "src": "br/dm_x8nm8my.mp4",
    "ss": 18.0,
-   "trans": "scan",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -686,15 +658,9 @@
   },
   {
    "t": 222.1,
-   "src": "br/dm_x93rrjc.mp4",
-   "ss": 36.0,
-   "crop": [
-    0,
-    70,
-    1920,
-    800
-   ],
-   "trans": "cut",
+   "src": "br/par_up.mp4",
+   "ss": 6.0,
+   "trans": "scan",
    "focus": [
     0.5,
     0.4
@@ -704,7 +670,7 @@
    "t": 226.2,
    "src": "br/dm_x9qkyq2.mp4",
    "ss": 75.0,
-   "trans": "pixel",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -714,7 +680,7 @@
    "t": 228.17,
    "src": "br/dm_x8negvd.mp4",
    "ss": 3.0,
-   "trans": "cut",
+   "trans": "pixel",
    "focus": [
     0.5,
     0.4
@@ -724,7 +690,7 @@
    "t": 230.5,
    "src": "br/dm_x91t052.mp4",
    "ss": 0.5,
-   "trans": "holo",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -734,7 +700,7 @@
    "t": 235.2,
    "src": "br/dm_x8negvd.mp4",
    "ss": 30.0,
-   "trans": "cut",
+   "trans": "holo",
    "focus": [
     0.5,
     0.4
@@ -744,7 +710,7 @@
    "t": 238.93,
    "src": "br/dm_x8negvd.mp4",
    "ss": 39.0,
-   "trans": "scan",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -752,35 +718,29 @@
   },
   {
    "t": 241.5,
-   "src": "br/dm_x93gljq.mp4",
-   "ss": 13.0,
-   "focus": [
-    0,
-    0.4
-   ],
-   "trans": "cut"
-  },
-  {
-   "t": 244.9,
-   "src": "br/dm_x93rrjc.mp4",
-   "ss": 12.0,
-   "crop": [
-    0,
-    70,
-    1920,
-    800
-   ],
-   "trans": "pixel",
+   "src": "br/par_up.mp4",
+   "ss": 28.0,
+   "trans": "scan",
    "focus": [
     0.5,
     0.4
    ]
   },
   {
+   "t": 244.9,
+   "src": "br/dm_x834vt5.mp4",
+   "ss": 8.0,
+   "focus": [
+    0.62,
+    0.4
+   ],
+   "trans": "cut"
+  },
+  {
    "t": 247.7,
    "src": "br/dm_x9qkyq2.mp4",
    "ss": 24.0,
-   "trans": "cut",
+   "trans": "pixel",
    "focus": [
     0.5,
     0.4
@@ -790,7 +750,7 @@
    "t": 249.6,
    "src": "br/dm_x8negvd.mp4",
    "ss": 42.0,
-   "trans": "holo",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -800,7 +760,7 @@
    "t": 252.0,
    "src": "br/dm_x8negvd.mp4",
    "ss": 33.0,
-   "trans": "cut",
+   "trans": "holo",
    "focus": [
     0.5,
     0.4
@@ -810,7 +770,7 @@
    "t": 255.2,
    "src": "br/dm_x9qkyq2.mp4",
    "ss": 120.0,
-   "trans": "scan",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -824,13 +784,13 @@
     0.4,
     0.4
    ],
-   "trans": "cut"
+   "trans": "scan"
   },
   {
    "t": 260.9,
    "src": "br/dm_x8nm8my.mp4",
    "ss": 4.0,
-   "trans": "pixel",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -844,7 +804,7 @@
     0.62,
     0.4
    ],
-   "trans": "cut"
+   "trans": "pixel"
   },
   {
    "t": 265.6,
@@ -856,7 +816,7 @@
     1920,
     840
    ],
-   "trans": "holo",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -866,7 +826,7 @@
    "t": 268.1,
    "src": "br/dm_x9qkyq2.mp4",
    "ss": 60.0,
-   "trans": "cut",
+   "trans": "holo",
    "focus": [
     0.5,
     0.4
@@ -876,7 +836,7 @@
    "t": 271.1,
    "src": "br/dm_x8negvd.mp4",
    "ss": 15.0,
-   "trans": "scan",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -892,7 +852,7 @@
     1920,
     860
    ],
-   "trans": "cut",
+   "trans": "scan",
    "focus": [
     0.5,
     0.4
@@ -902,7 +862,7 @@
    "t": 276.7,
    "src": "br/dm_x9kwbw8.mp4",
    "ss": 128.0,
-   "trans": "pixel",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -918,7 +878,7 @@
     1920,
     860
    ],
-   "trans": "cut",
+   "trans": "pixel",
    "focus": [
     0.5,
     0.4
@@ -928,7 +888,7 @@
    "t": 283.2,
    "src": "br/dm_x9kwbw8.mp4",
    "ss": 0.5,
-   "trans": "holo",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -938,7 +898,7 @@
    "t": 286.47,
    "src": "br/dm_x8negvd.mp4",
    "ss": 30.0,
-   "trans": "cut",
+   "trans": "holo",
    "focus": [
     0.5,
     0.4
@@ -948,7 +908,7 @@
    "t": 289.6,
    "src": "br/dm_x8nm8my.mp4",
    "ss": 22.0,
-   "trans": "scan",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -958,7 +918,7 @@
    "t": 292.58,
    "src": "br/dm_x91t052.mp4",
    "ss": 302.0,
-   "trans": "cut",
+   "trans": "scan",
    "focus": [
     0.5,
     0.4
@@ -968,7 +928,7 @@
    "t": 296.2,
    "src": "br/dm_x8negvd.mp4",
    "ss": 42.0,
-   "trans": "pixel",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -984,7 +944,7 @@
     1920,
     860
    ],
-   "trans": "cut",
+   "trans": "pixel",
    "focus": [
     0.5,
     0.4
@@ -994,7 +954,7 @@
    "t": 303.04,
    "src": "br/dm_x91t052.mp4",
    "ss": 0.5,
-   "trans": "holo",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -1008,7 +968,7 @@
     0.62,
     0.4
    ],
-   "trans": "cut"
+   "trans": "holo"
   },
   {
    "t": 308.7,
@@ -1020,7 +980,7 @@
     1920,
     860
    ],
-   "trans": "scan",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -1030,7 +990,7 @@
    "t": 312.1,
    "src": "br/dm_x8negvd.mp4",
    "ss": 33.0,
-   "trans": "cut",
+   "trans": "scan",
    "focus": [
     0.5,
     0.4
@@ -1046,7 +1006,7 @@
     1920,
     840
    ],
-   "trans": "pixel",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -1056,7 +1016,7 @@
    "t": 319.3,
    "src": "br/dm_x91t052.mp4",
    "ss": 305.0,
-   "trans": "cut",
+   "trans": "pixel",
    "focus": [
     0.5,
     0.4
@@ -1066,7 +1026,7 @@
    "t": 323.1,
    "src": "br/dm_x8negvd.mp4",
    "ss": 15.0,
-   "trans": "holo",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -1076,7 +1036,7 @@
    "t": 325.3,
    "src": "br/dm_x8nm8my.mp4",
    "ss": 18.0,
-   "trans": "cut",
+   "trans": "holo",
    "focus": [
     0.5,
     0.4
@@ -1086,7 +1046,7 @@
    "t": 328.54,
    "src": "br/dm_x8negvd.mp4",
    "ss": 36.0,
-   "trans": "scan",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -1094,15 +1054,9 @@
   },
   {
    "t": 331.7,
-   "src": "br/dm_x93rrjc.mp4",
-   "ss": 60.0,
-   "crop": [
-    0,
-    70,
-    1920,
-    800
-   ],
-   "trans": "cut",
+   "src": "br/par_up.mp4",
+   "ss": 19.0,
+   "trans": "scan",
    "focus": [
     0.5,
     0.4
@@ -1124,7 +1078,7 @@
    "t": 338.0,
    "src": "br/dm_x8nm8my.mp4",
    "ss": 4.0,
-   "trans": "cut",
+   "trans": "pixel",
    "focus": [
     0.5,
     0.4
@@ -1134,7 +1088,7 @@
    "t": 340.4,
    "src": "br/dm_x91t052.mp4",
    "ss": 300.5,
-   "trans": "holo",
+   "trans": "cut",
    "focus": [
     0.5,
     0.4
@@ -1144,7 +1098,7 @@
    "t": 342.4,
    "src": "br/dm_x8negvd.mp4",
    "ss": 39.5,
-   "trans": "cut",
+   "trans": "holo",
    "focus": [
     0.5,
     0.4
@@ -1208,7 +1162,7 @@
   {
    "t0": 37.73,
    "t1": 41.0,
-   "text": "VIDEO: BEIN SPORTS"
+   "text": "VIDEO: BEIN SPORTS \u00b7 BUDAPEST 2023"
   },
   {
    "t0": 41.0,
@@ -1372,13 +1326,8 @@
   },
   {
    "t0": 165.86,
-   "t1": 168.5,
-   "text": "VIDEO: DIARIO AS \u00b7 PARIS 2024"
-  },
-  {
-   "t0": 168.5,
    "t1": 171.8,
-   "text": "VIDEO: BEIN SPORTS"
+   "text": "VIDEO: DIARIO AS \u00b7 PARIS 2024"
   },
   {
    "t0": 171.8,
@@ -1473,12 +1422,12 @@
   {
    "t0": 241.5,
    "t1": 244.9,
-   "text": "VIDEO: BEIN SPORTS"
+   "text": "VIDEO: DIARIO AS \u00b7 PARIS 2024"
   },
   {
    "t0": 244.9,
    "t1": 247.7,
-   "text": "VIDEO: DIARIO AS \u00b7 PARIS 2024"
+   "text": "VIDEO: BEIN SPORTS \u00b7 TOKYO 2020"
   },
   {
    "t0": 247.7,
