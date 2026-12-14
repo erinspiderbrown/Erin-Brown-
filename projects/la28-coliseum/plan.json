@@ -1,0 +1,935 @@
+{
+ "face": "work/top.mov",
+ "words": "work/words_final.json",
+ "duration": 316.54,
+ "punches": [],
+ "emph": [
+  "coliseum",
+  "11",
+  "$100",
+  "million",
+  "olympics",
+  "1923",
+  "1932",
+  "tolan",
+  "didrikson",
+  "1984",
+  "benoit",
+  "2:24:52",
+  "carl",
+  "lewis",
+  "9.99",
+  "19.80",
+  "8.54",
+  "37.83",
+  "1993",
+  "14",
+  "8,000",
+  "landmark",
+  "steel",
+  "stilts",
+  "deck",
+  "turf",
+  "wasserman",
+  "10",
+  "days",
+  "warm-up",
+  "call",
+  "room",
+  "platform",
+  "prime",
+  "68,000",
+  "usc",
+  "sofi",
+  "2014",
+  "bolt",
+  "37.58",
+  "15",
+  "fast",
+  "waste",
+  "cheaper"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "ai/ai6_wide_night_stands.mp4",
+   "full": true,
+   "trans": "cut"
+  },
+  {
+   "t": 8.0,
+   "src": "broll/dm/x9j7d38_1080p_coliseum_sofi.mp4",
+   "ss": 106.0,
+   "trans": "scan",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 12.1,
+   "src": "broll/dm/x4jkg34_1080p.mp4",
+   "ss": 0.0,
+   "trans": "cut",
+   "crop": [
+    228,
+    16,
+    1490,
+    930
+   ]
+  },
+  {
+   "t": 15.4,
+   "src": "broll/dm/x9j7d38_1080p_coliseum_sofi.mp4",
+   "ss": 71.0,
+   "trans": "pixel",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 19.8,
+   "src": "broll/dm/xbdkswa_1920p.mp4",
+   "ss": 12.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 23.0,
+   "src": "broll/dm/x9j7d38_1080p_coliseum_sofi.mp4",
+   "ss": 112.0,
+   "trans": "holo",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 28.5,
+   "src": "broll/commons/coliseum_nascar_vertical_2024.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 32.6,
+   "src": "broll/commons/coliseum_1932_bnf.jpg",
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "t": 38.7,
+   "src": "broll/dm/x9j7d38_1080p_coliseum_sofi.mp4",
+   "ss": 118.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 44.9,
+   "src": "broll/commons/coliseum_1984_opening_usteam.jpg",
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 51.7,
+   "src": "broll/dm/x4jkg34_1080p.mp4",
+   "ss": 0.5,
+   "trans": "cut",
+   "crop": [
+    228,
+    16,
+    1490,
+    930
+   ]
+  },
+  {
+   "t": 55.0,
+   "src": "broll/dm/x9j7d38_1080p_coliseum_sofi.mp4",
+   "ss": 123.0,
+   "trans": "holo",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 60.5,
+   "src": "broll/dm/x9j7d38_1080p_coliseum_sofi.mp4",
+   "ss": 96.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 64.6,
+   "src": "broll/commons/carl_lewis_1984_trials_lj.jpg",
+   "full": true,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 67.4,
+   "src": "broll/dm/x4jkg34_1080p.mp4",
+   "ss": 9.0,
+   "trans": "cut",
+   "crop": [
+    228,
+    16,
+    1490,
+    930
+   ]
+  },
+  {
+   "t": 75.0,
+   "src": "broll/dm/x82iqaz_1080p.mp4",
+   "ss": 4.0,
+   "trans": "pixel",
+   "crop": [
+    240,
+    0,
+    1440,
+    870
+   ]
+  },
+  {
+   "t": 79.0,
+   "src": "broll/dm/x82iqaz_1080p.mp4",
+   "ss": 0.0,
+   "trans": "cut",
+   "crop": [
+    240,
+    0,
+    1440,
+    870
+   ]
+  },
+  {
+   "t": 83.8,
+   "src": "broll/dm/xbdkswa_1920p.mp4",
+   "ss": 13.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 90.0,
+   "src": "broll/dm/x9j7d38_1080p_coliseum_sofi.mp4",
+   "ss": 72.5,
+   "trans": "cut",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 96.2,
+   "src": "broll/dm/xbdkswa_1920p.mp4",
+   "ss": 15.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 103.1,
+   "src": "broll/dm/x9j7d38_1080p_coliseum_sofi.mp4",
+   "ss": 95.5,
+   "trans": "cut",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 109.3,
+   "src": "broll/dm/x9j7d38_1080p_coliseum_sofi.mp4",
+   "ss": 74.0,
+   "trans": "pixel",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 115.5,
+   "src": "broll/commons/coliseum_nascar_vertical_2024.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 122.7,
+   "src": "broll/dm/x9j7d38_1080p_coliseum_sofi.mp4",
+   "ss": 108.0,
+   "trans": "holo",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 130.1,
+   "src": "ai/ai2_deck_construction.mp4",
+   "full": true,
+   "trans": "scan"
+  },
+  {
+   "t": 138.1,
+   "src": "broll/commons/coliseum_aerial_2025.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 146.7,
+   "src": "broll/dm/x4jkg34_1080p.mp4",
+   "ss": 6.0,
+   "trans": "pixel",
+   "crop": [
+    228,
+    16,
+    1490,
+    930
+   ]
+  },
+  {
+   "t": 155.0,
+   "src": "broll/dm/x95l6vi_1080p_la28_event.mp4",
+   "ss": 0.5,
+   "trans": "cut",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 162.6,
+   "src": "broll/dm/x9j7d38_1080p_coliseum_sofi.mp4",
+   "ss": 76.0,
+   "trans": "holo",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 168.7,
+   "src": "broll/dm/xbdkswa_1920p.mp4",
+   "ss": 13.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 175.1,
+   "src": "broll/dm/x9j7d38_1080p_coliseum_sofi.mp4",
+   "ss": 97.0,
+   "trans": "scan",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 182.0,
+   "src": "ai/ai3_under_deck_warmup.mp4",
+   "full": true,
+   "trans": "pixel"
+  },
+  {
+   "t": 190.0,
+   "src": "broll/dm/xbdkswa_1920p.mp4",
+   "ss": 133.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 199.0,
+   "src": "ai/ai4_100m_final_night.mp4",
+   "full": true,
+   "trans": "holo"
+  },
+  {
+   "t": 207.0,
+   "src": "broll/dm/xbjb9iq_1080p.mp4",
+   "ss": 4.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    90,
+    1920,
+    990
+   ]
+  },
+  {
+   "t": 212.1,
+   "src": "broll/dm/xbdkswa_1920p.mp4",
+   "ss": 14.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 218.3,
+   "src": "broll/dm/xbdkswa_1920p.mp4",
+   "ss": 132.0,
+   "full": true,
+   "trans": "pixel"
+  },
+  {
+   "t": 225.5,
+   "src": "broll/dm/x87qqcc_1080p.mp4",
+   "ss": 8.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    100,
+    1920,
+    980
+   ]
+  },
+  {
+   "t": 228.5,
+   "src": "broll/dm/x9pg3ik_1920p.mp4",
+   "ss": 10.0,
+   "full": true,
+   "trans": "holo"
+  },
+  {
+   "t": 232.3,
+   "src": "broll/dm/x22sp1h_720p.mp4",
+   "ss": 5.0,
+   "trans": "scan"
+  },
+  {
+   "t": 244.6,
+   "src": "broll/dm/x22ql0g_720p.mp4",
+   "ss": 10.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1280,
+    600
+   ]
+  },
+  {
+   "t": 251.9,
+   "src": "broll/dm/x93wbba_1080p_sdf_fireworks.mp4",
+   "ss": 9.0,
+   "trans": "pixel",
+   "crop": [
+    0,
+    90,
+    1920,
+    990
+   ]
+  },
+  {
+   "t": 256.0,
+   "src": "broll/commons/sdf_2024_athletics_a.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 264.0,
+   "src": "broll/dm/x9j7d38_1080p_coliseum_sofi.mp4",
+   "ss": 77.0,
+   "trans": "holo",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 272.0,
+   "src": "broll/dm/x22ql0g_720p.mp4",
+   "ss": 18.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1280,
+    600
+   ]
+  },
+  {
+   "t": 276.2,
+   "src": "broll/dm/x95l6vi_1080p_la28_event.mp4",
+   "ss": 2.0,
+   "trans": "scan",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  },
+  {
+   "t": 282.6,
+   "src": "broll/dm/xbdkswa_1920p.mp4",
+   "ss": 136.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 288.8,
+   "src": "broll/dm/x4jkg34_1080p.mp4",
+   "ss": 0.2,
+   "trans": "pixel",
+   "crop": [
+    228,
+    16,
+    1490,
+    930
+   ]
+  },
+  {
+   "t": 294.9,
+   "src": "ai/ai5_peristyle_dusk.mp4",
+   "full": true,
+   "trans": "holo"
+  },
+  {
+   "t": 301.9,
+   "src": "ai/ai6_wide_night_stands.mp4",
+   "full": true,
+   "trans": "scan"
+  },
+  {
+   "t": 307.9,
+   "src": "broll/dm/x9j7d38_1080p_coliseum_sofi.mp4",
+   "ss": 110.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    48,
+    1920,
+    1032
+   ]
+  }
+ ],
+ "stats": [
+  {
+   "t": 8.6,
+   "dur": 3.2,
+   "value": "$100M",
+   "label": "UP TO \u00b7 FALSE FLOOR + TRACK",
+   "sub": "PER LA28 CHAIRMAN CASEY WASSERMAN"
+  },
+  {
+   "t": 24.0,
+   "dur": 3.0,
+   "value": "1923",
+   "label": "COLISEUM OPENS",
+   "sub": "MEMORIAL TO WWI VETERANS"
+  },
+  {
+   "t": 52.6,
+   "dur": 3.4,
+   "value": "2:24:52",
+   "label": "JOAN BENOIT \u00b7 1984",
+   "sub": "FIRST WOMEN\u2019S OLYMPIC MARATHON"
+  },
+  {
+   "t": 67.5,
+   "dur": 2.4,
+   "value": "9.99",
+   "label": "CARL LEWIS \u00b7 100 M",
+   "sub": "GOLD \u00b7 LA 1984"
+  },
+  {
+   "t": 70.1,
+   "dur": 2.0,
+   "value": "19.80",
+   "label": "CARL LEWIS \u00b7 200 M",
+   "sub": "GOLD \u00b7 OLYMPIC RECORD"
+  },
+  {
+   "t": 72.2,
+   "dur": 2.8,
+   "value": "8.54 M",
+   "label": "CARL LEWIS \u00b7 LONG JUMP",
+   "sub": "GOLD \u00b7 LA 1984"
+  },
+  {
+   "t": 75.3,
+   "dur": 3.6,
+   "value": "37.83",
+   "label": "USA 4\u00d7100 \u00b7 LEWIS ANCHOR",
+   "sub": "GOLD \u00b7 WORLD RECORD"
+  },
+  {
+   "t": 91.0,
+   "dur": 3.0,
+   "value": "\u221211 FT",
+   "label": "1993 RENOVATION",
+   "sub": "FIELD LOWERED \u00b7 TRACK REMOVED"
+  },
+  {
+   "t": 97.0,
+   "dur": 3.4,
+   "value": "14 ROWS",
+   "label": "ADDED BY THE SIDELINES",
+   "sub": "\u22488,000 SEATS"
+  },
+  {
+   "t": 117.5,
+   "dur": 3.4,
+   "value": "JULY 27, 1984",
+   "label": "NATIONAL HISTORIC LANDMARK",
+   "sub": "LISTED THE DAY BEFORE THE GAMES OPENED"
+  },
+  {
+   "t": 207.4,
+   "dur": 3.4,
+   "value": "JULY 15",
+   "label": "WOMEN\u2019S 100M FINAL",
+   "sub": "DAY 1 OF ATHLETICS \u00b7 PRIMETIME"
+  },
+  {
+   "t": 213.6,
+   "dur": 3.4,
+   "value": "\u224868,000",
+   "label": "PROJECTED CAPACITY \u00b7 LA28",
+   "sub": "THE FLOOR COVERS THE FIRST 14 ROWS"
+  },
+  {
+   "t": 236.5,
+   "dur": 3.4,
+   "value": "\u22482 M",
+   "label": "HAMPDEN PARK \u00b7 GLASGOW 2014",
+   "sub": "TRACK RAISED ON STEEL \u00b7 8 ROWS REMOVED"
+  },
+  {
+   "t": 246.8,
+   "dur": 3.4,
+   "value": "37.58",
+   "label": "JAMAICA 4\u00d7100 \u00b7 BOLT ANCHOR",
+   "sub": "COMMONWEALTH GAMES RECORD \u00b7 IN THE RAIN"
+  },
+  {
+   "t": 258.0,
+   "dur": 3.4,
+   "value": "15 M",
+   "label": "STADE DE FRANCE",
+   "sub": "LOWER STAND SLIDES BACK FOR THE TRACK"
+  },
+  {
+   "t": 296.0,
+   "dur": 3.4,
+   "value": "3RD TIME",
+   "label": "OLYMPICS AT THE COLISEUM",
+   "sub": "1932 \u00b7 1984 \u00b7 2028"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 8.0,
+   "text": "ILLUSTRATION \u00b7 AI-GENERATED \u00b7 NOT REAL FOOTAGE"
+  },
+  {
+   "t0": 8.0,
+   "t1": 12.1,
+   "text": "VIDEO: REUTERS VIA THE MANILA TIMES"
+  },
+  {
+   "t0": 12.1,
+   "t1": 15.4,
+   "text": "VIDEO: 1984 OLYMPIC ARCHIVE \u00b7 FRANCE TV SPORT"
+  },
+  {
+   "t0": 15.4,
+   "t1": 19.8,
+   "text": "VIDEO: REUTERS VIA THE MANILA TIMES"
+  },
+  {
+   "t0": 19.8,
+   "t1": 23.0,
+   "text": "VIDEO: NEW YORK POST"
+  },
+  {
+   "t0": 23.0,
+   "t1": 28.5,
+   "text": "VIDEO: REUTERS VIA THE MANILA TIMES"
+  },
+  {
+   "t0": 28.5,
+   "t1": 32.6,
+   "text": "PHOTO: MISSVAIN \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 32.6,
+   "t1": 38.7,
+   "text": "PHOTO: CENTRAL NEWS (AGENCE PHOTOGR \u00b7 PUBLIC DOMAIN"
+  },
+  {
+   "t0": 38.7,
+   "t1": 44.9,
+   "text": "VIDEO: REUTERS VIA THE MANILA TIMES"
+  },
+  {
+   "t0": 44.9,
+   "t1": 51.7,
+   "text": "PHOTO: KEN HACKMAN \u00b7 PUBLIC DOMAIN"
+  },
+  {
+   "t0": 51.7,
+   "t1": 55.0,
+   "text": "VIDEO: 1984 OLYMPIC ARCHIVE \u00b7 FRANCE TV SPORT"
+  },
+  {
+   "t0": 55.0,
+   "t1": 64.6,
+   "text": "VIDEO: REUTERS VIA THE MANILA TIMES"
+  },
+  {
+   "t0": 64.6,
+   "t1": 67.4,
+   "text": "PHOTO: JOE KENNEDY \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 67.4,
+   "t1": 75.0,
+   "text": "VIDEO: 1984 OLYMPIC ARCHIVE \u00b7 FRANCE TV SPORT"
+  },
+  {
+   "t0": 75.0,
+   "t1": 83.8,
+   "text": "VIDEO: 1984 ARCHIVE \u00b7 RTI SPORT"
+  },
+  {
+   "t0": 83.8,
+   "t1": 90.0,
+   "text": "VIDEO: NEW YORK POST"
+  },
+  {
+   "t0": 90.0,
+   "t1": 96.2,
+   "text": "VIDEO: REUTERS VIA THE MANILA TIMES"
+  },
+  {
+   "t0": 96.2,
+   "t1": 103.1,
+   "text": "VIDEO: NEW YORK POST"
+  },
+  {
+   "t0": 103.1,
+   "t1": 115.5,
+   "text": "VIDEO: REUTERS VIA THE MANILA TIMES"
+  },
+  {
+   "t0": 115.5,
+   "t1": 122.7,
+   "text": "PHOTO: MISSVAIN \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 122.7,
+   "t1": 130.1,
+   "text": "VIDEO: REUTERS VIA THE MANILA TIMES"
+  },
+  {
+   "t0": 130.1,
+   "t1": 138.1,
+   "text": "ILLUSTRATION \u00b7 AI-GENERATED \u00b7 NOT REAL FOOTAGE"
+  },
+  {
+   "t0": 138.1,
+   "t1": 146.7,
+   "text": "PHOTO: QUINTIN SOLOVIEV \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 146.7,
+   "t1": 155.0,
+   "text": "VIDEO: 1984 OLYMPIC ARCHIVE \u00b7 FRANCE TV SPORT"
+  },
+  {
+   "t0": 155.0,
+   "t1": 162.6,
+   "text": "VIDEO: REUTERS \u00b7 LA28 EVENT 2024"
+  },
+  {
+   "t0": 162.6,
+   "t1": 168.7,
+   "text": "VIDEO: REUTERS VIA THE MANILA TIMES"
+  },
+  {
+   "t0": 168.7,
+   "t1": 175.1,
+   "text": "VIDEO: NEW YORK POST"
+  },
+  {
+   "t0": 175.1,
+   "t1": 182.0,
+   "text": "VIDEO: REUTERS VIA THE MANILA TIMES"
+  },
+  {
+   "t0": 182.0,
+   "t1": 190.0,
+   "text": "ILLUSTRATION \u00b7 AI-GENERATED \u00b7 NOT REAL FOOTAGE"
+  },
+  {
+   "t0": 190.0,
+   "t1": 199.0,
+   "text": "VIDEO: NEW YORK POST"
+  },
+  {
+   "t0": 199.0,
+   "t1": 207.0,
+   "text": "ILLUSTRATION \u00b7 AI-GENERATED \u00b7 NOT REAL FOOTAGE"
+  },
+  {
+   "t0": 207.0,
+   "t1": 212.1,
+   "text": "VIDEO: MARCA"
+  },
+  {
+   "t0": 212.1,
+   "t1": 225.5,
+   "text": "VIDEO: NEW YORK POST"
+  },
+  {
+   "t0": 225.5,
+   "t1": 228.5,
+   "text": "VIDEO: SOFI STADIUM \u00b7 THEPOSTGAME"
+  },
+  {
+   "t0": 228.5,
+   "t1": 232.3,
+   "text": "VIDEO: SOFI STADIUM \u00b7 EXPLORE TRAVEL"
+  },
+  {
+   "t0": 232.3,
+   "t1": 244.6,
+   "text": "VIDEO: HAMPDEN PARK 2014 \u00b7 POPNSPORT"
+  },
+  {
+   "t0": 244.6,
+   "t1": 251.9,
+   "text": "PHOTOS: GLASGOW 2014 \u00b7 ARIRANG NEWS"
+  },
+  {
+   "t0": 251.9,
+   "t1": 256.0,
+   "text": "VIDEO: STADE DE FRANCE \u00b7 EURONEWS"
+  },
+  {
+   "t0": 256.0,
+   "t1": 264.0,
+   "text": "PHOTO: ASCHUTZ57 \u00b7 CC BY-SA 2.0"
+  },
+  {
+   "t0": 264.0,
+   "t1": 272.0,
+   "text": "VIDEO: REUTERS VIA THE MANILA TIMES"
+  },
+  {
+   "t0": 272.0,
+   "t1": 276.2,
+   "text": "PHOTOS: GLASGOW 2014 \u00b7 ARIRANG NEWS"
+  },
+  {
+   "t0": 276.2,
+   "t1": 282.6,
+   "text": "VIDEO: REUTERS \u00b7 LA28 EVENT 2024"
+  },
+  {
+   "t0": 282.6,
+   "t1": 288.8,
+   "text": "VIDEO: NEW YORK POST"
+  },
+  {
+   "t0": 288.8,
+   "t1": 294.9,
+   "text": "VIDEO: 1984 OLYMPIC ARCHIVE \u00b7 FRANCE TV SPORT"
+  },
+  {
+   "t0": 294.9,
+   "t1": 307.9,
+   "text": "ILLUSTRATION \u00b7 AI-GENERATED \u00b7 NOT REAL FOOTAGE"
+  },
+  {
+   "t0": 307.9,
+   "t1": 316.54,
+   "text": "VIDEO: REUTERS VIA THE MANILA TIMES"
+  }
+ ],
+ "poll": {
+  "t": 309.0,
+  "question": "$100M TEMPORARY TRACK:|WORTH IT?",
+  "options": [
+   "WORTH IT",
+   "NAH"
+  ]
+ },
+ "output": "out/la28_coliseum_future.mp4"
+}

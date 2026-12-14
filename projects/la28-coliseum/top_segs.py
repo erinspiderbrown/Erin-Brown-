@@ -1,0 +1,43 @@
+"""Top-half (1080x960) timeline for build_top.py: (t0, src, ss, mode). Times are on the voice timeline (work/timeline.json).
+Full-screen shots in plan.json cover this track; under them it carries the same AI clip (3dfull = middle 1080x960 of a 1080x1920 clip)."""
+C, R3, AI = 'broll/commons/', 'work/r3d/', 'ai/'
+REU = 'broll/dm/x9j7d38_1080p_coliseum_sofi.mp4'
+L = ('land', .40)   # 9:8 window between the Manila Times logo and the Reuters tag
+SEG = [
+    (0.00, AI + 'ai6_wide_night_stands.mp4', 0, ('3dfull',)),
+    (8.00, C + 'coliseum_aerial_2025.jpg', 0, ('photo', .5, .55, 1.0, .82)),
+    (12.10, C + 'coliseum_torch_1984.jpg', 0, ('photo', .5, .4, .95, .8)),
+    (15.40, C + 'coliseum_interior_pano_2026.jpg', 0, ('photo', .45, .5, 1.0, .86)),
+    (23.00, C + 'coliseum_1932_bnf.jpg', 0, ('photo', .5, .5, .9, .72)),
+    (32.60, REU, 36.0, L),
+    (38.70, C + 'didrikson_80mh_1932.jpg', 0, ('photo', .55, .4, .85, .7)),
+    (44.90, C + 'coliseum_torch_1984.jpg', 0, ('photo', .5, .45, .8, .62)),
+    (51.70, C + 'coliseum_1984_opening_usteam.jpg', 0, ('photo', .5, .5, .9, .7)),
+    (57.80, C + 'coliseum_interior_peristyle_vertical.jpg', 0, ('photo', .5, .55, 1.0, .8)),
+    (64.50, C + 'carl_lewis_1984_trials_lj.jpg', 0, ('photo', .5, .35, 1.0, .72)),
+    (74.00, C + 'coliseum_1984_opening_usteam.jpg', 0, ('photo', .4, .5, 1.0, .75)),
+    (83.80, C + 'coliseum_interior_pano_2026.jpg', 0, ('photo', .3, .5, .95, .86)),
+    (96.20, C + 'coliseum_aerial_2025.jpg', 0, ('photo', .5, .45, .75, .55)),
+    (109.30, C + 'coliseum_interior_pano_2026.jpg', 0, ('photo', .75, .5, .95, .86)),
+    (115.50, C + 'coliseum_torch_1984.jpg', 0, ('photo', .5, .35, .75, .6)),
+    (122.70, C + 'coliseum_interior_peristyle_vertical.jpg', 0, ('photo', .5, .35, .85, .65)),
+    (130.10, AI + 'ai2_deck_construction.mp4', 0, ('3dfull',)),
+    (138.10, R3 + 'G_stack.mp4', 0, ('3d',)),
+    (146.70, C + 'coliseum_torch_1984.jpg', 0, ('photo', .5, .6, .9, .7)),
+    (155.00, C + 'coliseum_aerial_2025.jpg', 0, ('photo', .5, .5, .9, .7)),
+    (162.60, R3 + 'I_cal.mp4', 0, ('3d',)),
+    (172.40, R3 + 'J_rooms.mp4', 0, ('3d',)),
+    (199.00, AI + 'ai4_100m_final_night.mp4', 0, ('3dfull',)),
+    (207.00, C + 'coliseum_interior_peristyle_vertical.jpg', 0, ('photo', .5, .3, .8, .62)),
+    (212.10, C + 'coliseum_interior_pano_2026.jpg', 0, ('photo', .55, .5, 1.0, .86)),
+    (218.30, 'broll/dm/xbdkswa_1920p.mp4', 132.0, ('3dfull',)),
+    (225.50, C + 'sofi_aerial_2022.jpg', 0, ('photo', .5, .5, .8, .6)),
+    (232.30, C + 'hampden_2014_athletics_a.jpg', 0, ('photo', .5, .5, .9, .7)),
+    (251.90, C + 'sdf_2024_athletics_a.jpg', 0, ('photo', .5, .45, .9, .7)),
+    (264.00, C + 'coliseum_aerial_2025.jpg', 0, ('photo', .5, .5, 1.0, .75)),
+    (282.60, C + 'coliseum_interior_peristyle_vertical.jpg', 0, ('photo', .5, .5, .95, .7)),
+    (288.80, C + 'coliseum_interior_pano_2026.jpg', 0, ('photo', .5, .5, 1.0, .86)),
+    (294.90, AI + 'ai5_peristyle_dusk.mp4', 0, ('3dfull',)),
+    (301.90, AI + 'ai6_wide_night_stands.mp4', 0, ('3dfull',)),
+    (307.90, C + 'coliseum_aerial_2025.jpg', 0, ('photo', .5, .5, .9, .72)),
+]

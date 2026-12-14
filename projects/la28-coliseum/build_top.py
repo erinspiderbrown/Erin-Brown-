@@ -27,9 +27,10 @@ def vf(src, mode, d):
         w, h = probe(src); fx, fy = mode[1], mode[2]; z0, z1 = mode[3], mode[4]
         bw, bh = (w, w * 960 / 1080) if w / h < 1080 / 960 else (h * 1080 / 960, h)     # largest 9:8 box
         assert bw * min(z0, z1) >= 1080, f'{src}: crop would enlarge ({bw * min(z0, z1):.0f} px wide)'
-        z = f"({z0}+({z1}-{z0})*min(1\\,t/{d:.3f}))"
-        cw, ch = f"{bw:.1f}*{z}", f"{bh:.1f}*{z}"
-        return (f"crop=w='{cw}':h='{ch}':x='({w}-{cw})*{fx}':y='({h}-{ch})*{fy}':exact=1,scale=1080:960:flags=lanczos")
+        n = max(1, int(round(d * 30)))   # ffmpeg crop sizes are fixed at init, so the push is a zoompan over the 9:8 box (downscale only)
+        zz = f"1/({z0}+({z1}-{z0})*min(1\\,on/{n}))"
+        return (f"crop={int(bw)}:{int(bh)}:({w}-{int(bw)})*{fx}:({h}-{int(bh)})*{fy},"
+                f"zoompan=z='{zz}':x='(iw-iw/zoom)*{fx}':y='(ih-ih/zoom)*{fy}':d=1:s=1080x960:fps=30")
     raise ValueError(mode)
 
 
