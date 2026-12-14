@@ -8,6 +8,7 @@
 - Cover-photo credit line (CC BY / BY-SA need it): Cover photos: Quejaytee (CC BY-SA 4.0), jenaragon94 (CC BY 2.0), Quintin Soloviev (CC BY 4.0) via Wikimedia Commons
 
 **Export:** `exports/la28_womens_100m_hq.mp4` (5:48.7, 1080×1920 30 fps, −14.3 LUFS, CRF 20 slow, Git LFS). Covers: `exports/thumbnails/la28_womens_100m_thumb{,_3x4,_youtube_16x9}.jpg` (Alfred hero, Sha'Carri ring, Coliseum backdrop; `cover/cover.py`).
+**Posted Dec 14, 2026 ~15:55 UTC (owner: "Post in 5 hours"):** YouTube (private, members switch pending) https://www.youtube.com/watch?v=82R6d_CchPs · Facebook Page reel video 1641899567156038 · TikTok + Instagram trial reel submitted.
 **YouTube (5+ min rule):** regular video (not a Short), uploaded PRIVATE with the 16:9 thumbnail; the owner switches it to Members in YouTube Studio.
 
 ## Build
