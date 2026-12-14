@@ -1,5 +1,5 @@
 # LA28 women's 100m cover. Hero: Julien Alfred (Zurich Diamond League 2026, Commons CC BY-SA 4.0) cut out big;
-# ring: Sha'Carri Richardson (Commons CC BY 2.0) in a pink ring with a curved arrow; backdrop: the Paris 2024 women's 100 m
+# ring: Sha'Carri Richardson (Commons CC BY 2.0) in a pink ring with a curved arrow; backdrop: the LA Memorial Coliseum (Commons CC BY 4.0), the LA28 track venue, replacing the Paris 2024 women's 100 m
 # final (Commons CC BY-SA 2.0) blurred + darkened with a giant faded "LA28" mark. LA28 pink/cyan palette, almost no text.
 # Outputs: 3:4 (1080x1440), 9:16 upload cover (1080x1920, 3:4 + edge fades) and a 16:9 YouTube thumbnail (1920x1080).
 import math, os, numpy as np, scipy.ndimage as ndi
@@ -18,7 +18,7 @@ HERO = Image.open('alfred_zurich26.jpg').convert('RGB'); HM = np.array(Image.ope
 lab, n = ndi.label(HM > 100); best = max(range(1, n + 1), key=lambda i: (lab == i).sum()); HM = np.where(lab == best, HM, 0)
 HMI = Image.fromarray(HM.astype('uint8')).filter(ImageFilter.MinFilter(3)).filter(ImageFilter.GaussianBlur(0.8))
 BB = HMI.getbbox(); HERO = punch(HERO.crop(BB)); HMI = HMI.crop(BB)
-BG = Image.open('paris24_w100_final.jpg').convert('RGB')
+BG = Image.open('coliseum.jpg').convert('RGB')
 RING = 'richardson.jpg' if os.path.exists('richardson.jpg') else None
 RING_BOX = tuple(map(int, open('richardson_box.txt').read().split())) if os.path.exists('richardson_box.txt') else None
 
@@ -27,12 +27,12 @@ def cover_bg(W, H, fx=0.5, fy=0.45):
     k = max(W / BG.width, H / BG.height) * 1.15
     b = BG.resize((round(BG.width * k), round(BG.height * k)), Image.LANCZOS)
     x0 = int((b.width - W) * fx); y0 = int((b.height - H) * fy)
-    return b.crop((x0, y0, x0 + W, y0 + H)).filter(ImageFilter.GaussianBlur(max(W, H) / 150))
+    return b.crop((x0, y0, x0 + W, y0 + H)).filter(ImageFilter.GaussianBlur(max(W, H) / 260))
 
 
 def build(W, H, hero_h, hero_x, mark_xy, mark_size, ring_c, ring_r, arrow_pts, tag_xy, tag_size):
     c = Image.blend(punch(cover_bg(W, H), c=1.1, s=1.2), Image.new('RGB', (W, H), NAVY), 0.45)
-    for col, box, a in ((PINK, (W * .35, H * .05, W * 1.1, H * .95), 120), (CYAN, (-W * .2, H * .45, W * .45, H * 1.2), 90)):
+    for col, box, a in ((PINK, (W * .35, H * .05, W * 1.1, H * .95), 80), (CYAN, (-W * .2, H * .45, W * .45, H * 1.2), 90)):
         g = Image.new('L', (W, H), 0); ImageDraw.Draw(g).ellipse(box, fill=a); c.paste(col, (0, 0), g.filter(ImageFilter.GaussianBlur(max(W, H) / 7)))
     # giant LA28 mark behind the athlete (gradient pink -> cyan, faded)
     f = ImageFont.truetype(F + 'Anton-Regular.ttf', mark_size)
@@ -97,8 +97,8 @@ def arrow(canvas, p0, p1, p2, w=40, col=PINK):
 
 
 W, H = 1080, 1440
-c34 = build(W, H, hero_h=1250, hero_x=640, mark_xy=(W * .5, H * .30), mark_size=600, ring_c=(230, 300), ring_r=165,
-            arrow_pts=((300, 520), (330, 640), (430, 680)), tag_xy=(70, 1310), tag_size=54)
+c34 = build(W, H, hero_h=1250, hero_x=640, mark_xy=(W * .5, H * .30), mark_size=600, ring_c=(245, 300), ring_r=190,
+            arrow_pts=((250, 560), (260, 700), (380, 760)), tag_xy=(70, 1310), tag_size=54)
 c34.save(OUT + '_3x4.jpg', quality=95)
 full = Image.new('RGB', (W, 1920))
 full.paste(c34.crop((0, 0, W, 6)).resize((W, 240), Image.BILINEAR).filter(ImageFilter.GaussianBlur(30)), (0, 0))
@@ -106,6 +106,6 @@ full.paste(c34.crop((0, H - 6, W, H)).resize((W, 240), Image.BILINEAR).filter(Im
 full.paste(c34, (0, 240)); full.save(OUT + '.jpg', quality=95)
 W, H = 1920, 1080
 yt = build(W, H, hero_h=1060, hero_x=1330, mark_xy=(W * .47, H * .47), mark_size=640, ring_c=(400, 420), ring_r=220,
-           arrow_pts=((640, 560), (800, 640), (930, 560)), tag_xy=(150, 900), tag_size=64)
+           arrow_pts=((560, 680), (760, 800), (980, 660)), tag_xy=(150, 900), tag_size=64)
 yt.save(OUT + '_youtube_16x9.jpg', quality=95)
 print('ok', RING)
