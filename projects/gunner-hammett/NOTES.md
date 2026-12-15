@@ -33,3 +33,8 @@
 - Wanted footage list: `broll/footage_wanted.md`.
 
 ## Posts
+- YouTube Short (public): https://www.youtube.com/watch?v=aZiKJ0fV3F0
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7719376119052373261
+- Facebook Page reel: https://www.facebook.com/reel/1879485333401697/
+- Instagram trial reel: prepared (container 18655808818012738), NOT published. On hold after the owner's Dec 15 request (relayed from the "TikTok editing" chat) to supply his own covers before posting.
+- Dropbox: `/TikTok Exports/gunner_hammett_tiktok_hq.mp4` and both covers, hashes checked.
