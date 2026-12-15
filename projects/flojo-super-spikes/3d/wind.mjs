@@ -6,7 +6,7 @@ export default async function (THREE, { W, H }) {
   const { scene, cam } = stage(THREE, W, H); const add = s => (scene.add(s), s);
   const title = add(label(THREE, 'WIND GAUGE · 16 JUL 1988 · M/S', { size: 62, h: .36 })); title.position.set(0, 3.05, 0);
   const sub = add(label(THREE, 'US OLYMPIC TRIALS · LEGAL LIMIT +2.0', { size: 42, font: 'MONO', color: GREY, h: .23 })); sub.position.set(0, 2.62, 0);
-  const X0 = -.6, SC = .82;                      // x = X0 + ms * SC
+  const X0 = -1.2, SC = .58;                      // x = X0 + ms * SC
   const lim = add(bar(THREE, 0xff2bd6, { h: 4.2, d: .02 })); lim.scale.x = .03; lim.position.set(X0 + 2 * SC, -.2, -.2);
   const limL = add(label(THREE, '+2.0', { size: 40, font: 'MONO', color: MAG, h: .22 })); limL.position.set(X0 + 2 * SC, -2.45, 0);
   const ROWS = [['HER QUARTERFINAL', 0, '0.0', C.zero - .6, true], ['NEXT RACE', 0, '0.0', C.qf2], ['RACE AFTER', 5.0, '+5.0', C.plus5], ['TRIPLE JUMP · SAME TIME', 5.2, '+4.3 / +5.2', C.ff]]
