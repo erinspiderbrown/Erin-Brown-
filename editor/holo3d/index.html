@@ -1255,7 +1255,8 @@ SC.cal = { // July 15-24: ten tiles light up, counter to 10 DAYS
 };
 
 // ---------------- indoor 200 m banked oval + a modelled 500 m ghost race (Gunner Hammett video, Dec 2026)
-const OV2 = { r: 17.2, L: 46.0 }; OV2.P = 2 * OV2.L + 2 * Math.PI * OV2.r;
+const OV2 = { r: 17.2, L: 46.0, bank: 10, lw: .92, col: '#163c86', apron: '#0b1c38', inf: '#07162a' }; OV2.P = 2 * OV2.L + 2 * Math.PI * OV2.r;
+function setOval(o) { Object.assign(OV2, o); OV2.P = 2 * OV2.L + 2 * Math.PI * OV2.r; }
 function ovPt(s, w = 0) {   // s = metres along the lane-1 line from the start of the home straight; w = metres outward. -> {p, t, n, bank}
   const { r, L, P } = OV2; s = ((s % P) + P) % P; const B = Math.PI * r; let x, z, tx, tz, nx, nz;
   if (s < L) { x = -L / 2 + s; z = r; tx = 1; tz = 0; nx = 0; nz = 1; }
@@ -1265,7 +1266,7 @@ function ovPt(s, w = 0) {   // s = metres along the lane-1 line from the start o
   // banking: 0 on the straights, up to 10 deg in the bends, eased over 9 m
   const ramp = (a) => clamp(a / 9); const inB = (s0) => Math.min(ramp(s - s0), ramp(s0 + B - s));
   const bk = (s >= L && s < L + B) ? inB(L) : (s >= 2 * L + B) ? inB(2 * L + B) : 0;
-  const bank = 10 * Math.PI / 180 * (bk * bk * (3 - 2 * bk));
+  const bank = OV2.bank * Math.PI / 180 * (bk * bk * (3 - 2 * bk));
   return { p: new THREE.Vector3(x + nx * w, Math.max(0, w + .3) * Math.tan(bank), z + nz * w), t: new THREE.Vector3(tx, 0, tz), n: new THREE.Vector3(nx, 0, nz), bank };
 }
 function ovRibbon(w0, w1, mat, lift = 0, n = 900) {
@@ -1275,21 +1276,21 @@ function ovRibbon(w0, w1, mat, lift = 0, n = 900) {
   return new THREE.Mesh(g, mat);
 }
 function arena() {
-  const g = new THREE.Group(); const LW = .92, NL = 6;
+  const g = new THREE.Group(); const LW = OV2.lw, NL = OV2.nl ?? 6;
   // the blue banked surface, a darker apron, lane lines, a white inside kerb
-  g.add(ovRibbon(-.35, NL * LW + .5, new THREE.MeshBasicMaterial({ color: '#163c86', side: THREE.DoubleSide })));
-  g.add(ovRibbon(NL * LW + .5, NL * LW + 2.2, new THREE.MeshBasicMaterial({ color: '#0b1c38', side: THREE.DoubleSide })));
+  g.add(ovRibbon(-.35, NL * LW + .5, new THREE.MeshBasicMaterial({ color: OV2.col, side: THREE.DoubleSide })));
+  g.add(ovRibbon(NL * LW + .5, NL * LW + 2.2, new THREE.MeshBasicMaterial({ color: OV2.apron, side: THREE.DoubleSide })));
   const lm = new THREE.MeshBasicMaterial({ color: '#dff6ff', transparent: true, opacity: .75, side: THREE.DoubleSide, depthWrite: false });
   for (let i = 1; i <= NL; i++) g.add(ovRibbon(i * LW - .03, i * LW + .03, lm, .012));
   g.add(ovRibbon(-.42, -.3, new THREE.MeshBasicMaterial({ color: '#ffffff' }), .06));
   // glow edge on the outside of the track
   g.add(ovRibbon(NL * LW + .46, NL * LW + .56, new THREE.MeshBasicMaterial({ color: '#3df2ff', transparent: true, opacity: .9, blending: THREE.AdditiveBlending, depthWrite: false }), .02));
   // infield (dark, with a faint grid) and the floor beyond
-  const inf = new THREE.Mesh(new THREE.ShapeGeometry(ovalShape(OV2.r - .45, OV2.L / 2), 64), new THREE.MeshBasicMaterial({ color: '#07162a' })); inf.rotation.x = -Math.PI / 2; inf.position.y = -.01; g.add(inf);
+  const inf = new THREE.Mesh(new THREE.ShapeGeometry(ovalShape(OV2.r - .45, OV2.L / 2), 64), new THREE.MeshBasicMaterial({ color: OV2.inf })); inf.rotation.x = -Math.PI / 2; inf.position.y = -.01; g.add(inf);
   const grid = new THREE.GridHelper(260, 130, '#0f4256', '#0a2533'); grid.position.y = -.05; grid.material.transparent = true; grid.material.opacity = .35; g.add(grid);
   // crowd: warm points on a raked band all round, and rows of roof lights
   const cp = [], cc = []; let sd = 11; const rnd = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
-  for (let i = 0; i < 16000; i++) { const s = rnd() * OV2.P; const w = 10 + rnd() * 16; const q = ovPt(s, w); cp.push(q.p.x, 1.2 + (w - 10) * .55 + rnd() * .4, q.p.z); const k = .45 + rnd() * .55; const warm = rnd() < .5; cc.push(k, k * (warm ? .8 : .9), k * (warm ? .6 : 1)); }
+  const cw = OV2.crowd ?? 10; for (let i = 0; i < 16000; i++) { const s = rnd() * OV2.P; const w = cw + rnd() * 16; const q = ovPt(s, w); cp.push(q.p.x, 1.2 + (w - cw) * .55 + rnd() * .4, q.p.z); const k = .45 + rnd() * .55; const warm = rnd() < .5; cc.push(k, k * (warm ? .8 : .9), k * (warm ? .6 : 1)); }
   const cg = new THREE.BufferGeometry(); cg.setAttribute('position', new THREE.Float32BufferAttribute(cp, 3)); cg.setAttribute('color', new THREE.Float32BufferAttribute(cc, 3));
   g.add(new THREE.Points(cg, new THREE.PointsMaterial({ size: 3.2, sizeAttenuation: false, vertexColors: true, transparent: true, opacity: .8, depthWrite: false })));
   const rp = []; for (let ix = -8; ix <= 8; ix++) for (let iz = -4; iz <= 4; iz++) rp.push(ix * 9, 26, iz * 9);
@@ -1299,6 +1300,7 @@ function arena() {
 }
 SC.race500 = { // Hammett 1:04.97 vs Quincy Wilson's 1:04.94 record, both at even pace (modelled, not race data)
   async init(o) {
+    setOval({ r: 17.2, L: 46.0, bank: 10, lw: .92, col: '#163c86', apron: '#0b1c38', inf: '#07162a', nl: 6, crowd: 10 });
     camera.fov = S.split ? 38 : 44; camera.far = 900; camera.near = .3; camera.updateProjectionMatrix();
     scene.add(arena()); S.d = dust(700, [120, 30, 80]); scene.add(S.d);
     S.sf = OV2.L - 2; S.s0 = S.sf - 500;                       // finish 2 m before the end of the home straight; start 2.5 laps back
@@ -1310,7 +1312,7 @@ SC.race500 = { // Hammett 1:04.97 vs Quincy Wilson's 1:04.94 record, both at eve
       const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: textSprite(name, 64, col, 1024, 128), transparent: true, depthWrite: false })); sp.scale.set(3.4, .42, 1); scene.add(sp);
       const tr = []; for (let i = 0; i < 4; i++) { const g = runner(); g.userData.mats[0].color.set(col); g.userData.mats[1].color.set(wire); g.userData.mats[0].opacity = op * .22 * (1 - i / 4); g.userData.mats[1].opacity = .08 * (1 - i / 4); scene.add(g); tr.push(g); }
       return { R, sp, tr }; };
-    S.H = mk('#ffc83d', '#ffb02e', .95, 'HAMMETT · AGE 14'); S.Wq = mk('#7ff3ff', '#3df2ff', .55, 'WILSON RECORD');
+    S.H = mk('#ffc83d', '#ffb02e', .95, 'HAMMETT · AGE 14'); S.Wq = mk('#7ff3ff', '#3df2ff', .55, 'Q. WILSON · DEC. MARK');
     S.T = { H: 64.97, W: 64.94 }; S.t0 = o.t0 ?? 1.4; S.tF = o.tF ?? 11.4; S.a = .93;
   },
   tau(t) {   // race clock vs clip time: fast-forward the early laps, ease into slow motion, freeze at the record time, then 0.03 s more
@@ -1344,14 +1346,52 @@ SC.race500 = { // Hammett 1:04.97 vs Quincy Wilson's 1:04.94 record, both at eve
     S.laser.material.opacity = .07 * k3;
     // overlays: title chip, race clock, lap readout, then the two times and the gap
     const top = S.split ? 40 : 110;
-    chip('t1', '// INDOOR 500 M · MODELLED · EVEN SPLITS · NOT RACE DATA', 34, top, S.split ? 20 : 24, .9);
+    chip('t1', '// INDOOR 500 M · MODELLED · EVEN SPLITS · NOT RACE DATA', 34, top, S.split ? 20 : 24, .9); chip('t2', '// WILSON 1:04.94 (DEC. AGE-GROUP MARK) PER RUNNNSPHERE', 34, top + (S.split ? 26 : 34), S.split ? 18 : 22, .75);
     const fmt = (x) => `${Math.floor(x / 60)}:${(x % 60).toFixed(2).padStart(5, '0')}`;
     bigtxt('clk', fmt(Math.min(tau, S.T.H)), W / 2, S.split ? 150 : 300, S.split ? 92 : 136, t > .3 ? 1 : 0);
     const togo = Math.max(0, 500 - w.d); chip('lap', togo > 1 ? `${togo.toFixed(0)} M TO GO` : 'FINISH', W / 2, S.split ? 205 : 385, S.split ? 26 : 32, clamp((t - S.t0) / .4) * (1 - clamp((t - S.tF - .3) / .3)), 'c');
     const fa = clamp((t - S.tF - .5) / .4), ga = clamp((t - S.tF - (S.o.hold ?? 1.6) - (S.o.creep ?? 1.4) - .1) / .4);
-    bigtxt('wv', `<span style="font-size:.42em;color:#9eeeff">WILSON RECORD&nbsp;&nbsp;</span>1:04.94`, W / 2, S.split ? 260 : 480, S.split ? 62 : 84, fa, '#7ff3ff');
+    bigtxt('wv', `<span style="font-size:.42em;color:#9eeeff">WILSON DEC. MARK&nbsp;&nbsp;</span>1:04.94`, W / 2, S.split ? 260 : 480, S.split ? 62 : 84, fa, '#7ff3ff');
     bigtxt('hv', `<span style="font-size:.42em;color:#ffe7a3">HAMMETT&nbsp;&nbsp;</span>1:04.97`, W / 2, S.split ? 340 : 590, S.split ? 62 : 84, ga, '#ffc83d');
     bigtxt('gp', `0.03 S`, W / 2, S.split ? 440 : 740, S.split ? 80 : 116, ga * clamp((t - S.tF - (S.o.hold ?? 1.6) - (S.o.creep ?? 1.4) - .5) / .4), '#ffffff');
+  }
+};
+
+SC.ghost800 = { // outdoor 400 m oval, 800 m at even pace for each runner (modelled): freeze when the fastest crosses, show who is where
+  async init(o) {
+    setOval({ r: 36.5, L: 84.39, bank: 0, lw: 1.22, col: '#8a2f22', apron: '#5a2018', inf: '#0c2a1a', nl: 8, crowd: 16 });
+    camera.fov = S.split ? 38 : 44; camera.far = 1200; camera.near = .3; camera.updateProjectionMatrix();
+    scene.add(arena()); S.d = dust(900, [220, 40, 140]); scene.add(S.d);
+    S.sf = OV2.L - .5; S.s0 = S.sf - 800;
+    const fp = ovPt(S.sf, 8 * 1.22 / 2).p; const fin = new THREE.Mesh(new THREE.PlaneGeometry(.08, 8 * 1.22), new THREE.MeshBasicMaterial({ color: '#ffffff' })); fin.rotation.x = -Math.PI / 2; fin.position.set(fp.x, .02, fp.z); scene.add(fin);
+    S.RN = (o.runners ?? [{ n: 'B. MILLER · AGE 14', t: 111.23, c: '#7ff3ff', w: '#3df2ff' }, { n: 'LUTKENHAUS · 8TH GR', t: 113.59, c: '#c9a6ff', w: '#9b6bff' }, { n: 'HAMMETT · 8TH GR', t: 114.45, c: '#ffc83d', w: '#ffb02e' }]).map((r, i) => {
+      const R = runner(); R.userData.mats[0].color.set(r.c); R.userData.mats[1].color.set(r.w); R.userData.mats[0].opacity = .9; scene.add(R);
+      const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: textSprite(r.n, 60, r.c, 1024, 128), transparent: true, depthWrite: false })); sp.scale.set(4.2, .52, 1); scene.add(sp);
+      return Object.assign({}, r, { R, sp, lat: .6 + i * 1.22 }); });
+    S.Tmin = Math.min(...S.RN.map(r => r.t)); S.t0 = o.t0 ?? 1.2; S.tF = o.tF ?? 10.2; S.a = .9;
+  },
+  tau(t) { if (t < S.t0) return 0; if (t < S.tF) { const u = (t - S.t0) / (S.tF - S.t0); return S.Tmin * ((1 - S.a) * u + S.a * (1 - Math.pow(1 - u, 4))); } return S.Tmin; },
+  frame(t) {
+    const tau = this.tau(t); const fz = t >= S.tF;
+    let lead = null;
+    S.RN.forEach((r, i) => { const d = Math.min(800, 800 * tau / r.t); const q = ovPt(S.s0 + d, r.lat); r.R.position.copy(q.p); r.R.rotation.y = -Math.atan2(q.t.z, q.t.x); r.R.pose(d / 4.3);
+      r.sp.position.set(q.p.x, q.p.y + 2.3 + .55 * i, q.p.z); r.d = d; if (!lead || d > lead.d) lead = r; });
+    const lab = clamp((t - S.t0 - 1.0) / .5) * (1 - clamp((t - (S.tF - 2.4)) / .4));
+    S.RN.forEach(r => r.sp.material.opacity = clamp(lab));
+    const md = S.RN.reduce((q, r) => q + r.d, 0) / S.RN.length; const L = ovPt(S.s0 + md, 1.8); const ta = new THREE.Vector3(); for (const k of [-6, 0, 6]) ta.add(ovPt(S.s0 + md + k).t); ta.normalize(); const nrm = new THREE.Vector3(-ta.z, 0, ta.x);
+    const chaseP = L.p.clone().addScaledVector(ta, -17).addScaledVector(nrm, 1.2).add(new THREE.Vector3(0, 7.5, 0)), chaseL = L.p.clone().addScaledVector(ta, 4).add(new THREE.Vector3(0, .9, 0));
+    const st = ovPt(S.s0, 1.8); const sn = new THREE.Vector3(-st.t.z, 0, st.t.x);
+    const aerP = st.p.clone().addScaledVector(st.t, 7 - 1.5 * clamp(t / S.t0)).addScaledVector(sn, 3).add(new THREE.Vector3(0, 1.7, 0)), aerL = st.p.clone().addScaledVector(st.t, -2).add(new THREE.Vector3(0, 1.1, 0));
+    const fp = ovPt(S.sf, 0).p; const endP = new THREE.Vector3(fp.x + 5.5, 4.2, fp.z + 6.5), endL = new THREE.Vector3(fp.x - 13, 1.2, fp.z + 1.8);
+    const k1 = ease((t - S.t0 + .1) / 1.5), k3 = t >= S.tF - 1.3 ? 1 : 0;
+    camera.fov = (S.split ? 38 : 44) * (1 - k3) + (S.split ? 30 : 32) * k3; camera.updateProjectionMatrix(); camera.position.copy(aerP.clone().lerp(chaseP, k1).lerp(endP, k3)); camera.lookAt(aerL.clone().lerp(chaseL, k1).lerp(endL, k3));
+    const top = S.split ? 40 : 110;
+    chip('t1', '// 800 M AT 14 · MODELLED · EVEN SPLITS · NOT RACE DATA', 34, top, S.split ? 20 : 24, .9);
+    const fmt = (x) => `${Math.floor(x / 60)}:${(x % 60).toFixed(2).padStart(5, '0')}`;
+    bigtxt('clk', fmt(tau), W / 2, S.split ? 150 : 300, S.split ? 92 : 136, t > .3 ? 1 : 0);
+    chip('lap', fz ? '' : `${Math.max(0, 800 - lead.d).toFixed(0)} M TO GO`, W / 2, S.split ? 205 : 385, S.split ? 26 : 32, clamp((t - S.t0) / .4) * (1 - clamp((t - S.tF + .2) / .3)), 'c');
+    S.RN.forEach((r, i) => { const a = clamp((t - S.tF - .4 - i * .45) / .35);
+      bigtxt('rv' + i, `<span style="font-size:.42em;color:#e8fbff">${r.n}&nbsp;&nbsp;</span>${fmt(r.t)}`, W / 2, (S.split ? 260 : 480) + i * (S.split ? 70 : 100), S.split ? 56 : 76, a, r.c); });
   }
 };
 
