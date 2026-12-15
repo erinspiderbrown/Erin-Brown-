@@ -1,0 +1,1206 @@
+{
+ "face": "work/top.mov",
+ "words": "work/words_final.json",
+ "duration": 338.99,
+ "punches": [],
+ "emph": [
+  "19.32",
+  "19.31",
+  "19.66",
+  "9.20",
+  "43.18",
+  "43.29",
+  "43.49",
+  "30.85",
+  "19.30",
+  "19.22",
+  "19.14",
+  "19.19",
+  "43.03",
+  "43.38",
+  "43.39",
+  "42.9",
+  "11.52",
+  "21.22",
+  "bolt",
+  "bolt's",
+  "lyles",
+  "reynolds",
+  "niekerk",
+  "hamstring",
+  "gold",
+  "record",
+  "thirty-one",
+  "twelve",
+  "nobody",
+  "math",
+  "prime",
+  "faster",
+  "percent",
+  "hundredth.",
+  "hundredths.",
+  "forty-three"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "broll/img_mj_laureus2024_redcarpet.jpg",
+   "full": true,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 3.4,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 4.0,
+   "trans": "scan",
+   "focus": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "t": 6.37,
+   "src": "broll/vid_bolt_beijing2008_100_200_relay.mp4",
+   "ss": 52.3,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 8.71,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 45.5,
+   "trans": "pixel",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "t": 11.4,
+   "src": "broll/vid_supershoes_news_france24.mp4",
+   "ss": 56.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1150,
+    720
+   ]
+  },
+  {
+   "t": 16.29,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 53.0,
+   "trans": "scan",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "t": 20.6,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 60.0,
+   "trans": "cut",
+   "focus": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "t": 23.6,
+   "src": "broll/vid_supershoes_news_france24.mp4",
+   "ss": 52.0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1150,
+    720
+   ]
+  },
+  {
+   "t": 26.4,
+   "src": "broll/vid_lyles_200m_eugene2022_final_1931_clockflip.mp4",
+   "ss": 23.0,
+   "trans": "cut",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "t": 31.22,
+   "src": "broll/vid_lyles_200m_eugene2022_final_1931_clockflip.mp4",
+   "ss": 46.3,
+   "trans": "holo",
+   "crop": [
+    960,
+    300,
+    960,
+    780
+   ]
+  },
+  {
+   "t": 35.92,
+   "src": "broll/img_mj_laureus2024_portrait2.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.2
+   ]
+  },
+  {
+   "t": 40.62,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 44.0,
+   "trans": "scan",
+   "focus": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "t": 44.6,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 53.0,
+   "trans": "cut",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "t": 48.6,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 40.0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 51.2,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 54.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 53.7,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 24.0,
+   "trans": "holo",
+   "focus": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "t": 59.0,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 42.0,
+   "trans": "cut",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "t": 63.0,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 57.5,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 67.41,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 62.0,
+   "trans": "cut",
+   "focus": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "t": 70.6,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 64.0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 74.71,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 76.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 79.03,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 0.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "t": 83.24,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 86.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 87.06,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 29.5,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 91.6,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 40.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 96.18,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 54.0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 101.0,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 2.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 106.54,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 62.0,
+   "trans": "holo",
+   "focus": [
+    0.6,
+    0.5
+   ]
+  },
+  {
+   "t": 114.6,
+   "src": "broll/vid_bolt_beijing2008_100_200_relay.mp4",
+   "ss": 67.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 119.98,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 55.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 126.2,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 64.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 128.14,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 66.0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 134.49,
+   "src": "broll/vid_mj_photo_slideshow_vertical.mp4",
+   "ss": 2.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t": 139.0,
+   "src": "broll/vid_supershoes_news_france24.mp4",
+   "ss": 52.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1150,
+    720
+   ]
+  },
+  {
+   "t": 141.8,
+   "src": "broll/vid_supershoes_news_france24.mp4",
+   "ss": 40.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1150,
+    720
+   ]
+  },
+  {
+   "t": 144.68,
+   "src": "broll/vid_supershoes_news_france24.mp4",
+   "ss": 12.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1150,
+    720
+   ]
+  },
+  {
+   "t": 148.6,
+   "src": "broll/vid_supershoes_news_france24.mp4",
+   "ss": 36.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1150,
+    720
+   ]
+  },
+  {
+   "t": 154.12,
+   "src": "broll/vid_supershoes_news_france24.mp4",
+   "ss": 56.0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1150,
+    720
+   ]
+  },
+  {
+   "t": 155.0,
+   "src": "broll/vid_supershoes_news_france24.mp4",
+   "ss": 104.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1150,
+    720
+   ]
+  },
+  {
+   "t": 157.75,
+   "src": "broll/vid_400m_final_tokyo2025_kebinatshipi.mp4",
+   "ss": 72.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    120,
+    1000,
+    600
+   ]
+  },
+  {
+   "t": 162.4,
+   "src": "broll/vid_400m_final_tokyo2025_kebinatshipi.mp4",
+   "ss": 96.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    120,
+    1000,
+    600
+   ]
+  },
+  {
+   "t": 167.38,
+   "src": "broll/vid_lyles_200m_eugene2022_final_1931_clockflip.mp4",
+   "ss": 13.0,
+   "trans": "scan",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "t": 171.0,
+   "src": "broll/vid_lyles_200m_eugene2022_final_1931_clockflip.mp4",
+   "ss": 23.5,
+   "trans": "cut",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "t": 175.27,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 44.0,
+   "trans": "pixel",
+   "focus": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "t": 182.77,
+   "src": "broll/img_lyles_oregon2022.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t": 183.97,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 53.0,
+   "trans": "holo",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "t": 189.73,
+   "src": "broll/img_bolt_2011.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 192.2,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 86.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 197.0,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 46.0,
+   "trans": "cut",
+   "focus": [
+    0.4,
+    0.5
+   ]
+  },
+  {
+   "t": 201.4,
+   "src": "broll/vid_supershoes_news_france24.mp4",
+   "ss": 57.0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1150,
+    720
+   ]
+  },
+  {
+   "t": 204.8,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 65.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 208.42,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 40.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 212.6,
+   "src": "broll/vid_400m_final_tokyo2025_kebinatshipi.mp4",
+   "ss": 97.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    120,
+    1000,
+    600
+   ]
+  },
+  {
+   "t": 216.59,
+   "src": "broll/vid_lyles_200m_eugene2022_final_1931_clockflip.mp4",
+   "ss": 24.0,
+   "trans": "scan",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "t": 220.35,
+   "src": "broll/vid_supershoes_tokyo2021_news_photos.mp4",
+   "ss": 26.0,
+   "trans": "cut",
+   "crop": [
+    420,
+    0,
+    860,
+    600
+   ]
+  },
+  {
+   "t": 223.19,
+   "src": "broll/vid_400m_final_tokyo2025_kebinatshipi.mp4",
+   "ss": 100.0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    120,
+    1000,
+    600
+   ]
+  },
+  {
+   "t": 226.08,
+   "src": "broll/vid_400m_final_tokyo2025_kebinatshipi.mp4",
+   "ss": 56.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    120,
+    1000,
+    600
+   ]
+  },
+  {
+   "t": 230.6,
+   "src": "broll/vid_400m_final_tokyo2025_kebinatshipi.mp4",
+   "ss": 74.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    120,
+    1000,
+    600
+   ]
+  },
+  {
+   "t": 234.6,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 55.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 239.41,
+   "src": "broll/vid_400m_final_tokyo2025_kebinatshipi.mp4",
+   "ss": 104.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    120,
+    1000,
+    600
+   ]
+  },
+  {
+   "t": 244.17,
+   "src": "broll/vid_kebinatshipi_400m_tokyo2025_photos.mp4",
+   "ss": 41.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 246.81,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 0.5,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "t": 254.1,
+   "src": "broll/img_vanniekerk_brussels2015_vertical.jpg",
+   "full": true,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 258.6,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 63.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 261.17,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 35.5,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 264.6,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 45.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 268.2,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 60.0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 272.19,
+   "src": "broll/vid_400m_final_tokyo2025_kebinatshipi.mp4",
+   "ss": 96.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    120,
+    1000,
+    600
+   ]
+  },
+  {
+   "t": 277.0,
+   "src": "broll/vid_400m_final_tokyo2025_kebinatshipi.mp4",
+   "ss": 110.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    120,
+    1000,
+    600
+   ]
+  },
+  {
+   "t": 280.6,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 66.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 284.63,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 88.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 289.35,
+   "src": "broll/img_bolt_brussels2013_vertical.jpg",
+   "full": true,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 293.39,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 100.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 296.4,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 101.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 299.78,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 55.0,
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 304.6,
+   "src": "broll/vid_400m_final_tokyo2025_kebinatshipi.mp4",
+   "ss": 105.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    120,
+    1000,
+    600
+   ]
+  },
+  {
+   "t": 309.23,
+   "src": "broll/vid_mj_200m_atlanta1996_final_1932.mp4",
+   "ss": 53.0,
+   "trans": "pixel",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "t": 313.6,
+   "src": "broll/vid_bolt_beijing2008_100_200_relay.mp4",
+   "ss": 67.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 318.53,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 58.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 324.1,
+   "src": "broll/img_mj_laureus2024_redcarpet.jpg",
+   "full": true,
+   "focus": [
+    0.5,
+    0.25
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 327.98,
+   "src": "broll/vid_mj_400m_atlanta1996_final_4349.mp4",
+   "ss": 66.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  }
+ ],
+ "stats": [
+  {
+   "t": 294.29,
+   "dur": 3.4,
+   "value": "200 + 400",
+   "label": "SAME OLYMPICS \u00b7 ATLANTA 1996",
+   "sub": "THE ONLY MAN EVER"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 3.4,
+   "text": "PHOTO: BARCEX \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 3.4,
+   "t1": 6.37,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 6.37,
+   "t1": 8.71,
+   "text": "VIDEO: BEIJING 2008 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 8.71,
+   "t1": 11.4,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 11.4,
+   "t1": 16.29,
+   "text": "VIDEO: FRANCE 24"
+  },
+  {
+   "t0": 16.29,
+   "t1": 23.6,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 23.6,
+   "t1": 26.4,
+   "text": "VIDEO: FRANCE 24"
+  },
+  {
+   "t0": 26.4,
+   "t1": 35.92,
+   "text": "VIDEO: WORLDS 2022 \u00b7 beIN SPORTS"
+  },
+  {
+   "t0": 35.92,
+   "t1": 40.62,
+   "text": "PHOTO: BARCEX \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 40.62,
+   "t1": 114.6,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 114.6,
+   "t1": 119.98,
+   "text": "VIDEO: BEIJING 2008 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 119.98,
+   "t1": 134.49,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 134.49,
+   "t1": 139.0,
+   "text": "PHOTO: BARCELONA 1992"
+  },
+  {
+   "t0": 139.0,
+   "t1": 157.75,
+   "text": "VIDEO: FRANCE 24"
+  },
+  {
+   "t0": 157.75,
+   "t1": 167.38,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 167.38,
+   "t1": 175.27,
+   "text": "VIDEO: WORLDS 2022 \u00b7 beIN SPORTS"
+  },
+  {
+   "t0": 175.27,
+   "t1": 182.77,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 182.77,
+   "t1": 183.97,
+   "text": "PHOTO: ERIK VAN LEEUWEN \u00b7 GFDL"
+  },
+  {
+   "t0": 183.97,
+   "t1": 189.73,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 189.73,
+   "t1": 192.2,
+   "text": "PHOTO: STEPHANE KEMPINAIRE \u00b7 CC BY 3.0"
+  },
+  {
+   "t0": 192.2,
+   "t1": 201.4,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 201.4,
+   "t1": 204.8,
+   "text": "VIDEO: FRANCE 24"
+  },
+  {
+   "t0": 204.8,
+   "t1": 212.6,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 212.6,
+   "t1": 216.59,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 216.59,
+   "t1": 220.35,
+   "text": "VIDEO: WORLDS 2022 \u00b7 beIN SPORTS"
+  },
+  {
+   "t0": 220.35,
+   "t1": 223.19,
+   "text": "VIDEO: FRANCE 24"
+  },
+  {
+   "t0": 223.19,
+   "t1": 234.6,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 234.6,
+   "t1": 239.41,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 239.41,
+   "t1": 244.17,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 244.17,
+   "t1": 246.81,
+   "text": "VIDEO: AFRICANEWS"
+  },
+  {
+   "t0": 246.81,
+   "t1": 254.1,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 254.1,
+   "t1": 258.6,
+   "text": "PHOTO: ARIAN ZWEGERS \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 258.6,
+   "t1": 272.19,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 272.19,
+   "t1": 280.6,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 280.6,
+   "t1": 289.35,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 289.35,
+   "t1": 293.39,
+   "text": "PHOTO: ARIAN ZWEGERS \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 293.39,
+   "t1": 304.6,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 304.6,
+   "t1": 309.23,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 309.23,
+   "t1": 313.6,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 313.6,
+   "t1": 318.53,
+   "text": "VIDEO: BEIJING 2008 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 318.53,
+   "t1": 324.1,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  },
+  {
+   "t0": 324.1,
+   "t1": 327.98,
+   "text": "PHOTO: BARCEX \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 327.98,
+   "t1": 338.99,
+   "text": "VIDEO: ATLANTA 1996 \u00b7 OLYMPICS"
+  }
+ ],
+ "poll": {
+  "t": 329.08,
+  "question": "PRIME MJ IN SUPER SPIKES:|UNDER 43?",
+  "options": [
+   "YES",
+   "NO"
+  ]
+ },
+ "output": "out/mj_super_spikes_future.mp4"
+}

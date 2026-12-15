@@ -18,3 +18,10 @@ projects/*/voice_cut.wav
 projects/*/raw/source.mp4
 projects/*/dm/
 projects/*/build/
+editor/three3d/node_modules/
+editor/three3d/package*.json
+projects/*/3d/out/
+projects/mj-super-spikes/cover/mj_cut.png
+projects/mj-super-spikes/cover/mj.png
+projects/mj-super-spikes/cover/bg.jpg
+projects/mj-super-spikes/cover/*.html
