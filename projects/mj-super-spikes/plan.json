@@ -145,15 +145,23 @@
    ]
   },
   {
-   "t": 31.22,
+   "t": 31.92,
    "src": "broll/vid_lyles_200m_eugene2022_final_1931_clockflip.mp4",
-   "ss": 46.3,
+   "ss": 47.0,
    "trans": "holo",
-   "crop": [
-    960,
-    300,
-    960,
-    780
+   "focus": [
+    0.1,
+    0.5
+   ]
+  },
+  {
+   "t": 34.02,
+   "src": "broll/vid_lyles_200m_eugene2022_final_1931_clockflip.mp4",
+   "ss": 64.5,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.4
    ]
   },
   {

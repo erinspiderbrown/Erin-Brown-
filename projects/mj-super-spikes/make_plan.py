@@ -29,7 +29,8 @@ S = [
     F(t=20.6, src=A2, ss=60.0, trans='cut', focus=[.6, .5]),
     F(t=23.6, src=F24, ss=52.0, trans='pixel', focus=[.5, .5], crop=[0, 0, 1150, 720]),
     F(t=26.4, src=LY, ss=23.0, trans='cut', focus=[.45, .5]),
-    F(t=at('flipped', 29) - 1.7, src=LY, ss=46.3, trans='holo', crop=[960, 300, 960, 780]),
+    F(t=at('flipped', 29) - 1.0, src=LY, ss=47.0, trans='holo', focus=[.1, .5]),
+    F(t=at('flipped', 29) + 1.1, src=LY, ss=64.5, trans='cut', focus=[.5, .4]),
     F(t=at('BBC', 29) - 1.2, src=IMG('mj_laureus2024_portrait2'), trans='cut', focus=[.5, .2]),
     # ---- how he ran, the 200 WR twice (2a–2d; top: Barcelona photo, then wr200 3D) ----
     F(t=T('2a') - .1, src=A2, ss=44.0, trans='scan', focus=[.4, .5]),
