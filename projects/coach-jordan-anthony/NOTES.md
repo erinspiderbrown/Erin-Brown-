@@ -40,3 +40,10 @@ Exports: `exports/coach_jordan_anthony_tiktok.mp4` (1:52, 88 MB, SSIM 0.984 vs m
 ## Build
 `build_aroll.py` (A-roll + captions) → `make_wizard.py 3.43 4.2` → `make_plan.py` → `python3 gfx.py` → `upscale_broll.py`
 (FSRCNN for every cropped 1080p/720p window) → `python3 ../../editor/future.py plan.json`.
+
+## Posted (Dec 15, 2026, standing approval)
+- TikTok "Erin Spider Brown": delivered, public (no URL returned)
+- YouTube Short (public): https://www.youtube.com/watch?v=SlmZBZOm9sw
+- Instagram @e.diamondz trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/Dg9GJtgOlvR/
+- Facebook Page E.Diamondz reel: video id 1173318095280522
+- Dropbox /TikTok Exports/: coach_jordan_anthony_tiktok.mp4 + both thumbs (content_hash verified)
