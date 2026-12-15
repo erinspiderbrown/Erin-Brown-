@@ -1,0 +1,229 @@
+{
+ "face": "work/aroll.mov",
+ "words": "work/words_final.json",
+ "duration": 112.15,
+ "emph": [
+  "jordan",
+  "anthony",
+  "netanyahu",
+  "joke",
+  "lie",
+  "champion",
+  "6.9,",
+  "6.9",
+  "6.8",
+  "6.8.",
+  "6.4",
+  "6.5.",
+  "6.43.",
+  "6.7,",
+  "bromell",
+  "noah",
+  "arkansas",
+  "trembling",
+  "boots.",
+  "lost",
+  "bottom",
+  "line.",
+  "nonsense",
+  "previous"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "work/wizard.mp4",
+   "nograde": true,
+   "trans": "cut"
+  },
+  {
+   "t": 4.0,
+   "src": "work/up/b_1.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "src_orig": "br/dm_xa2txv8.mp4"
+  },
+  {
+   "t": 5.55,
+   "src": "work/up/coach_top.mp4",
+   "ss": 8.7,
+   "trans": "cut"
+  },
+  {
+   "t": 10.21,
+   "src": "work/up/b_3.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "src_orig": "br/dm_xa2txv8.mp4"
+  },
+  {
+   "t": 14.73,
+   "src": "work/up/coach_top.mp4",
+   "ss": 0.0,
+   "trans": "pixel"
+  },
+  {
+   "t": 31.53,
+   "src": "gfx/ja2026.mp4",
+   "nograde": true,
+   "trans": "holo"
+  },
+  {
+   "t": 35.88,
+   "src": "work/up/b_6.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "src_orig": "br/dm_xa2txv8.mp4"
+  },
+  {
+   "t": 42.21,
+   "src": "gfx/sixfour.mp4",
+   "nograde": true,
+   "trans": "pixel"
+  },
+  {
+   "t": 47.05,
+   "src": "work/up/coach_top.mp4",
+   "ss": 8.6,
+   "trans": "holo"
+  },
+  {
+   "t": 56.16,
+   "src": "work/up/b_9.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "src_orig": "br/dm_xa2txv8.mp4"
+  },
+  {
+   "t": 58.81,
+   "src": "raw/old_jj.mp4",
+   "ss": 95.35,
+   "full": true,
+   "nograde": true,
+   "trans": "cut",
+   "sfx": false
+  },
+  {
+   "t": 64.24,
+   "src": "gfx/milesplit.mp4",
+   "nograde": true,
+   "trans": "cut"
+  },
+  {
+   "t": 71.83,
+   "src": "work/up/b_12.mp4",
+   "ss": 0,
+   "trans": "pixel",
+   "src_orig": "br/dm_xa2txv8.mp4"
+  },
+  {
+   "t": 78.52,
+   "src": "gfx/h2h.mp4",
+   "nograde": true,
+   "trans": "holo"
+  },
+  {
+   "t": 82.62,
+   "src": "gfx/usatf.mp4",
+   "nograde": true,
+   "trans": "scan"
+  },
+  {
+   "t": 87.52,
+   "src": "gfx/tyson.mp4",
+   "nograde": true,
+   "trans": "pixel"
+  },
+  {
+   "t": 92.24,
+   "src": "work/up/b_16.mp4",
+   "ss": 0,
+   "trans": "holo",
+   "src_orig": "br/dm_x6qtb1v.mp4"
+  },
+  {
+   "t": 96.45,
+   "src": "work/up/b_17.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "src_orig": "br/dm_xa2txv8.mp4"
+  },
+  {
+   "t": 101.75,
+   "src": "work/up/b_18.mp4",
+   "ss": 0,
+   "trans": "pixel",
+   "src_orig": "br/dm_xa2txv8.mp4"
+  },
+  {
+   "t": 105.36,
+   "src": "gfx/matchup.mp4",
+   "nograde": true,
+   "trans": "holo"
+  },
+  {
+   "t": 108.9,
+   "src": "gfx/pollbg.mp4",
+   "nograde": true,
+   "trans": "scan"
+  }
+ ],
+ "top_over": [],
+ "stats": [],
+ "credits": [
+  {
+   "t0": 4.0,
+   "t1": 5.55,
+   "text": "PHOTO: L'ÉQUIPE"
+  },
+  {
+   "t0": 58.910000000000004,
+   "t1": 64.24,
+   "text": "FROM MY LAST VIDEO"
+  },
+  {
+   "t0": 10.31,
+   "t1": 14.63,
+   "text": "PHOTO: L'ÉQUIPE"
+  },
+  {
+   "t0": 35.98,
+   "t1": 42.11,
+   "text": "PHOTO: L'ÉQUIPE"
+  },
+  {
+   "t0": 56.26,
+   "t1": 58.81,
+   "text": "PHOTO: L'ÉQUIPE"
+  },
+  {
+   "t0": 71.93,
+   "t1": 78.42,
+   "text": "PHOTO: L'ÉQUIPE"
+  },
+  {
+   "t0": 92.34,
+   "t1": 96.43,
+   "text": "VIDEO: HYPEBEAST"
+  },
+  {
+   "t0": 96.55,
+   "t1": 105.28,
+   "text": "PHOTOS: L'ÉQUIPE"
+  }
+ ],
+ "nocap": [
+  [
+   58.79,
+   64.24
+  ]
+ ],
+ "poll": {
+  "t": 108.9,
+  "question": "WHO WINS|THE 60?",
+  "options": [
+   "JORDAN ANTHONY",
+   "J JOHNSON JR"
+  ]
+ },
+ "output": "out/coach_jordan_anthony_future.mp4"
+}

@@ -18,6 +18,7 @@ plan keys:
   stats       [{t, dur, value, label, sub}]  big number pop on the bottom half (checked facts only)
   credits     [{t0, t1, text}]  small source credit with a gradient underline
   poll        {t, question, options:[a,b]}
+  nocap       [[t0, t1], ...]  no captions in these spans (e.g. an inserted clip that has its own burned-in captions)
   output      path;  sfx_gain (default 0.55)
 """
 import sys, os, json, math, re, random, subprocess, wave
@@ -288,7 +289,7 @@ def main(pp):
         d = ImageDraw.Draw(c, 'RGBA')
         # captions: lower part of the talking head, never crossing the split
         for p0, p1, ws, col in PHR:
-            if not p0 <= t < p1: continue
+            if not p0 <= t < p1 or any(a <= t < b for a, b in P.get('nocap', [])): continue
             layers = []
             for w, wt, em in ws:
                 if t < wt: continue
