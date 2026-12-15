@@ -25,3 +25,10 @@ Title (YouTube Shorts / TikTok caption): **Paralympic Medalist Lee Fryer Faces 1
 - Lines mocking his disability ("a dwarf in the wheelchair… paralyzed from the waist down", "creeping and rolling") and the "Europe/Australia" generalisation may be flagged as hate speech. Voice left as recorded per house rules; no graphics echo those lines.
 
 See `research.md` for sources and `footage_wanted` links (YouTube game footage the owner can drop in Dropbox).
+
+## Delivered (15 Dec 2026)
+- Export `exports/lee_fryer_tiktok.mp4` (54.7 MB, CRF 20, SSIM 0.985 vs master, −13.9 LUFS, 1:10). Dropbox `/TikTok Exports/` (video + both thumbs), content_hash verified.
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7719383404373888269
+- YouTube Short: https://www.youtube.com/watch?v=NqMWVXfE4-o
+- Instagram trial reel: https://www.instagram.com/reel/Dg9LH2ws0mh/
+- Facebook Page reel: video id 1017021710966256
