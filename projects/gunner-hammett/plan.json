@@ -1,0 +1,378 @@
+{
+ "face": "work/face.mov",
+ "words": "work/words.json",
+ "duration": 86.75,
+ "punches": [],
+ "emph": [
+  "gunner",
+  "hammett",
+  "specimen",
+  "lutkenhaus",
+  "1:54",
+  "500",
+  "1:05,",
+  "1:04.",
+  "14",
+  "1:04.97",
+  "1:04.94.",
+  "quincy",
+  "wilson",
+  "quincy's",
+  "ceilings",
+  "speed.",
+  "strength.",
+  "unstoppable",
+  "miller",
+  "1:49",
+  "stagnant",
+  "crazy",
+  "1:42",
+  "1:41",
+  "limit"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "work/r3d/race500_full.mp4",
+   "ss": 10.4,
+   "full": true,
+   "nograde": true,
+   "trans": "cut"
+  },
+  {
+   "t": 4.4,
+   "src": "broll/photos/lutkenhaus_fans_selfie.jpg",
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 8.5,
+   "src": "src/photo3.jpg",
+   "crop": [
+    0,
+    0,
+    1206,
+    840
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 12.4,
+   "src": "src/meet_clip.mp4",
+   "ss": 16.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 18.2,
+   "src": "src/meet_clip.mp4",
+   "ss": 44.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 21.4,
+   "src": "src/photo1.jpg",
+   "crop": [
+    0,
+    80,
+    1206,
+    1072
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 24.0,
+   "src": "work/r3d/race500_full.mp4",
+   "ss": 0.0,
+   "full": true,
+   "nograde": true,
+   "trans": "scan"
+  },
+  {
+   "t": 40.0,
+   "src": "broll/video/x93sdpe/x93sdpe.mp4",
+   "ss": 16.0,
+   "crop": [
+    0,
+    80,
+    1920,
+    1000
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 41.4,
+   "src": "broll/video/x93sdpe/x93sdpe.mp4",
+   "ss": 18.0,
+   "crop": [
+    0,
+    80,
+    1920,
+    1000
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 43.4,
+   "src": "src/meet_clip.mp4",
+   "ss": 20.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 46.4,
+   "src": "src/photo3.jpg",
+   "crop": [
+    0,
+    60,
+    1206,
+    760
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 50.5,
+   "src": "src/meet_clip.mp4",
+   "ss": 46.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 55.5,
+   "src": "src/meet_clip.mp4",
+   "ss": 24.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 59.0,
+   "src": "src/meet_clip.mp4",
+   "ss": 50.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 63.8,
+   "src": "broll/photos/miller_trials2021.jpg",
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 66.6,
+   "src": "work/r3d/ghost800_full.mp4",
+   "ss": 3.0,
+   "full": true,
+   "nograde": true,
+   "trans": "scan"
+  },
+  {
+   "t": 75.0,
+   "src": "broll/video/x656dpi/x656dpi.mp4",
+   "ss": 100.0,
+   "trans": "pixel"
+  },
+  {
+   "t": 78.0,
+   "src": "broll/video/x93sdpe/x93sdpe.mp4",
+   "ss": 47.0,
+   "crop": [
+    0,
+    80,
+    1920,
+    1000
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 82.8,
+   "src": "src/photo3.jpg",
+   "crop": [
+    0,
+    0,
+    1206,
+    840
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "holo"
+  }
+ ],
+ "stats": [
+  {
+   "t": 5.8,
+   "dur": 2.6,
+   "value": "1:53.59",
+   "label": "LUTKENHAUS \u00b7 8TH GRADE \u00b7 800 M",
+   "sub": "NIKE OUTDOOR NATIONALS \u00b7 2023"
+  },
+  {
+   "t": 9.2,
+   "dur": 3.0,
+   "value": "1:54.45",
+   "label": "HAMMETT \u00b7 8TH GRADE \u00b7 800 M",
+   "sub": "NB NATIONALS \u00b7 JUNE 2026"
+  },
+  {
+   "t": 15.4,
+   "dur": 2.7,
+   "value": "1ST",
+   "label": "VIRGINIA BEACH HS OPENER \u00b7 500 M",
+   "sub": "DEC 12, 2026 \u00b7 VIRGINIA BEACH SPORTS CENTER"
+  },
+  {
+   "t": 40.1,
+   "dur": 3.0,
+   "value": "1:00.22",
+   "label": "Q. WILSON \u00b7 500 M HS RECORD",
+   "sub": "FEB 28, 2026 \u00b7 HIS SENIOR YEAR"
+  },
+  {
+   "t": 46.6,
+   "dur": 3.2,
+   "value": "2:00.69",
+   "label": "HAMMETT \u00b7 AGE 12 \u00b7 800 M",
+   "sub": "NB NATIONALS \u00b7 JUNE 2024"
+  },
+  {
+   "t": 55.7,
+   "dur": 3.0,
+   "value": "1:23.98",
+   "label": "600 M \u00b7 AGE-13 WORLD BEST",
+   "sub": "VA SHOWCASE \u00b7 JAN 2026"
+  },
+  {
+   "t": 60.2,
+   "dur": 2.8,
+   "value": "50.14",
+   "label": "HAMMETT \u00b7 400 M PB",
+   "sub": "NB NATIONALS \u00b7 JUNE 2026"
+  },
+  {
+   "t": 79.6,
+   "dur": 3.0,
+   "value": "1:42.19",
+   "label": "B. MILLER \u00b7 800 M PB",
+   "sub": "LONDON DL \u00b7 JULY 2026 \u00b7 2025 BEST 1:43.14"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 4.4,
+   "text": "MODELLED \u00b7 NOT RACE DATA"
+  },
+  {
+   "t0": 4.4,
+   "t1": 8.5,
+   "text": "PHOTO: SSU \u00b7 WIKIMEDIA COMMONS \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 8.5,
+   "t1": 12.4,
+   "text": "PHOTO: VIA MILESPLIT"
+  },
+  {
+   "t0": 12.4,
+   "t1": 21.4,
+   "text": "VIDEO: VIRGINIA BEACH SPORTS CENTER \u00b7 DEC 2026"
+  },
+  {
+   "t0": 21.4,
+   "t1": 24.0,
+   "text": "PHOTO: VIA RUNNNSPHERE"
+  },
+  {
+   "t0": 24.0,
+   "t1": 40.0,
+   "text": "MODELLED \u00b7 NOT RACE DATA"
+  },
+  {
+   "t0": 40.0,
+   "t1": 43.4,
+   "text": "VIDEO: FLOTRACK VIA DAILYMOTION"
+  },
+  {
+   "t0": 43.4,
+   "t1": 46.4,
+   "text": "VIDEO: VIRGINIA BEACH SPORTS CENTER \u00b7 DEC 2026"
+  },
+  {
+   "t0": 46.4,
+   "t1": 50.5,
+   "text": "PHOTO: VIA MILESPLIT"
+  },
+  {
+   "t0": 50.5,
+   "t1": 63.8,
+   "text": "VIDEO: VIRGINIA BEACH SPORTS CENTER \u00b7 DEC 2026"
+  },
+  {
+   "t0": 63.8,
+   "t1": 66.6,
+   "text": "PHOTO: JENARAGON94 \u00b7 WIKIMEDIA COMMONS \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 66.6,
+   "t1": 75.0,
+   "text": "MODELLED \u00b7 NOT RACE DATA"
+  },
+  {
+   "t0": 75.0,
+   "t1": 82.8,
+   "text": "VIDEO: FLOTRACK VIA DAILYMOTION"
+  },
+  {
+   "t0": 82.8,
+   "t1": 86.75,
+   "text": "PHOTO: VIA MILESPLIT"
+  }
+ ],
+ "poll": {
+  "t": 83.4,
+  "question": "GUNNER HAMMETT:|NEXT B. MILLER?",
+  "options": [
+   "YES",
+   "NAH"
+  ]
+ },
+ "output": "out/gunner_hammett_future.mp4"
+}

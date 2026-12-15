@@ -1,2 +1,7 @@
 build/
 src/
+work/
+out/
+broll/video/
+broll/photos/
+broll/photos_raw/
