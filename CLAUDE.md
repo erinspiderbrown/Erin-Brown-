@@ -303,6 +303,7 @@ Learned on the Asafa Powell video (Nov 2026); details in `projects/asafa-powell/
    - Record the post links in the project NOTES.
    - **Low-res sources:** tell him BEFORE the edit when any of his clips/photos are under 1080p (they look soft once enlarged) and ask for better versions or offer to find some.
 7. **Write a title** for every video: a one-line, YouTube Shorts style hook (the owner asked for this on all of them).
+   - **Standing rule (owner, Dec 15, 2026, all TikTok videos, all chats):** "be sure for the video to post a very interesting title to do well on YouTube Shorts, as well as a cover … do that for all of my TikTok videos and all the chats." Every video gets a scroll-stopping Shorts title AND a finished cover (step 8), and both are used when it's posted (the title on YouTube and in every caption; the cover as the upload cover / first 0.1 s).
    - Lead with a name people search plus the conflict or twist (e.g. "He Refused to Leave the Track… 11 Years Later, Track Banned Him").
    - Keep it under about 70 characters so it isn't cut off in the Shorts feed. One emoji at most.
    - No claim the video doesn't back up.
