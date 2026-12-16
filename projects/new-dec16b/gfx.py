@@ -104,7 +104,13 @@ def uga(im, d, t):
         text(d, (90, 700), '*REVIEW OF CONCERNS "LARGELY UNRELATED"', F('mono', 24), fill=fade(GREY, u))
         text(d, (90, 732), ' TO HENNER\'S DEPARTURE, PER UGA', F('mono', 24), fill=fade(GREY, u))
 
-CARDS = dict(timeline=(timeline, 9.0), uga=(uga, 9.0))
+
+def career(im, d, t):
+    header(im, d, t, '// PATRICK HENNER  ·  COACHING CAREER', 'THE RESUME', src='SOURCES: GEORGETOWN · ARIZONA STATE · GEORGIA ATHLETICS')
+    rows(im, d, t, [('1987-1999', 'JAMES MADISON', CY), ('1999-2015', 'GEORGETOWN', CY), ('~2017-2020', 'USC', CY),
+                    ('2020-2022', 'ARIZONA STATE', CY), ('JUNE 2022', 'GEORGIA: HEAD XC COACH', GOLD)], t0=.5, step=.7, y0=220, gap=112)
+
+CARDS = dict(career=(career, 10.0), timeline=(timeline, 9.0), uga=(uga, 9.0))
 if __name__ == '__main__':
     import sys
     for k in (sys.argv[1:] or CARDS):

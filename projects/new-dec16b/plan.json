@@ -1,0 +1,449 @@
+{
+ "face": "work/face_final.mov",
+ "words": "work/words_final.json",
+ "duration": 181.85,
+ "emph": [
+  "georgia",
+  "henner",
+  "kessler",
+  "instagram",
+  "screenshots",
+  "retire",
+  "quietly",
+  "underage",
+  "dm",
+  "ncaa",
+  "sec",
+  "2022",
+  "2023",
+  "2025",
+  "georgetown",
+  "usc",
+  "madison",
+  "publicly",
+  "reason"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "br/dm_worldxc2023_women_senior.mp4",
+   "trans": "cut",
+   "full": true,
+   "ss": 6.0
+  },
+  {
+   "t": 4.0,
+   "src": "br/dm_ncaa_xc_preview_mw.mp4",
+   "trans": "holo",
+   "crop": [
+    0,
+    150,
+    1920,
+    790
+   ],
+   "ss": 35.0
+  },
+  {
+   "t": 8.0,
+   "src": "raw/photo1.jpg",
+   "trans": "pixel"
+  },
+  {
+   "t": 11.7,
+   "src": "gfx/career.mp4",
+   "trans": "cut",
+   "nograde": true
+  },
+  {
+   "t": 21.7,
+   "src": "raw/photo6.png",
+   "trans": "scan"
+  },
+  {
+   "t": 24.5,
+   "src": "br/dm_instagram_logo_veuer.mp4",
+   "trans": "holo",
+   "ss": 4.0
+  },
+  {
+   "t": 28.3,
+   "src": "br/dm_social_media_scroll.mp4",
+   "trans": "pixel",
+   "full": true,
+   "ss": 0.0
+  },
+  {
+   "t": 33.0,
+   "src": "br/dm_instagram_logo_deccan.mp4",
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1920,
+    830
+   ],
+   "ss": 41.0
+  },
+  {
+   "t": 37.5,
+   "src": "br/dm_instagram_logo_veuer.mp4",
+   "trans": "scan",
+   "ss": 12.0
+  },
+  {
+   "t": 42.0,
+   "src": "br/dm_social_media_scroll.mp4",
+   "trans": "holo",
+   "ss": 5.0
+  },
+  {
+   "t": 46.5,
+   "src": "br/dm_instagram_logo_deccan.mp4",
+   "trans": "pixel",
+   "crop": [
+    0,
+    0,
+    1920,
+    830
+   ],
+   "ss": 45.5
+  },
+  {
+   "t": 51.0,
+   "src": "raw/photo4.webp",
+   "trans": "cut"
+  },
+  {
+   "t": 55.5,
+   "src": "br/dm_instagram_logo_veuer.mp4",
+   "trans": "scan",
+   "ss": 20.0
+  },
+  {
+   "t": 60.5,
+   "src": "br/dm_ncaa_xc_preview_mw.mp4",
+   "trans": "holo",
+   "crop": [
+    0,
+    150,
+    1920,
+    790
+   ],
+   "ss": 50.0
+  },
+  {
+   "t": 66.5,
+   "src": "raw/photo2.webp",
+   "trans": "pixel"
+  },
+  {
+   "t": 72.5,
+   "src": "br/dm_instagram_logo_deccan.mp4",
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1920,
+    830
+   ],
+   "ss": 48.0
+  },
+  {
+   "t": 77.5,
+   "src": "gfx/timeline.mp4",
+   "trans": "scan",
+   "nograde": true
+  },
+  {
+   "t": 86.5,
+   "src": "raw/photo1.jpg",
+   "trans": "holo"
+  },
+  {
+   "t": 92.0,
+   "src": "raw/photo4.webp",
+   "trans": "pixel"
+  },
+  {
+   "t": 99.5,
+   "src": "raw/photo3.jpg",
+   "trans": "cut"
+  },
+  {
+   "t": 104.2,
+   "src": "br/wc_paris1500_final_06.jpg",
+   "trans": "scan"
+  },
+  {
+   "t": 108.6,
+   "src": "br/wc_paris1500_final_02.jpg",
+   "trans": "holo"
+  },
+  {
+   "t": 112.0,
+   "src": "raw/photo7.jpg",
+   "trans": "pixel"
+  },
+  {
+   "t": 116.5,
+   "src": "br/dm_ncaa_xc_2017_lobos.mp4",
+   "trans": "cut",
+   "ss": 13.0
+  },
+  {
+   "t": 120.2,
+   "src": "gfx/uga.mp4",
+   "trans": "scan",
+   "nograde": true
+  },
+  {
+   "t": 129.2,
+   "src": "br/dm_worldxc2023_men_senior.mp4",
+   "trans": "holo",
+   "full": true,
+   "ss": 22.0
+  },
+  {
+   "t": 134.5,
+   "src": "raw/photo4.webp",
+   "trans": "pixel"
+  },
+  {
+   "t": 138.5,
+   "src": "raw/photo5.png",
+   "trans": "cut"
+  },
+  {
+   "t": 143.0,
+   "src": "br/dm_ncaa_xc_preview_mw.mp4",
+   "trans": "scan",
+   "crop": [
+    0,
+    150,
+    1920,
+    790
+   ],
+   "ss": 70.0
+  },
+  {
+   "t": 148.0,
+   "src": "br/dm_worldxc2023_women_senior.mp4",
+   "trans": "holo",
+   "full": true,
+   "ss": 40.0
+  },
+  {
+   "t": 153.5,
+   "src": "br/dm_social_media_scroll.mp4",
+   "trans": "pixel",
+   "ss": 8.0
+  },
+  {
+   "t": 158.5,
+   "src": "raw/photo2.webp",
+   "trans": "cut"
+  },
+  {
+   "t": 163.5,
+   "src": "br/dm_instagram_logo_deccan.mp4",
+   "trans": "scan",
+   "crop": [
+    0,
+    0,
+    1920,
+    830
+   ],
+   "ss": 42.0
+  },
+  {
+   "t": 168.0,
+   "src": "br/dm_worldxc2023_men_senior.mp4",
+   "trans": "holo",
+   "ss": 34.0
+  },
+  {
+   "t": 173.0,
+   "src": "br/dm_instagram_logo_veuer.mp4",
+   "trans": "pixel",
+   "ss": 26.0
+  },
+  {
+   "t": 177.0,
+   "src": "raw/photo1.jpg",
+   "trans": "cut"
+  }
+ ],
+ "top_over": [],
+ "stats": [
+  {
+   "t": 67.3,
+   "dur": 4.6,
+   "value": "9",
+   "label": "SCREENSHOTS",
+   "sub": "SENT TO UGA CAMPUS POLICE · THE ATHLETIC"
+  },
+  {
+   "t": 104.4,
+   "dur": 4.0,
+   "value": "3:29.45",
+   "label": "HOBBS KESSLER · 1500M PB",
+   "sub": "5TH · PARIS 2024 OLYMPIC FINAL"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.1,
+   "t1": 3.9,
+   "text": "VIDEO: WESTERN ADVOCATE / ACM"
+  },
+  {
+   "t0": 4.1,
+   "t1": 7.9,
+   "text": "VIDEO: MOUNTAIN WEST NETWORK"
+  },
+  {
+   "t0": 8.1,
+   "t1": 11.6,
+   "text": "PHOTO: USC ATHLETICS"
+  },
+  {
+   "t0": 21.8,
+   "t1": 24.4,
+   "text": "GEORGIADOGS.COM"
+  },
+  {
+   "t0": 24.6,
+   "t1": 28.2,
+   "text": "VIDEO: VEUER"
+  },
+  {
+   "t0": 28.400000000000002,
+   "t1": 32.9,
+   "text": "VIDEO: MMEMUSIC"
+  },
+  {
+   "t0": 33.1,
+   "t1": 37.4,
+   "text": "VIDEO: DECCAN HERALD / IANS"
+  },
+  {
+   "t0": 37.6,
+   "t1": 41.9,
+   "text": "VIDEO: VEUER"
+  },
+  {
+   "t0": 42.1,
+   "t1": 46.4,
+   "text": "VIDEO: MMEMUSIC"
+  },
+  {
+   "t0": 46.6,
+   "t1": 50.9,
+   "text": "VIDEO: DECCAN HERALD / IANS"
+  },
+  {
+   "t0": 55.6,
+   "t1": 60.4,
+   "text": "VIDEO: VEUER"
+  },
+  {
+   "t0": 60.6,
+   "t1": 66.4,
+   "text": "VIDEO: MOUNTAIN WEST NETWORK"
+  },
+  {
+   "t0": 66.6,
+   "t1": 72.4,
+   "text": "PHOTO: ARIZONA STATE ATHLETICS"
+  },
+  {
+   "t0": 72.6,
+   "t1": 77.4,
+   "text": "VIDEO: DECCAN HERALD / IANS"
+  },
+  {
+   "t0": 86.6,
+   "t1": 91.9,
+   "text": "PHOTO: USC ATHLETICS"
+  },
+  {
+   "t0": 104.3,
+   "t1": 108.5,
+   "text": "PHOTO: DAIEUXETDAILLEURS / WIKIMEDIA (CC BY 4.0)"
+  },
+  {
+   "t0": 108.69999999999999,
+   "t1": 111.9,
+   "text": "PHOTO: DAIEUXETDAILLEURS / WIKIMEDIA (CC BY 4.0)"
+  },
+  {
+   "t0": 112.1,
+   "t1": 116.4,
+   "text": "THE RUNNING EFFECT PODCAST"
+  },
+  {
+   "t0": 116.6,
+   "t1": 120.10000000000001,
+   "text": "VIDEO: MOUNTAIN WEST NETWORK"
+  },
+  {
+   "t0": 129.29999999999998,
+   "t1": 134.4,
+   "text": "VIDEO: WESTERN ADVOCATE / ACM"
+  },
+  {
+   "t0": 138.6,
+   "t1": 142.9,
+   "text": "GUHOYAS.COM"
+  },
+  {
+   "t0": 143.1,
+   "t1": 147.9,
+   "text": "VIDEO: MOUNTAIN WEST NETWORK"
+  },
+  {
+   "t0": 148.1,
+   "t1": 153.4,
+   "text": "VIDEO: WESTERN ADVOCATE / ACM"
+  },
+  {
+   "t0": 153.6,
+   "t1": 158.4,
+   "text": "VIDEO: MMEMUSIC"
+  },
+  {
+   "t0": 158.6,
+   "t1": 163.4,
+   "text": "PHOTO: ARIZONA STATE ATHLETICS"
+  },
+  {
+   "t0": 163.6,
+   "t1": 167.9,
+   "text": "VIDEO: DECCAN HERALD / IANS"
+  },
+  {
+   "t0": 168.1,
+   "t1": 172.9,
+   "text": "VIDEO: WESTERN ADVOCATE / ACM"
+  },
+  {
+   "t0": 173.1,
+   "t1": 176.9,
+   "text": "VIDEO: VEUER"
+  },
+  {
+   "t0": 177.1,
+   "t1": 181.75,
+   "text": "PHOTO: USC ATHLETICS"
+  }
+ ],
+ "poll": {
+  "t": 177.0,
+  "question": "SHOULD SCHOOLS|GO PUBLIC?",
+  "options": [
+   "YES",
+   "NO"
+  ]
+ },
+ "output": "out/henner_georgia_future.mp4"
+}
