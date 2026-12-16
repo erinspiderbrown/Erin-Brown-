@@ -34,3 +34,5 @@
 - No footage of the AUG race beyond the owner's 6 s clip, and none of the 2026 Asian Games finals. Wanted list: `broll/footage_wanted.md`.
 
 ## Posts
+- Not posted yet: waiting for the owner's cover.
+- Dropbox: `/TikTok Exports/puripol_boonson_tiktok_hq.mp4` (hash checked).
