@@ -26,14 +26,29 @@ def remap(t):
 W = json.load(open(wj))
 for w in W: w['s'], w['e'] = round(remap(w['s']), 3), round(remap(w['e']), 3)
 json.dump(W, open(out_w, 'w'))
-fc = []
-for i, (a, b) in enumerate(ranges):
-    fc.append(f"[0:v]trim={a:.3f}:{b:.3f},setpts=PTS-STARTPTS[v{i}]")
-    fc.append(f"[0:a]atrim={a:.3f}:{b:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.015,afade=t=out:st={b-a-0.015:.3f}:d=0.015[a{i}]")
-fc.append(''.join(f'[v{i}][a{i}]' for i in range(len(ranges))) + f'concat=n={len(ranges)}:v=1:a=1[cv][ca]')
-r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-filter_complex', ';'.join(fc), '-map', '[cv]', '-map', '[ca]',
-                    '-c:v', 'libx264', '-crf', '14', '-preset', 'fast', '-c:a', 'pcm_s16le', out_v], capture_output=True, text=True)
+# Render in chunks of CH segments (one trim graph over a long take buffers every segment and runs out of memory),
+# then join the chunks with the concat demuxer. Each chunk seeks to its first segment so the graph stays small.
+import os, tempfile
+CH = 12
+tmp = tempfile.mkdtemp(prefix='tighten_', dir=os.path.dirname(os.path.abspath(out_v)))
+parts = []
+for c in range(0, len(ranges), CH):
+    grp = ranges[c:c + CH]; base = max(grp[0][0] - 1.0, 0.0); fc = []
+    for i, (a, b) in enumerate(grp):
+        a2, b2 = a - base, b - base
+        fc.append(f"[0:v]trim={a2:.3f}:{b2:.3f},setpts=PTS-STARTPTS[v{i}]")
+        fc.append(f"[0:a]atrim={a2:.3f}:{b2:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.015,afade=t=out:st={b-a-0.015:.3f}:d=0.015[a{i}]")
+    fc.append(''.join(f'[v{i}][a{i}]' for i in range(len(grp))) + f'concat=n={len(grp)}:v=1:a=1[cv][ca]')
+    part = os.path.join(tmp, f'p{c:05d}.mov'); parts.append(part)
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{base:.3f}', '-t', f'{grp[-1][1] - base + 0.5:.3f}', '-i', src,
+                        '-filter_complex', ';'.join(fc), '-map', '[cv]', '-map', '[ca]',
+                        '-c:v', 'libx264', '-crf', '14', '-preset', 'fast', '-c:a', 'pcm_s16le', part], capture_output=True, text=True)
+    if r.returncode: sys.exit(r.stderr[-2000:])
+lst = os.path.join(tmp, 'list.txt'); open(lst, 'w').write(''.join(f"file '{x}'\n" for x in parts))
+r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', out_v], capture_output=True, text=True)
 if r.returncode: sys.exit(r.stderr[-2000:])
+for x in parts + [lst]: os.remove(x)
+os.rmdir(tmp)
 new = sum(b - a for a, b in ranges)
 print(f'{dur:.2f}s -> {new:.2f}s ({len(cuts)} pauses cut)')
 if new < 61: print('WARNING: under 61 s, too short for the 1:01 TikTok minimum')

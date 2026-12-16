@@ -1,0 +1,631 @@
+{
+ "face": "work/aroll.mov",
+ "words": "work/words_final.json",
+ "duration": 397.3,
+ "emph": [
+  "flipped",
+  "porta",
+  "potty",
+  "norbuck",
+  "hill",
+  "monstrous",
+  "southlake",
+  "carroll",
+  "desoto",
+  "iphone",
+  "hurricane",
+  "earthquake",
+  "tilt",
+  "crashed",
+  "splashed",
+  "roosevelt",
+  "statement",
+  "camera",
+  "phone",
+  "shoot",
+  "example"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "br/dm_porta_tips_storm_man_inside.mp4",
+   "trans": "cut",
+   "ss": 0.0
+  },
+  {
+   "t": 3.5,
+   "src": "br/dm_porta_wind_blows_over.mp4",
+   "trans": "holo",
+   "ss": 3.0
+  },
+  {
+   "t": 8.3,
+   "src": "raw/photo6.jpg",
+   "trans": "pixel"
+  },
+  {
+   "t": 11.8,
+   "src": "raw/photo1.jpg",
+   "trans": "cut"
+  },
+  {
+   "t": 15.9,
+   "src": "br/dm_xc_hs_meet_bluevalley.mp4",
+   "trans": "scan",
+   "ss": 115.0
+  },
+  {
+   "t": 20.7,
+   "src": "raw/photo2.jpg",
+   "trans": "holo"
+  },
+  {
+   "t": 24.6,
+   "src": "raw/photo4.jpg",
+   "trans": "pixel"
+  },
+  {
+   "t": 28.4,
+   "src": "raw/photo5.jpg",
+   "trans": "cut"
+  },
+  {
+   "t": 33.2,
+   "src": "raw/photo7.jpg",
+   "trans": "scan"
+  },
+  {
+   "t": 37.3,
+   "src": "gfx/norbuck.mp4",
+   "trans": "holo",
+   "nograde": true
+  },
+  {
+   "t": 46.0,
+   "src": "br/dm_xc_world_bathurst_4k.mp4",
+   "trans": "pixel",
+   "full": true,
+   "ss": 37.0
+  },
+  {
+   "t": 55.9,
+   "src": "br/dm_xc_hs_meet_bluevalley.mp4",
+   "trans": "cut",
+   "ss": 130.0
+  },
+  {
+   "t": 61.9,
+   "src": "br/dm_xc_footlocker2016_boys.mp4",
+   "trans": "scan",
+   "ss": 458.0
+  },
+  {
+   "t": 65.2,
+   "src": "br/dm_xc_world_bathurst_4k.mp4",
+   "trans": "holo",
+   "full": true,
+   "ss": 52.0
+  },
+  {
+   "t": 71.6,
+   "src": "br/dm_portaloo_row_festival.mp4",
+   "trans": "pixel",
+   "ss": 0.0
+  },
+  {
+   "t": 79.8,
+   "src": "br/dm_xc_world_bathurst_4k.mp4",
+   "trans": "cut",
+   "ss": 18.0
+  },
+  {
+   "t": 83.5,
+   "src": "gfx/meet.mp4",
+   "trans": "scan",
+   "nograde": true
+  },
+  {
+   "t": 92.9,
+   "src": "br/photo_norbuck_greenhill_relay_2021.jpg",
+   "trans": "holo"
+  },
+  {
+   "t": 97.4,
+   "src": "br/dm_xc_world_bathurst_4k.mp4",
+   "trans": "pixel",
+   "ss": 24.0
+  },
+  {
+   "t": 104.4,
+   "src": "br/dm_portaloo_row_festival.mp4",
+   "trans": "cut",
+   "ss": 4.0
+  },
+  {
+   "t": 111.7,
+   "src": "br/dm_portaloo_row_festival.mp4",
+   "trans": "scan",
+   "ss": 6.5
+  },
+  {
+   "t": 118.6,
+   "src": "br/dm_portaloo_row_festival.mp4",
+   "trans": "holo",
+   "ss": 9.5
+  },
+  {
+   "t": 124.0,
+   "src": "br/dm_portaloo_row_festival.mp4",
+   "trans": "pixel",
+   "ss": 13.0
+  },
+  {
+   "t": 131.1,
+   "src": "br/dm_xc_hs_meet_bluevalley.mp4",
+   "trans": "cut",
+   "ss": 185.0
+  },
+  {
+   "t": 137.4,
+   "src": "br/dm_iphone5_unboxing_mashable.mp4",
+   "trans": "scan",
+   "ss": 58.0
+  },
+  {
+   "t": 144.7,
+   "src": "br/dm_iphone5_unboxing_mashable.mp4",
+   "trans": "holo",
+   "ss": 64.0
+  },
+  {
+   "t": 151.9,
+   "src": "br/dm_porta_wind_blows_over.mp4",
+   "trans": "pixel",
+   "ss": 0.0
+  },
+  {
+   "t": 160.7,
+   "src": "br/dm_porta_flying_denver_park.mp4",
+   "trans": "cut",
+   "ss": 7.0
+  },
+  {
+   "t": 164.8,
+   "src": "raw/photo4.jpg",
+   "trans": "scan"
+  },
+  {
+   "t": 171.7,
+   "src": "br/dm_portaloo_row_festival.mp4",
+   "trans": "holo",
+   "ss": 5.0
+  },
+  {
+   "t": 175.5,
+   "src": "br/dm_porta_tips_storm_man_inside.mp4",
+   "trans": "pixel",
+   "ss": 0.0
+  },
+  {
+   "t": 184.5,
+   "src": "br/dm_porta_flying_denver_park.mp4",
+   "trans": "cut",
+   "ss": 19.0
+  },
+  {
+   "t": 189.7,
+   "src": "raw/photo6.jpg",
+   "trans": "scan"
+  },
+  {
+   "t": 193.6,
+   "src": "br/dm_porta_doorstop.mp4",
+   "trans": "holo",
+   "ss": 23.5
+  },
+  {
+   "t": 201.9,
+   "src": "br/dm_portaloo_row_festival.mp4",
+   "trans": "pixel",
+   "ss": 15.0
+  },
+  {
+   "t": 210.8,
+   "src": "raw/photo5.jpg",
+   "trans": "cut"
+  },
+  {
+   "t": 218.3,
+   "src": "raw/photo7.jpg",
+   "trans": "scan"
+  },
+  {
+   "t": 225.5,
+   "src": "br/dm_xc_hs_meet_bluevalley.mp4",
+   "trans": "holo",
+   "ss": 140.0
+  },
+  {
+   "t": 233.6,
+   "src": "br/dm_portaloo_row_festival.mp4",
+   "trans": "pixel",
+   "ss": 18.0
+  },
+  {
+   "t": 239.6,
+   "src": "br/dm_porta_wind_blows_over.mp4",
+   "trans": "cut",
+   "ss": 4.5
+  },
+  {
+   "t": 244.7,
+   "src": "br/dm_porta_tips_storm_man_inside.mp4",
+   "trans": "scan",
+   "ss": 6.0
+  },
+  {
+   "t": 253.2,
+   "src": "br/dm_porta_flying_denver_park.mp4",
+   "trans": "holo",
+   "ss": 2.5
+  },
+  {
+   "t": 263.7,
+   "src": "br/dm_porta_tips_storm_man_inside.mp4",
+   "trans": "pixel",
+   "ss": 9.5
+  },
+  {
+   "t": 269.0,
+   "src": "br/dm_porta_flying_denver_park.mp4",
+   "trans": "cut",
+   "ss": 9.0
+  },
+  {
+   "t": 275.0,
+   "src": "br/dm_xc_hs_meet_bluevalley.mp4",
+   "trans": "scan",
+   "ss": 180.0
+  },
+  {
+   "t": 280.8,
+   "src": "raw/photo2.jpg",
+   "trans": "holo"
+  },
+  {
+   "t": 289.4,
+   "src": "br/dm_xc_hs_meet_bluevalley.mp4",
+   "trans": "pixel",
+   "ss": 205.0
+  },
+  {
+   "t": 296.2,
+   "src": "br/dm_portaloo_row_festival.mp4",
+   "trans": "cut",
+   "ss": 2.0
+  },
+  {
+   "t": 303.7,
+   "src": "br/dm_portaloo_row_festival.mp4",
+   "trans": "scan",
+   "ss": 4.5
+  },
+  {
+   "t": 307.7,
+   "src": "br/dm_porta_tips_storm_man_inside.mp4",
+   "trans": "holo",
+   "ss": 11.2
+  },
+  {
+   "t": 311.0,
+   "src": "br/dm_porta_flying_denver_park.mp4",
+   "trans": "pixel",
+   "ss": 30.0
+  },
+  {
+   "t": 317.1,
+   "src": "br/dm_xc_hs_meet_bluevalley.mp4",
+   "trans": "cut",
+   "ss": 30.0
+  },
+  {
+   "t": 322.3,
+   "src": "br/dm_xc_hs_meet_bluevalley.mp4",
+   "trans": "scan",
+   "ss": 80.0
+  },
+  {
+   "t": 332.2,
+   "src": "raw/photo1.jpg",
+   "trans": "holo"
+  },
+  {
+   "t": 339.7,
+   "src": "raw/photo6.jpg",
+   "trans": "pixel"
+  },
+  {
+   "t": 345.3,
+   "src": "raw/photo4.jpg",
+   "trans": "cut"
+  },
+  {
+   "t": 351.7,
+   "src": "raw/photo5.jpg",
+   "trans": "scan"
+  },
+  {
+   "t": 359.3,
+   "src": "br/dm_portaloo_row_festival.mp4",
+   "trans": "holo",
+   "ss": 3.0
+  },
+  {
+   "t": 366.1,
+   "src": "br/dm_xc_hs_meet_bluevalley.mp4",
+   "trans": "pixel",
+   "ss": 70.0
+  },
+  {
+   "t": 373.0,
+   "src": "raw/photo7.jpg",
+   "trans": "cut"
+  },
+  {
+   "t": 378.93,
+   "src": "br/dm_porta_wind_blows_over.mp4",
+   "trans": "scan",
+   "ss": 3.5
+  },
+  {
+   "t": 385.0,
+   "src": "br/dm_porta_flying_denver_park.mp4",
+   "trans": "holo",
+   "ss": 9.5
+  },
+  {
+   "t": 391.0,
+   "src": "br/dm_porta_tips_storm_man_inside.mp4",
+   "trans": "pixel",
+   "ss": 0.5
+  }
+ ],
+ "top_over": [],
+ "stats": [],
+ "credits": [
+  {
+   "t0": 0.1,
+   "t1": 3.4,
+   "text": "VIDEO: VIRALHOG"
+  },
+  {
+   "t0": 3.6,
+   "t1": 8.200000000000001,
+   "text": "VIDEO: JUKIN MEDIA"
+  },
+  {
+   "t0": 16.0,
+   "t1": 20.599999999999998,
+   "text": "VIDEO: BV TIGER NEWS"
+  },
+  {
+   "t0": 46.1,
+   "t1": 55.8,
+   "text": "VIDEO: WESTERN ADVOCATE / ACM"
+  },
+  {
+   "t0": 56.0,
+   "t1": 61.8,
+   "text": "VIDEO: BV TIGER NEWS"
+  },
+  {
+   "t0": 62.0,
+   "t1": 65.10000000000001,
+   "text": "VIDEO: FLOTRACK"
+  },
+  {
+   "t0": 65.3,
+   "t1": 71.5,
+   "text": "VIDEO: WESTERN ADVOCATE / ACM"
+  },
+  {
+   "t0": 71.69999999999999,
+   "t1": 79.7,
+   "text": "VIDEO: THE NEWS, PORTSMOUTH"
+  },
+  {
+   "t0": 79.89999999999999,
+   "t1": 83.4,
+   "text": "VIDEO: WESTERN ADVOCATE / ACM"
+  },
+  {
+   "t0": 93.0,
+   "t1": 97.30000000000001,
+   "text": "PHOTO: PEOPLE NEWSPAPERS (NORBUCK PARK)"
+  },
+  {
+   "t0": 97.5,
+   "t1": 104.30000000000001,
+   "text": "VIDEO: WESTERN ADVOCATE / ACM"
+  },
+  {
+   "t0": 104.5,
+   "t1": 111.60000000000001,
+   "text": "VIDEO: THE NEWS, PORTSMOUTH"
+  },
+  {
+   "t0": 111.8,
+   "t1": 118.5,
+   "text": "VIDEO: THE NEWS, PORTSMOUTH"
+  },
+  {
+   "t0": 118.69999999999999,
+   "t1": 123.9,
+   "text": "VIDEO: THE NEWS, PORTSMOUTH"
+  },
+  {
+   "t0": 124.1,
+   "t1": 131.0,
+   "text": "VIDEO: THE NEWS, PORTSMOUTH"
+  },
+  {
+   "t0": 131.2,
+   "t1": 137.3,
+   "text": "VIDEO: BV TIGER NEWS"
+  },
+  {
+   "t0": 137.5,
+   "t1": 144.6,
+   "text": "VIDEO: MASHABLE"
+  },
+  {
+   "t0": 144.79999999999998,
+   "t1": 151.8,
+   "text": "VIDEO: MASHABLE"
+  },
+  {
+   "t0": 152.0,
+   "t1": 160.6,
+   "text": "VIDEO: JUKIN MEDIA"
+  },
+  {
+   "t0": 160.79999999999998,
+   "t1": 164.70000000000002,
+   "text": "VIDEO: INSIDE EDITION"
+  },
+  {
+   "t0": 171.79999999999998,
+   "t1": 175.4,
+   "text": "VIDEO: THE NEWS, PORTSMOUTH"
+  },
+  {
+   "t0": 175.6,
+   "t1": 184.4,
+   "text": "VIDEO: VIRALHOG"
+  },
+  {
+   "t0": 184.6,
+   "t1": 189.6,
+   "text": "VIDEO: INSIDE EDITION"
+  },
+  {
+   "t0": 193.7,
+   "t1": 201.8,
+   "text": "VIDEO: VIRALHOG"
+  },
+  {
+   "t0": 202.0,
+   "t1": 210.70000000000002,
+   "text": "VIDEO: THE NEWS, PORTSMOUTH"
+  },
+  {
+   "t0": 225.6,
+   "t1": 233.5,
+   "text": "VIDEO: BV TIGER NEWS"
+  },
+  {
+   "t0": 233.7,
+   "t1": 239.5,
+   "text": "VIDEO: THE NEWS, PORTSMOUTH"
+  },
+  {
+   "t0": 239.7,
+   "t1": 244.6,
+   "text": "VIDEO: JUKIN MEDIA"
+  },
+  {
+   "t0": 244.79999999999998,
+   "t1": 253.1,
+   "text": "VIDEO: VIRALHOG"
+  },
+  {
+   "t0": 253.29999999999998,
+   "t1": 263.59999999999997,
+   "text": "VIDEO: INSIDE EDITION"
+  },
+  {
+   "t0": 263.8,
+   "t1": 268.9,
+   "text": "VIDEO: VIRALHOG"
+  },
+  {
+   "t0": 269.1,
+   "t1": 274.9,
+   "text": "VIDEO: INSIDE EDITION"
+  },
+  {
+   "t0": 275.1,
+   "t1": 280.7,
+   "text": "VIDEO: BV TIGER NEWS"
+  },
+  {
+   "t0": 289.5,
+   "t1": 296.09999999999997,
+   "text": "VIDEO: BV TIGER NEWS"
+  },
+  {
+   "t0": 296.3,
+   "t1": 303.59999999999997,
+   "text": "VIDEO: THE NEWS, PORTSMOUTH"
+  },
+  {
+   "t0": 303.8,
+   "t1": 307.59999999999997,
+   "text": "VIDEO: THE NEWS, PORTSMOUTH"
+  },
+  {
+   "t0": 307.8,
+   "t1": 310.9,
+   "text": "VIDEO: VIRALHOG"
+  },
+  {
+   "t0": 311.1,
+   "t1": 317.0,
+   "text": "VIDEO: INSIDE EDITION"
+  },
+  {
+   "t0": 317.20000000000005,
+   "t1": 322.2,
+   "text": "VIDEO: BV TIGER NEWS"
+  },
+  {
+   "t0": 322.40000000000003,
+   "t1": 332.09999999999997,
+   "text": "VIDEO: BV TIGER NEWS"
+  },
+  {
+   "t0": 359.40000000000003,
+   "t1": 366.0,
+   "text": "VIDEO: THE NEWS, PORTSMOUTH"
+  },
+  {
+   "t0": 366.20000000000005,
+   "t1": 372.9,
+   "text": "VIDEO: BV TIGER NEWS"
+  },
+  {
+   "t0": 379.03000000000003,
+   "t1": 384.9,
+   "text": "VIDEO: JUKIN MEDIA"
+  },
+  {
+   "t0": 385.1,
+   "t1": 390.9,
+   "text": "VIDEO: INSIDE EDITION"
+  },
+  {
+   "t0": 391.1,
+   "t1": 397.2,
+   "text": "VIDEO: VIRALHOG"
+  }
+ ],
+ "poll": {
+  "t": 391.0,
+  "question": "WHAT WOULD|YOU DO?",
+  "options": [
+   "FIGHT",
+   "WALK AWAY"
+  ]
+ },
+ "output": "out/norbuck_porta_potty_future.mp4"
+}

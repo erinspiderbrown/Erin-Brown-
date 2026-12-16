@@ -1,0 +1,19 @@
+# They Flipped My Porta Potty at a Cross Country Meet… With Me Inside
+
+Title (TikTok caption / YouTube): **They Flipped My Porta Potty at a Cross Country Meet… With Me Inside** (68 chars).
+
+## Build
+- Talking head `raw/take.mov` (4K, BT.709): crop + downscale to 1080x960, vignette only. Voice untouched (−13.2 LUFS, peak −3.5 dBFS). Tightened 6:40 → 6:19 (56 pauses).
+- Guest punchline `raw/interview.mov` (owner's clip, 634x580) joined at the end in the top slot, +3.8 dB to match his loudness. **Below 720p**: it's enlarged ~1.7x to fill the top half and looks soft. Flagged to the owner.
+- Captions: re-transcribed after tightening (word timing exact). Fixed Southlake, Neanderthal, Norbuck Park. Swears masked by future.py; the n-word masked as N****.
+- `python3 gfx.py && python3 make_plan.py && python3 ../../editor/future.py plan.json`.
+- Full-screen: only the 4K World XC hill (Bathurst) at "notorious, monstrous hill" and "mega hill". Everything else is bottom half.
+- Owner photos (Roosevelt XC, 960x720 / 720x960) go in the bottom half as-is; photo3 (540x960) is too small and isn't used.
+
+## Facts on screen
+- Norbuck Park: Dallas city park, established 1929, 100.9 acres (Dallas Parks); named for Northwest Highway + Buckner Blvd (Lake Highlands Advocate, single source).
+- Schools named are the ones he names (Southlake Carroll, DeSoto) plus his own school, Dallas Roosevelt.
+- No B-roll of the actual incident exists; porta-potty tip-over clips are other incidents (storm/wind), used illustratively.
+
+## Not posted yet
+Per the owner's relayed Dec 15 rule (unconfirmed in this chat): wait for his own cover before posting. 6:37 long, so it's a regular YouTube video, not a Short.
