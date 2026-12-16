@@ -24,3 +24,9 @@ Export: `exports/henner_georgia_tiktok_hq.mp4` (LFS, 154 MB, CRF 20 slow, SSIM 0
 - "Law firm in 2025 to investigate": UGA says the 2025 review was of concerns "largely unrelated" to Henner's departure.
 - "ADs said we won't disclose, quietly retire": that's his read; the reporting says athletes were told only that he retired, and a runner says an associate AD told her in 2025 "This will never go public."
 - UGA says he "resigned"; The Athletic says "retired". Henner has not been charged with anything.
+
+## Posted (Dec 16, 2026), cover = owner's USC headshot
+- TikTok: delivered (vidIQ post cd6a835d…; no URL returned yet)
+- YouTube (public, 3:02 so not a Short): https://www.youtube.com/watch?v=kmTM2Tv0Cgo
+- Instagram trial reel (SS_PERFORMANCE, 3.8 Mbps copy for the 100 MB cap): https://www.instagram.com/reel/DhBwsPaPpJp/
+- Facebook Page reel: video id 2171435360164200. Note: another chat posted a different Henner reel to the Page at 22:49 (links youtu.be/bmPJzQ8QIBo).
