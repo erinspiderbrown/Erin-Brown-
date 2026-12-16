@@ -23,3 +23,9 @@ Full-screen moments are the Seedance 2 shots (tl.py `FULL`, each ≤6 s), plus t
 ## Footage notes
 - The MJ race footage is Atlanta 1996 (43.49); the 43.18 numbers are Seville 1999 (no Seville footage available). The credit says Atlanta 1996.
 - Eugene 2026 men's/women's finals and Tokyo 2025 women's final are 720p, bottom half only, not upscaled.
+
+## Posted (Dec 16, 2026, with the owner's cover B: exports/thumbnails/400m_body_thumb_b.jpg; YouTube 16:9: 400m_body_thumb_16x9.jpg)
+- TikTok (Erin Spider Brown, public): delivered via vidIQ (publication 62dd66ab); link not returned by the API
+- YouTube (PRIVATE; owner to switch to Members): https://www.youtube.com/watch?v=ItCh_62SQx4
+- Instagram trial reel (SS_PERFORMANCE; 95.8 MB copy, vidIQ's Instagram cap is 100 MB): https://www.instagram.com/reel/DhBdgd8BVUL/
+- Facebook Page reel: video id 1604779181458310
