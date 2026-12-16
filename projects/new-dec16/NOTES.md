@@ -20,3 +20,9 @@ Per the owner's relayed Dec 15 rule (unconfirmed in this chat): wait for his own
 
 ## Export
 - `exports/norbuck_porta_potty_tiktok_hq.mp4` (LFS, 400 MB, CRF 20, SSIM 0.984 vs master, −13.3 LUFS, 6:37).
+
+## Posted (Dec 16, 2026), with the owner's own cover ("PORTA POTTY FIGHT")
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7719905040751774989
+- YouTube (regular video, 6:37, uploaded **private** pending the members-only decision): https://www.youtube.com/watch?v=wXSn5Vkc8pI
+- Facebook Page reel: video id 4645907482287621
+- Instagram trial reel (SS_PERFORMANCE): ~100 MB copy (1.75 Mbps two-pass) because vidIQ caps Instagram at 100 MB
