@@ -2,7 +2,7 @@
 
 **Title (YouTube Shorts):** Puripol Ran 9.90 in September. 80 Days Later: 10.36
 
-**Cover:** waiting for the owner's own cover. He asked on Dec 15 (relayed from the "TikTok editing" chat) to make covers himself before anything is posted.
+**Cover:** the owner's own ("THIS IS SO BAD", Danish by the 10.36 scoreboard): `exports/thumbnails/puripol_boonson_thumb_916_owner.jpg`. Upload copy: `exports/puripol_boonson_tiktok_social.mp4`.
 
 **Export:** `exports/puripol_boonson_tiktok_hq.mp4` (1080×1920, 30 fps, CRF 16).
 
@@ -34,5 +34,9 @@
 - No footage of the AUG race beyond the owner's 6 s clip, and none of the 2026 Asian Games finals. Wanted list: `broll/footage_wanted.md`.
 
 ## Posts
-- Not posted yet: waiting for the owner's cover.
+- YouTube Short (public): https://www.youtube.com/watch?v=fvGQZyglOAM
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7719720402410392846
+- Instagram trial reel: https://www.instagram.com/reel/Dg_gxeRBYbW/
+- Facebook Page reel: https://www.facebook.com/reel/1026176863883440/
+- Dropbox: `/TikTok Exports/puripol_boonson_tiktok_social.mp4`
 - Dropbox: `/TikTok Exports/puripol_boonson_tiktok_hq.mp4` (hash checked).
