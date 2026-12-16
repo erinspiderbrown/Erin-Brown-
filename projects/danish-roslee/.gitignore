@@ -5,3 +5,5 @@ out/
 broll/video/
 broll/photos/
 broll/photos_raw/
+broll/dm_*/
+broll/commons_*/
