@@ -17,3 +17,6 @@ Title (TikTok caption / YouTube): **They Flipped My Porta Potty at a Cross Count
 
 ## Not posted yet
 Per the owner's relayed Dec 15 rule (unconfirmed in this chat): wait for his own cover before posting. 6:37 long, so it's a regular YouTube video, not a Short.
+
+## Export
+- `exports/norbuck_porta_potty_tiktok_hq.mp4` (LFS, 400 MB, CRF 20, SSIM 0.984 vs master, −13.3 LUFS, 6:37).
