@@ -4,12 +4,12 @@ Seedance clips. 720p footage is not used up here (bottom half only). The full-sc
 usage: python3 build_top.py"""
 import subprocess, os
 from tl import T, at, st, en, DUR, K, FULL
-X8, HS = 'broll/dm_x8ngul1.mp4', 'broll/dm_x2jz9aj.mp4'   # Budapest 2023 men's 400 final; Armory HS 400 (TUXBOARD mark top-right -> left crops)
+X8, HS = 'broll/dm_x8ngul1.mp4', 'broll/dm_x2jz9aj.mp4'   # Budapest 2023 men's 400 final; Armory HS 400: only 0:56-1:20 used (no LiveLeak mark or FLO bar there); left crops miss the TUXBOARD mark
 D3 = lambda n: '3d/out/' + n + '.mp4'
 fe = lambda i: FULL[i][1]
 SEG = [
     (0.0, X8, 18.0, ('land', .5)),
-    (T('1c') - .1, HS, 112.0, ('raw', .05, 0)),
+    (T('1c') - .1, HS, 56.0, ('raw', .05, 1)),
     (at('inside', 17) - .2, K('s5_heartlungs'), 1.4, ('seed', 520)),
     (at('research', 21) - .3, X8, 4.0, ('land', .5)),
     (fe(2), X8, 1.0, ('land', .5)),
@@ -19,7 +19,8 @@ SEG = [
     (st('energy'), D3('energy'), 0, ('3d',)),
     (st('vitals'), D3('vitals'), 0, ('3d',)),
     (en('vitals'), X8, 12.0, ('land', .5)),
-    (T('4b') - .1, HS, 122.0, ('raw', .05, 0)),
+    (T('4b') - .1, K('s8_collapse'), 0.6, ('seed', 560)),
+    (T('4b') + 5.2, X8, 9.0, ('land', .5)),
     (st('ph'), D3('ph'), 0, ('3d',)),
     (en('ph'), X8, 17.0, ('land', .5)),
     (at('bear', 120) - .3, K('test1_bear_hook'), 2.6, ('seed', 420)),
@@ -28,10 +29,10 @@ SEG = [
     (en('wvn'), X8, 20.0, ('land', .5)),
     (T('5f') - .1, K('s5_heartlungs'), 3.5, ('seed', 520)),
     (T('5f') + 2.4, X8, 14.0, ('land', .5)),
-    (T('6a') - .1, HS, 66.0, ('raw', .1, 0)),
+    (T('6a') - .1, HS, 76.0, ('raw', .05, 1)),
     (T('6b') - .1, K('test2_muscle_fuel'), .3, ('seed', 480)),
     (T('6b') + 5.6, X8, 22.0, ('land', .5)),
-    (T('6c') - .1, HS, 128.0, ('raw', .05, 0)),
+    (T('6c') - .1, HS, 68.0, ('raw', .05, 1)),
     (fe(8), X8, 25.0, ('land', .5)),
     (T('7a') - .1, X8, 2.0, ('land', .5)),
     (st('fatigue'), D3('fatigue'), 0, ('3d',)),
@@ -41,7 +42,7 @@ SEG = [
     (en('recovery'), X8, 24.0, ('land', .5)),
     (st('quote'), D3('quote'), 0, ('3d',)),
     (en('quote'), X8, 20.0, ('land', .5)),
-    (fe(12), HS, 64.0, ('raw', .1, 0)),
+    (fe(12), HS, 64.0, ('raw', .05, 1)),
     (T('9d') - .1, X8, 0.0, ('land', .5)),
 ]
 

@@ -8,7 +8,7 @@ M, WN, TK = B + 'dm_xawvrxu.mp4', B + 'dm_xawvry6.mp4', B + 'dm_x9qs5sg.mp4'    
 KB, AT, HL = B + 'vid_400m_final_tokyo2025_kebinatshipi.mp4', B + 'vid_mj_400m_atlanta1996_final_4349.mp4', B + 'dm_x93odvc.mp4'
 X8, HS, WV = B + 'dm_x8ngul1.mp4', B + 'dm_x2jz9aj.mp4', B + 'img_vanniekerk_brussels2015_vertical.jpg'
 CR = [110, 50, 1060, 670]   # Ceylon uploads: logo (top-right) and start-list panel (left) cropped off
-CROP = {M: CR, WN: CR, TK: CR, KB: [0, 120, 1280, 600], HL: [0, 0, 1280, 720], HS: [0, 0, 1650, 1080]}
+CROP = {M: CR, WN: CR, TK: CR, KB: [0, 120, 1280, 600], HL: [0, 0, 1280, 720], HS: [0, 60, 1440, 1020]}
 def sh(t, src, ss=0, trans='cut', **k):
     d = F(t=t, src=src, ss=ss, trans=trans, **k)
     if src in CROP and 'crop' not in k and not k.get('full'): d['crop'] = CROP[src]
@@ -52,7 +52,7 @@ S = [
     sh(T('6c') - .1, M, 264.0, 'pixel'),
     sh(198.6, WN, 214.0),
     sh(fe(8), WN, 232.0, 'holo'),
-    sh(T('7a') - .1, TK, 140.0, 'scan'),
+    sh(T('7a') - .1, TK, 150.0, 'scan'),
     sh(T('7b') - .1, TK, 196.0, 'pixel'),
     sh(219.4, M, 196.0),
     sh(T('7c') - .1, KB, 84.0, 'holo'),
