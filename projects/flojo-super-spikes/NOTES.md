@@ -27,3 +27,9 @@
 - "Men's hundred record fell 'bout a dozen times since den" is AP's count (2024).
 - Gabby Thomas (AP, 2024): "With the technology and the way our competitors are running? Absolutely." The VO paraphrases it.
 - Gwen Torrence (2022): "The fact that it was zero wind reading is questionable, but you can't erase history." Al Joyner (AP, 2024): breaking her records "would be like losing a best friend".
+
+## Posted (Dec 16, 2026, with the owner's own cover: exports/thumbnails/flojo_super_spikes_thumb_owner.png)
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7719701089771080973
+- YouTube (private, owner to switch to Members; 16:9 thumbnail pending from owner): https://www.youtube.com/watch?v=j0dZcKlmWig
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/Dg_X_QRBw-y/
+- Facebook Page reel: video id 2690657894727727
