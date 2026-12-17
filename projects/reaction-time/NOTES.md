@@ -15,3 +15,8 @@
 - "A small study on Finnish sprinters back around 1990" is how the 0.100 line's origin is usually described; sources disagree on the group size, so no number is given.
 - Lyles's "reaction time don't win races" is paraphrased from post-race reports.
 - The verdict (keep the line, drop one-and-done in finals) is the script's suggestion for him.
+
+## Delivery
+- Export: exports/reaction_time_tiktok_hq.mp4 (LFS, 305 MB, SSIM 0.993 vs master, −14.1 LUFS).
+- Dropbox: /TikTok Exports/reaction_time_tiktok_hq.mp4 (content_hash matches the local file).
+- Waiting for the owner's cover before posting (TikTok with #5minuteplus, YouTube private → Members, Instagram trial reel, Facebook).
