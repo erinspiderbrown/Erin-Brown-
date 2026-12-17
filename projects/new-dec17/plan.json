@@ -1,7 +1,7 @@
 {
- "face": "work/face_tight.mov",
- "words": "work/words_final.json",
- "duration": 97.9,
+ "face": "work/face_ins.mov",
+ "words": "work/words_ins.json",
+ "duration": 109.65,
  "emph": [
   "lex",
   "young",
@@ -85,20 +85,30 @@
   },
   {
    "t": 32.0,
-   "src": "gfx/ev1.mp4",
-   "trans": "pixel",
-   "nograde": true
+   "src": "safe/photo5_c.jpg",
+   "trans": "pixel"
+  },
+  {
+   "t": 35.4,
+   "src": "safe/photo10_c.jpg",
+   "trans": "cut"
   },
   {
    "t": 39.0,
    "src": "gfx/uga.mp4",
-   "trans": "cut",
+   "trans": "scan",
    "nograde": true
   },
   {
-   "t": 45.0,
+   "t": 43.83,
+   "src": "gfx/article.mp4",
+   "trans": "holo",
+   "nograde": true
+  },
+  {
+   "t": 56.733000000000004,
    "src": "raw/photo2.png",
-   "trans": "scan",
+   "trans": "pixel",
    "crop": [
     0,
     250,
@@ -107,15 +117,15 @@
    ]
   },
   {
-   "t": 47.6,
+   "t": 59.333,
    "src": "gfx/connor.mp4",
-   "trans": "holo",
+   "trans": "cut",
    "nograde": true
   },
   {
-   "t": 56.4,
+   "t": 68.133,
    "src": "../new-dec16b/br/dm_ncaa_xc_preview_mw.mp4",
-   "trans": "pixel",
+   "trans": "scan",
    "crop": [
     0,
     150,
@@ -125,21 +135,21 @@
    "ss": 35.0
   },
   {
-   "t": 61.6,
+   "t": 73.333,
    "src": "../new-dec16b/br/dm_worldxc2023_women_senior.mp4",
-   "trans": "cut",
+   "trans": "holo",
    "ss": 20.0
   },
   {
-   "t": 65.8,
+   "t": 77.533,
    "src": "../new-dec16b/br/dm_social_media_scroll.mp4",
-   "trans": "scan",
+   "trans": "pixel",
    "ss": 6.0
   },
   {
-   "t": 69.6,
+   "t": 81.333,
    "src": "../new-dec16b/br/dm_instagram_logo_deccan.mp4",
-   "trans": "holo",
+   "trans": "cut",
    "crop": [
     0,
     0,
@@ -149,36 +159,44 @@
    "ss": 41.0
   },
   {
-   "t": 73.6,
+   "t": 85.333,
    "src": "../new-dec16b/br/dm_instagram_logo_veuer.mp4",
-   "trans": "pixel",
+   "trans": "scan",
    "ss": 14.0
   },
   {
-   "t": 76.4,
-   "src": "gfx/ev2.mp4",
-   "trans": "cut",
-   "nograde": true
-  },
-  {
-   "t": 82.9,
-   "src": "gfx/ev3.mp4",
-   "trans": "scan",
-   "nograde": true
-  },
-  {
-   "t": 87.9,
-   "src": "../new-dec16b/raw/photo1.jpg",
+   "t": 88.13300000000001,
+   "src": "safe/photo6_c.jpg",
    "trans": "holo"
   },
   {
-   "t": 90.7,
+   "t": 91.333,
+   "src": "safe/photo9_c.jpg",
+   "trans": "pixel"
+  },
+  {
+   "t": 94.63300000000001,
+   "src": "safe/photo7_c.jpg",
+   "trans": "cut"
+  },
+  {
+   "t": 97.13300000000001,
+   "src": "safe/photo8_c.jpg",
+   "trans": "scan"
+  },
+  {
+   "t": 99.63300000000001,
+   "src": "safe/photo4_c.jpg",
+   "trans": "holo"
+  },
+  {
+   "t": 102.433,
    "src": "../new-dec16b/br/dm_worldxc2023_men_senior.mp4",
    "trans": "pixel",
    "ss": 22.0
   },
   {
-   "t": 93.0,
+   "t": 104.733,
    "src": "raw/photo3.jpg",
    "trans": "cut"
   }
@@ -222,43 +240,73 @@
    "text": "VIDEO: VEUER"
   },
   {
-   "t0": 56.5,
-   "t1": 61.5,
+   "t0": 32.1,
+   "t1": 35.3,
+   "text": "SCREENSHOT · PHOTOS BLURRED"
+  },
+  {
+   "t0": 35.5,
+   "t1": 38.9,
+   "text": "SCREENSHOT · PHOTOS BLURRED"
+  },
+  {
+   "t0": 68.23299999999999,
+   "t1": 73.233,
    "text": "VIDEO: MOUNTAIN WEST NETWORK"
   },
   {
-   "t0": 61.7,
-   "t1": 65.7,
+   "t0": 73.43299999999999,
+   "t1": 77.433,
    "text": "VIDEO: WESTERN ADVOCATE / ACM"
   },
   {
-   "t0": 65.89999999999999,
-   "t1": 69.5,
+   "t0": 77.633,
+   "t1": 81.233,
    "text": "VIDEO: MMEMUSIC"
   },
   {
-   "t0": 69.69999999999999,
-   "t1": 73.5,
+   "t0": 81.43299999999999,
+   "t1": 85.233,
    "text": "VIDEO: DECCAN HERALD / IANS"
   },
   {
-   "t0": 73.69999999999999,
-   "t1": 76.30000000000001,
+   "t0": 85.43299999999999,
+   "t1": 88.03300000000002,
    "text": "VIDEO: VEUER"
   },
   {
-   "t0": 88.0,
-   "t1": 90.60000000000001,
-   "text": "PHOTO: USC ATHLETICS"
+   "t0": 88.233,
+   "t1": 91.233,
+   "text": "SCREENSHOT · PHOTOS BLURRED"
   },
   {
-   "t0": 90.8,
-   "t1": 92.9,
+   "t0": 91.43299999999999,
+   "t1": 94.53300000000002,
+   "text": "SCREENSHOT · PHOTOS BLURRED"
+  },
+  {
+   "t0": 94.733,
+   "t1": 97.03300000000002,
+   "text": "SCREENSHOT · PHOTOS BLURRED"
+  },
+  {
+   "t0": 97.233,
+   "t1": 99.53300000000002,
+   "text": "SCREENSHOT · PHOTOS BLURRED"
+  },
+  {
+   "t0": 99.733,
+   "t1": 102.33300000000001,
+   "text": "SCREENSHOT · PHOTOS BLURRED"
+  },
+  {
+   "t0": 102.533,
+   "t1": 104.63300000000001,
    "text": "VIDEO: WESTERN ADVOCATE / ACM"
   }
  ],
  "poll": {
-  "t": 93.2,
+  "t": 104.933,
   "question": "WAS CONNOR|WRONG?",
   "options": [
    "YES",
