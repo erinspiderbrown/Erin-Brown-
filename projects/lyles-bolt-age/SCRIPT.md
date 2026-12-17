@@ -32,7 +32,7 @@ Draft for the owner to read before any voice is generated. Facts are in research
 | 9c | Usain at twenty-seven was hurt most of da year. No Olympic or world medal at all. | FULL age card "27": Bolt 2014 injured |
 | 10a | Twenty-eight. Tokyo. Noah won da world two hundred again, his fourth in a row. Dat tied Usain. Four and four. | SPLIT: Tokyo 2025 200 (1080p) + FULL "4 = 4 world 200 titles" |
 | 10b | And from twenty-seven to twenty-nine, dey dead even. Six medals each. So dis late in dey careers, Noah been right dere wit' him. | FULL bars: medals age 27–29 · 6 / 6 |
-| 11a | But twenty-nine is where it split again. Usain at twenty-nine went to Rio and won all three. Hundred, two hundred, relay. Three Olympics in a row. | FULL Rio photos (3500×2333 cropped / vertical) |
+| 11a | But twenty-nine is where it split again. Usain at twenty-nine went to Rio and won all three. Hundred and two hundred gold, three Olympics in a row. | FULL Rio photos (3500×2333 cropped / vertical) |
 | 11b | Noah at twenty-nine ran nine seventy-nine to win da US title. Tied his best ever. Two days later he pulled up in da two hundred wit' his hamstring, and his season was over. | FULL data 9.79 = PB → "DNF · HAMSTRING" |
 | 11c | And dat's crazy, 'cause Usain ended da same way. At thirty he got bronze in London, den his hamstring went in da relay. Dat was his last race. | SPLIT: London 2017 (720p) → FULL |
 | 12a | So line it all up. By twenty-nine, Usain had twenty-one Olympic and world medals. Nineteen of 'em gold. Noah got thirteen. Nine gold. | FULL bars: medals by 29 · 21 vs 13 |
