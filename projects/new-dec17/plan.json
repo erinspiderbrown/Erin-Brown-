@@ -1,0 +1,269 @@
+{
+ "face": "work/face_tight.mov",
+ "words": "work/words_final.json",
+ "duration": 97.9,
+ "emph": [
+  "lex",
+  "young",
+  "connor",
+  "burns",
+  "georgia",
+  "times",
+  "minors",
+  "recruiting",
+  "13",
+  "12",
+  "15",
+  "2008",
+  "dancers",
+  "defend",
+  "crazy",
+  "cte"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "raw/photo2.png",
+   "trans": "cut",
+   "full": true,
+   "crop": [
+    0,
+    250,
+    1206,
+    2144
+   ]
+  },
+  {
+   "t": 2.6,
+   "src": "gfx/record.mp4",
+   "trans": "holo",
+   "nograde": true
+  },
+  {
+   "t": 8.9,
+   "src": "raw/photo3.jpg",
+   "trans": "pixel"
+  },
+  {
+   "t": 11.6,
+   "src": "../new-dec16b/br/dm_social_media_scroll.mp4",
+   "trans": "cut",
+   "ss": 2.0
+  },
+  {
+   "t": 12.2,
+   "src": "gfx/article.mp4",
+   "trans": "scan",
+   "nograde": true
+  },
+  {
+   "t": 18.1,
+   "src": "gfx/henner.mp4",
+   "trans": "holo",
+   "nograde": true
+  },
+  {
+   "t": 22.1,
+   "src": "../new-dec16b/raw/photo3.jpg",
+   "trans": "pixel"
+  },
+  {
+   "t": 24.4,
+   "src": "../new-dec16b/br/wc_paris1500_final_06.jpg",
+   "trans": "cut"
+  },
+  {
+   "t": 26.4,
+   "src": "../new-dec16b/raw/photo1.jpg",
+   "trans": "scan"
+  },
+  {
+   "t": 28.4,
+   "src": "../new-dec16b/br/dm_instagram_logo_veuer.mp4",
+   "trans": "holo",
+   "ss": 4.0
+  },
+  {
+   "t": 32.0,
+   "src": "gfx/ev1.mp4",
+   "trans": "pixel",
+   "nograde": true
+  },
+  {
+   "t": 39.0,
+   "src": "gfx/uga.mp4",
+   "trans": "cut",
+   "nograde": true
+  },
+  {
+   "t": 45.0,
+   "src": "raw/photo2.png",
+   "trans": "scan",
+   "crop": [
+    0,
+    250,
+    1206,
+    1800
+   ]
+  },
+  {
+   "t": 47.6,
+   "src": "gfx/connor.mp4",
+   "trans": "holo",
+   "nograde": true
+  },
+  {
+   "t": 56.4,
+   "src": "../new-dec16b/br/dm_ncaa_xc_preview_mw.mp4",
+   "trans": "pixel",
+   "crop": [
+    0,
+    150,
+    1920,
+    790
+   ],
+   "ss": 35.0
+  },
+  {
+   "t": 61.6,
+   "src": "../new-dec16b/br/dm_worldxc2023_women_senior.mp4",
+   "trans": "cut",
+   "ss": 20.0
+  },
+  {
+   "t": 65.8,
+   "src": "../new-dec16b/br/dm_social_media_scroll.mp4",
+   "trans": "scan",
+   "ss": 6.0
+  },
+  {
+   "t": 69.6,
+   "src": "../new-dec16b/br/dm_instagram_logo_deccan.mp4",
+   "trans": "holo",
+   "crop": [
+    0,
+    0,
+    1920,
+    830
+   ],
+   "ss": 41.0
+  },
+  {
+   "t": 73.6,
+   "src": "../new-dec16b/br/dm_instagram_logo_veuer.mp4",
+   "trans": "pixel",
+   "ss": 14.0
+  },
+  {
+   "t": 76.4,
+   "src": "gfx/ev2.mp4",
+   "trans": "cut",
+   "nograde": true
+  },
+  {
+   "t": 82.9,
+   "src": "gfx/ev3.mp4",
+   "trans": "scan",
+   "nograde": true
+  },
+  {
+   "t": 87.9,
+   "src": "../new-dec16b/raw/photo1.jpg",
+   "trans": "holo"
+  },
+  {
+   "t": 90.7,
+   "src": "../new-dec16b/br/dm_worldxc2023_men_senior.mp4",
+   "trans": "pixel",
+   "ss": 22.0
+  },
+  {
+   "t": 93.0,
+   "src": "raw/photo3.jpg",
+   "trans": "cut"
+  }
+ ],
+ "top_over": [],
+ "stats": [
+  {
+   "t": 22.3,
+   "dur": 2.0,
+   "value": "JUNE 2021",
+   "label": "HOBBS KESSLER TURNS PRO",
+   "sub": "SIGNED WITH ADIDAS AS A HIGH SCHOOL SENIOR"
+  },
+  {
+   "t": 24.5,
+   "dur": 1.8,
+   "value": "3:29.45",
+   "label": "HOBBS KESSLER · 1500M PB",
+   "sub": "5TH · PARIS 2024 OLYMPIC FINAL"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 11.7,
+   "t1": 12.1,
+   "text": "VIDEO: MMEMUSIC"
+  },
+  {
+   "t0": 24.5,
+   "t1": 26.299999999999997,
+   "text": "PHOTO: DAIEUXETDAILLEURS / WIKIMEDIA (CC BY 4.0)"
+  },
+  {
+   "t0": 26.5,
+   "t1": 28.299999999999997,
+   "text": "PHOTO: USC ATHLETICS"
+  },
+  {
+   "t0": 28.5,
+   "t1": 31.9,
+   "text": "VIDEO: VEUER"
+  },
+  {
+   "t0": 56.5,
+   "t1": 61.5,
+   "text": "VIDEO: MOUNTAIN WEST NETWORK"
+  },
+  {
+   "t0": 61.7,
+   "t1": 65.7,
+   "text": "VIDEO: WESTERN ADVOCATE / ACM"
+  },
+  {
+   "t0": 65.89999999999999,
+   "t1": 69.5,
+   "text": "VIDEO: MMEMUSIC"
+  },
+  {
+   "t0": 69.69999999999999,
+   "t1": 73.5,
+   "text": "VIDEO: DECCAN HERALD / IANS"
+  },
+  {
+   "t0": 73.69999999999999,
+   "t1": 76.30000000000001,
+   "text": "VIDEO: VEUER"
+  },
+  {
+   "t0": 88.0,
+   "t1": 90.60000000000001,
+   "text": "PHOTO: USC ATHLETICS"
+  },
+  {
+   "t0": 90.8,
+   "t1": 92.9,
+   "text": "VIDEO: WESTERN ADVOCATE / ACM"
+  }
+ ],
+ "poll": {
+  "t": 93.2,
+  "question": "WAS CONNOR|WRONG?",
+  "options": [
+   "YES",
+   "NO"
+  ]
+ },
+ "output": "out/burns_henner_future.mp4"
+}
