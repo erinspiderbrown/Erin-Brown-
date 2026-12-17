@@ -1,0 +1,8 @@
+work/
+out/
+3d/out/
+broll/*.mp4
+clips/*.mp4
+vo_c/raw/
+*.mp3
+!music/*.mp3
