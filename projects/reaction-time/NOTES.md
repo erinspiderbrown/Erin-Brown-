@@ -19,4 +19,8 @@
 ## Delivery
 - Export: exports/reaction_time_tiktok_hq.mp4 (LFS, 305 MB, SSIM 0.993 vs master, −14.1 LUFS).
 - Dropbox: /TikTok Exports/reaction_time_tiktok_hq.mp4 (content_hash matches the local file).
-- Waiting for the owner's cover before posting (TikTok with #5minuteplus, YouTube private → Members, Instagram trial reel, Facebook).
+- Cover: the owner picked A ("CAN YOU BEAT / 0.1 SECONDS?", exports/thumbnails/reaction_time_thumb_a.jpg); upload copy built with editor/social_cover.sh.
+- Owner, Dec 17, 2026: "post everywhere except YouTube and Instagram".
+  - TikTok "Erin Spider Brown": public, comments on, vidIQ post cbeab942-fe17-43e6-8a3a-6a93bf8f97a5.
+  - Facebook Page E.Diamondz: reel video id 2041055023239669 (published).
+  - Not posted to YouTube or Instagram, per the owner.
