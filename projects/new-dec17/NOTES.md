@@ -30,3 +30,10 @@
 - He paraphrases Connor as "college coach DMing teenage boys…". Connor actually wrote "college coach **recruits high school athletes**…". The card shows the real comment.
 - "13, 12 and 15 year old boys": the screenshots confirm a "13 yo" post and a "Born in 2008" account (17–18 in 2026). The 12 and 15 ages aren't in the screenshots, so there's no graphic for them.
 - "deteriorating from CTE" is his joke/opinion. It isn't put on screen.
+
+## Posted (Dec 17, 2026, v2 with the wordless cover)
+- Cover: `cover/make_cover.py` → `exports/thumbnails/burns_henner_thumb(_3x4).jpg`. No words: Connor (owner's Oregon photo) mid-shrug under an Instagram DM icon with an unread dot, plus Henner (USC Athletics) in a red-ring inset.
+- TikTok (Erin Spider Brown, public): delivered (no URL returned).
+- YouTube Short (public): https://www.youtube.com/watch?v=RmxwdEPw1Wk
+- Instagram trial reel (SS_PERFORMANCE, 3.8 Mbps copy, 53 MB): https://www.instagram.com/reel/DhEX26qoHpk/
+- Facebook Page E.Diamondz: video id 1159968823432148
