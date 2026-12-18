@@ -33,6 +33,6 @@ Source: owner's talking head + screenshots (Dropbox, Dec 17, 2026). FUTURE style
 
 ## Posts (Dec 18, 2026)
 - TikTok: delivered via vidIQ (status completed; link not returned yet).
-- YouTube Short: submitted via vidIQ (post 9f8e3c1d-edc6-476b-80b5-05c149c6a3b3), still processing.
+- YouTube Short (public): https://www.youtube.com/watch?v=2gz5Nz8xVz8
 - Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/DhEo_PSM2cr/
 - Facebook Page reel: https://www.facebook.com/reel/1486567256164999/
