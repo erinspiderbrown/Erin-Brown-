@@ -1,6 +1,8 @@
 # Patrick Henner (Dec 2026)
 
-**Title:** He Coached Olympians… Then Quietly Left UGA. Now the Truth Is Out
+**Title:** He Coached Olympians… Then Quietly Left UGA. Now the Allegations Are Out
+
+**Cover:** the owner's own ("THIS IS BAD"): `exports/thumbnails/patrick_henner_thumb_916_owner.jpg`. Upload copy `exports/patrick_henner_tiktok_social.mp4`; Instagram/Facebook copy `exports/patrick_henner_tiktok_ig.mp4` (93 MB, Instagram's limit is 100 MB).
 
 Source: owner's talking head + screenshots (Dropbox, Dec 17, 2026). FUTURE style, 2:09.
 
@@ -28,4 +30,9 @@ Source: owner's talking head + screenshots (Dropbox, Dec 17, 2026). FUTURE style
 
 ## Delivery
 - exports/patrick_henner_tiktok_hq.mp4 (2:09, 1080x1920, CRF 16, -14.1 LUFS, SSIM 0.991); Dropbox /TikTok Exports/ (hash verified, Dec 18, 2026).
-- Posting on hold until the owner sends his cover.
+
+## Posts (Dec 18, 2026)
+- TikTok: delivered via vidIQ (status completed; link not returned yet).
+- YouTube Short: submitted via vidIQ (post 9f8e3c1d-edc6-476b-80b5-05c149c6a3b3), still processing.
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/DhEo_PSM2cr/
+- Facebook Page reel: https://www.facebook.com/reel/1486567256164999/
