@@ -122,7 +122,7 @@
   {
    "t": 8.57,
    "src": "broll/dm_x8pklt6.mp4",
-   "ss": 13.8,
+   "ss": 17.0,
    "trans": "scan"
   },
   {
@@ -485,7 +485,7 @@
   {
    "t": 228.72,
    "src": "broll/dm_x83499h.mp4",
-   "ss": 27.0,
+   "ss": 25.0,
    "trans": "scan"
   },
   {
@@ -568,7 +568,13 @@
    "t": 283.05,
    "src": "broll/dm_x8pklt6.mp4",
    "ss": 96.0,
-   "trans": "pixel"
+   "trans": "pixel",
+   "crop": [
+    0,
+    0,
+    1700,
+    920
+   ]
   },
   {
    "t": 286.21,
@@ -660,7 +666,7 @@
   {
    "t": 303.17,
    "src": "broll/dm_xs7uou.mp4",
-   "ss": 130.0,
+   "ss": 131.8,
    "trans": "holo"
   },
   {
@@ -771,7 +777,7 @@
   {
    "t0": 127.32,
    "t1": 129.74,
-   "text": "VIDEO: AFRICANEWS IN ENGLISH + PHOTO: ONLYONESTEF / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+   "text": "PHOTO: ONLYONESTEF / WIKIMEDIA \u00b7 CC BY-SA 4.0"
   },
   {
    "t0": 129.74,
@@ -786,7 +792,7 @@
   {
    "t0": 134.58,
    "t1": 138.8,
-   "text": "VIDEO: EURONEWS AUF DEUTSCH + PHOTO: SAM WENNERLUND / WIKIMEDIA \u00b7 CC BY 2.0"
+   "text": "PHOTO: SAM WENNERLUND / WIKIMEDIA \u00b7 CC BY 2.0"
   },
   {
    "t0": 138.8,
@@ -851,7 +857,7 @@
   {
    "t0": 286.21,
    "t1": 292.26,
-   "text": "VIDEO: BUZZVID + PHOTO: CITIZEN59 / WIKIMEDIA \u00b7 CC BY 3.0"
+   "text": "PHOTO: CITIZEN59 / WIKIMEDIA \u00b7 CC BY 3.0"
   },
   {
    "t0": 292.26,

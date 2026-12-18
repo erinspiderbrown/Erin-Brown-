@@ -31,6 +31,7 @@ credits = []
 for k, s in enumerate(S):
     t1 = S[k + 1]['t'] if k + 1 < len(S) else DUR
     txt = ' + '.join(dict.fromkeys(x for x in (cred(TOP.get(s['t'])), cred(s['src'])) if x)).replace(' + VIDEO: ', ' · ')
+    if len(txt) > 54: txt = cred(s['src']) or txt   # too long for one line: keep the bottom source (photo licence credit)
     if not txt: continue
     if credits and credits[-1]['text'] == txt and abs(credits[-1]['t1'] - s['t']) < .01: credits[-1]['t1'] = round(t1, 2)
     else: credits.append(dict(t0=s['t'], t1=round(t1, 2), text=txt))

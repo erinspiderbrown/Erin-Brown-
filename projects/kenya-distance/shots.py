@@ -17,7 +17,7 @@ SH = [
     ('F', a('altitude', '1a'), p('iten_keiyo_escarpment_v'), (.5, .5)),
     ('F', a('genes', '1a'), p('kipchoge_berlin'), (.5, .35)),
     ('F', a('school', '1a'), p('school_walk_rain_v'), (.5, .5)),
-    ('S', a('So', '1a', 6), (IT, 10.0, .5), (IS, 13.8, {})),                 # Iten group run / Iten marathon pack
+    ('S', a('So', '1a', 6), (IT, 13.5, .5), (IS, 17.0, {})),                 # Iten group run / Iten marathon pack
     ('S', T('1b') - .1, (KB, 24.8, .5), (IT, 85.0, {})),
     ('F', a('marathon', '1b'), p('kenyan_marathoner_dublin_v'), (.5, .4)),
     ('F', a('These', '1b'), p('sawe_berlin2025_v'), (.5, .35)),
@@ -33,7 +33,7 @@ SH = [
     ('F', a('super', '4a'), p('riftvalley_sentinel2'), (.5, .5)),
     ('F', st('blood'), D3('blood'), None),
     ('F', st('altitude'), D3('altitude'), None),
-    ('S', en('altitude'), (RS, 22.0, .45), (IS, 20.7, {})),                 # Rio steeple Kenyan / Iten pack
+    ('S', en('altitude'), (RS, 3.0, .45), (IS, 20.7, {})),                 # Rio steeple Kenyan / Iten pack
     ('F', a('Scientists', '5a'), p('kipchoge_ineos159'), (.3, .5)),
     ('F', T('5b') - .1, p('kipyegon_budapest2023_5000b'), (.25, .5)),
     ('S', a('teenagers', '5b'), (IT, 20.0, .5), (p('school_girls_race_machakos'), 0, {'focus': [.5, .5]})),
@@ -57,7 +57,7 @@ SH = [
     ('F', a('stayed', '8a', pre=.4), p('iten_stpatricks_honorwall'), (.5, .5)),
     ('F', st('colm'), D3('colm'), None),
     ('F', en('colm'), p('cheptegei_budapest2023_10000'), (.5, .45)),
-    ('S', a('Morocco', '9a'), (EB, 13.6, .5), (EB, 27.0, {})),              # El Bakkali Tokyo
+    ('S', a('Morocco', '9a'), (EB, 16.0, .5), (EB, 25.0, {})),              # El Bakkali Tokyo
     ('F', a("Uganda's", '9a'), p('cheptegei_goldcoast2018'), (.5, .35)),
     ('F', st('london'), D3('london'), None),
     ('F', st('kiptum'), D3('kiptum'), None),
@@ -66,8 +66,8 @@ SH = [
     ('F', en('women'), p('kipyegon_paris2024_1500win'), (.5, .5)),
     ('F', st('doping'), D3('doping'), None),
     ('F', en('doping'), p('chepngetich_chicago2021'), (.5, .35)),
-    ('S', a('So', '10b', 3), (RC, 59.0, .5), (IS, 96.0, {})),
-    ('S', T('10c') - .1, (RS, 22.5, .5), (p('steeple_rio2016_final'), 0, {'focus': [.5, .5]})),
+    ('S', a('So', '10b', 3), (RC, 59.0, .5), (IS, 96.0, {'crop': [0, 0, 1700, 920]})),
+    ('S', T('10c') - .1, (RS, 6.0, .5), (p('steeple_rio2016_final'), 0, {'focus': [.5, .5]})),
     ('F', T('11a') - .1, p('iten_keiyo_escarpment_v'), (.5, .5)),
     ('F', a('body', '11a'), p('kipyegon_budapest2023_1500'), (.5, .5)),
     ('F', a('miles', '11a'), p('school_walk_rain_v'), (.5, .5)),
@@ -75,7 +75,7 @@ SH = [
     ('F', a('coaches', '11a'), p('iten_stpatricks_honorwall'), (.5, .5)),
     ('F', a('money', '11a'), p('korir_boston2025'), (.5, .5)),
     ('F', a('Iten', '11a'), p('iten_gate'), (.5, .35)),
-    ('S', T('11b') - .1, (IT, 15.0, .5), (AF, 130.0, {})),
+    ('S', T('11b') - .1, (IT, 15.0, .5), (AF, 131.8, {})),
     ('F', a('system', '11b'), p('iten_trees_champions'), (.5, .5)),
     ('S', T('11c') - .1, (ST, 13.0, .5), (FR, 162.0, {})),                 # Sawe arms out / kid running
 ]
