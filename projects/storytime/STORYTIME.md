@@ -175,3 +175,39 @@ Each one has the hook line, the beats, and the payoff line. He fills in the rest
 - First frame: his face plus the hook line in captions only (no big text repeating it, house rule).
 - One graphic or photo for the "visual moment" (newspaper, ESPN-style lower third, a Cash App screen). Illustrative only; label it if it's mocked up.
 - **Title:** the hook in first person, under about 70 characters, e.g. "Somebody Stole My Spikes at State… Then Beat Me In Them".
+
+## More topics (hook lines to riff on)
+
+### At the meet
+- "I false started on purpose to get a teammate DQ'd, and it was the wrong teammate."
+- "I fell asleep in the call room and woke up as they were firing the gun on my heat."
+- "I ran the 400 with my phone in my tights because my mama was calling, and she called mid-race."
+- "The meet ran out of medals, so they gave me a trophy from a bowling tournament."
+- "I wore my spikes on the wrong feet for a whole race, and I still PR'd."
+- "My relay team dropped the baton in the 4x1, and I ran back and got it, and we still placed."
+- "The starter's gun didn't go off, and I ran the whole 200 by myself in front of the stadium."
+
+### Coaches
+- "My coach made me run a 400 in jeans because I forgot my uniform, and I beat the dude who laughed at me."
+- "My coach bet the whole team pizza I couldn't break 48. He's still never bought the pizza."
+- "My coach cooked the pre-meet team dinner and half the team ran with food poisoning."
+- "My coach timed me with his phone on airplane mode and I ran a world record for about ten minutes."
+
+### Teammates and college life
+- "My college roommate wasn't even enrolled, and he lived in our dorm a whole semester."
+- "My teammate got lost on the way to the bus at a meet and ended up on another team's 4x4."
+- "My teammate tried to sell me 'magic' spikes for $200, and they were his little brother's."
+- "Our whole team got kicked out of a hotel the night before conference, and it was over a game of UNO."
+- "Me and my rival got stuck in the same elevator before the conference final."
+
+### Family
+- "My mama ran onto the track to fix my tights before the race."
+- "My granddaddy told everybody at church I was going to the Olympics, and the whole church showed up to a JV meet."
+- "My little brother beat me in a race at a family reunion and won't let it go to this day."
+
+### Off the track
+- "I outran the police on accident, I was just doing my cooldown."
+- "A girl's daddy challenged me to a race before he'd let me take her out."
+- "I got recruited by a football coach in the McDonald's line."
+- "I raced a stranger in the airport with my luggage and we both missed our flights."
+- "I won a race at a cookout and the prize was a plate. It was the worst plate I've ever had."
