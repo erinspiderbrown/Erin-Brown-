@@ -1,0 +1,369 @@
+{
+ "face": "work/face.mov",
+ "words": "work/words.json",
+ "duration": 129.4,
+ "punches": [],
+ "emph": [
+  "boys",
+  "pictures",
+  "henner",
+  "georgia.",
+  "georgetown.",
+  "usc.",
+  "arizona",
+  "kessler",
+  "booted",
+  "quiet",
+  "dm",
+  "2008",
+  "2009",
+  "60",
+  "email",
+  "height",
+  "weight",
+  "pictures",
+  "never",
+  "overthinking"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "broll/own/head_usc.jpg",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 3.7,
+   "src": "broll/own/sideline.jpg",
+   "focus": [
+    0.75,
+    0.35
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 9.3,
+   "src": "broll/own/head_asu.jpg",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 12.3,
+   "src": "broll/own/sideline.jpg",
+   "focus": [
+    0.8,
+    0.25
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 15.9,
+   "src": "broll/photos/georgetown_healy_hall.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 17.6,
+   "src": "broll/cards/usc_staff.png",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 19.0,
+   "src": "broll/photos/asu_palm_walk_vertical.jpg",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 22.2,
+   "src": "broll/own/sideline.jpg",
+   "focus": [
+    0.8,
+    0.3
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 24.9,
+   "src": "broll/photos/kessler_paris2024_1500final_lineup.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 27.6,
+   "src": "broll/photos/kessler_paris2024_1500final_race.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 31.1,
+   "src": "broll/own/head_usc.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 34.8,
+   "src": "broll/own/sideline.jpg",
+   "focus": [
+    0.7,
+    0.4
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 39.9,
+   "src": "broll/photos/georgetown_healy_hall.jpg",
+   "focus": [
+    0.3,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 45.8,
+   "src": "broll/cards/card_comment.png",
+   "trans": "pixel"
+  },
+  {
+   "t": 52.3,
+   "src": "broll/cards/card_follow.png",
+   "trans": "cut"
+  },
+  {
+   "t": 56.0,
+   "src": "broll/own/head_asu.jpg",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 59.0,
+   "src": "broll/photos/asu_tempe_campus.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 66.9,
+   "src": "broll/cards/card_email.png",
+   "trans": "pixel"
+  },
+  {
+   "t": 74.0,
+   "src": "broll/photos/asu_palm_walk_vertical.jpg",
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 78.7,
+   "src": "broll/cards/usc_staff.png",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 83.5,
+   "src": "broll/own/sideline.jpg",
+   "focus": [
+    0.75,
+    0.35
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 86.7,
+   "src": "broll/cards/card_email.png",
+   "trans": "pixel"
+  },
+  {
+   "t": 95.7,
+   "src": "broll/own/head_usc.jpg",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 96.8,
+   "src": "broll/cards/card_report.png",
+   "trans": "pixel"
+  },
+  {
+   "t": 101.0,
+   "src": "broll/own/sideline.jpg",
+   "focus": [
+    0.8,
+    0.3
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 105.5,
+   "src": "broll/own/head_asu.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 111.4,
+   "src": "broll/photos/asu_palm_walk_vertical.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 117.5,
+   "src": "broll/cards/card_report.png",
+   "trans": "cut"
+  },
+  {
+   "t": 122.9,
+   "src": "broll/cards/usc_staff.png",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "scan"
+  }
+ ],
+ "stats": [
+  {
+   "t": 13.0,
+   "dur": 2.8,
+   "value": "2022\u201323",
+   "label": "UGA HEAD CROSS COUNTRY COACH",
+   "sub": "AFTER ASU \u00b7 USC \u00b7 GEORGETOWN \u00b7 JMU"
+  },
+  {
+   "t": 25.4,
+   "dur": 3.0,
+   "value": "4:48.79",
+   "label": "HOBBS KESSLER \u00b7 2000 M WORLD RECORD",
+   "sub": "COACHED BY HENNER SINCE AUG 2023"
+  },
+  {
+   "t": 35.6,
+   "dur": 3.4,
+   "value": "JUNE 2023",
+   "label": "RESIGNED FROM UGA WITHIN DAYS",
+   "sub": "HE SAYS HE RETIRED \u00b7 NOT FIRED"
+  },
+  {
+   "t": 40.2,
+   "dur": 3.6,
+   "value": "NO ANNOUNCEMENT",
+   "label": "HIS UGA EXIT WAS NEVER MADE PUBLIC",
+   "sub": "UGA DENIES MISHANDLING IT"
+  },
+  {
+   "t": 59.3,
+   "dur": 3.6,
+   "value": "66",
+   "label": "PATRICK HENNER'S AGE",
+   "sub": "COACHING SINCE THE 1980s"
+  },
+  {
+   "t": 97.4,
+   "dur": 3.4,
+   "value": "ALLEGED",
+   "label": "ASKED FRESHMEN FOR SHIRTLESS PICS",
+   "sub": "UGA RUNNERS TO THE ATHLETIC \u00b7 HE DENIES IT"
+  },
+  {
+   "t": 118.2,
+   "dur": 4.2,
+   "value": "NO CHARGES",
+   "label": "GBI + POLICE: NOTHING CRIMINAL",
+   "sub": "UGA: ALLEGATIONS UNSUBSTANTIATED"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 15.9,
+   "t1": 17.6,
+   "text": "PHOTO: NATE LEE \u00b7 WIKIMEDIA COMMONS \u00b7 PUBLIC DOMAIN"
+  },
+  {
+   "t0": 19.0,
+   "t1": 22.2,
+   "text": "PHOTO: DADEROT \u00b7 WIKIMEDIA COMMONS \u00b7 CC0"
+  },
+  {
+   "t0": 24.9,
+   "t1": 31.1,
+   "text": "PHOTO: DAIEUXETDAILLEURS \u00b7 WIKIMEDIA COMMONS \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 39.9,
+   "t1": 45.8,
+   "text": "PHOTO: NATE LEE \u00b7 WIKIMEDIA COMMONS \u00b7 PUBLIC DOMAIN"
+  },
+  {
+   "t0": 59.0,
+   "t1": 66.9,
+   "text": "PHOTO: DADEROT \u00b7 WIKIMEDIA COMMONS \u00b7 CC0"
+  },
+  {
+   "t0": 74.0,
+   "t1": 78.7,
+   "text": "PHOTO: DADEROT \u00b7 WIKIMEDIA COMMONS \u00b7 CC0"
+  },
+  {
+   "t0": 111.4,
+   "t1": 117.5,
+   "text": "PHOTO: DADEROT \u00b7 WIKIMEDIA COMMONS \u00b7 CC0"
+  }
+ ],
+ "poll": {
+  "t": 125.9,
+  "question": "COACH ASKING FOR PICS:|RED FLAG OR OVERTHINKING?",
+  "options": [
+   "RED FLAG",
+   "OVERTHINKING"
+  ]
+ },
+ "output": "out/henner_future.mp4"
+}

@@ -1,0 +1,67 @@
+{
+  "generated": "2026-12-18",
+  "notes": [
+    "No photo of Patrick Henner himself exists on Wikimedia Commons; none was downloaded from news sites (copyrighted).",
+    "Not obtained (Wikimedia returned 429 robot-policy errors): Sanford Stadium, August 2025.jpg (CC BY 4.0, BullDawg2021, 5712x4284) for UGA; Cromwell Field and Loker Stadium (USC).jpg (CC BY-SA 4.0, Spatms, 3944x2957) for USC; Georgetown University, Healy Hall & Statue of John Carroll.jpg (PD, 3200x4241 vertical).",
+    "Rejected: 2019 Hobbs Kessler climbing photos (he was a minor then; inappropriate given the story); 2026 Zurich DL 1500 photos (Kessler not identifiable).",
+    "Video: no news clip found on Dailymotion for this story (searched 'Patrick Henner', 'UGA coach Instagram', etc.). WSB-TV's article has only a still photo; 11Alive blocks downloads. Nothing saved in broll/video/.",
+    "Never use images of the minors involved or of the Instagram content."
+  ],
+  "items": [
+    {
+      "file": "photos/kessler_paris2024_1500final_lineup.jpg",
+      "what": "Hobbs Kessler (USA, bib 'KESSLER', centre-right) on the start line of the Paris 2024 Olympic men's 1500 m final with the rest of the field (Hocker, Nuguse, Kerr, Ingebrigtsen, etc.). Kessler is coached by Henner (since Aug 2023, his own account). Landscape, wide: split/bottom half only; Kessler is small in frame, so don't crop to him for full-screen.",
+      "width": 3200,
+      "height": 2400,
+      "short_side_ok_1080": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Athletics_at_the_2024_Summer_Olympics_%E2%80%93_Men's_1500_metres_finale_-_02.jpg",
+      "license": "CC BY 4.0",
+      "author": "Daieuxetdailleurs",
+      "credit_line": "Photo: Daieuxetdailleurs / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "file": "photos/kessler_paris2024_1500final_race.jpg",
+      "what": "Paris 2024 Olympic men's 1500 m final, the pack mid-race (high angle); Kessler is in the pack but not identifiable. Use as generic 'pro race Henner's athlete ran' in the split only.",
+      "width": 3200,
+      "height": 2400,
+      "short_side_ok_1080": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Athletics_at_the_2024_Summer_Olympics_%E2%80%93_Men's_1500_metres_finale_-_06.jpg",
+      "license": "CC BY 4.0",
+      "author": "Daieuxetdailleurs",
+      "credit_line": "Photo: Daieuxetdailleurs / Wikimedia Commons (CC BY 4.0)"
+    },
+    {
+      "file": "photos/asu_palm_walk_vertical.jpg",
+      "what": "Arizona State University, Tempe: Palm Walk with ASU sign (vertical). Good full-screen candidate for the ASU / anonymous-recruit segment.",
+      "width": 2190,
+      "height": 3200,
+      "short_side_ok_1080": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Palm_Walk_-_Arizona_State_University_-_Tempe,_AZ_-_DSC05915.JPG",
+      "license": "CC0",
+      "author": "Daderot",
+      "credit_line": null
+    },
+    {
+      "file": "photos/asu_tempe_campus.jpg",
+      "what": "Arizona State University Tempe campus courtyard (palms, benches; a few distant, unidentifiable passers-by). Split only.",
+      "width": 3200,
+      "height": 2127,
+      "short_side_ok_1080": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Campus_view_-_Arizona_State_University_-_Tempe,_AZ_-_DSC05933.JPG",
+      "license": "CC0",
+      "author": "Daderot",
+      "credit_line": null
+    },
+    {
+      "file": "photos/georgetown_healy_hall.jpg",
+      "what": "Georgetown University, Healy Hall with the John Carroll statue (where Henner coached 1999-2015). Landscape: split only.",
+      "width": 3200,
+      "height": 1801,
+      "short_side_ok_1080": true,
+      "source": "https://commons.wikimedia.org/wiki/File:Healy_Hall_Georgetown.jpg",
+      "license": "Public domain",
+      "author": "Nate Lee",
+      "credit_line": null
+    }
+  ]
+}
