@@ -47,3 +47,10 @@ to run the indoor 200."
 `cover/make_cover.py`: wordless. Him (Mar 2025 indoor race photo, native scale) cut out mid-stride over a glowing indoor oval in
 the video's four phase colours; blurred indoor-track background (his other indoor photo). A seated spectator between his torso
 and arm was removed from the cut-out.
+
+## Posted (Dec 18, 2026)
+- YouTube Short (public): https://www.youtube.com/watch?v=nNHNnn77VaY
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/DhEfUVYBvsM/
+- Facebook Page reel: video id 1481481657464789
+- TikTok (Erin Spider Brown, public): delivered via vidIQ (no URL returned)
+- Dropbox `/TikTok Exports/`: indoor200_tiktok.mp4, indoor200_thumb.jpg, indoor200_thumb_3x4.jpg (content hashes match)
