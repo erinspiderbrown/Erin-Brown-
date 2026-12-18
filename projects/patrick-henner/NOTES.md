@@ -25,3 +25,7 @@ Source: owner's talking head + screenshots (Dropbox, Dec 17, 2026). FUTURE style
 
 ## Low-res / left out
 - None of his photos are below 1080p. Instagram screenshots used only as cropped text cards.
+
+## Delivery
+- exports/patrick_henner_tiktok_hq.mp4 (2:09, 1080x1920, CRF 16, -14.1 LUFS, SSIM 0.991); Dropbox /TikTok Exports/ (hash verified, Dec 18, 2026).
+- Posting on hold until the owner sends his cover.
