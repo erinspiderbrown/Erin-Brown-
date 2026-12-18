@@ -1,0 +1,318 @@
+{
+ "face": "work/face.mov",
+ "words": "work/words_old.json",
+ "duration": 128.96,
+ "emph": [
+  "21",
+  "sauce",
+  "strategy",
+  "modeling",
+  "execution",
+  "400",
+  "chill",
+  "reaccelerate",
+  "home",
+  "45",
+  "arms",
+  "frequency",
+  "20-point",
+  "swimming",
+  "charlie",
+  "phases",
+  "muscle"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "raw/mar03.mov",
+   "trans": "cut",
+   "full": true,
+   "ss": 2.2
+  },
+  {
+   "t": 5.25,
+   "src": "raw/p2.jpg",
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "sfx": false
+  },
+  {
+   "t": 10.1,
+   "src": "br/dm_x5n00mv.mp4",
+   "trans": "pixel",
+   "crop": [
+    0,
+    0,
+    1280,
+    615
+   ],
+   "ss": 16.0
+  },
+  {
+   "t": 15.5,
+   "src": "br/dm_x5n00md.mp4",
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1280,
+    615
+   ],
+   "ss": 12.0
+  },
+  {
+   "t": 20.34,
+   "src": "gfx/lap.mp4",
+   "trans": "scan",
+   "nograde": true,
+   "ss": 0
+  },
+  {
+   "t": 25.0,
+   "src": "gfx/four.mp4",
+   "trans": "holo",
+   "nograde": true,
+   "ss": 0
+  },
+  {
+   "t": 33.0,
+   "src": "raw/mar02.mov",
+   "trans": "pixel",
+   "ss": 0.5
+  },
+  {
+   "t": 36.15,
+   "src": "gfx/twolaps.mp4",
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false,
+   "ss": 0
+  },
+  {
+   "t": 41.65,
+   "src": "br/dm_x5n00mv.mp4",
+   "trans": "scan",
+   "crop": [
+    0,
+    0,
+    1280,
+    615
+   ],
+   "sfx": false,
+   "ss": 58.0
+  },
+  {
+   "t": 47.0,
+   "src": "raw/p3.jpg",
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t": 52.1,
+   "src": "br/dm_x5n00md.mp4",
+   "trans": "pixel",
+   "crop": [
+    0,
+    0,
+    1280,
+    615
+   ],
+   "ss": 92.0
+  },
+  {
+   "t": 57.2,
+   "src": "br/dm_x5n00mv.mp4",
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1280,
+    615
+   ],
+   "ss": 26.0
+  },
+  {
+   "t": 63.2,
+   "src": "gfx/model.mp4",
+   "trans": "scan",
+   "full": true,
+   "nograde": true,
+   "sfx": false,
+   "ss": 0
+  },
+  {
+   "t": 66.4,
+   "src": "gfx/outin.mp4",
+   "trans": "holo",
+   "nograde": true,
+   "sfx": false,
+   "ss": 0
+  },
+  {
+   "t": 72.75,
+   "src": "raw/p1.jpg",
+   "trans": "pixel",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "t": 76.6,
+   "src": "gfx/drive.mp4",
+   "trans": "cut",
+   "nograde": true,
+   "ss": 0
+  },
+  {
+   "t": 85.4,
+   "src": "br/dm_x5n00mv.mp4",
+   "trans": "scan",
+   "crop": [
+    0,
+    0,
+    1280,
+    615
+   ],
+   "ss": 66.0
+  },
+  {
+   "t": 89.4,
+   "src": "gfx/reacc.mp4",
+   "trans": "holo",
+   "nograde": true,
+   "ss": 0
+  },
+  {
+   "t": 102.3,
+   "src": "br/dm_x5n00md.mp4",
+   "trans": "pixel",
+   "crop": [
+    0,
+    0,
+    1280,
+    615
+   ],
+   "ss": 20.0
+  },
+  {
+   "t": 105.0,
+   "src": "gfx/marks.mp4",
+   "trans": "cut",
+   "nograde": true,
+   "ss": 0
+  },
+  {
+   "t": 108.3,
+   "src": "gfx/home.mp4",
+   "trans": "scan",
+   "nograde": true,
+   "ss": 0
+  },
+  {
+   "t": 112.6,
+   "src": "br/dm_x5n00md.mp4",
+   "trans": "holo",
+   "crop": [
+    0,
+    0,
+    1280,
+    615
+   ],
+   "ss": 97.0
+  },
+  {
+   "t": 117.8,
+   "src": "raw/mar02.mov",
+   "trans": "pixel",
+   "ss": 3.6
+  },
+  {
+   "t": 119.45,
+   "src": "gfx/blast.mp4",
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false,
+   "ss": 0
+  },
+  {
+   "t": 124.85,
+   "src": "raw/p2.jpg",
+   "trans": "scan",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "sfx": false
+  }
+ ],
+ "top_over": [],
+ "stats": [
+  {
+   "t": 1.2,
+   "dur": 3.4,
+   "value": "20.68",
+   "label": "ERIN BROWN · INDOOR 200 PB",
+   "sub": "ALBUQUERQUE · FEB 14, 2025"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 10.2,
+   "t1": 15.4,
+   "text": "VIDEO: SUN BELT SPORTS · INDOOR CHAMPS 200 M"
+  },
+  {
+   "t0": 15.6,
+   "t1": 20.24,
+   "text": "VIDEO: SUN BELT SPORTS · INDOOR CHAMPS 200 M"
+  },
+  {
+   "t0": 41.75,
+   "t1": 46.9,
+   "text": "VIDEO: SUN BELT SPORTS · INDOOR CHAMPS 200 M"
+  },
+  {
+   "t0": 52.2,
+   "t1": 57.1,
+   "text": "VIDEO: SUN BELT SPORTS · INDOOR CHAMPS 200 M"
+  },
+  {
+   "t0": 57.300000000000004,
+   "t1": 63.1,
+   "text": "VIDEO: SUN BELT SPORTS · INDOOR CHAMPS 200 M"
+  },
+  {
+   "t0": 85.5,
+   "t1": 89.30000000000001,
+   "text": "VIDEO: SUN BELT SPORTS · INDOOR CHAMPS 200 M"
+  },
+  {
+   "t0": 102.39999999999999,
+   "t1": 104.9,
+   "text": "VIDEO: SUN BELT SPORTS · INDOOR CHAMPS 200 M"
+  },
+  {
+   "t0": 112.69999999999999,
+   "t1": 117.7,
+   "text": "VIDEO: SUN BELT SPORTS · INDOOR CHAMPS 200 M"
+  }
+ ],
+ "poll": {
+  "t": 125.3,
+  "question": "WHAT'S YOUR|INDOOR 200 PR?",
+  "options": [
+   "SUB 21",
+   "21+"
+  ]
+ },
+ "output": "out/indoor200_future.mp4"
+}
