@@ -24,3 +24,7 @@ Voice: take came in hot (-11.5 LUFS, peaks +0.5 dBFS, clipping) -> adeclip + tri
 
 ## Low-res
 - Owner clips 1, 3, 5 are 720x1280: used in the split only, as-is (no upscaling).
+
+## Delivery
+- exports/allen_katy_tiktok_hq.mp4 (1:02.6, CRF 16, -14.1 LUFS, SSIM 0.989) -> Dropbox /TikTok Exports/ (hash verified, Dec 21, 2026). Not in git: the GitHub LFS budget is exceeded.
+- Posting waits for the owner's cover.
