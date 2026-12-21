@@ -1,6 +1,6 @@
 # Doggett 7.23 / Dailey 7.09 (sprint-14)
 
-**Title:** The Two Fastest 60m Girls in America Are Freshmen-Aged… 7.09 and 7.23
+**Title:** 7.09 and 7.23 at 15… The Fastest 60m Girls in America
 
 Export: `exports/doggett_dailey_tiktok_hq.mp4` (70.3 s, 1080×1920, CRF 16, −14.1 LUFS, SSIM 0.99 vs master). Not in git (LFS budget full). Delivered to Dropbox `/TikTok Exports/doggett_dailey_tiktok_hq.mp4` (content_hash verified).
 
