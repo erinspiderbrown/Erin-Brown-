@@ -27,4 +27,13 @@ Voice: take came in hot (-11.5 LUFS, peaks +0.5 dBFS, clipping) -> adeclip + tri
 
 ## Delivery
 - exports/allen_katy_tiktok_hq.mp4 (1:02.6, CRF 16, -14.1 LUFS, SSIM 0.989) -> Dropbox /TikTok Exports/ (hash verified, Dec 21, 2026). Not in git: the GitHub LFS budget is exceeded.
-- Posting waits for the owner's cover.
+
+## Cover
+- Made by Claude at the owner's request (Dec 21): Allen trophy photo, the 42-7 FINAL strip as a card, "HOUSTON IS / IN SHAMBLES". `cover/cover_916.jpg` (make_cover.py).
+
+## Posts (Dec 21, 2026)
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7721580541744532750
+- YouTube Short (public): https://www.youtube.com/watch?v=kEI9DGKW94Y
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/DhMa7UWsaRg/
+- Facebook Page reel: https://www.facebook.com/reel/1152131171027656/
+- Upload copies hosted via vidIQ storage (GitHub LFS budget exceeded); social copy 152 MB, IG/FB copy 73 MB.
