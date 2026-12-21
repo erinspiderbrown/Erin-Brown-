@@ -1,0 +1,196 @@
+{
+ "face": "work/aroll.mov",
+ "words": "work/words_final.json",
+ "duration": 76.41,
+ "emph": [
+  "camryn",
+  "dailey.",
+  "ridiculous",
+  "7.0",
+  "error",
+  "wind-",
+  "aided",
+  "really",
+  "power",
+  "45",
+  "20.7",
+  "7.06",
+  "neck-and-neck",
+  "freshman",
+  "8th",
+  "insane",
+  "insane.",
+  "6.9",
+  "julien",
+  "alfred",
+  "worlds",
+  "ninth",
+  "14",
+  "under-20"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "work/up/clip_709_x2.mp4",
+   "ss": 4.2,
+   "crop": [
+    0,
+    700,
+    1440,
+    1280
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 6.4,
+   "src": "raw/tg_graphic.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    960
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 10.2,
+   "src": "raw/pr_finish.jpg",
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 15.1,
+   "src": "gfx/prog.mp4",
+   "nograde": true,
+   "trans": "holo"
+  },
+  {
+   "t": 20.5,
+   "src": "work/up/clip_709_x2.mp4",
+   "ss": 14.0,
+   "crop": [
+    0,
+    600,
+    1440,
+    1280
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 24.27,
+   "src": "work/up/clip_709_x2.mp4",
+   "ss": 5.0,
+   "crop": [
+    0,
+    700,
+    1440,
+    1280
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 25.97,
+   "src": "raw/nb_finish.jpg",
+   "full": true,
+   "focus": [
+    0.45,
+    0.45
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 32.37,
+   "src": "gfx/me.mp4",
+   "nograde": true,
+   "trans": "holo"
+  },
+  {
+   "t": 41.91,
+   "src": "work/up/clip_709_x2.mp4",
+   "ss": 9.0,
+   "crop": [
+    0,
+    500,
+    1440,
+    1280
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 47.31,
+   "src": "raw/pr_finish.jpg",
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 51.7,
+   "src": "work/up/clip_709_x2.mp4",
+   "ss": 19.0,
+   "crop": [
+    0,
+    800,
+    1440,
+    1280
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 55.64,
+   "src": "gfx/u20.mp4",
+   "nograde": true,
+   "trans": "scan"
+  },
+  {
+   "t": 63.55,
+   "src": "raw/tg_graphic.jpg",
+   "crop": [
+    0,
+    0,
+    1080,
+    960
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 68.11,
+   "src": "gfx/worlds.mp4",
+   "nograde": true,
+   "trans": "holo"
+  },
+  {
+   "t": 73.06,
+   "src": "gfx/pollbg.mp4",
+   "nograde": true,
+   "trans": "scan"
+  }
+ ],
+ "top_over": [],
+ "stats": [],
+ "credits": [
+  {
+   "t0": 6.5,
+   "t1": 10.1,
+   "text": "GRAPHIC: TRACK GAZETTE"
+  },
+  {
+   "t0": 63.66,
+   "t1": 68.02,
+   "text": "GRAPHIC: TRACK GAZETTE"
+  }
+ ],
+ "poll": {
+  "t": 73.06,
+  "question": "SUB-7 BEFORE|SHE GRADUATES?",
+  "options": [
+   "YES",
+   "NO"
+  ]
+ },
+ "output": "out/camryn_dailey_future.mp4"
+}
