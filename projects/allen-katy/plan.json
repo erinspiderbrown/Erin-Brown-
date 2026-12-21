@@ -1,0 +1,256 @@
+{
+ "face": "work/face.mov",
+ "words": "work/words.json",
+ "duration": 62.6,
+ "punches": [],
+ "emph": [
+  "texas,",
+  "dallas",
+  "houston.",
+  "allen",
+  "katy.",
+  "42",
+  "seven.",
+  "blowout",
+  "duncanville",
+  "shore,",
+  "shambles.",
+  "feds.",
+  "dallas"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "src/clip2.mp4",
+   "ss": 0.0,
+   "full": true,
+   "trans": "cut"
+  },
+  {
+   "t": 2.7,
+   "src": "broll/photos/att_stadium_exterior_2020_1.jpg",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 6.3,
+   "src": "broll/photos/att_stadium_interior_2022.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 9.4,
+   "src": "src/clip1.mp4",
+   "ss": 0.0,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 13.0,
+   "src": "src/photo3.jpg",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 15.4,
+   "src": "broll/photos/allen_eagle_stadium_2026.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 17.5,
+   "src": "src/clip3.mp4",
+   "ss": 1.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 20.6,
+   "src": "src/photo2.jpg",
+   "focus": [
+    0.5,
+    0.95
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 22.4,
+   "src": "src/clip3.mp4",
+   "ss": 8.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 28.1,
+   "src": "src/clip5.mp4",
+   "ss": 1.0,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 31.2,
+   "src": "broll/photos/att_stadium_interior_pano_2016.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 37.8,
+   "src": "src/clip4.mp4",
+   "ss": 0.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 44.3,
+   "src": "broll/photos/att_stadium_inside_crowd_dec2025.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 46.9,
+   "src": "broll/cards/card_houston.png",
+   "trans": "scan"
+  },
+  {
+   "t": 52.6,
+   "src": "src/photo1.jpg",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 55.5,
+   "src": "src/clip4.mp4",
+   "ss": 6.0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  }
+ ],
+ "stats": [
+  {
+   "t": 10.0,
+   "dur": 2.8,
+   "value": "DEC 19",
+   "label": "UIL 6A DIVISION I STATE FINAL",
+   "sub": "AT&T STADIUM \u00b7 ARLINGTON"
+  },
+  {
+   "t": 23.0,
+   "dur": 3.6,
+   "value": "15-0 vs 15-0",
+   "label": "LAST TWO UNBEATEN IN 6A D-I",
+   "sub": "ALLEN #1 IN TEXAS \u00b7 KATY #5 (SI)"
+  },
+  {
+   "t": 28.6,
+   "dur": 2.6,
+   "value": "194 YDS",
+   "label": "KATY'S TOTAL OFFENSE",
+   "sub": "SEASON AVG 468.1 \u00b7 3 TURNOVERS"
+  },
+  {
+   "t": 32.4,
+   "dur": 3.6,
+   "value": "4 OF 6",
+   "label": "DECIDED BY 7 OR LESS",
+   "sub": "DUNCANVILLE vs NORTH SHORE FINALS"
+  },
+  {
+   "t": 38.4,
+   "dur": 3.2,
+   "value": "6TH TITLE",
+   "label": "ALLEN \u00b7 6-0 IN STATE FINALS",
+   "sub": "FIRST SINCE 2017"
+  },
+  {
+   "t": 47.2,
+   "dur": 2.8,
+   "value": "105 MONTHS",
+   "label": "EX-TURKEY LEG HUT CO-OWNER",
+   "sub": "FEDERAL ARSON CONSPIRACY \u00b7 2026"
+  },
+  {
+   "t": 50.4,
+   "dur": 2.2,
+   "value": "ARRESTED",
+   "label": "SAUCE WALKA \u00b7 FEDERAL CHARGE",
+   "sub": "NOT CONVICTED \u00b7 HEARING JAN 5"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 2.7,
+   "t1": 6.3,
+   "text": "PHOTO: MICHAEL BARERA \u00b7 WIKIMEDIA COMMONS \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 6.3,
+   "t1": 9.4,
+   "text": "PHOTO: WIKIMEDIA COMMONS \u00b7 PUBLIC DOMAIN"
+  },
+  {
+   "t0": 15.4,
+   "t1": 17.5,
+   "text": "PHOTO: WIKIMEDIA COMMONS \u00b7 CC0"
+  },
+  {
+   "t0": 31.2,
+   "t1": 37.8,
+   "text": "PHOTO: DREW TARVIN \u00b7 WIKIMEDIA COMMONS \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 44.3,
+   "t1": 46.9,
+   "text": "PHOTO: EVANTECH10 \u00b7 WIKIMEDIA COMMONS \u00b7 CC BY-SA 4.0"
+  }
+ ],
+ "poll": {
+  "t": 57.4,
+  "question": "WHO RUNS TEXAS SPORTS?|DALLAS OR HOUSTON?",
+  "options": [
+   "DALLAS",
+   "HOUSTON"
+  ]
+ },
+ "output": "out/allen_katy_future.mp4"
+}
