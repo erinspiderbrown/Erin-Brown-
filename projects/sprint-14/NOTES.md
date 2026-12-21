@@ -25,5 +25,8 @@ Style: FUTURE (`editor/future.py`), plan from `make_plan.py`. Voice: polish + ho
 ## Not used
 - src/photo3.jpg (unidentified podcast photo).
 
-## Posts
-- Waiting for the owner's cover before posting.
+## Posts (Dec 21, 2026; owner said "Post now", so Claude made the cover: cover/make_cover.py)
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7721866859393436942
+- YouTube Short: https://www.youtube.com/watch?v=YjVfxy3yPDw
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/DhOaGRpBhIm/
+- Facebook Page reel: https://www.facebook.com/reel/1220100960534989/
