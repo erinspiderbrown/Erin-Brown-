@@ -23,3 +23,10 @@ Export: `exports/camryn_dailey_tiktok.mp4` (76.4 s, 65 MB, SSIM 0.985 vs master)
 
 ## Build
 `python3 build_aroll.py` → `python3 gfx.py` (after make_plan.py writes durations) → `python3 make_plan.py` → `python3 ../../editor/future.py plan.json`; cover: `python3 cover/make_cover.py`.
+
+## Posted (Dec 21, 2026, with the draft cover; owner approved)
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7721575445841382687
+- YouTube Short: https://www.youtube.com/watch?v=fqa4KkV8tpo
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/DhMYnCrQf7u/
+- Facebook Page reel: video id 1199241926299549
+- Upload copy: `exports/camryn_dailey_social.mp4` (regular git, 97.7 MB; the repo's Git LFS budget is exhausted, so `_hq` LFS pushes fail).
