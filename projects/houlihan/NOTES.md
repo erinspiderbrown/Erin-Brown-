@@ -22,3 +22,10 @@ Source: USADA v. Seth Clevenger, New Era ADR Case No. 26080717, Final Award (src
 
 ## Captions
 The n-word and other profanity are masked in the captions. The audio is untouched apart from a static −0.5 dB trim, because the take peaked at 0.0 dBFS. The take is −11.5 LUFS, so no gain or limiter was applied.
+
+## Posted (Dec 21, 2026)
+- YouTube Short: https://www.youtube.com/watch?v=6PgJTkyuNEU
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/DhMU9Eahk3W/
+- Facebook Page reel: video id 1429917685882844
+- TikTok (Erin Spider Brown): delivered, public; no URL returned
+- Dropbox /TikTok Exports/: clevenger_tiktok.mp4, clevenger_thumb.jpg, clevenger_thumb_3x4.jpg (content_hash verified)
