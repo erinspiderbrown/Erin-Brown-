@@ -1,0 +1,11 @@
+raw/
+work/
+out/
+build/
+sb/
+gfx/
+br/*.mp4
+br/*.mov
+src/
+br/cand/
+research/
