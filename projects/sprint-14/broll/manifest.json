@@ -1,0 +1,10 @@
+{
+  "note": "No online footage or photos of Doggett or Dailey were found: Dailymotion had no matches, and Commons returned a rate-limit block, so we stopped. Only the owner's own files are usable. Nothing was downloaded.",
+  "items": [
+    {"file": "../src/clip1.mp4", "subject": "Melanie Doggett, 60m season opener (The Galleria Games, Birmingham CrossPlex, Dec 19 2026)", "res": "720x1280", "dur_s": 13.5, "use": "split bottom only, as-is (near-1080, no upscale); crop out the burned-in 'MELANIE DOGGETT | GIRLS 60M / 7.23 SEASON OPENER' caption with the crop key", "fullscreen_ok": false},
+    {"file": "../src/photo1.jpg", "subject": "Melanie Doggett with her Gatorade POY trophy (engraved with her name)", "res": "1206x1600", "use": "split; not sharp enough for full-screen (under ~3000 px long side)", "fullscreen_ok": false},
+    {"file": "../src/photo2.jpg", "subject": "Melanie Doggett, Major Impact kit, Birmingham Indoor Nationals bib (Feb 2026); social graphic with burned-in headline and 'PHOTO: MEL.LUVS.TRACK/IG' credit", "res": "1206x1478", "use": "split with a crop on the top ~1000 px to drop the headline; credit mel.luvs.track/IG", "fullscreen_ok": false},
+    {"file": "../src/photo3.jpg", "subject": "UNCONFIRMED: girl on a Nike RUN podcast couch with an unidentified man in a camo cap. Possibly Doggett (similar hair/earrings), but no name is visible", "res": "2048x1365", "use": "hold until the owner confirms who it is", "fullscreen_ok": false}
+  ],
+  "missing": ["Any footage or photo of Camryn Dailey (ask the owner: DyeStat/MileSplit race video of the 7.09)"]
+}

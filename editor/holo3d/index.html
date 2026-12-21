@@ -1395,12 +1395,12 @@ SC.ghost800 = { // outdoor 400 m oval, 800 m at even pace for each runner (model
   }
 };
 
-SC.ghost100 = { // straight 100 m at even pace per runner (modelled): same athlete, two races, freeze when the faster one crosses
+SC.ghost100 = { // straight 100 m (or o.dist m) at even pace per runner (modelled): same athlete, two races, freeze when the faster one crosses
   async init(o) {
     setOval({ r: 36.5, L: 112, bank: 0, lw: 1.22, col: '#8a2f22', apron: '#5a2018', inf: '#0c2a1a', nl: 8, crowd: 16 });
     camera.fov = S.split ? 34 : 40; camera.far = 1200; camera.near = .3; camera.updateProjectionMatrix();
     scene.add(arena()); S.d = dust(900, [220, 40, 140]); scene.add(S.d);
-    S.sf = OV2.L - 6; S.s0 = S.sf - 100;
+    S.D = o.dist ?? 100; S.sf = OV2.L - 6; S.s0 = S.sf - S.D;
     for (const s of [S.s0, S.sf]) { const fp = ovPt(s, 8 * 1.22 / 2).p; const ln = new THREE.Mesh(new THREE.PlaneGeometry(.08, 8 * 1.22), new THREE.MeshBasicMaterial({ color: '#ffffff' })); ln.rotation.x = -Math.PI / 2; ln.position.set(fp.x, .02, fp.z); scene.add(ln); }
     S.RN = (o.runners ?? [{ n: 'PURIPOL · ASIAN GAMES', t: 9.90, c: '#ffc83d', w: '#ffb02e', lane: 4 }, { n: 'PURIPOL · ASEAN UNI GAMES', t: 10.363, c: '#7ff3ff', w: '#3df2ff', lane: 5 }]).map((r, i) => {
       const R = runner(); R.userData.mats[0].color.set(r.c); R.userData.mats[1].color.set(r.w); R.userData.mats[0].opacity = .9; scene.add(R);
@@ -1411,7 +1411,7 @@ SC.ghost100 = { // straight 100 m at even pace per runner (modelled): same athle
   tau(t) { if (t < S.t0) return 0; if (t < S.tF) { const u = (t - S.t0) / (S.tF - S.t0); return S.Tmin * ((1 - S.a) * u + S.a * (1 - Math.pow(1 - u, 2))); } return S.Tmin; },
   frame(t) {
     const tau = this.tau(t); const fz = t >= S.tF;
-    S.RN.forEach((r, i) => { const d = Math.min(100, 100 * tau / r.t); const q = ovPt(S.s0 + d, r.lat); r.R.position.copy(q.p); r.R.rotation.y = -Math.atan2(q.t.z, q.t.x); r.R.pose(d / 4.6);
+    S.RN.forEach((r, i) => { const d = Math.min(S.D, S.D * tau / r.t); const q = ovPt(S.s0 + d, r.lat); r.R.position.copy(q.p); r.R.rotation.y = -Math.atan2(q.t.z, q.t.x); r.R.pose(d / 4.6);
       r.sp.position.set(q.p.x, q.p.y + 2.2 + .55 * i, q.p.z); r.d = d; });
     const lab = clamp((t - S.t0 - .6) / .5) * (1 - clamp((t - (S.tF - 1.6)) / .4));
     S.RN.forEach(r => r.sp.material.opacity = clamp(lab));
@@ -1428,7 +1428,7 @@ SC.ghost100 = { // straight 100 m at even pace per runner (modelled): same athle
     const top = S.split ? 40 : 110;
     chip('t1', o_t1(), 34, top, S.split ? 20 : 24, .9);
     bigtxt('clk', tau.toFixed(2), W / 2, S.split ? 150 : 300, S.split ? 92 : 136, t > .3 ? 1 : 0);
-    chip('lap', fz ? '' : `${Math.max(0, 100 - S.RN[0].d).toFixed(0)} M TO GO`, W / 2, S.split ? 205 : 385, S.split ? 26 : 32, clamp((t - S.t0) / .4) * (1 - clamp((t - S.tF + .2) / .3)), 'c');
+    chip('lap', fz ? '' : `${Math.max(0, S.D - S.RN[0].d).toFixed(0)} M TO GO`, W / 2, S.split ? 205 : 385, S.split ? 26 : 32, clamp((t - S.t0) / .4) * (1 - clamp((t - S.tF + .2) / .3)), 'c');
     const gap = S.RN[0].d - S.RN[1].d;
     S.RN.forEach((r, i) => { const a = clamp((t - S.tF - .4 - i * .45) / .35);
       bigtxt('rv' + i, `<span style="font-size:.42em;color:#e8fbff">${r.n}&nbsp;&nbsp;</span>${r.t.toFixed(2)}`, W / 2, (S.split ? 260 : 480) + i * (S.split ? 70 : 100), S.split ? 56 : 76, a, r.c); });
