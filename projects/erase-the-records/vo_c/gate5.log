@@ -1,0 +1,4 @@
+FAIL  9c_t13.mp3  accent=us 0.53  sim=0.815/0.774  <- voice sim mean 0.815 < 0.825; voice sim min 0.774 < 0.78
+FAIL  9c_t14.mp3  accent=us 0.52  sim=0.813/0.761  <- voice sim mean 0.813 < 0.825; voice sim min 0.761 < 0.78
+FAIL  9c_t15.mp3  accent=us 0.50  sim=0.805/0.666  <- voice sim mean 0.805 < 0.825; voice sim min 0.666 < 0.78
+FAIL  9c_t16.mp3  accent=us 0.48  sim=0.830/0.780  <- voice sim min 0.780 < 0.78

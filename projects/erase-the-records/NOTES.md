@@ -1,13 +1,16 @@
 # This Track World Record Is 43 Years Old… Should It Be Erased?
 
 **TikTok caption:** This Track World Record Is 43 Years Old… Should It Be Erased? #trackandfield #worldrecord #sydneymclaughlin #athletics #5minuteplus
-**YouTube (5:05, regular video, private → owner switches to Members):** same title, no #Shorts.
+**YouTube (5:09, regular video, private → owner switches to Members):** same title, no #Shorts.
 
-Faceless, FUTURE style, 5:05 (305.7 s). Voice: ElevenLabs voice C (Erin Brown Real, eleven_v4, normal-energy tag), 34 parts, every take PASSED accent_gate.py. Mix −14.0 LUFS, true peak −2.7 dBFS.
+Faceless, FUTURE style, 5:09 (309.4 s). Voice: ElevenLabs voice C (Erin Brown Real, eleven_v4, normal-energy tag), 34 parts, every take PASSED accent_gate.py. Mix −14.0 LUFS, true peak −2.7 dBFS.
 81% of the runtime is full-screen (data scenes, high-res photos, archive cards); splits only for 720p/1080p news footage.
 
-## Owner approval
-- Owner replied "Yes" to the pitch, which asked about (1) topic/script, (2) verdict, (3) record vs clone. Taken as: script approved, verdict = "keep the times, put a mark next to them, clean list from 2005", voice C clone. Tell him this.
+## Owner's verdict (Dec 22, 2026)
+- First cut used the placeholder verdict (keep with a mark + clean list from 2005). Owner: "I don't want to start a clean list from 2005 because even the times now are dirty … keep those times and keep these because everybody is doing the same thing."
+- Ending (8a–9d) rewritten and re-voiced: today's women run basically the same times, so you can't call one era dirty and the other clean; keep the 80s records, keep today's, no erasing, no mark; "everybody playing the same game, and the clock the only thing we can actually prove."
+- Wording kept so it doesn't accuse Sydney, Paulino or Werro by name of doping ("I ain't saying nobody cheated"). Owner can make it harsher if he wants; flagged.
+- New takes 8a_t11, 8b_t11, 9a_t12, 9b_t11, 9c_t16, 9d_t12: all PASS accent_gate on the kept span (vo_c/gate4–6 logs).
 
 ## Facts on screen (checked)
 - Kratochvílová 1:53.28, Munich, 26 Jul 1983: oldest individual world record still standing.

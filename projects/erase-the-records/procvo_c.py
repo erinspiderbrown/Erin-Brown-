@@ -7,8 +7,8 @@ YT = "/home/user/erinspiderbrown/youtube-/tools"; sys.path.insert(0, YT); from s
 S = "vo_c/raw"; SR = 44100
 PICK = dict(x.split(':') for x in """1a:1a_t1 1b:1b_t2 2a:2a_t3 2b:2b_t2 2c:2c_t1 2d:2d_t3 2e:2e_t1 3a:3a_t7 4a:4a_t2 4b:4b_t6 4c:4c_t1
 4d:4d_t2 4e:4e_t1 5a:5a_t4 5b:5b_t1 5c:5c_t2 5d:5d_t1 6a:6a_t1 6b:6b_t1 6c:6c_t1 6d:6d_t5 6e:6e_t1 7a:7a_t1 7b:7b_t4 7c:7c_t2
-7d:7d_t1 7e:7e_t2 8a:8a_t3 8b:8b_t1 9a:9a_t2 9b:9b_t5 9c:9c_t2 9d:9d_t1 10a:10a_t1""".split())
-KEEP = {"1a": [(4.1, None)], "6d": [(0, 6.6), (12.45, None)], "2a": [(0, 8.75)], "5b": [(0, None)], "6e": [(3.7, 11.0)]}
+7d:7d_t1 7e:7e_t2 8a:8a_t11 8b:8b_t11 9a:9a_t12 9b:9b_t11 9c:9c_t16 9d:9d_t12 10a:10a_t1""".split())
+KEEP = {"8a": [(0, 7.7)], "8b": [(0, None)], "9a": [(0, None)], "9b": [(0, 6.7)], "9c": [(0, 7.95)], "9d": [(0, None)], "1a": [(4.1, None)], "6d": [(0, 6.6), (12.45, None)], "2a": [(0, 8.75)], "5b": [(0, None)], "6e": [(3.7, 11.0)]}
 SP = json.load(open("work/spans.json"))
 P = json.load(open("parts_c.json")); assert set(P) == set(PICK), set(P) ^ set(PICK)
 os.makedirs("vo_c/parts", exist_ok=True)

@@ -43,7 +43,7 @@ emph = ['1983', '43', 'touched', 'greatest', 'Kratochvílová', '1:53.28', 'olde
         'Eastern', 'coincidence', '46', 'boys', 'Berlin', 'secret', '150', 'government', 'Oral-Turinabol', 'teenagers', '1997', 'letter', 'stronger',
         'convicted', 'real', 'never', 'Czechoslovakia', 'clean', 'paperwork', 'fake', '2017', '2005', 'samples', 'half', 'Radcliffe', 'cowardly',
         'collateral', 'shelved', 'Tokyo', 'McLaughlin-Levrone', '47.78', 'rain', 'Paulino', '47.98', 'Werro', '1:53.70', '0.42', '0.18', 'ghosts',
-        'lab', 'mark', 'flowers', 'Erase']
+        'dirty', 'different', 'same', 'nothing', 'clock', 'prove', 'Erase']
 plan = dict(face='work/top.mov', words='work/words_final.json', duration=round(DUR, 2), punches=[], emph=emph, shots=S, stats=[], credits=credits,
             poll=dict(t=round(T('10a') + .3, 2), question='ERASE THE 80s RECORDS?', options=['YES, ERASE THEM', 'NO, KEEP THEM']),
             output='out/erase_records_future.mp4')

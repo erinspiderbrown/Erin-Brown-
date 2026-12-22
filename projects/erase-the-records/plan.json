@@ -1,7 +1,7 @@
 {
  "face": "work/top.mov",
  "words": "work/words_final.json",
- "duration": 305.69,
+ "duration": 309.38,
  "punches": [],
  "emph": [
   "1983",
@@ -58,9 +58,12 @@
   "0.42",
   "0.18",
   "ghosts",
-  "lab",
-  "mark",
-  "flowers",
+  "dirty",
+  "different",
+  "same",
+  "nothing",
+  "clock",
+  "prove",
   "Erase"
  ],
  "shots": [
@@ -391,10 +394,18 @@
    "trans": "pixel"
   },
   {
-   "t": 257.01,
-   "src": "broll/wc_mclaughlin_mtsac2024_v.jpg",
+   "t": 257.83,
+   "src": "cards/koch_d.mp4",
    "ss": 0,
    "trans": "holo",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 258.97,
+   "src": "broll/wc_mclaughlin_mtsac2024_v.jpg",
+   "ss": 0,
+   "trans": "cut",
    "full": true,
    "focus": [
     0.5,
@@ -402,10 +413,10 @@
    ]
   },
   {
-   "t": 260.36,
-   "src": "broll/wc_stasi_file_document_v.jpg",
+   "t": 261.55,
+   "src": "broll/wc_paulino_bislett2024_400.jpg",
    "ss": 0,
-   "trans": "cut",
+   "trans": "scan",
    "full": true,
    "focus": [
     0.5,
@@ -413,32 +424,10 @@
    ]
   },
   {
-   "t": 267.18,
-   "src": "broll/wc_werro_zurich2026_presser09_v.jpg",
-   "ss": 0,
-   "trans": "scan",
-   "full": true,
-   "focus": [
-    0.5,
-    0.4
-   ]
-  },
-  {
-   "t": 273.45,
-   "src": "broll/wc_mclaughlin_ncaa2018_v.jpg",
+   "t": 263.75,
+   "src": "broll/wc_werro_euro2026_800final3.jpg",
    "ss": 0,
    "trans": "pixel",
-   "full": true,
-   "focus": [
-    0.5,
-    0.4
-   ]
-  },
-  {
-   "t": 278.65,
-   "src": "broll/wc_usa4x400_gold_paris2024.jpg",
-   "ss": 0,
-   "trans": "holo",
    "full": true,
    "focus": [
     0.5,
@@ -446,7 +435,59 @@
    ]
   },
   {
-   "t": 282.87,
+   "t": 268.87,
+   "src": "broll/wc_mclaughlin_ncaa2018_v.jpg",
+   "ss": 0,
+   "trans": "holo",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 273.65,
+   "src": "cards/koch_b.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 275.99,
+   "src": "broll/wc_berlinwall_1989_08.jpg",
+   "ss": 0,
+   "trans": "scan",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 280.57,
+   "src": "broll/wc_usa4x400_gold_paris2024.jpg",
+   "ss": 0,
+   "trans": "pixel",
+   "full": true,
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 283.1,
+   "src": "broll/wc_werro_zurich2026_presser09_v.jpg",
+   "ss": 0,
+   "trans": "holo",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 288.1,
    "src": "broll/wc_werro_zurich2026_07.jpg",
    "ss": 0,
    "trans": "cut",
@@ -457,7 +498,7 @@
    ]
   },
   {
-   "t": 290.47,
+   "t": 291.44,
    "src": "broll/wc_werro_zurich2026_05_v.jpg",
    "ss": 0,
    "trans": "scan",
@@ -468,10 +509,18 @@
    ]
   },
   {
-   "t": 295.14,
+   "t": 294.78,
+   "src": "3d/out/tokyo.mp4",
+   "ss": 6.0,
+   "trans": "pixel",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 298.83,
    "src": "broll/dm_x9qs5sg.mp4",
    "ss": 458.0,
-   "trans": "pixel"
+   "trans": "holo"
   }
  ],
  "stats": [],
@@ -608,42 +657,57 @@
   },
   {
    "t0": 250.81,
-   "t1": 257.01,
+   "t1": 257.83,
    "text": "VIDEO: MARCA \u00b7 CEYLON ATHLETICS"
   },
   {
-   "t0": 257.01,
-   "t1": 260.36,
+   "t0": 257.83,
+   "t1": 258.97,
+   "text": "PHOTO: BUNDESARCHIV / ULRICH HAESSLER \u00b7 CC BY-SA 3.0 DE"
+  },
+  {
+   "t0": 258.97,
+   "t1": 261.55,
    "text": "PHOTO: PIET.WIJKER / WIKIMEDIA \u00b7 CC BY-SA 4.0"
   },
   {
-   "t0": 260.36,
-   "t1": 267.18,
-   "text": "PHOTO: HAJOTTHU / WIKIMEDIA \u00b7 CC BY 3.0"
+   "t0": 261.55,
+   "t1": 263.75,
+   "text": "PHOTO: SSU / WIKIMEDIA \u00b7 CC BY-SA 4.0"
   },
   {
-   "t0": 267.18,
-   "t1": 273.45,
-   "text": "PHOTO: QUEJAYTEE / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+   "t0": 263.75,
+   "t1": 268.87,
+   "text": "PHOTO: FILIP BOSSUYT / WIKIMEDIA \u00b7 CC BY 4.0"
   },
   {
-   "t0": 273.45,
-   "t1": 278.65,
+   "t0": 268.87,
+   "t1": 273.65,
    "text": "PHOTO: JENARAGON94 / WIKIMEDIA \u00b7 CC BY 2.0"
   },
   {
-   "t0": 282.87,
-   "t1": 295.14,
+   "t0": 273.65,
+   "t1": 275.99,
+   "text": "PHOTO: BUNDESARCHIV / MATTHIAS HIEKEL \u00b7 CC BY-SA 3.0 DE"
+  },
+  {
+   "t0": 275.99,
+   "t1": 280.57,
+   "text": "PHOTO: RAPHA\u00cbL THI\u00c9MARD / WIKIMEDIA \u00b7 CC BY-SA 2.0"
+  },
+  {
+   "t0": 283.1,
+   "t1": 294.78,
    "text": "PHOTO: QUEJAYTEE / WIKIMEDIA \u00b7 CC BY-SA 4.0"
   },
   {
-   "t0": 295.14,
-   "t1": 305.69,
+   "t0": 298.83,
+   "t1": 309.38,
    "text": "VIDEO: MARCA \u00b7 CEYLON ATHLETICS"
   }
  ],
  "poll": {
-  "t": 295.54,
+  "t": 299.23,
   "question": "ERASE THE 80s RECORDS?",
   "options": [
    "YES, ERASE THEM",
