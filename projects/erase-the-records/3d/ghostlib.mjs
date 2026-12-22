@@ -2,14 +2,14 @@
 // 400: Koch 47.60 vs McLaughlin-Levrone 47.78, v ~ 8.0 m/s over the last 40 m -> ~1.4 m.  800: Kratochvilova 1:53.28 vs Werro 1:53.70, v ~ 7.1 m/s -> ~3.0 m.
 import { fonts, cues, label, ease, fin, stage, GOLD, CYAN, GREY } from './lib.mjs';
 const CFG = {
-  ghost400: { title: "400 M · THE LAST 40 METRES", v: 8.0, gap: .18, A: ['KOCH', '47.60 · 1985'], B: ['McLAUGHLIN-LEVRONE', '47.78 · 2025'], tag: '0.18 S ≈ 1.4 M' },
-  ghost800: { title: "800 M · THE LAST 40 METRES", v: 7.1, gap: .42, A: ['KRATOCHVÍLOVÁ', '1:53.28 · 1983'], B: ['WERRO', '1:53.70 · 2026'], tag: '0.42 S ≈ 3 M' },
+  ghost400: { title: "400 M · THE LAST 40 METRES", dist: 40, v: 8.0, gap: .18, A: ['KOCH', '47.60 · 1985'], B: ['McLAUGHLIN-LEVRONE', '47.78 · 2025'], tag: '0.18 S ≈ 1.4 M' },
+  ghost800: { title: "800 M · THE LAST 25 METRES", dist: 25, v: 7.1, gap: .42, A: ['KRATOCHVÍLOVÁ', '1:53.28 · 1983'], B: ['WERRO', '1:53.70 · 2026'], tag: '0.42 S ≈ 3 M' },
 };
 export function build(mode) { return async function (THREE, { W, H }) {
   await fonts(); const C = await cues(mode), P = CFG[mode];
   const { scene, cam } = stage(THREE, W, H); const add = s => (scene.add(s), s);
   const VW = 6.6, Z = VW / (W / H) / 2 / Math.tan(17 * Math.PI / 180);
-  const Y0 = -4.2, Y1 = 2.6, M = (Y1 - Y0) / 40;           // 40 m of track on screen
+  const DI = P.dist, Y0 = -4.2, Y1 = 2.6, M = (Y1 - Y0) / DI;           // 40 m of track on screen
   const title = add(label(THREE, P.title, { size: 66, h: .46 })); title.position.set(0, 4.75, 0);
   const sub = add(label(THREE, 'MODELLED · EVEN PACE · NOT RACE FOOTAGE', { size: 40, font: 'MONO', color: GREY, h: .26 })); sub.position.set(0, 4.25, 0);
   for (const s of [title, sub]) if (s.scale.x > 6.2) s.scale.multiplyScalar(6.2 / s.scale.x);
@@ -24,19 +24,19 @@ export function build(mode) { return async function (THREE, { W, H }) {
   for (const r of [RA, RB]) for (const s of [r.n, r.t]) if (s.scale.x > 2.6) s.scale.multiplyScalar(2.6 / s.scale.x);
   const tag = add(label(THREE, P.tag, { size: 90, color: '#ffffff', glow: CYAN, h: .62 })); if (tag.scale.x > 6) tag.scale.multiplyScalar(6 / tag.scale.x);
   const br = line(0, 0x3df2ff, 2.2, .05), br2 = line(0, 0x3df2ff, 2.2, .05);
-  const T = 40 / P.v;                                          // seconds for the leader to cover 40 m
+  const T = DI / P.v;                                          // seconds for the leader to cover 40 m
   return { scene, camera: cam, bloom: { strength: .7, radius: .4, threshold: .7 },
     update(t) {
       const o = fin(t, .1); title.material.opacity = sub.material.opacity = o;
       for (const m of [...lanes, ...lines]) m.material.opacity = o; fin_.material.opacity = ftxt.material.opacity = o;
       const tt = t - C.go;
       for (const r of [RA, RB]) {
-        const dd = r.lag ? Math.min(40, Math.max(0, tt * P.v - P.gap * P.v)) : Math.min(40, Math.max(0, tt * P.v));
+        const dd = r.lag ? Math.min(DI, Math.max(0, tt * P.v - P.gap * P.v)) : Math.min(DI, Math.max(0, tt * P.v));
         const y = Y0 + dd * M; r.d.position.set(r.x, y, .2); r.d.material.opacity = o;
         r.n.position.set(r.x, Y0 - .65, 0); r.t.position.set(r.x, Y0 - 1.05, 0); r.n.material.opacity = r.t.material.opacity = o;
       }
       const atLine = fin(tt, T, .25);                          // leader on the line: show the gap
-      br.position.set(1.25, Y1, .1); br2.position.set(1.25, Y0 + (40 - P.gap * P.v) * M, .1); br.material.opacity = br2.material.opacity = atLine;
+      br.position.set(1.25, Y1, .1); br2.position.set(1.25, Y0 + (DI - P.gap * P.v) * M, .1); br.material.opacity = br2.material.opacity = atLine;
       tag.position.set(0, -1.0 + (1 - ease((tt - T) / .5)) * -.3, .4); tag.material.opacity = atLine;
       cam.position.set(Math.sin(t * .13) * .25, .3, Z); cam.lookAt(0, .3, 0);
     } };

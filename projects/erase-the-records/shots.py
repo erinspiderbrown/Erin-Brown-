@@ -1,90 +1,64 @@
-"""Kenya shot list, shared by build_top.py and make_plan.py.
-Mostly full-screen (owner, Dec 17, 2026): ('F', t, src, focus) fills 1080x1920 with a high-res photo (>=1920 px tall, downscale only)
-or a 1080x1920 data scene. ('S', t, top, bottom) is the split: top = (1920x1080 clip, ss, x) cropped natively to 1080x960,
-bottom = (src, ss, extra) for 1080p/720p clips (fit-to-slot only) or split-only photos."""
+"""Erase-the-records shot list, shared by build_top.py and make_plan.py.
+Mostly full-screen (owner, Dec 17, 2026): ('F', t, src, focus[, ss]) fills 1080x1920 with a high-res photo (>=1920 px on the crop, downscale
+only), a 1080x1920 data scene or an archive card (cards/: sub-1080 prints shown at native size on a dark card, never enlarged).
+('S', t, top, bottom) is the split: top = (1920x1080 clip, ss, x) cropped natively to 1080x960, bottom = (src, ss, extra)."""
 from tl import T, at, st, en, DUR
 B = 'broll/'
 c = lambda i: B + 'dm_' + i + '.mp4'
 p = lambda n: B + 'wc_' + n + '.jpg'
 D3 = lambda n: '3d/out/' + n + '.mp4'
-IT, IS, KB, KC, RS, ST = c('x9fievm'), c('x8pklt6'), c('x8dyo3l'), c('x8oow06'), c('x4p6qkr'), c('xa736bk')   # 1080p
-FR, AF, EB, RC = c('x92je94'), c('xs7uou'), c('x83499h'), c('x97a5sm')
+K = lambda n: 'cards/' + n + '.mp4'
+MC, LD = c('x9qsy4a'), c('x93hxbe')                       # 1080p: Marca Tokyo 2025 roundup, Listin Diario Paulino/Koch
+TK, GP, FT = c('x9qs5sg'), c('x29neq9'), c('x7npmv5')     # 720p (bottom only): Tokyo 400 final broadcast, AFP Geipel, France TV GDR explainer
 
 def a(w, lab, d=0.0, pre=.1): return at(w, T(lab) + d) - pre
 
 SH = [
-    ('F', 0.0, p('kipchoge_kavarna2012'), (.5, .3)),                       # hook: Kenya vest
-    ('F', a('altitude', '1a'), p('iten_keiyo_escarpment_v'), (.5, .5)),
-    ('F', a('genes', '1a'), p('kipchoge_berlin'), (.5, .35)),
-    ('F', a('school', '1a'), p('school_walk_rain_v'), (.5, .5)),
-    ('S', a('So', '1a', 6), (IT, 13.5, .5), (IS, 17.0, {})),                 # Iten group run / Iten marathon pack
-    ('S', T('1b') - .1, (KB, 24.8, .5), (IT, 85.0, {})),
-    ('F', a('marathon', '1b'), p('kenyan_marathoner_dublin_v'), (.5, .4)),
-    ('F', a('These', '1b'), p('sawe_berlin2025_v'), (.5, .35)),
-    ('S', a('crazy', '1b'), (KB, 18.0, .45), (KC, 21.0, {})),               # Kipchoge Berlin / Kiptum finish
-    ('F', st('steeple'), D3('steeple'), None),
-    ('F', st('xc'), D3('xc'), None),
-    ('S', en('xc'), (IT, 20.0, .5), (FR, 17.0, {})),
-    ('F', st('kalenjin'), D3('kalenjin'), None),
-    ('F', en('kalenjin'), p('iten_gate2'), (.5, .5)),
-    ('F', a('Rift', '3c'), p('riftvalley_subukia'), (.5, .5)),
-    ('F', a('Home', '3c'), p('iten_gate'), (.5, .35)),
-    ('S', T('4a') - .1, (IT, 90.0, .5), (AF, 7.0, {})),                    # aerial road / dawn run
-    ('F', a('super', '4a'), p('riftvalley_sentinel2'), (.5, .5)),
-    ('F', st('blood'), D3('blood'), None),
-    ('F', st('altitude'), D3('altitude'), None),
-    ('S', en('altitude'), (RS, 3.0, .45), (IS, 20.7, {})),                 # Rio steeple Kenyan / Iten pack
-    ('F', a('Scientists', '5a'), p('kipchoge_ineos159'), (.3, .5)),
-    ('F', T('5b') - .1, p('kipyegon_budapest2023_5000b'), (.25, .5)),
-    ('S', a('teenagers', '5b'), (IT, 20.0, .5), (p('school_girls_race_machakos'), 0, {'focus': [.5, .5]})),
-    ('F', T('5c') - .1, p('rudisha_heusden2010'), (.5, .5)),
-    ('F', a('Skinny', '5c'), p('kipchoge_berlin2023_km25'), (.58, .5)),
-    ('S', a('even', '5c', 3), (KB, 27.0, .5), (p('rudisha_wennerlund'), 0, {'focus': [.5, .5]})),
-    ('S', T('5d') - .1, (KC, 22.8, .5), (RC, 37.0, {})),
-    ('F', a('marathon', '5d'), p('sawe_berlin2025_01'), (.35, .5)),
-    ('F', st('school'), D3('school'), None),
-    ('F', en('school'), p('school_walk_group'), (.5, .5)),
-    ('S', a('bus', '6b'), (IT, 92.0, .5), (FR, 128.0, {})),                 # kids running in school uniform
-    ('F', st('boys'), D3('boys'), None),
-    ('F', en('boys'), p('ugali_cooking_v'), (.5, .5)),
-    ('F', st('carbs'), D3('carbs'), None),
-    ('F', a('Ugali', '7a'), p('ugali_staple_v'), (.5, .5)),
-    ('F', st('money'), D3('money'), None),
-    ('S', en('money'), (IT, 85.0, .5), (FR, 0.5, {})),
-    ('F', a("family's", '7c'), p('korir_boston2025'), (.5, .5)),
-    ('F', a('hunger', '7c'), p('obiri_boston2024'), (.5, .5)),
-    ('F', T('8a') - .1, p('iten_stpatricks_entrance'), (.5, .5)),
-    ('F', a('stayed', '8a', pre=.4), p('iten_stpatricks_honorwall'), (.5, .5)),
-    ('F', st('colm'), D3('colm'), None),
-    ('F', en('colm'), p('cheptegei_budapest2023_10000'), (.5, .45)),
-    ('S', a('Morocco', '9a'), (EB, 16.0, .5), (EB, 25.0, {})),              # El Bakkali Tokyo
-    ('F', a("Uganda's", '9a'), p('cheptegei_goldcoast2018'), (.5, .35)),
-    ('F', st('london'), D3('london'), None),
-    ('F', st('kiptum'), D3('kiptum'), None),
-    ('F', a('Kelvin', '9c', 3), p('kiptum_chicago2023'), (.5, .4)),
-    ('F', st('women'), D3('women'), None),
-    ('F', en('women'), p('kipyegon_paris2024_1500win'), (.5, .5)),
-    ('F', st('doping'), D3('doping'), None),
-    ('F', en('doping'), p('chepngetich_chicago2021'), (.5, .35)),
-    ('S', a('So', '10b', 3), (RC, 59.0, .5), (IS, 96.0, {'crop': [0, 0, 1700, 920]})),
-    ('S', T('10c') - .1, (RS, 6.0, .5), (p('steeple_rio2016_final'), 0, {'focus': [.5, .5]})),
-    ('F', T('11a') - .1, p('iten_keiyo_escarpment_v'), (.5, .5)),
-    ('F', a('body', '11a'), p('kipyegon_budapest2023_1500'), (.5, .5)),
-    ('F', a('miles', '11a'), p('school_walk_rain_v'), (.5, .5)),
-    ('F', a('altitude', '11a'), p('kerio_valley'), (.5, .5)),
-    ('F', a('coaches', '11a'), p('iten_stpatricks_honorwall'), (.5, .5)),
-    ('F', a('money', '11a'), p('korir_boston2025'), (.5, .5)),
-    ('F', a('Iten', '11a'), p('iten_gate'), (.5, .35)),
-    ('S', T('11b') - .1, (IT, 15.0, .5), (AF, 131.8, {})),
-    ('F', a('system', '11b'), p('iten_trees_champions'), (.5, .5)),
-    ('S', T('11c') - .1, (ST, 13.0, .5), (FR, 162.0, {})),                 # Sawe arms out / kid running
+    ('S', 0.0, (MC, 146.0, .5), (TK, 236.0, {})),                                   # hook: Tokyo 2025 400 m / finish
+    ('F', st('oldest'), D3('oldest'), None),
+    ('S', T('1b') - .1, (MC, 140.0, .5), (TK, 178.0, {})),
+    ('F', a('something', '1b'), p('stasi_archive_files_v'), (.5, .5)),
+    ('F', T('2a') - .1, K('krato'), None),
+    ('F', a('oldest', '2a'), p('werro_euro2026_800final1_v'), (.5, .5)),
+    ('F', st('helsinki'), D3('helsinki'), None),
+    ('F', st('list80s'), D3('list80s'), None),
+    ('F', T('2e') - .1, K('koch_d'), None),
+    ('F', a('Eastern', '2e'), p('berlinwall_potsdamerplatz1989_v'), (.5, .5)),
+    ('S', T('3a') - .1, (MC, 150.0, .5), (TK, 196.0, {})),
+    ('F', a('1985', '3a'), K('koch_a'), None),
+    ('F', T('4a') - .1, p('berlinwall_1989_18_v'), (.5, .5)),
+    ('F', a('researchers', '4a'), p('stasi_file_document_v'), (.5, .5)),
+    ('F', st('files'), D3('files'), None),
+    ('S', T('4c') - .1, (LD, 16.2, .5), (GP, 12.0, {})),                             # Koch archive still (news) / AFP Geipel: "steroids disguised as vitamins"
+    ('S', a('Some', '4c'), (MC, 104.0, .5), (FT, 66.0, {})),                          # France TV: syringe + medals
+    ('F', T('4d') - .1, K('koch_b'), None),
+    ('F', a('letter', '4d'), p('stasi_archive_files_v'), (.5, .5)),
+    ('F', T('4e') - .1, p('berlinwall_1989_20'), (.5, .5)),
+    ('F', a('conspiracy', '4e'), p('brandenburg_gate_1989_fortepan'), (.5, .5)),
+    ('F', T('5a') - .1, K('koch_c'), None),
+    ('F', T('5b') - .1, K('krato'), None),
+    ('F', T('5c') - .1, p('berlinwall_1989_14_v'), (.5, .5)),
+    ('S', a('positive', '5c'), (LD, 28.5, .5), (FT, 6.0, {})),
+    ('S', T('5d') - .1, (MC, 118.0, .5), (TK, 300.0, {})),
+    ('F', T('6a') - .1, p('berlinwall_1989_17_v'), (.5, .5)),
+    ('F', st('plan'), D3('plan'), None),
+    ('F', T('6d') - .1, p('radcliffe_berlin2011_v'), (.5, .4)),
+    ('F', a('Even', '6d'), p('radcliffe_london2005'), (.5, .45)),
+    ('F', T('6e') - .1, D3('list80s'), None, 16.0),                                   # the records list, all rows in
+    ('F', st('tokyo'), D3('tokyo'), None),
+    ('F', st('ghost400'), D3('ghost400'), None),
+    ('S', T('7c') - .1, (MC, 154.0, .5), (p('paulino_bislett2024_400'), 0, {'focus': [.5, .5]})),
+    ('F', a('lost', '7c'), D3('tokyo'), None, 7.0),
+    ('F', st('werro'), D3('werro'), None),
+    ('F', st('ghost800'), D3('ghost800'), None),
+    ('S', T('8a') - .1, (MC, 162.0, .5), (TK, 440.0, {})),                            # Sydney hands to face / reaction
+    ('F', a('retire', '8a'), p('mclaughlin_mtsac2024_v'), (.5, .4)),
+    ('F', T('8b') - .1, p('stasi_file_document_v'), (.5, .5)),
+    ('F', T('9a') - .1, p('werro_zurich2026_presser09_v'), (.5, .4)),
+    ('F', T('9b') - .1, p('mclaughlin_2024_portrait_v'), (.5, .4)),
+    ('F', T('9c') - .1, p('usa4x400_gold_paris2024'), (.5, .45)),
+    ('F', a('clean', '9c'), p('werro_zurich2026_07'), (.5, .45)),
+    ('F', a('girls', '9d'), p('werro_zurich2026_05_v'), (.5, .4)),
+    ('S', T('10a') - .1, (MC, 168.0, .5), (TK, 458.0, {})),
 ]
-SH.sort(key=lambda s: s[1])
-assert all(SH[i][1] < SH[i + 1][1] for i in range(len(SH) - 1)), [(x[1], y[1], x[2]) for x, y in zip(SH, SH[1:]) if x[1] >= y[1]]
-if __name__ == '__main__':
-    full = 0
-    for i, s in enumerate(SH):
-        t1 = SH[i + 1][1] if i + 1 < len(SH) else DUR
-        if s[0] == 'F': full += t1 - s[1]
-        print(f'{s[1]:7.2f} {t1 - s[1]:5.2f}', s[0], s[2] if s[0] == 'F' else (s[2][0], s[3][0]))
-    print(f'full-screen {full:.1f}/{DUR:.1f} s = {100 * full / DUR:.0f}%')
+assert all(SH[i][1] < SH[i + 1][1] for i in range(len(SH) - 1)), [(x[1], y[1], y[2]) for x, y in zip(SH, SH[1:]) if x[1] >= y[1]]

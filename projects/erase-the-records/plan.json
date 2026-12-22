@@ -1,0 +1,654 @@
+{
+ "face": "work/top.mov",
+ "words": "work/words_final.json",
+ "duration": 305.69,
+ "punches": [],
+ "emph": [
+  "1983",
+  "43",
+  "touched",
+  "greatest",
+  "Kratochv\u00edlov\u00e1",
+  "1:53.28",
+  "oldest",
+  "first",
+  "48",
+  "Koch",
+  "47.60",
+  "1985",
+  "1986",
+  "1987",
+  "1988",
+  "Eastern",
+  "coincidence",
+  "46",
+  "boys",
+  "Berlin",
+  "secret",
+  "150",
+  "government",
+  "Oral-Turinabol",
+  "teenagers",
+  "1997",
+  "letter",
+  "stronger",
+  "convicted",
+  "real",
+  "never",
+  "Czechoslovakia",
+  "clean",
+  "paperwork",
+  "fake",
+  "2017",
+  "2005",
+  "samples",
+  "half",
+  "Radcliffe",
+  "cowardly",
+  "collateral",
+  "shelved",
+  "Tokyo",
+  "McLaughlin-Levrone",
+  "47.78",
+  "rain",
+  "Paulino",
+  "47.98",
+  "Werro",
+  "1:53.70",
+  "0.42",
+  "0.18",
+  "ghosts",
+  "lab",
+  "mark",
+  "flowers",
+  "Erase"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "broll/dm_x9qs5sg.mp4",
+   "ss": 236.0,
+   "trans": "cut"
+  },
+  {
+   "t": 4.05,
+   "src": "3d/out/oldest.mp4",
+   "ss": 0,
+   "trans": "pixel",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 12.23,
+   "src": "broll/dm_x9qs5sg.mp4",
+   "ss": 178.0,
+   "trans": "holo"
+  },
+  {
+   "t": 16.19,
+   "src": "broll/wc_stasi_archive_files_v.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 22.53,
+   "src": "cards/krato.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 28.33,
+   "src": "broll/wc_werro_euro2026_800final1_v.jpg",
+   "ss": 0,
+   "trans": "pixel",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 31.72,
+   "src": "3d/out/helsinki.mp4",
+   "ss": 0,
+   "trans": "holo",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 40.12,
+   "src": "3d/out/list80s.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 58.32,
+   "src": "cards/koch_d.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 63.56,
+   "src": "broll/wc_berlinwall_potsdamerplatz1989_v.jpg",
+   "ss": 0,
+   "trans": "pixel",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 69.27,
+   "src": "broll/dm_x9qs5sg.mp4",
+   "ss": 196.0,
+   "trans": "holo"
+  },
+  {
+   "t": 73.89,
+   "src": "cards/koch_a.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 82.05,
+   "src": "broll/wc_berlinwall_1989_18_v.jpg",
+   "ss": 0,
+   "trans": "scan",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 86.07,
+   "src": "broll/wc_stasi_file_document_v.jpg",
+   "ss": 0,
+   "trans": "pixel",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 92.22,
+   "src": "3d/out/files.mp4",
+   "ss": 0,
+   "trans": "holo",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 100.44,
+   "src": "broll/dm_x29neq9.mp4",
+   "ss": 12.0,
+   "trans": "cut"
+  },
+  {
+   "t": 107.18,
+   "src": "broll/dm_x7npmv5.mp4",
+   "ss": 66.0,
+   "trans": "scan"
+  },
+  {
+   "t": 110.81,
+   "src": "cards/koch_b.mp4",
+   "ss": 0,
+   "trans": "pixel",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 115.81,
+   "src": "broll/wc_stasi_archive_files_v.jpg",
+   "ss": 0,
+   "trans": "holo",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 121.41,
+   "src": "broll/wc_berlinwall_1989_20.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 125.33,
+   "src": "broll/wc_brandenburg_gate_1989_fortepan.jpg",
+   "ss": 0,
+   "trans": "scan",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 129.5,
+   "src": "cards/koch_c.mp4",
+   "ss": 0,
+   "trans": "pixel",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 137.07,
+   "src": "cards/krato.mp4",
+   "ss": 0,
+   "trans": "holo",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 146.81,
+   "src": "broll/wc_berlinwall_1989_14_v.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 151.43,
+   "src": "broll/dm_x7npmv5.mp4",
+   "ss": 6.0,
+   "trans": "scan"
+  },
+  {
+   "t": 155.0,
+   "src": "broll/dm_x9qs5sg.mp4",
+   "ss": 300.0,
+   "trans": "pixel"
+  },
+  {
+   "t": 163.86,
+   "src": "broll/wc_berlinwall_1989_17_v.jpg",
+   "ss": 0,
+   "trans": "holo",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 172.68,
+   "src": "3d/out/plan.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 186.03,
+   "src": "broll/wc_radcliffe_berlin2011_v.jpg",
+   "ss": 0,
+   "trans": "scan",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 192.89,
+   "src": "broll/wc_radcliffe_london2005.jpg",
+   "ss": 0,
+   "trans": "pixel",
+   "full": true,
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 197.6,
+   "src": "3d/out/list80s.mp4",
+   "ss": 16.0,
+   "trans": "holo",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 206.34,
+   "src": "3d/out/tokyo.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 214.94,
+   "src": "3d/out/ghost400.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 223.21,
+   "src": "broll/wc_paulino_bislett2024_400.jpg",
+   "ss": 0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 230.57,
+   "src": "3d/out/tokyo.mp4",
+   "ss": 7.0,
+   "trans": "holo",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 232.65,
+   "src": "3d/out/werro.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 242.48,
+   "src": "3d/out/ghost800.mp4",
+   "ss": 0,
+   "trans": "scan",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 250.81,
+   "src": "broll/dm_x9qs5sg.mp4",
+   "ss": 440.0,
+   "trans": "pixel"
+  },
+  {
+   "t": 257.01,
+   "src": "broll/wc_mclaughlin_mtsac2024_v.jpg",
+   "ss": 0,
+   "trans": "holo",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 260.36,
+   "src": "broll/wc_stasi_file_document_v.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 267.18,
+   "src": "broll/wc_werro_zurich2026_presser09_v.jpg",
+   "ss": 0,
+   "trans": "scan",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 273.45,
+   "src": "broll/wc_mclaughlin_2024_portrait_v.jpg",
+   "ss": 0,
+   "trans": "pixel",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 278.65,
+   "src": "broll/wc_usa4x400_gold_paris2024.jpg",
+   "ss": 0,
+   "trans": "holo",
+   "full": true,
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 282.87,
+   "src": "broll/wc_werro_zurich2026_07.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 290.47,
+   "src": "broll/wc_werro_zurich2026_05_v.jpg",
+   "ss": 0,
+   "trans": "scan",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 295.14,
+   "src": "broll/dm_x9qs5sg.mp4",
+   "ss": 458.0,
+   "trans": "pixel"
+  }
+ ],
+ "stats": [],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 4.05,
+   "text": "VIDEO: MARCA \u00b7 CEYLON ATHLETICS"
+  },
+  {
+   "t0": 12.23,
+   "t1": 16.19,
+   "text": "VIDEO: MARCA \u00b7 CEYLON ATHLETICS"
+  },
+  {
+   "t0": 16.19,
+   "t1": 22.53,
+   "text": "PHOTO: DR. HUBERTUS KNABE / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 22.53,
+   "t1": 28.33,
+   "text": "PHOTO: DJMIG.CZ / WIKIMEDIA \u00b7 CC BY-SA 3.0"
+  },
+  {
+   "t0": 28.33,
+   "t1": 31.72,
+   "text": "PHOTO: FILIP BOSSUYT / WIKIMEDIA \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 58.32,
+   "t1": 63.56,
+   "text": "PHOTO: BUNDESARCHIV / ULRICH HAESSLER / WIKIMEDIA \u00b7 CC BY-SA 3.0 DE"
+  },
+  {
+   "t0": 63.56,
+   "t1": 69.27,
+   "text": "PHOTO: FRITS WIARDA / WIKIMEDIA \u00b7 CC BY-SA 3.0"
+  },
+  {
+   "t0": 69.27,
+   "t1": 73.89,
+   "text": "VIDEO: MARCA \u00b7 CEYLON ATHLETICS"
+  },
+  {
+   "t0": 73.89,
+   "t1": 82.05,
+   "text": "PHOTO: BUNDESARCHIV / WOLFGANG KLUGE / WIKIMEDIA \u00b7 CC BY-SA 3.0 DE"
+  },
+  {
+   "t0": 82.05,
+   "t1": 86.07,
+   "text": "PHOTO: RAPHA\u00cbL THI\u00c9MARD / WIKIMEDIA \u00b7 CC BY-SA 2.0"
+  },
+  {
+   "t0": 86.07,
+   "t1": 92.22,
+   "text": "PHOTO: HAJOTTHU / WIKIMEDIA \u00b7 CC BY 3.0"
+  },
+  {
+   "t0": 100.44,
+   "t1": 107.18,
+   "text": "VIDEO: LIST\u00cdN DIARIO \u00b7 AFP ENGLISH"
+  },
+  {
+   "t0": 107.18,
+   "t1": 110.81,
+   "text": "VIDEO: MARCA \u00b7 FRANCE TV SPORT"
+  },
+  {
+   "t0": 110.81,
+   "t1": 115.81,
+   "text": "PHOTO: BUNDESARCHIV / MATTHIAS HIEKEL / WIKIMEDIA \u00b7 CC BY-SA 3.0 DE"
+  },
+  {
+   "t0": 115.81,
+   "t1": 121.41,
+   "text": "PHOTO: DR. HUBERTUS KNABE / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 121.41,
+   "t1": 125.33,
+   "text": "PHOTO: RAPHA\u00cbL THI\u00c9MARD / WIKIMEDIA \u00b7 CC BY-SA 2.0"
+  },
+  {
+   "t0": 125.33,
+   "t1": 129.5,
+   "text": "PHOTO: FORTEPAN / URB\u00c1N TAM\u00c1S / WIKIMEDIA \u00b7 CC BY-SA 3.0"
+  },
+  {
+   "t0": 129.5,
+   "t1": 137.07,
+   "text": "PHOTO: BUNDESARCHIV / REINHARD KAUFHOLD / WIKIMEDIA \u00b7 CC BY-SA 3.0 DE"
+  },
+  {
+   "t0": 137.07,
+   "t1": 146.81,
+   "text": "PHOTO: DJMIG.CZ / WIKIMEDIA \u00b7 CC BY-SA 3.0"
+  },
+  {
+   "t0": 146.81,
+   "t1": 151.43,
+   "text": "PHOTO: RAPHA\u00cbL THI\u00c9MARD / WIKIMEDIA \u00b7 CC BY-SA 2.0"
+  },
+  {
+   "t0": 151.43,
+   "t1": 155.0,
+   "text": "VIDEO: LIST\u00cdN DIARIO \u00b7 FRANCE TV SPORT"
+  },
+  {
+   "t0": 155.0,
+   "t1": 163.86,
+   "text": "VIDEO: MARCA \u00b7 CEYLON ATHLETICS"
+  },
+  {
+   "t0": 163.86,
+   "t1": 172.68,
+   "text": "PHOTO: RAPHA\u00cbL THI\u00c9MARD / WIKIMEDIA \u00b7 CC BY-SA 2.0"
+  },
+  {
+   "t0": 186.03,
+   "t1": 192.89,
+   "text": "PHOTO: RAMON SMITS / WIKIMEDIA \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 192.89,
+   "t1": 197.6,
+   "text": "PHOTO: TOM CORSER / WIKIMEDIA \u00b7 CC BY-SA 2.0 UK"
+  },
+  {
+   "t0": 223.21,
+   "t1": 230.57,
+   "text": "VIDEO: MARCA + PHOTO: SSU / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 250.81,
+   "t1": 257.01,
+   "text": "VIDEO: MARCA \u00b7 CEYLON ATHLETICS"
+  },
+  {
+   "t0": 257.01,
+   "t1": 260.36,
+   "text": "PHOTO: PIET.WIJKER / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 260.36,
+   "t1": 267.18,
+   "text": "PHOTO: HAJOTTHU / WIKIMEDIA \u00b7 CC BY 3.0"
+  },
+  {
+   "t0": 267.18,
+   "t1": 273.45,
+   "text": "PHOTO: QUEJAYTEE / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 273.45,
+   "t1": 278.65,
+   "text": "PHOTO: BROLAMARWILLIAMS / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 282.87,
+   "t1": 295.14,
+   "text": "PHOTO: QUEJAYTEE / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 295.14,
+   "t1": 305.69,
+   "text": "VIDEO: MARCA \u00b7 CEYLON ATHLETICS"
+  }
+ ],
+ "poll": {
+  "t": 295.54,
+  "question": "ERASE THE 80s RECORDS?",
+  "options": [
+   "YES, ERASE THEM",
+   "NO, KEEP THEM"
+  ]
+ },
+ "output": "out/erase_records_future.mp4"
+}

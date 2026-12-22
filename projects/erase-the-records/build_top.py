@@ -2,8 +2,9 @@
 cropped natively to 1080x960 (no scaling). Full-screen shots cover it. usage: python3 build_top.py"""
 import subprocess, os
 from tl import DUR
-from shots import SH, IT
-SEG = [(0.0, IT, 85.0, ('raw', .5, 0))] + [(s[1], s[2][0], s[2][1], ('raw', s[2][2], 0)) for s in SH if s[0] == 'S']
+from shots import SH, MC
+SEG = [(s[1], s[2][0], s[2][1], ('raw', s[2][2], 0)) for s in SH if s[0] == 'S']
+if SEG[0][0] > 0: SEG = [(0.0, MC, 100.0, ('raw', .5, 0))] + SEG
 
 
 def vf(mode, d):

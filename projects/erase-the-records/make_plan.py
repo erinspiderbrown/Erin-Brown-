@@ -8,8 +8,8 @@ S, TOP = [], {}
 for i, s in enumerate(SH):
     tr = 'cut' if i == 0 else TRANS[i % 4]
     if s[0] == 'F':
-        d = dict(t=round(s[1], 2), src=s[2], ss=0, trans=tr, full=True)
-        if s[2].startswith('3d/'): d['nograde'] = True
+        d = dict(t=round(s[1], 2), src=s[2], ss=s[4] if len(s) > 4 else 0, trans=tr, full=True)
+        if s[2].startswith(('3d/', 'cards/')): d['nograde'] = True
         else: d['focus'] = list(s[3])
     else:
         src, ss, ex = s[3]
@@ -25,6 +25,9 @@ for ln in open('CREDITS.md'):
     if len(f) > 4 and f[1].startswith('wc_') and f[3] not in ('CC0', 'Public domain', 'PD'):
         au = f[2].split(' from ')[0]
         PHOTO['broll/' + f[1]] = f'PHOTO: {au} / WIKIMEDIA · {f[3]}'.upper()
+CARDSRC = {'cards/koch_a.mp4': 'wc_koch_erfurt1984.jpg', 'cards/koch_b.mp4': 'wc_koch_gohr_feb1985.jpg', 'cards/koch_c.mp4': 'wc_koch_1980.jpg',
+           'cards/koch_d.mp4': 'wc_koch_gladisch_1983.jpg', 'cards/krato.mp4': 'wc_kratochvilova_2010.jpg'}
+for k, v in CARDSRC.items(): PHOTO[k] = PHOTO.get('broll/' + v, '').replace('PHOTO: ', 'PHOTO: BUNDESARCHIV / ' if 'koch' in k else 'PHOTO: ')
 cred = lambda src: MAN.get(src) or PHOTO.get(src)
 
 credits = []
@@ -36,14 +39,14 @@ for k, s in enumerate(S):
     if credits and credits[-1]['text'] == txt and abs(credits[-1]['t1'] - s['t']) < .01: credits[-1]['t1'] = round(t1, 2)
     else: credits.append(dict(t0=s['t'], t1=round(t1, 2), text=txt))
 
-emph = ['Kenya', '50', 'altitude', 'genes', 'school', 'wrong', 'sprinter', '46', 'marathon', '26', 'steeplechase', '1968', '2016', '11', 'boycotted',
-        '32', '18', 'Kalenjin', '13%', '400', '3', 'Nandi', 'Iten', '8,000', 'Champions', 'blood', 'same', '13', 'genetics', 'gene', 'economy', 'oxygen',
-        'calves', 'proven', 'legs', '10', '81%', '22%', 'coach', '62', '47', 'carbs', 'Ugali', 'money', '$150,000', '70', 'hunger', 'Colm', "O'Connell",
-        '1976', '17', 'Morocco', 'Cheptegei', 'Sawe', '1:59:30', '1:59:41', 'Kiptum', '2:00:35', '24', 'women', 'Kipyegon', 'Chebet', 'doping', '100',
-        'Chepngetich', 'three', 'magic', 'system', 'comments']
+emph = ['1983', '43', 'touched', 'greatest', 'Kratochvílová', '1:53.28', 'oldest', 'first', '48', 'Koch', '47.60', '1985', '1986', '1987', '1988',
+        'Eastern', 'coincidence', '46', 'boys', 'Berlin', 'secret', '150', 'government', 'Oral-Turinabol', 'teenagers', '1997', 'letter', 'stronger',
+        'convicted', 'real', 'never', 'Czechoslovakia', 'clean', 'paperwork', 'fake', '2017', '2005', 'samples', 'half', 'Radcliffe', 'cowardly',
+        'collateral', 'shelved', 'Tokyo', 'McLaughlin-Levrone', '47.78', 'rain', 'Paulino', '47.98', 'Werro', '1:53.70', '0.42', '0.18', 'ghosts',
+        'lab', 'mark', 'flowers', 'Erase']
 plan = dict(face='work/top.mov', words='work/words_final.json', duration=round(DUR, 2), punches=[], emph=emph, shots=S, stats=[], credits=credits,
-            poll=dict(t=round(at('comments', T('11c')) - .6, 2), question='BIGGEST REASON?', options=['THE MILES AS KIDS', 'THE MONEY']),
-            output='out/kenya_distance_future.mp4')
+            poll=dict(t=round(T('10a') + .3, 2), question='ERASE THE 80s RECORDS?', options=['YES, ERASE THEM', 'NO, KEEP THEM']),
+            output='out/erase_records_future.mp4')
 json.dump(plan, open('plan.json', 'w'), indent=1)
 print(len(S), 'shots', len(credits), 'credits', 'dur', round(DUR, 2))
 for cr in credits: print(cr)

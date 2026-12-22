@@ -16,7 +16,7 @@ export const CFG = {
   // European Athletics taskforce, 2017 (CBC, Sky Sports, Running Magazine): reset records set before 2005; ~74 of 145 world records
   plan: c => ({ kind: 'big', title: 'EUROPEAN ATHLETICS PLAN · 2017', src: 'SAMPLES STORED SINCE 2005', items: [['PRE-2005', 'RECORDS WIPED', c.a, RED], ['~HALF', 'OF ALL WORLD RECORDS', c.b, GD]] }),
   // WA Tokyo 2025 report: McLaughlin-Levrone 47.78, Paulino 47.98 (18 Sep 2025)
-  tokyo: c => ({ kind: 'list', title: "WOMEN'S 400 M · ALL-TIME", src: 'WORLD ATHLETICS', rows: [['47.60', 'KOCH · 1985 · WORLD RECORD', c.a, GR], ['47.78', 'McLAUGHLIN-LEVRONE · TOKYO 2025', c.a + .6, GD], ['47.98', 'PAULINO · TOKYO 2025', c.b, CY]] }),
+  tokyo: c => ({ kind: 'list', title: "WOMEN'S 400 M · ALL-TIME", src: 'WORLD ATHLETICS', rows: [['47.60', 'KOCH · 1985 · WORLD RECORD', c.a, GR], ['47.78', 'McLAUGHLIN-LEVRONE · TOKYO 2025', c.b, GD]] }),
   // Werro 1:53.70, Zurich, Aug 2026 (Wikipedia/SRF); 3rd fastest ever
   werro: c => ({ kind: 'list', title: "WOMEN'S 800 M", src: 'WORLD ATHLETICS · 2026', rows: [['1:53.28', 'KRATOCHVÍLOVÁ · 1983 · WORLD RECORD', c.a, GR], ['1:53.70', 'WERRO · ZURICH 2026', c.a + .6, GD], ['0.42 S', 'THE GAP', c.b, CY]] }),
 };

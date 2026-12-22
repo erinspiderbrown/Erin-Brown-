@@ -6,3 +6,5 @@ clips/*.mp4
 vo_c/raw/
 *.mp3
 !music/*.mp3
+cards/*.mp4
+3d/render.log
