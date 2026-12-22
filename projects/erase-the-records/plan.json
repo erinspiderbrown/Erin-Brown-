@@ -425,7 +425,7 @@
   },
   {
    "t": 273.45,
-   "src": "broll/wc_mclaughlin_2024_portrait_v.jpg",
+   "src": "broll/wc_mclaughlin_ncaa2018_v.jpg",
    "ss": 0,
    "trans": "pixel",
    "full": true,
@@ -494,7 +494,7 @@
   {
    "t0": 22.53,
    "t1": 28.33,
-   "text": "PHOTO: DJMIG.CZ / WIKIMEDIA \u00b7 CC BY-SA 3.0"
+   "text": "PHOTO: DJMIG.CZ \u00b7 CC BY-SA 3.0"
   },
   {
    "t0": 28.33,
@@ -504,7 +504,7 @@
   {
    "t0": 58.32,
    "t1": 63.56,
-   "text": "PHOTO: BUNDESARCHIV / ULRICH HAESSLER / WIKIMEDIA \u00b7 CC BY-SA 3.0 DE"
+   "text": "PHOTO: BUNDESARCHIV / ULRICH HAESSLER \u00b7 CC BY-SA 3.0 DE"
   },
   {
    "t0": 63.56,
@@ -519,7 +519,7 @@
   {
    "t0": 73.89,
    "t1": 82.05,
-   "text": "PHOTO: BUNDESARCHIV / WOLFGANG KLUGE / WIKIMEDIA \u00b7 CC BY-SA 3.0 DE"
+   "text": "PHOTO: BUNDESARCHIV / WOLFGANG KLUGE \u00b7 CC BY-SA 3.0 DE"
   },
   {
    "t0": 82.05,
@@ -544,7 +544,7 @@
   {
    "t0": 110.81,
    "t1": 115.81,
-   "text": "PHOTO: BUNDESARCHIV / MATTHIAS HIEKEL / WIKIMEDIA \u00b7 CC BY-SA 3.0 DE"
+   "text": "PHOTO: BUNDESARCHIV / MATTHIAS HIEKEL \u00b7 CC BY-SA 3.0 DE"
   },
   {
    "t0": 115.81,
@@ -564,12 +564,12 @@
   {
    "t0": 129.5,
    "t1": 137.07,
-   "text": "PHOTO: BUNDESARCHIV / REINHARD KAUFHOLD / WIKIMEDIA \u00b7 CC BY-SA 3.0 DE"
+   "text": "PHOTO: BUNDESARCHIV / REINHARD KAUFHOLD \u00b7 CC BY-SA 3.0 DE"
   },
   {
    "t0": 137.07,
    "t1": 146.81,
-   "text": "PHOTO: DJMIG.CZ / WIKIMEDIA \u00b7 CC BY-SA 3.0"
+   "text": "PHOTO: DJMIG.CZ \u00b7 CC BY-SA 3.0"
   },
   {
    "t0": 146.81,
@@ -629,7 +629,7 @@
   {
    "t0": 273.45,
    "t1": 278.65,
-   "text": "PHOTO: BROLAMARWILLIAMS / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+   "text": "PHOTO: JENARAGON94 / WIKIMEDIA \u00b7 CC BY 2.0"
   },
   {
    "t0": 282.87,

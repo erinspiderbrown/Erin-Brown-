@@ -18,7 +18,7 @@ def card(name, files, title, sub):
     ims = [Image.open(f'broll/{f}.jpg').convert('RGB') for f in files]
     gap = 14; tw = sum(i.width for i in ims) + gap * (len(ims) - 1); th = max(i.height for i in ims)
     assert tw <= W - 20, (name, tw)
-    x, y = (W - tw) // 2, (H - th) // 2 + 40
+    x, y = (W - tw) // 2, (H - th) // 2 - 60
     sh = Image.new('L', (W, H), 0); ds = ImageDraw.Draw(sh)
     for i in ims: ds.rectangle([x - 6, y - 6 + 18, x + i.width + 6, y + i.height + 6 + 18], fill=200); x += i.width + gap
     bg.paste((0, 0, 0), (0, 0), sh.filter(ImageFilter.GaussianBlur(24)))
@@ -30,7 +30,6 @@ def card(name, files, title, sub):
         s = f.size
         while d.textlength(txt, font=f) > 960: s -= 4; f = ImageFont.truetype(f.path, s)
         d.text((W / 2, yy), txt, font=f, fill=col, anchor='mm')
-    d.text((W / 2, y + th + 70), 'ARCHIVE PHOTO · SHOWN AT ORIGINAL SIZE', font=ImageFont.truetype(M, 28), fill=(95, 109, 132), anchor='mm')
     bg.save(f'cards/{name}.png')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-i', f'cards/{name}.png', '-t', '14', '-r', '30', '-c:v', 'libx264', '-crf', '12', '-pix_fmt', 'yuv420p',
                     '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', f'cards/{name}.mp4'], check=True)

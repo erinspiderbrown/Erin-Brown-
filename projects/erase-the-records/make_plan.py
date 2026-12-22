@@ -27,7 +27,7 @@ for ln in open('CREDITS.md'):
         PHOTO['broll/' + f[1]] = f'PHOTO: {au} / WIKIMEDIA · {f[3]}'.upper()
 CARDSRC = {'cards/koch_a.mp4': 'wc_koch_erfurt1984.jpg', 'cards/koch_b.mp4': 'wc_koch_gohr_feb1985.jpg', 'cards/koch_c.mp4': 'wc_koch_1980.jpg',
            'cards/koch_d.mp4': 'wc_koch_gladisch_1983.jpg', 'cards/krato.mp4': 'wc_kratochvilova_2010.jpg'}
-for k, v in CARDSRC.items(): PHOTO[k] = PHOTO.get('broll/' + v, '').replace('PHOTO: ', 'PHOTO: BUNDESARCHIV / ' if 'koch' in k else 'PHOTO: ')
+for k, v in CARDSRC.items(): PHOTO[k] = PHOTO.get('broll/' + v, '').replace('PHOTO: ', 'PHOTO: BUNDESARCHIV / ' if 'koch' in k else 'PHOTO: ').replace(' / WIKIMEDIA', '')
 cred = lambda src: MAN.get(src) or PHOTO.get(src)
 
 credits = []

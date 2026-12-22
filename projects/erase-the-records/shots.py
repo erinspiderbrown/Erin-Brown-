@@ -55,7 +55,7 @@ SH = [
     ('F', a('retire', '8a'), p('mclaughlin_mtsac2024_v'), (.5, .4)),
     ('F', T('8b') - .1, p('stasi_file_document_v'), (.5, .5)),
     ('F', T('9a') - .1, p('werro_zurich2026_presser09_v'), (.5, .4)),
-    ('F', T('9b') - .1, p('mclaughlin_2024_portrait_v'), (.5, .4)),
+    ('F', T('9b') - .1, p('mclaughlin_ncaa2018_v'), (.5, .4)),
     ('F', T('9c') - .1, p('usa4x400_gold_paris2024'), (.5, .45)),
     ('F', a('clean', '9c'), p('werro_zurich2026_07'), (.5, .45)),
     ('F', a('girls', '9d'), p('werro_zurich2026_05_v'), (.5, .4)),

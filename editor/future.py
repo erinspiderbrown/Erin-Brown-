@@ -321,7 +321,8 @@ def main(pp):
                     d.text(((W - tw) / 2, SB + yy_), txt, font=f, fill=(255, 255, 255, a), stroke_width=6, stroke_fill=(0, 0, 0, a))
         for cr in P.get('credits', []):
             if cr['t0'] <= t < cr['t1']:
-                u = ease((t - cr['t0']) / .35); s_ = cr['text']; cf = mono(26); tw = d.textlength(s_, font=cf)
+                u = ease((t - cr['t0']) / .35); s_ = cr['text']; cs_ = 26; cf = mono(cs_); tw = d.textlength(s_, font=cf)
+                while tw > W - 96 and cs_ > 16: cs_ -= 1; cf = mono(cs_); tw = d.textlength(s_, font=cf)   # long credits shrink to fit, never run off the left edge
                 cx_, cy_ = W - 48 - tw, (60 if FULL else SEAM + 60)     # top-right of the B-roll, clear of stats and source labels
                 d.text((cx_, cy_), s_, font=cf, fill=(230, 250, 255, int(230 * u)), stroke_width=3, stroke_fill=(0, 0, 0, int(200 * u)))
                 d.line([(cx_, cy_ + 38), (cx_ + tw * u, cy_ + 38)], fill=(61, 242, 255, int(220 * u)), width=3)
