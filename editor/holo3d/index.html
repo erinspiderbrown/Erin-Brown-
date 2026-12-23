@@ -1437,6 +1437,75 @@ SC.ghost100 = { // straight 100 m (or o.dist m) at even pace per runner (modelle
   }
 };
 
+function standFig(col, wire) {   // runner() figure standing still, facing +z
+  const R = runner(); R.userData.mats[0].color.set(col); R.userData.mats[1].color.set(wire); R.userData.mats[0].opacity = .85;
+  const U = R.userData; U.legs.forEach(([th, sh], i) => { th.rotation.z = 0; sh.rotation.z = 0; th.position.z = (i ? 1 : -1) * .1; });
+  U.arms.forEach(([ua, fa]) => { ua.rotation.z = .05; fa.rotation.z = .1; }); U.pelvis.position.y = .93; U.torso.rotation.z = Math.PI;
+  R.rotation.y = -Math.PI / 2; return R;
+}
+function figCol(R, col, wire, op) { R.userData.mats[0].color.set(col); R.userData.mats[1].color.set(wire ?? col); if (op !== undefined) { R.userData.mats[0].opacity = .85 * op; R.userData.mats[1].opacity = .35 * op; } }
+SC.roster = { // a 20-athlete roster: domestic (cyan) vs international (gold), the 20% cap; mode 'cap' (a 5th international is blocked) | 'loophole' (o.gates athletes walk through gates and count as domestic)
+  async init(o) {
+    camera.fov = S.split ? 30 : 36; camera.near = .1; camera.far = 400; camera.updateProjectionMatrix();
+    const fr = floorRing(5.5); fr.position.y = 0; scene.add(fr); S.d = dust(800, [34, 18, 26]); scene.add(S.d);
+    S.CY = '#7ff3ff', S.CW = '#3df2ff', S.GO = '#ffc83d', S.GW = '#ffb02e', S.RD = '#ff3b4a';
+    S.intl = new Set(o.intl ?? [2, 8, 11, 17]); S.F = [];
+    for (let i = 0; i < 20; i++) { const r = Math.floor(i / 5), c = i % 5; const R = standFig(S.CY, S.CW); R.position.set((c - 2) * 1.5, 0, -r * 1.7 + 1.5); scene.add(R); S.F.push({ R, i, r, c }); }
+    S.mode = o.mode ?? 'cap';
+    if (S.mode === 'cap') {
+      S.X = runner(); figCol(S.X, S.GO, S.GW); scene.add(S.X);
+      const bar = new THREE.Mesh(new THREE.PlaneGeometry(.06, 2.4), new THREE.MeshBasicMaterial({ color: S.RD, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide }));
+      const wall = new THREE.Mesh(new THREE.PlaneGeometry(7.2, 2.4), new THREE.MeshBasicMaterial({ color: S.RD, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide }));
+      wall.rotation.y = Math.PI / 2; wall.position.set(4.3, 1.2, -1.4); bar.position.copy(wall.position); scene.add(wall); S.wall = wall;
+    } else {
+      S.G = (o.gates ?? ['U.S. HIGH SCHOOL', 'REFUGEE STATUS', 'GREEN CARD']).map((n, k) => {
+        const x = (k - 1) * 3.9, z = 6.4; const g = new THREE.Group();
+        const fm = lineMat(S.GO, .9); const pts = [[-.8, 0], [-.8, 2.4], [.8, 2.4], [.8, 0]].map(([a, b]) => new THREE.Vector3(a, b, 0));
+        g.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), fm));
+        const pane = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 2.4), new THREE.MeshBasicMaterial({ color: S.GO, transparent: true, opacity: .07, blending: THREE.AdditiveBlending, depthWrite: false, side: THREE.DoubleSide })); pane.position.y = 1.2; g.add(pane);
+        const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: textSprite(n, 72, '#ffffff', 1024, 128), transparent: true, depthWrite: false })); sp.scale.set(4.0, .5, 1); sp.position.set(0, .05, 1.5); g.add(sp);
+        g.position.set(x, 0, z); scene.add(g);
+        const R = runner(); figCol(R, S.GO, S.GW); scene.add(R);
+        return { g, pane, fm, sp, R, x, z, n, slot: new THREE.Vector3((k - 1) * 1.5, 0, 3.2) };
+      });
+    }
+  },
+  frame(t) {
+    const o = S.o, sp = S.split;
+    const ang = Math.sin(t * .07) * .18; const rad = S.mode === 'cap' ? (sp ? 17 : 25) : (sp ? 21 : 36);
+    const cy = S.mode === 'cap' ? 0 : 2.2;
+    camera.position.set(Math.sin(ang) * rad, (S.mode === 'cap' ? (sp ? 7.5 : 14) : 17) - t * .08, Math.cos(ang) * rad + cy); camera.lookAt(0, .6, cy * .9 - (S.mode === 'cap' ? 1.2 : 1.4));
+    S.F.forEach(f => { const a = ease((t - .2 - f.i * .04) / .5); f.R.scale.setScalar(.2 + .8 * a); figCol(f.R, S.CY, S.CW, a);
+      if (S.intl.has(f.i)) { const k = clamp((t - 1.7) / .4); if (k > 0) figCol(f.R, S.GO, S.GW, a); } });
+    const top = sp ? 40 : 110;
+    chip('t1', o.chip ?? '// ROSTER OF 20 · ILLUSTRATION', 34, top, sp ? 20 : 24, .9);
+    const nI = S.intl.size;
+    bigtxt('cnt', `<span style="color:${S.GO}">${nI}</span><span style="font-size:.45em;color:#e8fbff"> / 20 INTERNATIONAL</span>`, W / 2, sp ? 120 : 260, sp ? 74 : 104, clamp((t - 1.9) / .4));
+    chip('cap', o.capTxt ?? '= THE 20% CAP', W / 2, sp ? 175 : 340, sp ? 26 : 34, clamp((t - 2.3) / .4), 'c');
+    if (S.mode === 'cap') {
+      const t0 = 3.0, t1 = 5.4; const u = clamp((t - t0) / (t1 - t0)); const hit = t > t1;
+      const bounce = hit ? Math.sin(clamp((t - t1) / .5) * Math.PI) * .5 : 0;
+      const x = 11 - 6.2 * ease(u) + bounce; S.X.position.set(x, 0, -1.4); S.X.rotation.y = Math.PI; S.X.pose(hit ? .1 : t * 1.6);
+      figCol(S.X, hit ? S.RD : S.GO, hit ? S.RD : S.GW, clamp((t - t0 + .2) / .3));
+      S.wall.material.opacity = hit ? .22 * (1 - .5 * clamp((t - t1 - .6) / .6)) : .04 * clamp((t - t0) / .5);
+      bigtxt('blk', o.blockTxt ?? 'INTERNATIONAL #5: OVER THE CAP', W / 2, sp ? 235 : 430, sp ? 40 : 54, clamp((t - t1 - .1) / .3), S.RD);
+    } else {
+      const t0 = 3.0;
+      S.G.forEach((G, k) => {
+        const s = t0 + k * 1.1; const ga = clamp((t - s + .6) / .4); G.fm.opacity = .9 * ga; G.sp.material.opacity = ga; G.pane.material.opacity = .07 * ga;
+        const u = clamp((t - s) / 2.4); const zStart = 12.5; const p0 = new THREE.Vector3(G.x, 0, zStart), p1 = new THREE.Vector3(G.x, 0, G.z), p2 = G.slot;
+        let p; if (u < .5) p = p0.clone().lerp(p1, ease(u / .5) * .999 + 0); else p = p1.clone().lerp(p2, ease((u - .5) / .5));
+        G.R.position.copy(p); const dir = (u < .5 ? p1.clone().sub(p0) : p2.clone().sub(p1)); G.R.rotation.y = -Math.atan2(dir.z, dir.x); G.R.pose(u >= 1 ? .1 : t * 1.5);
+        const through = u > .5; figCol(G.R, through ? S.CY : S.GO, through ? S.CW : S.GW, clamp((t - s + .3) / .3));
+        if (through) G.pane.material.opacity = .07 + .25 * Math.max(0, 1 - (u - .5) * 6);
+      });
+      const done = clamp((t - (t0 + 2 * 1.1 + 2.6)) / .4);
+      bigtxt('lh', o.endTxt ?? '+3 ON THE ROSTER · STILL 4 / 20 INTERNATIONAL', W / 2, sp ? 228 : 420, sp ? 32 : 46, done, S.CY);
+    }
+    S.d.rotation.y = t * .02;
+  }
+};
+
 window.init = async (o) => {
   S.o = o; W = o.w; H = o.h; S.split = H < 1200; S.fs = S.split ? 34 : 44; S.pad = S.split ? 40 : 46;
   const st = document.getElementById('stage'); st.style.width = W + 'px'; st.style.height = H + 'px';

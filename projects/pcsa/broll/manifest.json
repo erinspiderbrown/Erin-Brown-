@@ -1,0 +1,83 @@
+{
+  "generated": "2026-12-23",
+  "files": [
+    {
+      "file": "articles/canadianrunning_20pct_cap.png",
+      "width": 2160,
+      "height": 873,
+      "shows": "Canadian Running masthead, headline 'International athletes face 20 per cent cap in NCAA', dek, Dec 16 2026, first paragraph mentioning cross-country and track (running-specific)",
+      "source": "Canadian Running"
+    },
+    {
+      "file": "articles/foxsports_heads_to_white_house.png",
+      "width": 1238,
+      "height": 1775,
+      "shows": "FOX Sports logo, 'Protect College Sports Act' rally sign photo, headline 'Senate Passes Protect College Sports Act, Bill Heads To White House', Dec 20 2026 (tall crop)",
+      "source": "FOX Sports"
+    },
+    {
+      "file": "articles/frontofficesports_senate_passes.png",
+      "width": 2160,
+      "height": 786,
+      "shows": "Front Office Sports masthead, headline 'Senate Passes Protect College Sports Act, Sending Bill to Trump', dek, byline, Dec 20 2026",
+      "source": "Front Office Sports"
+    },
+    {
+      "file": "articles/govinfo_s4668_header.png",
+      "width": 1744,
+      "height": 483,
+      "shows": "Bill text header: 'S. 4668 Engrossed Amendment House', 'In the House of Representatives, U.S., December 15, 2026'",
+      "source": "GovInfo (GPO)"
+    },
+    {
+      "file": "articles/govinfo_s4668_sec128_text.png",
+      "width": 1767,
+      "height": 2944,
+      "shows": "Official bill text, Sec. 128: the 20% international roster limit, definition of international student athlete (not US national/green card holder, OR funded by a foreign Olympic/Paralympic committee), effective July 1 2029. Tall - use as a scrolling pan.",
+      "source": "GovInfo (GPO)"
+    },
+    {
+      "file": "articles/nbcnews_passed_congress.png",
+      "width": 2160,
+      "height": 873,
+      "shows": "NBC News masthead, headline 'The Protect College Sports Act passed Congress. What comes next for athletes?', dek with 71-27 and 'sign ... later this month'",
+      "source": "NBC News"
+    },
+    {
+      "file": "articles/senate_rollcall_333.png",
+      "width": 1350,
+      "height": 867,
+      "shows": "Official Senate roll call vote 333: motion to concur in House amendments to S. 4668, Dec 20 2026 01:32 AM, YEAs 71 NAYs 27 Not Voting 2",
+      "source": "senate.gov"
+    },
+    {
+      "file": "articles/senate_rollcall_333_with_masthead.png",
+      "width": 2133,
+      "height": 1342,
+      "shows": "Same roll call with the 'United States Senate' banner and sidebar",
+      "source": "senate.gov"
+    },
+    {
+      "file": "articles/time_unnecessary_mess.png",
+      "width": 1877,
+      "height": 925,
+      "shows": "TIME headline 'The Protect College Sports Act Created an Unnecessary Mess', byline, Dec 21 2026, photo of Ted Cruz at Capitol 'Pass the PCSA' presser",
+      "source": "TIME"
+    },
+    {
+      "file": "articles/yahoo_para_international_cap.png",
+      "width": 1282,
+      "height": 110,
+      "shows": "Key line: 'International cap: Caps the number of international athletes on a college roster at 20%, starting in 2029.'",
+      "source": "Yahoo Sports"
+    },
+    {
+      "file": "articles/yahoo_pcsa_explainer.png",
+      "width": 1353,
+      "height": 1165,
+      "shows": "Yahoo Sports masthead, headline 'Protect College Sports Act: What you need to know...', video still, byline Ross Dellenger, Dec 21 2026",
+      "source": "Yahoo Sports"
+    }
+  ],
+  "photos_note": "No photos downloaded: upload.wikimedia.org / Commons API returned HTTP 429 (rate limit) for ~20 min, and loc.gov returned 403. Checked candidate: File:United_States_Capitol_west_front_edit2.jpg (2953x1529, public domain, Architect of the Capitol), split-only."
+}

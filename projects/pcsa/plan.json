@@ -1,0 +1,239 @@
+{
+ "face": "work/face.mov",
+ "words": "work/words.json",
+ "duration": 87.1,
+ "punches": [],
+ "emph": [
+  "dei",
+  "anti-dei",
+  "citizen",
+  "green",
+  "card",
+  "20%",
+  "refugees",
+  "loopholes",
+  "citizenship",
+  "marry",
+  "loopholes"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "work/r3d/vote_full.mp4",
+   "full": true,
+   "nograde": true,
+   "trans": "cut"
+  },
+  {
+   "t": 5.2,
+   "src": "src/photo1.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 9.4,
+   "src": "broll/cards/roll.png",
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 14.7,
+   "src": "broll/cards/time.png",
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 23.0,
+   "src": "broll/cards/canrun.png",
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 28.7,
+   "src": "broll/cards/fos.png",
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 32.0,
+   "src": "broll/cards/bill_cap.png",
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 37.6,
+   "src": "work/r3d/roster_cap_full.mp4",
+   "full": true,
+   "nograde": true,
+   "trans": "holo"
+  },
+  {
+   "t": 45.0,
+   "src": "broll/cards/bill_def.png",
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 48.4,
+   "src": "work/r3d/roster_loophole.mp4",
+   "nograde": true,
+   "trans": "pixel"
+  },
+  {
+   "t": 58.6,
+   "src": "broll/cards/blank.png",
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 63.4,
+   "src": "broll/cards/fox.png",
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 68.0,
+   "src": "work/r3d/roster_cap.mp4",
+   "ss": 2.0,
+   "nograde": true,
+   "trans": "scan"
+  },
+  {
+   "t": 74.9,
+   "src": "broll/cards/nbc.png",
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 79.2,
+   "src": "broll/cards/blank.png",
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 83.6,
+   "src": "broll/cards/blank.png",
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "holo"
+  }
+ ],
+ "stats": [
+  {
+   "t": 59.0,
+   "dur": 4.2,
+   "value": "STILL COUNTS",
+   "label": "PAID BY A FOREIGN OLYMPIC COMMITTEE",
+   "sub": "EVEN AS A CITIZEN OR GREEN CARD HOLDER"
+  },
+  {
+   "t": 79.6,
+   "dur": 3.8,
+   "value": "NOT LAW YET",
+   "label": "HEADED TO TRUMP \u00b7 EXPECTED TO SIGN",
+   "sub": "CAP STARTS JULY 1, 2029"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 5.2,
+   "t1": 9.4,
+   "text": "GRAPHIC: TSR"
+  },
+  {
+   "t0": 9.4,
+   "t1": 14.7,
+   "text": "SOURCE: SENATE.GOV \u00b7 ROLL CALL 333"
+  },
+  {
+   "t0": 14.7,
+   "t1": 23.0,
+   "text": "SOURCE: TIME \u00b7 DEC 21, 2026"
+  },
+  {
+   "t0": 23.0,
+   "t1": 28.7,
+   "text": "SOURCE: CANADIAN RUNNING \u00b7 DEC 16, 2026"
+  },
+  {
+   "t0": 28.7,
+   "t1": 32.0,
+   "text": "SOURCE: FRONT OFFICE SPORTS \u00b7 DEC 20, 2026"
+  },
+  {
+   "t0": 32.0,
+   "t1": 37.6,
+   "text": "S. 4668 \u00b7 SEC. 128 \u00b7 GOVINFO.GOV"
+  },
+  {
+   "t0": 45.0,
+   "t1": 48.4,
+   "text": "S. 4668 \u00b7 SEC. 128 \u00b7 GOVINFO.GOV"
+  },
+  {
+   "t0": 63.4,
+   "t1": 68.0,
+   "text": "SOURCE: FOX SPORTS \u00b7 DEC 20, 2026"
+  },
+  {
+   "t0": 74.9,
+   "t1": 79.2,
+   "text": "SOURCE: NBC NEWS \u00b7 DEC 22, 2026"
+  }
+ ],
+ "poll": {
+  "t": 84.2,
+  "question": "WILL COACHES FIND LOOPHOLES?|YES OR NO?",
+  "options": [
+   "YES",
+   "NO"
+  ]
+ },
+ "output": "out/pcsa_future.mp4"
+}

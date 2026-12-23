@@ -1,0 +1,15 @@
+build/
+src/
+work/
+out/
+broll/video/
+broll/photos/
+broll/photos_raw/
+broll/dm_*/
+broll/commons_*/
+broll/own/
+broll/photos/
+broll/photos/
+broll/video/
+reel.mp4
+ig/
