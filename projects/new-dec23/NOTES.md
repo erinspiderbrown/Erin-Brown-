@@ -35,3 +35,9 @@ which is still louder than -14, so no gain or limiter.
 - The NCAA "loophole" and other college athletes banned from Diamond Leagues: not verified. No graphic backs it.
 - Griggs's 2026 NCAA XC result (reported 9th) couldn't be verified from a readable source, so it was left out.
 - Josh Kerr's current 1500 PB wasn't confirmed (he may have improved in 2026), so only Ingebrigtsen is on the gap card.
+
+## Posted (Dec 23, 2026)
+- TikTok (Erin Spider Brown): delivered, public
+- YouTube Short: https://www.youtube.com/watch?v=PzSlHwSNQ7g
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/DhTx6NhzdL_/ (7 Mbps copy; IG rejects files over 104.9 MB)
+- Facebook Page reel: video 1196809582842050
