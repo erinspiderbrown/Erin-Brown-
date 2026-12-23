@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(../../../editor/assets/fonts/Anton-Regular.ttf)}
+@font-face{font-family:MB;src:url(../../../editor/assets/fonts/Montserrat-Black.ttf)}
+@font-face{font-family:MX;src:url(../../../editor/assets/fonts/Montserrat-ExtraBold.ttf)}
+html,body{margin:0;background:#000}
+#c{position:relative;overflow:hidden}
+.l{position:absolute;inset:0}
+.bg{background-size:cover}
+.shade{background:linear-gradient(180deg,rgba(4,10,22,.78) 0%,rgba(4,10,22,.25) 26%,rgba(0,0,0,0) 40%,rgba(0,0,0,0) 56%,rgba(5,6,10,.72) 74%,rgba(3,3,6,.96) 100%),radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 100%)}
+.pill{position:absolute;left:50%;transform:translateX(-50%);background:#E8231E;color:#fff;font:30px MX;letter-spacing:.16em;padding:12px 26px 12px 32px;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.45)}
+.big{position:absolute;left:0;right:0;text-align:center;font-family:Anton;line-height:.82;letter-spacing:-.01em;
+ background:linear-gradient(180deg,#ffffff 0%,#fff6e0 55%,#ffd88a 100%);-webkit-background-clip:text;color:transparent;
+ filter:drop-shadow(0 14px 30px rgba(0,0,0,.55))}
+.big span{background:linear-gradient(180deg,#ff5a4a 0%,#E8231E 70%,#b8120e 100%);-webkit-background-clip:text;color:transparent}
+.sub{position:absolute;left:0;right:0;text-align:center;color:#fff;font-family:MB;letter-spacing:.04em;text-shadow:0 6px 18px rgba(0,0,0,.7)}
+.sub b{color:#FFE11A;font-weight:normal}
+.hook{position:absolute;left:0;right:0;text-align:center;font-family:Anton;color:#FFE11A;letter-spacing:.01em;text-shadow:0 8px 26px rgba(0,0,0,.8)}
+.line{position:absolute;left:50%;transform:translateX(-50%);height:8px;background:#E8231E;border-radius:4px}
+.grain{opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.cr{position:absolute;right:22px;bottom:18px;color:rgba(255,255,255,.55);font:15px MX;letter-spacing:.1em}
+</style></head><body><div id="c"></div><script>
+const P = new URLSearchParams(location.search), V = P.get('v');
+const L = V === '916' ? {W:1080,H:1920,pill:200,bigTop:470,big:480,sub:1335,hook:1480}
+                      : {W:1080,H:1440,pill:40,bigTop:235,big:480,sub:1000,hook:1125};
+const c = document.getElementById('c'); c.style.width = L.W+'px'; c.style.height = L.H+'px';
+c.innerHTML = `
+<div class="l bg" style="background-image:url(bg_${V}.jpg)"></div>
+<div class="l shade"></div>
+<div class="big" style="top:${L.bigTop}px;font-size:${L.big}px">20<span>%</span></div>
+<div class="l bg" style="background-image:url(dome_${V}.png)"></div>
+<div class="pill" style="top:${L.pill}px">PROTECT COLLEGE SPORTS ACT</div>
+<div class="sub" style="top:${L.sub}px;font-size:52px">MAX <b>INTERNATIONAL</b> ATHLETES</div>
+<div class="sub" style="top:${L.sub+72}px;font-size:34px;font-family:MX;letter-spacing:.2em;opacity:.85">ON EVERY COLLEGE TEAM</div>
+<div class="hook" style="top:${L.hook+30}px;font-size:150px;line-height:1"><span style="display:inline-block;padding-bottom:10px;border-bottom:9px solid #E8231E">THE LOOPHOLE?</span></div>
+<div class="l grain"></div>
+<div class="cr">PHOTO: ARCHITECT OF THE CAPITOL</div>`;
+</script></body></html>
