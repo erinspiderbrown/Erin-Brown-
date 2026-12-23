@@ -1,0 +1,193 @@
+{
+ "face": "work/face.mov",
+ "words": "work/words.json",
+ "duration": 87.1,
+ "punches": [],
+ "emph": [
+  "dei",
+  "anti-dei",
+  "citizen",
+  "green",
+  "card",
+  "20%",
+  "refugees",
+  "loopholes",
+  "citizenship",
+  "marry"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "gfx/vote.mp4",
+   "full": true,
+   "nograde": true,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 5.2,
+   "src": "src/photo1.jpg",
+   "full": false,
+   "nograde": false,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 9.4,
+   "src": "gfx/fos.mp4",
+   "full": false,
+   "nograde": true,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 14.7,
+   "src": "gfx/canrun.mp4",
+   "full": false,
+   "nograde": true,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 19.0,
+   "src": "gfx/time.mp4",
+   "full": false,
+   "nograde": true,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 23.0,
+   "src": "gfx/widget.mp4",
+   "full": true,
+   "nograde": true,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 28.7,
+   "src": "gfx/nbc.mp4",
+   "full": false,
+   "nograde": true,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 32.0,
+   "src": "gfx/bill1.mp4",
+   "full": true,
+   "nograde": true,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 40.7,
+   "src": "gfx/roster_cap.mp4",
+   "full": false,
+   "nograde": true,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 48.4,
+   "src": "gfx/roster_loop.mp4",
+   "full": true,
+   "nograde": true,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 56.7,
+   "src": "gfx/bill2.mp4",
+   "full": true,
+   "nograde": true,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 66.3,
+   "src": "gfx/fox.mp4",
+   "full": true,
+   "nograde": true,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 70.0,
+   "src": "gfx/notes.mp4",
+   "full": false,
+   "nograde": true,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 79.2,
+   "src": "gfx/calendar.mp4",
+   "full": false,
+   "nograde": true,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 84.2,
+   "src": "gfx/poll.mp4",
+   "full": false,
+   "nograde": true,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "t0": 5.2,
+   "t1": 9.4,
+   "text": "Graphic: TSR"
+  }
+ ],
+ "output": "out/pcsa_phone.mp4"
+}

@@ -2,9 +2,18 @@
 
 **Title:** Congress Passed a 20% Cap on International Athletes… Here's the Loophole
 
-Export: `exports/pcsa_loopholes_tiktok_hq.mp4` (87.1 s, 1080×1920, CRF 16, −14.0 LUFS, SSIM 0.99). Not in git (LFS budget full). Dropbox: `/TikTok Exports/pcsa_loopholes_tiktok_hq.mp4` (content_hash verified).
+Export: `exports/pcsa_loopholes_tiktok_hq.mp4`, re-cut in **PHONE** style on Dec 23 (87.1 s, 1080×1920, CRF 16, −14.0 LUFS, SSIM 0.9916 vs master, 0 decode errors, full-screen 47%). Not in git (LFS budget full). Dropbox: `/TikTok Exports/pcsa_loopholes_tiktok_hq_phone.mp4` (content_hash 1c4bf308… verified). The earlier FUTURE cut is still at `/TikTok Exports/pcsa_loopholes_tiktok_hq.mp4`.
 
-Style: FUTURE (`editor/future.py`), plan from `make_plan.py`. Voice: polish + hot-take fix (input −11.9 LUFS, peak +0.6 dBFS, clipping repaired).
+PHONE build: cards `gfx.py` → `gfx/*.mp4`; plan `make_plan_phone.py` → `plan_phone.json`; `python3 ../../editor/phone.py plan_phone.json`. Cover: `cover/make_cover_phone.py` (wordless: Capitol dome cut-out at native scale, white rim, over the marked-up bill printout on a blurred Capitol, grain).
+
+PHONE cards: Senate roll-call widget (full), Safari article screens (FOS, Canadian Running, TIME, NBC split; FOX full), bill printouts with highlighter + red marker (20% line, the "international" definition; full), roster illustration of the cap (split) and his loophole prediction (full, labelled "Illustration, not a real roster"), 45%/55% D-I XC ring widget (full, "Cross country only. Not a track number."), Notes list of what Sec. 128 says, July 2029 calendar, Yes/No poll sticker.
+
+## Posted (Dec 23, 2026, PHONE cut)
+- YouTube Short: https://www.youtube.com/watch?v=1tVxwCuLuXU
+- TikTok, Instagram trial reel (SS_PERFORMANCE): submitted via vidIQ post cf2d581a-5805-4794-8f9a-3c4b6ba53e63 (still processing at commit time)
+- Facebook Page reel: not posted yet (the publish call was held for the owner's approval)
+
+The FUTURE-style notes below describe the first cut.
 
 ## Visuals
 - Full-screen 3D: Senate final vote bars 71-27 (holo3d `popbars`), and a one-team roster of 20 showing 4 international = the 20% cap with a 5th blocked (new holo3d `roster` scene, mode `cap`). Labelled ILLUSTRATION.
