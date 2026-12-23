@@ -37,3 +37,9 @@ comparison, SI + Yahoo LeBron clippings, the owner's Felix screenshot (scrolled)
   LeBron and Nike" (Heavy, citing The Athletic). Not confirmed he has divested.
 - "hundreds of millions": the documented figure is the $60M 2007 deal; later deal values aren't public in these reports.
 - Spiro's "stock down 80%" is his claim; YTD is about −49% per the owner's graphic.
+
+## Posted (Dec 23, 2026)
+- YouTube Short: https://www.youtube.com/watch?v=nUPhvF9TSxg
+- Instagram trial reel: https://www.instagram.com/reel/DhTvGPSu8HH/
+- TikTok (Erin Spider Brown, public): delivered via vidIQ (no link returned)
+- Facebook Page: pending (the post was blocked by a permission check)
