@@ -20,3 +20,9 @@ Style: FUTURE (editor/future.py). Talking head untouched except the vignette (BT
 - 39,900: The Erin Brown YouTube subscribers, read from vidIQ on Dec 23, 2026.
 - 20.04 at 16: Australian All Schools, Brisbane, Dec 7, 2024 (+1.5), broke Peter Norman's 20.06 from 1968 (World Athletics, ESPN). The ACM broadcast bug read 20.07 (later revised); the shot is cut before that clock shows.
 - The "16 for the last four or five years" line is his joke (he went viral at 16); not shown as a fact.
+
+## Posted (Dec 23, 2026; owner: "Post the video", no cover)
+- YouTube Short (public): https://www.youtube.com/watch?v=hB_fXuqsCU8
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/DhTvXLuBj_y/
+- TikTok (public): delivered, link not returned by the API.
+- Facebook Page reel: video_id 2710619682721390.
