@@ -19,3 +19,6 @@ Suggested on-screen credit line: "Sources: Yahoo Sports, TIME, Front Office Spor
 ## Photos (`photos/`)
 See the note in `manifest.json` / the report: Wikimedia Commons, upload.wikimedia.org and loc.gov all rate-limited (HTTP 429) or blocked (403) this session, so no photos were downloaded here. The candidate below has been checked and needs no on-screen credit:
 - **United States Capitol west front edit2.jpg**: 2953×1529, **public domain** (work of the Architect of the Capitol; derivative by O.J.). https://commons.wikimedia.org/wiki/File:United_States_Capitol_west_front_edit2.jpg. It's landscape and under 3000 px, so it goes in the bottom half of the split only, not full-screen.
+
+## Cover
+- U.S. Capitol at sunset: Architect of the Capitol (aoc.gov), US government work, public domain. `cover/src/capitol_aoc.jpg`
