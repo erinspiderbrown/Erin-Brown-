@@ -42,4 +42,4 @@ comparison, SI + Yahoo LeBron clippings, the owner's Felix screenshot (scrolled)
 - YouTube Short: https://www.youtube.com/watch?v=nUPhvF9TSxg
 - Instagram trial reel: https://www.instagram.com/reel/DhTvGPSu8HH/
 - TikTok (Erin Spider Brown, public): delivered via vidIQ (no link returned)
-- Facebook Page: pending (the post was blocked by a permission check)
+- Facebook Page (E.Diamondz): video id 4797012577249914, published
