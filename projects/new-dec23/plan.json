@@ -1,0 +1,226 @@
+{
+ "face": "work/face.mov",
+ "words": "work/words.json",
+ "duration": 83.5,
+ "emph": [
+  "oregon",
+  "griggs",
+  "puma",
+  "ingebrigtsen",
+  "kerr",
+  "kenyan",
+  "olympian",
+  "1:42",
+  "suspended",
+  "kenya",
+  "drug",
+  "ncaa",
+  "loopholes"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "br/own/kidali_ineligible.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 3.4,
+   "src": "br/own/griggs_signed.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.32
+   ]
+  },
+  {
+   "t": 7.0,
+   "src": "br/own/griggs_allam.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t": 10.5,
+   "src": "gfx2/notes.mp4",
+   "trans": "cut",
+   "nograde": true,
+   "ss": 0
+  },
+  {
+   "t": 15.5,
+   "src": "br/own/griggs_sportsfile.jpg",
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.19,
+    0.5
+   ]
+  },
+  {
+   "t": 21.5,
+   "src": "gfx2/race.mp4",
+   "trans": "cut",
+   "nograde": true,
+   "ss": 0
+  },
+  {
+   "t": 27.0,
+   "src": "gfx2/widget.mp4",
+   "trans": "cut",
+   "nograde": true,
+   "ss": 0
+  },
+  {
+   "t": 31.4,
+   "src": "br/own/kidali_signed.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 36.5,
+   "src": "gfx2/stopwatch.mp4",
+   "trans": "cut",
+   "nograde": true,
+   "ss": 0
+  },
+  {
+   "t": 40.5,
+   "src": "br/own/kidali_igpost.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.62
+   ]
+  },
+  {
+   "t": 44.0,
+   "src": "br/own/kidali_bu.jpg",
+   "trans": "cut",
+   "focus": [
+    0.6,
+    0.33
+   ]
+  },
+  {
+   "t": 48.5,
+   "src": "gfx2/printout.mp4",
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "ss": 0
+  },
+  {
+   "t": 52.8,
+   "src": "gfx2/calendar.mp4",
+   "trans": "cut",
+   "nograde": true,
+   "ss": 0
+  },
+  {
+   "t": 59.0,
+   "src": "br/own/kidali_run.jpg",
+   "trans": "cut",
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "t": 63.0,
+   "src": "br/own/kidali_bu.jpg",
+   "trans": "cut",
+   "focus": [
+    0.6,
+    0.62
+   ]
+  },
+  {
+   "t": 67.5,
+   "src": "br/own/kidali_coach.jpg",
+   "trans": "cut",
+   "focus": [
+    0.55,
+    0.5
+   ]
+  },
+  {
+   "t": 72.0,
+   "src": "br/own/kidali_ineligible.jpg",
+   "trans": "cut",
+   "focus": [
+    0.35,
+    0.3
+   ]
+  },
+  {
+   "t": 76.4,
+   "src": "br/own/kidali_igpost.jpg",
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.85
+   ]
+  },
+  {
+   "t": 80.9,
+   "src": "br/own/kidali_run.jpg",
+   "trans": "cut",
+   "focus": [
+    0.75,
+    0.5
+   ]
+  }
+ ],
+ "top_over": [],
+ "stats": [],
+ "credits": [
+  {
+   "t0": 3.5,
+   "t1": 6.9,
+   "text": "GRAPHIC: THE STRIDE REPORT"
+  },
+  {
+   "t0": 7.1,
+   "t1": 10.4,
+   "text": "PHOTO: OREGON XC"
+  },
+  {
+   "t0": 15.6,
+   "t1": 21.4,
+   "text": "PHOTO: SAM BARNES / SPORTSFILE"
+  },
+  {
+   "t0": 31.5,
+   "t1": 36.4,
+   "text": "PHOTO: OREGON TRACK & FIELD"
+  },
+  {
+   "t0": 40.6,
+   "t1": 43.9,
+   "text": "INSTAGRAM: @OREGONTF"
+  },
+  {
+   "t0": 76.5,
+   "t1": 80.80000000000001,
+   "text": "INSTAGRAM: @OREGONTF"
+  }
+ ],
+ "poll": {
+  "t": 81.0,
+  "question": "SHOULD HIS NCAA|RACES COUNT?",
+  "options": [
+   "YES",
+   "NO"
+  ]
+ },
+ "output": "out/oregon_phone.mp4"
+}
