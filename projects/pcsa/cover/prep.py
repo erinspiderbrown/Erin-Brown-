@@ -30,3 +30,4 @@ bg.paste(p, (0, 200)); bg.save('bg_916.jpg', quality=96)
 m = full_a.crop((731, 0, 1831, 1620)).resize((1080, 1590), Image.LANCZOS)
 dm = Image.new('RGBA', (1080, 1920), (0, 0, 0, 0)); d = p.convert('RGBA'); d.putalpha(m); dm.paste(d, (0, 200)); dm.save('dome_916.png')
 print('ok')
+# v4 (editorial) also writes muted bgm_*.jpg / domem_*.png: see the inline grade step in the session; cover.html uses those.

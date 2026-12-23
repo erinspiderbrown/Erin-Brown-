@@ -1,37 +1,35 @@
 <!doctype html><html><head><meta charset="utf-8"><style>
-@font-face{font-family:Anton;src:url(../../../editor/assets/fonts/Anton-Regular.ttf)}
-@font-face{font-family:MB;src:url(../../../editor/assets/fonts/Montserrat-Black.ttf)}
-@font-face{font-family:MX;src:url(../../../editor/assets/fonts/Montserrat-ExtraBold.ttf)}
+@font-face{font-family:IS;src:url(fonts/InstrumentSerif-Regular.ttf)}
+@font-face{font-family:ISI;src:url(fonts/InstrumentSerif-Italic.ttf)}
+@font-face{font-family:IT;src:url(fonts/InterTight.ttf);font-weight:100 900}
 html,body{margin:0;background:#000}
-#c{position:relative;overflow:hidden}
-.l{position:absolute;inset:0}
-.bg{background-size:cover}
-.shade{background:linear-gradient(180deg,rgba(4,10,22,.78) 0%,rgba(4,10,22,.25) 26%,rgba(0,0,0,0) 40%,rgba(0,0,0,0) 56%,rgba(5,6,10,.72) 74%,rgba(3,3,6,.96) 100%),radial-gradient(ellipse at 50% 45%,rgba(0,0,0,0) 45%,rgba(0,0,0,.55) 100%)}
-.pill{position:absolute;left:50%;transform:translateX(-50%);background:#E8231E;color:#fff;font:30px MX;letter-spacing:.16em;padding:12px 26px 12px 32px;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.45)}
-.big{position:absolute;left:0;right:0;text-align:center;font-family:Anton;line-height:.82;letter-spacing:-.01em;
- background:linear-gradient(180deg,#ffffff 0%,#fff6e0 55%,#ffd88a 100%);-webkit-background-clip:text;color:transparent;
- filter:drop-shadow(0 14px 30px rgba(0,0,0,.55))}
-.big span{background:linear-gradient(180deg,#ff5a4a 0%,#E8231E 70%,#b8120e 100%);-webkit-background-clip:text;color:transparent}
-.sub{position:absolute;left:0;right:0;text-align:center;color:#fff;font-family:MB;letter-spacing:.04em;text-shadow:0 6px 18px rgba(0,0,0,.7)}
-.sub b{color:#FFE11A;font-weight:normal}
-.hook{position:absolute;left:0;right:0;text-align:center;font-family:Anton;color:#FFE11A;letter-spacing:.01em;text-shadow:0 8px 26px rgba(0,0,0,.8)}
-.line{position:absolute;left:50%;transform:translateX(-50%);height:8px;background:#E8231E;border-radius:4px}
-.grain{opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
-.cr{position:absolute;right:22px;bottom:18px;color:rgba(255,255,255,.55);font:15px MX;letter-spacing:.1em}
+#c{position:relative;overflow:hidden;color:#F2ECE1}
+.l{position:absolute;inset:0;background-size:cover}
+.shade{background:linear-gradient(180deg,rgba(6,12,24,.82) 0%,rgba(6,12,24,.35) 22%,rgba(0,0,0,0) 38%,rgba(0,0,0,0) 54%,rgba(6,7,10,.78) 70%,rgba(5,6,9,.97) 86%),radial-gradient(ellipse at 50% 42%,rgba(0,0,0,0) 50%,rgba(0,0,0,.5) 100%)}
+.top{position:absolute;left:70px;right:70px;display:flex;align-items:center;gap:22px;font:600 22px IT;letter-spacing:.32em;color:rgba(242,236,225,.85);white-space:nowrap}
+.top i{flex:1;height:1px;background:rgba(242,236,225,.45)}
+.num{position:absolute;left:0;right:0;text-align:center;font-family:IS;line-height:.8;letter-spacing:-.03em;color:#F2ECE1;text-shadow:0 20px 50px rgba(0,0,0,.35)}
+.num em{font-family:ISI;font-style:normal;color:#E7B36E}
+.hed{position:absolute;left:70px;right:70px;font-family:IS;line-height:.95;letter-spacing:-.01em}
+.hed em{font-family:ISI;font-style:normal;color:#E7B36E}
+.rule{position:absolute;left:70px;width:120px;height:2px;background:#E7B36E}
+.dek{position:absolute;left:70px;right:70px;font:600 27px IT;letter-spacing:.22em;color:rgba(242,236,225,.8);line-height:1.6}
+.grain{opacity:.08;mix-blend-mode:overlay;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/></filter><rect width='300' height='300' filter='url(%23n)'/></svg>")}
+.cr{position:absolute;right:70px;font:500 14px IT;letter-spacing:.2em;color:rgba(242,236,225,.45)}
 </style></head><body><div id="c"></div><script>
-const P = new URLSearchParams(location.search), V = P.get('v');
-const L = V === '916' ? {W:1080,H:1920,pill:200,bigTop:470,big:480,sub:1335,hook:1480}
-                      : {W:1080,H:1440,pill:40,bigTop:235,big:480,sub:1000,hook:1125};
+const V = new URLSearchParams(location.search).get('v');
+const L = V === '916' ? {W:1080,H:1920,top:170,num:400,ns:620,hed:1390,rule:1350,dek:1660,cr:1850,hs:116}
+                      : {W:1080,H:1440,top:60,num:170,ns:620,hed:960,rule:922,dek:1205,cr:1385,hs:104};
 const c = document.getElementById('c'); c.style.width = L.W+'px'; c.style.height = L.H+'px';
 c.innerHTML = `
-<div class="l bg" style="background-image:url(bg_${V}.jpg)"></div>
+<div class="l" style="background-image:url(bgm_${V}.jpg)"></div>
 <div class="l shade"></div>
-<div class="big" style="top:${L.bigTop}px;font-size:${L.big}px">20<span>%</span></div>
-<div class="l bg" style="background-image:url(dome_${V}.png)"></div>
-<div class="pill" style="top:${L.pill}px">PROTECT COLLEGE SPORTS ACT</div>
-<div class="sub" style="top:${L.sub}px;font-size:52px">MAX <b>INTERNATIONAL</b> ATHLETES</div>
-<div class="sub" style="top:${L.sub+72}px;font-size:34px;font-family:MX;letter-spacing:.2em;opacity:.85">ON EVERY COLLEGE TEAM</div>
-<div class="hook" style="top:${L.hook+30}px;font-size:150px;line-height:1"><span style="display:inline-block;padding-bottom:10px;border-bottom:9px solid #E8231E">THE LOOPHOLE?</span></div>
+<div class="num" style="top:${L.num}px;font-size:${L.ns}px">20<em>%</em></div>
+<div class="l" style="background-image:url(domem_${V}.png)"></div>
+<div class="top" style="top:${L.top}px"><span>S. 4668</span><i></i><span>PROTECT COLLEGE SPORTS ACT</span></div>
+<div class="rule" style="top:${L.rule}px"></div>
+<div class="hed" style="top:${L.hed}px;font-size:${L.hs}px">Congress just capped<br><em>international athletes.</em></div>
+<div class="dek" style="top:${L.dek}px">EVERY COLLEGE TEAM · STARTS 2029<br>WILL COACHES FIND A LOOPHOLE?</div>
 <div class="l grain"></div>
-<div class="cr">PHOTO: ARCHITECT OF THE CAPITOL</div>`;
+<div class="cr" style="top:${L.cr}px">PHOTO: ARCHITECT OF THE CAPITOL</div>`;
 </script></body></html>
