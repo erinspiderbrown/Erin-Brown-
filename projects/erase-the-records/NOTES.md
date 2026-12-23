@@ -28,3 +28,10 @@ Faceless, FUTURE style, 5:09 (309.4 s). Voice: ElevenLabs voice C (Erin Brown Re
 - The voice clone's pronunciation of "Kratochvílová" is approximate.
 - Legal wording kept careful: Koch "was in the files", never "she doped"; Kratochvílová has no documents, "she's always said she was clean".
 - Stasi file shelves and a redacted file copy are illustrative GDR archive photos, not the doping files themselves.
+
+## Posted (Dec 23, 2026)
+- Cover: projects/erase-the-records/cover/make_cover.py (Werro, Zurich 2026, owner-style two-line question). Owner asked: "Make a simple high quality cover and post".
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7722269892392668430
+- Instagram trial reel (SS_PERFORMANCE): 90 MB copy (IG now caps uploads at 100 MB).
+- Facebook Page reel: video_id 1566397928684434.
+- YouTube: NOT posted (owner: "Don't post it on YouTube"). The 16:9 thumb is in exports/thumbnails/ if wanted later.
