@@ -31,3 +31,4 @@
 - YouTube Short: https://www.youtube.com/watch?v=Gy1arFANZNg
 - Instagram trial reel: https://www.instagram.com/reel/DhV6fUHvojV/
 - Dropbox: `/TikTok Exports/gold_vs_record_tiktok.mp4` + both covers (hashes match)
+- Facebook reel: https://www.facebook.com/reel/1514618710733662
