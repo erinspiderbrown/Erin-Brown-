@@ -10,8 +10,9 @@ PHONE cards: Senate roll-call widget (full), Safari article screens (FOS, Canadi
 
 ## Posted (Dec 23, 2026, PHONE cut)
 - YouTube Short: https://www.youtube.com/watch?v=1tVxwCuLuXU
-- TikTok, Instagram trial reel (SS_PERFORMANCE): submitted via vidIQ post cf2d581a-5805-4794-8f9a-3c4b6ba53e63 (still processing at commit time)
-- Facebook Page reel: not posted yet (the publish call was held for the owner's approval)
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7722652152312630541
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/DhT2v3PsD6j/
+- Facebook Page reel (E.Diamondz, approved by the owner): video_id 1563602065631407, published
 
 The FUTURE-style notes below describe the first cut.
 
