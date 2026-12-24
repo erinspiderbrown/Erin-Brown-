@@ -134,7 +134,7 @@ elif name=='scale':        # brass balance: medal vs record clock
     for s in(-1,1):
         q=empty((s*1.7,0,3.3)); pans.append((s,q)); tor(.07,.018,(0,0,-.04),(pi/2,0,0),br,q)
         for k in range(3):
-            a=k*2*pi/3+.5; e=Vector((.78*math.cos(a),.78*math.sin(a),-1.9)); o=cyl(.011,e.length,e/2,m=br,par=q,v=12); o.rotation_euler=e.to_track_quat('Z','Y').to_euler()
+            a=k*2*pi/3+pi/2; e=Vector((.78*math.cos(a),.78*math.sin(a),-1.9)); o=cyl(.011,e.length,e/2,m=br,par=q,v=12); o.rotation_euler=e.to_track_quat('Z','Y').to_euler()
         bpy.ops.mesh.primitive_uv_sphere_add(radius=1.25,segments=96,ring_count=48,location=(0,0,-.93)); o=bpy.context.object
         import bmesh; bm=bmesh.new(); bm.from_mesh(o.data); bmesh.ops.delete(bm,geom=[v for v in bm.verts if v.co.z>-.98],context='VERTS'); bm.to_mesh(o.data); bm.free(); add(o,br,q); o.modifiers.new('s','SOLIDIFY').thickness=.03
         tor(.785,.022,(0,0,-1.9),m=br,par=q)

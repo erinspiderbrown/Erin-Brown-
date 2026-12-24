@@ -6,3 +6,4 @@ for n in ${@:-medal board scale hurdles medals boardoff watches board97 case cas
   nice ffmpeg -v error -y -framerate $R -pattern_type glob -i "fr/$n/*.png" -vf "$V,tpad=stop_mode=clone:stop_duration=0.5,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p" -r 30 -c:v libx264 -crf 9 -preset fast -colorspace bt709 -color_primaries bt709 -color_trc bt709 ../gfx/$n.mp4 &
   [ $(jobs -r | wc -l) -ge 3 ] && wait -n
 done; wait
+[ -f ../gfx/scale.mp4 ] && nice ffmpeg -v error -y -i ../gfx/scale.mp4 -vf "gblur=sigma=14,eq=brightness=-0.10:contrast=0.8" -c:v libx264 -crf 12 -colorspace bt709 -color_primaries bt709 -color_trc bt709 ../gfx/scale_dim.mp4

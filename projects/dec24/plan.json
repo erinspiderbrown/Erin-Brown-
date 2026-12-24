@@ -49,8 +49,8 @@
    "nograde": true
   },
   {
-   "t": 7.0,
-   "src": "up/k_blocks.mp4",
+   "t": 7.2,
+   "src": "clips/k_lane.mp4",
    "trans": "cut",
    "nograde": true
   },
@@ -58,13 +58,25 @@
    "t": 8.9,
    "src": "up/k_sixth.mp4",
    "trans": "cut",
-   "nograde": true
+   "nograde": true,
+   "crop": [
+    52,
+    0,
+    1660,
+    1475
+   ]
   },
   {
    "t": 12.02,
    "src": "up/k_london.mp4",
    "trans": "cut",
-   "nograde": true
+   "nograde": true,
+   "crop": [
+    52,
+    0,
+    1660,
+    1475
+   ]
   },
   {
    "t": 13.65,
@@ -82,13 +94,9 @@
   },
   {
    "t": 16.72,
-   "src": "ph/keni_sky.jpg",
+   "src": "clips/k_pan.mp4",
    "trans": "cut",
-   "nograde": true,
-   "focus": [
-    0.72,
-    0.5
-   ]
+   "nograde": true
   },
   {
    "t": 19.6,
@@ -97,23 +105,13 @@
    "nograde": true
   },
   {
-   "t": 22.35,
+   "t": 22.4,
    "src": "gfx/boardoff.mp4",
    "trans": "cut",
    "nograde": true
   },
   {
-   "t": 24.95,
-   "src": "ph/safp08b.jpg",
-   "trans": "cut",
-   "nograde": true,
-   "focus": [
-    0.42,
-    0.4
-   ]
-  },
-  {
-   "t": 26.2,
+   "t": 25.65,
    "src": "ph/safp08a.jpg",
    "trans": "cut",
    "nograde": true,
@@ -203,6 +201,7 @@
    "src": "gfx/case.mp4",
    "trans": "cut",
    "nograde": true,
+   "cap_y": 400,
    "full": true
   },
   {
@@ -248,7 +247,7 @@
    "value": "",
    "label": "Old record: 12.21, set in 1988",
    "sub": "",
-   "y": 1500
+   "y": 1672
   },
   {
    "t": 29.0,
@@ -310,17 +309,17 @@
    "value": "",
    "label": "Individual medals only",
    "sub": "",
-   "y": -150
+   "y": 0
   }
  ],
  "credits": [
   {
    "t0": 4.75,
-   "t1": 6.95,
+   "t1": 7.15,
    "text": "David King / U.S. Trials"
   },
   {
-   "t0": 7.05,
+   "t0": 7.25,
    "t1": 8.85,
    "text": "David King / U.S. Trials"
   },
@@ -345,12 +344,7 @@
    "text": "Photo: Sky Sports"
   },
   {
-   "t0": 25.0,
-   "t1": 26.15,
-   "text": "Photo: Getty / NBC Sports"
-  },
-  {
-   "t0": 26.25,
+   "t0": 25.7,
    "t1": 28.75,
    "text": "Photo: Getty / NBC Sports"
   },

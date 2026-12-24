@@ -315,7 +315,7 @@ def main(pp):
                     s_ = MAXW / tw; layers = [l.resize((max(1, int(l.width * s_)), max(1, int(l.height * s_))), Image.LANCZOS) for l in layers]; tw = MAXW
                 x = (W - tw) // 2
                 for l in layers:
-                    c.paste(l, (int(x), int(1480 - l.height / 2) if FULL else int(min(SEAM - 120 - l.height / 2, SEAM - 24 - l.height))), l); x += l.width + 4
+                    c.paste(l, (int(x), int(shots[k].get('cap_y', 1480) - l.height / 2) if FULL else int(min(SEAM - 120 - l.height / 2, SEAM - 24 - l.height))), l); x += l.width + 4
             break
         # stat pops on the B-roll half
         for st in P.get('stats', []):
