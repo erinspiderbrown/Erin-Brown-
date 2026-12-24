@@ -60,3 +60,12 @@ Put the photo credit on screen (small mono credit, top-right of the shot) while 
 - dm_x4oxdpp: "VIDEO: ONE UP SPORTS / CINESPORT"
 - dm_x836bc9: "VIDEO: MANILA BULLETIN"
 - dm_x833yp4: "VIDEO: GMA NEWS"
+
+## Card backgrounds (blurred, behind the phone cards)
+- cards/reaction: wc_stade_paris2024.jpg (Rmpb, CC BY-SA 4.0)
+- cards/torso: wc_finish_kalevan2018.jpg (Tuomas Vitikainen, CC BY-SA 4.0)
+- cards/camera: wc_photofinish_ricoh1964_a.jpg (Morio, CC BY-SA 3.0)
+- cards/felix: wc_felix_2021.jpg (jenaragon94, CC BY 2.0)
+
+## Soundbites (audio + picture)
+- dm_x93im3y (beIN SPORTS USA), dm_x93ihxe (beIN SPORTS MENA), dm_x93iu96 (IOC/Reuters via The Manila Times). In-points in NOTES.md.

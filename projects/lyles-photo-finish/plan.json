@@ -1,0 +1,917 @@
+{
+ "face": "work/top.mov",
+ "words": "work/words_final.json",
+ "duration": 312.56,
+ "punches": [],
+ "emph": [
+  "Lyles",
+  "thousandths",
+  "lost",
+  "Kishane",
+  "Thompson",
+  "big",
+  "dog",
+  "30",
+  "champion",
+  "inches",
+  "loss",
+  "8",
+  "10",
+  "never",
+  "9.784",
+  "9.789",
+  "9.79",
+  "9.81",
+  "9.91",
+  "slowest",
+  "0.178",
+  "0.108",
+  "40",
+  "last",
+  "50",
+  "7th",
+  "65",
+  "90",
+  "dipped",
+  "patient",
+  "foot",
+  "first",
+  "torso",
+  "chest",
+  "rule",
+  "40,000",
+  "frame",
+  "photo",
+  "centimeters",
+  "phone",
+  "11",
+  "lean",
+  "skill",
+  "timing",
+  "lucky",
+  "tie",
+  "Tokyo",
+  "Barshim",
+  "Tamberi",
+  "2.37",
+  "golds",
+  "Rio",
+  "Phelps",
+  "separated",
+  "2012",
+  "Felix",
+  "Tarmoh",
+  "11.068",
+  "thousandth",
+  "three",
+  "coin",
+  "run-off",
+  "London",
+  "mess",
+  "No",
+  "camera",
+  "silver",
+  "bronze",
+  "Seville",
+  "9.75",
+  "gold",
+  "respect",
+  "pride",
+  "best",
+  "pressure",
+  "Ralph",
+  "Mann"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "broll/wc_lyles_paris2024_c.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 2.61,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 30.0,
+   "trans": "cut"
+  },
+  {
+   "t": 4.57,
+   "src": "broll/wc_lyles_paris2024_a.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 7.62,
+   "src": "broll/dm_x93jc8q.mp4",
+   "ss": 15.9,
+   "trans": "cut"
+  },
+  {
+   "t": 12.12,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 68.3,
+   "trans": "cut"
+  },
+  {
+   "t": 17.81,
+   "src": "broll/wc_thompson_paris2024_a.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t": 21.29,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 79.2,
+   "trans": "cut"
+  },
+  {
+   "t": 23.39,
+   "src": "broll/dm_x93j7qo.mp4",
+   "ss": 33.6,
+   "trans": "cut"
+  },
+  {
+   "t": 26.74,
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 40.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1920,
+    950
+   ]
+  },
+  {
+   "t": 31.5,
+   "src": "broll/dm_x93j3pq.mp4",
+   "ss": 16.2,
+   "trans": "cut"
+  },
+  {
+   "t": 36.41,
+   "src": "broll/wc_lyles_paris2024_b.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 39.71,
+   "src": "broll/wc_stade_paris2024.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 43.69,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 8.2,
+   "trans": "cut"
+  },
+  {
+   "t": 45.37,
+   "src": "cards/results.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 51.94,
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 80.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1920,
+    950
+   ]
+  },
+  {
+   "t": 59.11,
+   "src": "cards/stopwatch.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 66.77,
+   "src": "cards/results.mp4",
+   "ss": 21.396,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 74.68,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 8.2,
+   "trans": "cut"
+  },
+  {
+   "t": 77.32,
+   "src": "cards/reaction.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 83.04,
+   "src": "cards/track.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 90.04,
+   "src": "broll/dm_x93j3pq.mp4",
+   "ss": 10.5,
+   "trans": "cut"
+  },
+  {
+   "t": 97.14,
+   "src": "cards/track.mp4",
+   "ss": 14.099,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 102.38,
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 102.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1920,
+    950
+   ]
+  },
+  {
+   "t": 105.48,
+   "src": "broll/wc_thompson_paris2024_a.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 108.92,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 46.4,
+   "trans": "cut"
+  },
+  {
+   "t": 111.92,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 30.0,
+   "trans": "cut"
+  },
+  {
+   "t": 114.23,
+   "src": "cards/torso.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 123.27,
+   "src": "cards/camera.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 132.28,
+   "src": "broll/wc_photofinish_ricoh1964_b.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 137.3,
+   "src": "broll/dm_x93jc8q.mp4",
+   "ss": 16.5,
+   "trans": "cut"
+  },
+  {
+   "t": 140.03,
+   "src": "cards/inches.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 155.51,
+   "src": "broll/wc_finish_kalevan2018.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 160.7,
+   "src": "broll/wc_lyles_usatf2018.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 163.0,
+   "src": "broll/dm_x93j7qo.mp4",
+   "ss": 27.2,
+   "trans": "cut"
+  },
+  {
+   "t": 167.28,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 35.5,
+   "trans": "cut"
+  },
+  {
+   "t": 169.98,
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 82.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1920,
+    950
+   ]
+  },
+  {
+   "t": 176.7,
+   "src": "broll/dm_x93j3pq.mp4",
+   "ss": 17.0,
+   "trans": "cut"
+  },
+  {
+   "t": 180.34,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 46.4,
+   "trans": "cut"
+  },
+  {
+   "t": 182.94,
+   "src": "broll/wc_lyles_usatf2019.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 190.56,
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 94.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1920,
+    950
+   ]
+  },
+  {
+   "t": 191.87,
+   "src": "broll/wc_lyles_xie_paris2024.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 194.89,
+   "src": "broll/wc_lyles_paris2024_c.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "t": 198.04,
+   "src": "broll/wc_paris_olympics_20240802.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 201.7,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 84.6,
+   "trans": "cut"
+  },
+  {
+   "t": 205.83,
+   "src": "broll/wc_barshim_2014.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 207.11,
+   "src": "cards/ties.mp4",
+   "ss": 1.28,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 211.65,
+   "src": "broll/wc_barshim_tamberi_tokyo2021.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 214.45,
+   "src": "broll/wc_barshim_tamberi_tokyo2021.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "t": 215.92,
+   "src": "cards/ties.mp4",
+   "ss": 10.089,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 221.35,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 57.3,
+   "trans": "cut"
+  },
+  {
+   "t": 226.75,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 35.5,
+   "trans": "cut"
+  },
+  {
+   "t": 229.04,
+   "src": "broll/wc_felix_relay_london2012.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 234.32,
+   "src": "cards/felix.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 243.97,
+   "src": "broll/wc_felix_trials2008.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.6,
+    0.4
+   ]
+  },
+  {
+   "t": 246.77,
+   "src": "cards/felix.mp4",
+   "ss": 12.444,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 257.72,
+   "src": "broll/dm_x93j7qo.mp4",
+   "ss": 46.0,
+   "trans": "cut"
+  },
+  {
+   "t": 262.12,
+   "src": "broll/wc_photofinish_historic.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 266.02,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 30.0,
+   "trans": "cut"
+  },
+  {
+   "t": 269.92,
+   "src": "broll/wc_finish_kalevan2018.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.3,
+    0.5
+   ]
+  },
+  {
+   "t": 271.93,
+   "src": "broll/wc_barshim_tamberi_tokyo2021.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.55,
+    0.4
+   ]
+  },
+  {
+   "t": 275.37,
+   "src": "cards/stopwatch.mp4",
+   "ss": 3.6,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 279.2,
+   "src": "broll/wc_photofinish_ricoh1964_a.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 282.34,
+   "src": "broll/wc_felix_2021.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 285.5,
+   "src": "broll/wc_thompson_paris2024_a.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 288.6,
+   "src": "cards/worlds25.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true
+  },
+  {
+   "t": 301.79,
+   "src": "broll/wc_lyles_paris2024_b.jpg",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.4
+   ]
+  }
+ ],
+ "stats": [],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 2.61,
+   "text": "Photo: Aeltegop / Wikimedia \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 2.61,
+   "t1": 4.57,
+   "text": "Video: P\u00e1gina12 \u00b7 TIME"
+  },
+  {
+   "t0": 4.57,
+   "t1": 7.62,
+   "text": "Photo: Aeltegop / Wikimedia \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 7.62,
+   "t1": 12.12,
+   "text": "Video: beIN SPORTS USA \u00b7 EL PA\u00cdS"
+  },
+  {
+   "t0": 12.12,
+   "t1": 17.81,
+   "text": "Video: beIN SPORTS USA \u00b7 TIME"
+  },
+  {
+   "t0": 17.81,
+   "t1": 21.29,
+   "text": "Photo: Aeltegop / Wikimedia \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 21.29,
+   "t1": 23.39,
+   "text": "Video: P\u00e1gina12 \u00b7 TIME"
+  },
+  {
+   "t0": 23.39,
+   "t1": 26.74,
+   "text": "Video: P\u00e1gina12 \u00b7 Sudinfo.be"
+  },
+  {
+   "t0": 26.74,
+   "t1": 31.5,
+   "text": "Video: beIN SPORTS MENA \u00b7 P\u00e1gina12"
+  },
+  {
+   "t0": 31.5,
+   "t1": 36.41,
+   "text": "Video: beIN SPORTS MENA \u00b7 EL MUNDO"
+  },
+  {
+   "t0": 36.41,
+   "t1": 39.71,
+   "text": "Photo: Aeltegop / Wikimedia \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 39.71,
+   "t1": 43.69,
+   "text": "Photo: Rmpb / Wikimedia \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 43.69,
+   "t1": 45.37,
+   "text": "Video: P\u00e1gina12 \u00b7 TIME"
+  },
+  {
+   "t0": 51.94,
+   "t1": 59.11,
+   "text": "Video: The Manila Times \u00b7 P\u00e1gina12"
+  },
+  {
+   "t0": 74.68,
+   "t1": 77.32,
+   "text": "Video: P\u00e1gina12 \u00b7 TIME"
+  },
+  {
+   "t0": 90.04,
+   "t1": 97.14,
+   "text": "Video: MARCA M\u00e9xico \u00b7 EL MUNDO"
+  },
+  {
+   "t0": 102.38,
+   "t1": 105.48,
+   "text": "Video: beIN SPORTS MENA \u00b7 P\u00e1gina12"
+  },
+  {
+   "t0": 105.48,
+   "t1": 108.92,
+   "text": "Photo: Aeltegop / Wikimedia \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 108.92,
+   "t1": 114.23,
+   "text": "Video: PTVPhilippines \u00b7 TIME"
+  },
+  {
+   "t0": 132.28,
+   "t1": 137.3,
+   "text": "Video: P\u00e1gina12 \u00b7 Photo: Morio / Wikimedia \u00b7 CC BY-SA 3.0"
+  },
+  {
+   "t0": 137.3,
+   "t1": 140.03,
+   "text": "Video: P\u00e1gina12 \u00b7 EL PA\u00cdS"
+  },
+  {
+   "t0": 155.51,
+   "t1": 160.7,
+   "text": "Photo: Tuomas Vitikainen / Wikimedia \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 160.7,
+   "t1": 163.0,
+   "text": "Photo: jenaragon94 / Wikimedia \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 163.0,
+   "t1": 167.28,
+   "text": "Video: EL MUNDO \u00b7 Sudinfo.be"
+  },
+  {
+   "t0": 167.28,
+   "t1": 169.98,
+   "text": "Video: beIN SPORTS MENA \u00b7 TIME"
+  },
+  {
+   "t0": 169.98,
+   "t1": 176.7,
+   "text": "Video: beIN SPORTS MENA \u00b7 P\u00e1gina12"
+  },
+  {
+   "t0": 176.7,
+   "t1": 180.34,
+   "text": "Video: beIN SPORTS MENA \u00b7 EL MUNDO"
+  },
+  {
+   "t0": 180.34,
+   "t1": 182.94,
+   "text": "Video: beIN SPORTS MENA \u00b7 TIME"
+  },
+  {
+   "t0": 182.94,
+   "t1": 190.56,
+   "text": "Photo: Phil Roeder / Wikimedia \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 190.56,
+   "t1": 191.87,
+   "text": "Video: beIN SPORTS MENA \u00b7 P\u00e1gina12"
+  },
+  {
+   "t0": 191.87,
+   "t1": 198.04,
+   "text": "Photo: Aeltegop / Wikimedia \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 198.04,
+   "t1": 201.7,
+   "text": "Photo: aschutz57 / Wikimedia \u00b7 CC BY-SA 2.0"
+  },
+  {
+   "t0": 201.7,
+   "t1": 205.83,
+   "text": "Video: P\u00e1gina12 \u00b7 TIME"
+  },
+  {
+   "t0": 205.83,
+   "t1": 207.11,
+   "text": "Photo: Doha Stadium Plus Qatar / Wikimedia \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 211.65,
+   "t1": 215.92,
+   "text": "Photo: Bob Ramsak / Wikimedia \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 221.35,
+   "t1": 226.75,
+   "text": "Video: P\u00e1gina12 \u00b7 TIME"
+  },
+  {
+   "t0": 226.75,
+   "t1": 229.04,
+   "text": "Video: PTVPhilippines \u00b7 TIME"
+  },
+  {
+   "t0": 229.04,
+   "t1": 234.32,
+   "text": "Photo: Citizen59 / Wikimedia \u00b7 CC BY-SA 3.0"
+  },
+  {
+   "t0": 243.97,
+   "t1": 246.77,
+   "text": "Photo: Barron (Eugene, USA) / Wikimedia \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 257.72,
+   "t1": 262.12,
+   "text": "Video: P\u00e1gina12 \u00b7 Sudinfo.be"
+  },
+  {
+   "t0": 262.12,
+   "t1": 266.02,
+   "text": "Photo: Underwood and Underwood (public domain)"
+  },
+  {
+   "t0": 266.02,
+   "t1": 269.92,
+   "text": "Video: PTVPhilippines \u00b7 TIME"
+  },
+  {
+   "t0": 269.92,
+   "t1": 271.93,
+   "text": "Photo: Tuomas Vitikainen / Wikimedia \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 271.93,
+   "t1": 275.37,
+   "text": "Photo: Bob Ramsak / Wikimedia \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 279.2,
+   "t1": 282.34,
+   "text": "Photo: Morio / Wikimedia \u00b7 CC BY-SA 3.0"
+  },
+  {
+   "t0": 282.34,
+   "t1": 285.5,
+   "text": "Photo: jenaragon94 / Wikimedia \u00b7 CC BY 2.0"
+  },
+  {
+   "t0": 285.5,
+   "t1": 288.6,
+   "text": "Photo: Aeltegop / Wikimedia \u00b7 CC BY 4.0"
+  },
+  {
+   "t0": 301.79,
+   "t1": 312.56,
+   "text": "Photo: Aeltegop / Wikimedia \u00b7 CC BY 4.0"
+  }
+ ],
+ "poll": {
+  "t": 307.18,
+  "question": "PARIS: TIE OR FAIR WIN?",
+  "options": [
+   "SHOULD BE A TIE",
+   "NOAH WON IT FAIR"
+  ]
+ },
+ "output": "out/lyles_photo_finish_phone.mp4"
+}
