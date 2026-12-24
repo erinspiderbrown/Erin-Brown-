@@ -87,11 +87,11 @@ def results(t, c):
         d.text((W - 70, y), tm, font=F('xb', 50), fill=col, anchor='ra')
         if i < 7: d.line([(140, y + 92), (W - 50, y + 92)], fill=(228, 226, 220), width=2)
     v = ease((t - c['under']) / .35)
-    if v > 0:
-        y = 430 + 8 * 112 + 10
-        d.rounded_rectangle([50, y, W - 50, y + 120], 24, fill=mix(PAPER, GRN, v))
-        d.text((W // 2, y + 60), '1st to 8th: just 0.12 s', font=F('xb', 52), fill=(255, 255, 255), anchor='mm')
-        d.text((W // 2, y + 170), 'Smallest ever in an Olympic or World 100m final', font=F('md', 36), fill=mix(PAPER, INK, v), anchor='mm')
+    if v > 0:                                   # stays above the caption band (y < 1360)
+        y = 430 + 8 * 112 - 4
+        d.rounded_rectangle([50, y, W - 50, y + 150], 24, fill=mix(PAPER, GRN, v))
+        d.text((W // 2, y + 50), '1st to 8th: just 0.12 s', font=F('xb', 52), fill=(255, 255, 255), anchor='mm')
+        d.text((W // 2, y + 112), 'smallest ever in an Olympic or World 100m final', font=F('sb', 32), fill=mix(GRN, (255, 255, 255), v), anchor='mm')
     source(d, 'Source: World Athletics · Track & Field News')
     return im
 

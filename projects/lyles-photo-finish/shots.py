@@ -20,11 +20,11 @@ SH = [
     ('F', 0.0, p('lyles_paris2024_c'), (.5, .35)),                                          # hook: Lyles hero portrait
     ('S', a('thousandths', '1a'), (JK, 93.4, .5), (TM, 30.0, {})),                          # OMEGA photo-finish image / overhead finish photo
     ('F', a('crossed', '1a'), p('lyles_paris2024_a'), (.5, .35)),
-    ('S', SB('1a_sb'), (IM, 10.40 - .02, .62), (PJ, 15.9, {})),                             # Lyles soundbite (synced) / looking at the board
-    ('S', a('oh', '1a_sb'), (IM, 10.40 - .02 + (at('oh', T('1a_sb')) - .1 - SB('1a_sb')), .62), (TM, 68.3, {})),
+    ('S', SB('1a_sb'), (IM, 10.40 - .02, .62), (TM, 68.3, {})),                             # Lyles soundbite (synced) / Lyles and Thompson waiting
+    ('S', a('oh', '1a_sb'), (IM, 10.40 - .02 + (at('oh', T('1a_sb')) - .1 - SB('1a_sb')), .62), (JK, 30.0, JKC)),
     ('F', T('1b') - .1, p('thompson_paris2024_a'), (.5, .3)),
     ('S', a('big', '1b'), (JK, 15.0, .5), (TM, 79.2, {})),                                  # waiting / hand on Thompson's shoulder
-    ('S', a('board', '1b'), (JK, 167.0, .5), (SU, 33.6, {})),                               # result board / Lyles staring at the board
+    ('S', a('board', '1b'), (JK, 167.0, .5), (TM, 73.7, {})),                               # result board / Lyles staring at the board
     ('S', SB('1b_sb'), (IH, 47.90 - .02, .25), (JK, 40.0, JKC)),                            # Thompson soundbite (synced)
     ('S', a('But', '1b_sb'), (IH, 47.90 - .02 + (at('But', T('1b_sb')) - .1 - SB('1b_sb')), .25), (EM, 16.2, {})),
     ('F', T('1c') - .1, p('lyles_paris2024_b'), (.5, .35)),
@@ -42,15 +42,15 @@ SH = [
     ('S', T('3e') - .1, (IH, 40.0, .25), (JK, 102.0, JKC)),                                 # Thompson at the presser (no audio) / replay
     ('F', a('patient', '3e'), p('thompson_paris2024_a'), (.5, .45)),
     ('S', T('4a') - .1, (PT, 64.5, .5), (TM, 46.4, {})),                                    # OMEGA photo finish / overhead lean
-    ('S', a('foot', '4a'), (PT, 66.0, .5), (TM, 30.0, {})),
+    ('S', a('foot', '4a'), (JK, 96.0, .5), (TM, 30.0, {})),
     card('torso'),
     card('camera'),
     ('S', T('4d') - .1, (JK, 93.0, .5), (p('photofinish_ricoh1964_b'), 0, {'focus': [.5, .5]})),
-    ('S', a('board', '4d'), (JK, 20.0, .5), (PJ, 16.5, {})),
+    ('S', a('board', '4d'), (JK, 20.0, .5), (TM, 73.7, {})),
     card('inches'),
     ('F', T('6a') - .1, p('finish_kalevan2018'), (.5, .5)),
     ('F', T('6a2') - .1, p('lyles_usatf2018'), (.5, .4)),
-    ('S', a('dip', '6a2'), (EM, 16.2, .5), (SU, 27.2, {})),
+    ('S', a('dip', '6a2'), (EM, 16.2, .5), (JK, 86.0, JKC)),
     ('S', SB('6a2_sb'), (IH, 6.30 - .02, .55), (TM, 35.5, {})),                             # Lyles soundbite (synced) 24 s, bottom rotates
     ('S', a('couldn\'t', '6a2_sb'), None, (JK, 82.0, JKC)),
     ('S', a('something', '6a2_sb'), None, (EM, 17.0, {})),
@@ -72,7 +72,7 @@ SH = [
     card('felix'),
     ('F', T('8c') - .1, p('felix_trials2008'), (.6, .4)),
     card('felix', a('make', '8c')),
-    ('S', T('9a') - .1, (JK, 168.0, .5), (SU, 46.0, {})),                                   # official board / Lyles holds up his bib
+    ('S', T('9a') - .1, (JK, 168.0, .5), (TM, 88.0, {})),                                   # official board / celebrations
     ('F', T('9b') - .1, p('photofinish_historic'), (.5, .5)),
     ('S', a('Kishane', '9b'), (PT, 64.5, .5), (TM, 30.0, {})),
     ('F', a('rule', '9b'), p('finish_kalevan2018'), (.3, .5)),

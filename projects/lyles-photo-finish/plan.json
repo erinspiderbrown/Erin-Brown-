@@ -113,15 +113,21 @@
   },
   {
    "t": 7.62,
-   "src": "broll/dm_x93jc8q.mp4",
-   "ss": 15.9,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 68.3,
    "trans": "cut"
   },
   {
    "t": 12.12,
-   "src": "broll/dm_x93k1pc.mp4",
-   "ss": 68.3,
-   "trans": "cut"
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 30.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1920,
+    950
+   ]
   },
   {
    "t": 17.81,
@@ -142,8 +148,8 @@
   },
   {
    "t": 23.39,
-   "src": "broll/dm_x93j7qo.mp4",
-   "ss": 33.6,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 73.7,
    "trans": "cut"
   },
   {
@@ -327,8 +333,8 @@
   },
   {
    "t": 137.3,
-   "src": "broll/dm_x93jc8q.mp4",
-   "ss": 16.5,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 73.7,
    "trans": "cut"
   },
   {
@@ -363,9 +369,15 @@
   },
   {
    "t": 163.0,
-   "src": "broll/dm_x93j7qo.mp4",
-   "ss": 27.2,
-   "trans": "cut"
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 86.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1920,
+    950
+   ]
   },
   {
    "t": 167.28,
@@ -558,8 +570,8 @@
   },
   {
    "t": 257.72,
-   "src": "broll/dm_x93j7qo.mp4",
-   "ss": 46.0,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 88.0,
    "trans": "cut"
   },
   {
@@ -682,12 +694,12 @@
   {
    "t0": 7.62,
    "t1": 12.12,
-   "text": "Video: beIN SPORTS USA \u00b7 EL PA\u00cdS"
+   "text": "Video: beIN SPORTS USA \u00b7 TIME"
   },
   {
    "t0": 12.12,
    "t1": 17.81,
-   "text": "Video: beIN SPORTS USA \u00b7 TIME"
+   "text": "Video: beIN SPORTS USA \u00b7 P\u00e1gina12"
   },
   {
    "t0": 17.81,
@@ -696,13 +708,8 @@
   },
   {
    "t0": 21.29,
-   "t1": 23.39,
-   "text": "Video: P\u00e1gina12 \u00b7 TIME"
-  },
-  {
-   "t0": 23.39,
    "t1": 26.74,
-   "text": "Video: P\u00e1gina12 \u00b7 Sudinfo.be"
+   "text": "Video: P\u00e1gina12 \u00b7 TIME"
   },
   {
    "t0": 26.74,
@@ -756,8 +763,13 @@
   },
   {
    "t0": 108.92,
-   "t1": 114.23,
+   "t1": 111.92,
    "text": "Video: PTVPhilippines \u00b7 TIME"
+  },
+  {
+   "t0": 111.92,
+   "t1": 114.23,
+   "text": "Video: P\u00e1gina12 \u00b7 TIME"
   },
   {
    "t0": 132.28,
@@ -767,7 +779,7 @@
   {
    "t0": 137.3,
    "t1": 140.03,
-   "text": "Video: P\u00e1gina12 \u00b7 EL PA\u00cdS"
+   "text": "Video: P\u00e1gina12 \u00b7 TIME"
   },
   {
    "t0": 155.51,
@@ -782,7 +794,7 @@
   {
    "t0": 163.0,
    "t1": 167.28,
-   "text": "Video: EL MUNDO \u00b7 Sudinfo.be"
+   "text": "Video: EL MUNDO \u00b7 P\u00e1gina12"
   },
   {
    "t0": 167.28,
@@ -862,7 +874,7 @@
   {
    "t0": 257.72,
    "t1": 262.12,
-   "text": "Video: P\u00e1gina12 \u00b7 Sudinfo.be"
+   "text": "Video: P\u00e1gina12 \u00b7 TIME"
   },
   {
    "t0": 262.12,
