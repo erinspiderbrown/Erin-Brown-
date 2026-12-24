@@ -1,0 +1,1 @@
+for s in "$@"; do rm -rf fr/p_$s; case $s in scale|medals) W=432;H=384;; board97) W=432;H=384;; *) W=360;H=640;; esac; timeout 150 /tmp/claude-0/s/375676565483/scratchpad/b3d/bin/python scenes.py $s $W $H 3 fr/p_$s 12 44 2>&1 | grep -E "^FRAME|Error|error|line" ; done

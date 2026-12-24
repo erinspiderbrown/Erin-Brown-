@@ -1,0 +1,14 @@
+raw/
+work/
+out/
+build/
+chk/
+br/
+clips/
+up/
+ph/
+gfx/
+3d/fr/
+3d/tex/
+3d/*.log
+cover/src/
