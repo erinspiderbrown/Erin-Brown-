@@ -1,0 +1,11 @@
+dl/
+work/
+out/
+gfx/
+broll/dl/
+broll/dm/
+broll/fl/
+broll/articles/m_*.png
+broll/*.json
+broll/*.txt
+build/

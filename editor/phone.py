@@ -161,8 +161,11 @@ def main(pp):
         s = shots[k]; src = s['src']; t1 = shots[k + 1]['t'] if k + 1 < len(shots) else DUR
         hh = H if s.get('full') else BH
         if src.lower().endswith(IMG):
-            key = (src, hh, tuple(s.get('focus', (.5, .4))))
-            if key not in photos: photos[key] = vivid(cover(Image.open(src).convert('RGB'), W, hh, *s.get('focus', (.5, .4))))
+            key = (src, hh, tuple(s.get('focus', (.5, .4))), tuple(s.get('crop') or ()))
+            if key not in photos:
+                im0 = Image.open(src).convert('RGB')
+                if s.get('crop'): x_, y_, w_, h_ = s['crop']; im0 = im0.crop((x_, y_, x_ + w_, y_ + h_))   # pre-crop photos too (native pixels)
+                photos[key] = vivid(cover(im0, W, hh, *s.get('focus', (.5, .4))))
             im = photos[key]; z = 1 + .07 * min(1, max(0, (t - s['t']) / max(.1, t1 - s['t'])))
             cw, ch = int(W / z), int(hh / z)
             return im.crop(((W - cw) // 2, (hh - ch) // 2, (W - cw) // 2 + cw, (hh - ch) // 2 + ch)).resize((W, hh), Image.BILINEAR)
