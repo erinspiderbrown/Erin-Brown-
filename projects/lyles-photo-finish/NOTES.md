@@ -42,5 +42,11 @@ Credit line: "Photos: Wikimedia Commons (CC BY / CC BY-SA). Clips: news sources 
 - `wc_felix_trials2008.jpg` (8c) is the 2008 Trials, not 2012. It's used as a general Felix photo.
 - Card backgrounds use blurred Commons photos: Stade de France (Rmpb, CC BY-SA 4.0), Kalevan Kisat finish (Tuomas Vitikainen, CC BY-SA 4.0), Ricoh 1964 camera (Morio, CC BY-SA 3.0) and Felix 2021 (jenaragon94, CC BY 2.0). These are also credited in CREDITS.md.
 
+## Export
+- `exports/lyles_photo_finish_tiktok.mp4`: 5:12.5, 1080×1920, 30 fps, CRF 23 slow, 86 MB, SSIM 0.986 vs the master, −14.1 LUFS, audio copied.
+- The repo's Git LFS budget is used up, so the CRF 20 `_hq` copy (137 MB, SSIM 0.989) is kept locally only, in `out/`.
+- Dropbox: `/TikTok Exports/lyles_photo_finish_tiktok.mp4`, content_hash verified.
+- The 86 MB file is also under Instagram's 100 MB cap.
+
 ## Posting
 Waiting for the owner's cover (CLAUDE.md 7a). Then post to TikTok, Instagram trial reel, Facebook and YouTube (private regular video plus a 16:9 thumbnail; he switches it to Members), all with #5minuteplus.
