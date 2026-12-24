@@ -59,15 +59,15 @@ def world(h,st,rot=0,cam_black=True):
 cam=bpy.data.objects.new('cam',bpy.data.cameras.new('cam')); S.collection.objects.link(cam); S.camera=cam; cam.data.sensor_fit='HORIZONTAL'
 def dof(d,f): cam.data.dof.use_dof=True; cam.data.dof.focus_distance=d; cam.data.dof.aperture_fstop=f
 GOLD=(1.0,.60,.17); SILV=(.78,.79,.82); BRZ=(.70,.32,.13)
-def medal(par,col=GOLD,ribbon=True,r=1.0):
+def medal(par,col=GOLD,ribbon=True,r=1.0,hm='medal_h.png'):
     """disc facing -Y, relief from the height map as real displacement + bump"""
-    m=mat('medal',col,1,.2); tex(m,'medal_h.png','bump',es=.035)
+    m=mat('medal',col,1,.2); tex(m,hm,'bump',es=.035)
     side=mat('side',col,1,.25)
     cyl(r,.13*r,rot=(pi/2,0,0),m=side,par=par,bev=.03*r,v=192)
     for s in (-1,1):
         bpy.ops.mesh.primitive_grid_add(x_subdivisions=220,y_subdivisions=220,size=2*r*.985,location=(0,s*.066*r,0),rotation=(pi/2,0,0 if s<0 else pi)); o=add(bpy.context.object,m,par)
         import numpy as np
-        im=bpy.data.images.load(T('medal_h.png'),check_existing=True)
+        im=bpy.data.images.load(T(hm),check_existing=True)
         t=bpy.data.textures.get('mh') or bpy.data.textures.new('mh','IMAGE'); t.image=im
         d=o.modifiers.new('d','DISPLACE'); d.texture=t; d.texture_coords='UV'; d.strength=.05*r; d.mid_level=.25
         me=o.data; bpy.context.view_layer.objects.active=o
@@ -198,12 +198,15 @@ elif name in('case','case2'):   # Asafa's individual cabinet: four empty stands,
     for z,a,b_,mm in rows:
         for s,pl in((-1,a),(1,b_)):
             x=s*1.02; o=cyl(.72,.1,(x,.28,z+.95),(pi/2-.18,0,0),vv,bev=.03); box((.5,.5,.12),(x,.35,z+.1),wd,bev=.02); tor(.74,.02,(x,.225,z+.965),(pi/2-.18,0,0),br)
-            if mm: q=empty((x,.10,z+.93)); q.rotation_euler=(-.18,0,0); medal(q,mm,False,.60)
+            if mm: q=empty((x,.10,z+.93)); q.rotation_euler=(-.18,0,0); medal(q,mm,False,.60,'medal3_h.png')
             m=mat('pl'+pl,(.86,.56,.2),1,.3); i=tex(m,f'pl_{pl}.png','Base Color',False)
             nt=m.node_tree; mx=nt.nodes.new('ShaderNodeMix'); mx.data_type='RGBA'; mx.inputs[6].default_value=(.02,.012,.006,1); mx.inputs[7].default_value=(.90,.62,.25,1); nt.links.new(i.outputs[0],mx.inputs[0]); nt.links.new(mx.outputs[2],nt.nodes['Principled BSDF'].inputs['Base Color'])
             plane(1.5,.32,(x,-.862,z-.082+.0),(pi/2,0,0),m) if False else plane(1.5,.42,(x,-.45,z+.25),(pi/2-.35,0,0),m)
         for s in(-1,1): light((s*1.02,-.55,z+2.0),(s*1.02,.3,z+.8),105 if mm is None else 70,.05,(1,.82,.58),'SPOT',1.15)
     light((-3.5,-6,6),(0,0,3),130,(.5,4),(.7,.82,1)); light((0,-5,3),(0,0,3),40,3,(1,.9,.8)); cam.data.lens=42; dof(5,2.2)
+    if name=='case2':      # softbox the bronzes can reflect
+        light((-1.2,-5.5,2.6),(0,0,.6),210,(4.5,2.2),(1,.93,.84))
+        for s in(-1,1): light((s*1.02,-2.6,2.4),(s*1.02,.1,.66),55,.3,(1,.88,.7),'SPOT',.5)
     seg=0 if name=='case' else 1
     def anim(t):
         u=ez(t/SEC)

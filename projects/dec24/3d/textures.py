@@ -4,7 +4,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 I='/usr/share/fonts/opentype/inter/'
 def F(s,n='InterDisplay-Black.otf'): return ImageFont.truetype(I+n,s)
-def medal():
+def medal(num='1',fn='tex/medal_h.png'):
     N=2048; h=Image.new('L',(N,N),70); d=ImageDraw.Draw(h); c=N/2
     d.ellipse([20,20,N-20,N-20],fill=205); d.ellipse([110,110,N-110,N-110],fill=70); d.ellipse([140,140,N-140,N-140],outline=140,width=10)
     for side in (-1,1):                                   # laurel wreath, open at the top, clear of the lettering
@@ -19,9 +19,9 @@ def medal():
     for k in range(10):
         r=215 if k%2==0 else 90; a=math.radians(-90+k*36); pts.append((c+r*math.cos(a),c-375+r*math.sin(a)))
     d.polygon(pts,fill=210)
-    d.text((c,c+170),'1',font=F(640),fill=215,anchor='mm')
+    d.text((c,c+170),num,font=F(640),fill=215,anchor='mm')
     
-    h.filter(ImageFilter.GaussianBlur(4)).save('tex/medal_h.png')
+    h.filter(ImageFilter.GaussianBlur(4)).save(fn)
 def dial():
     N=1024; im=Image.new('RGB',(N,N),(240,238,230)); d=ImageDraw.Draw(im); c=N/2
     for k in range(100):
@@ -60,7 +60,7 @@ def track():
     W=2048; rng=np.random.default_rng(1); n=rng.normal(0,1,(W,W)); b=np.asarray(Image.fromarray((n*30+128).clip(0,255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2)),np.float32)/128
     a=np.stack([150*b,42*b,28*b],-1); im=Image.fromarray(a.clip(0,255).astype(np.uint8)); d=ImageDraw.Draw(im)
     d.rectangle([0,0,42,W],fill=(235,232,225)); im.save('tex/track.jpg',quality=95); Image.fromarray((b*110).clip(0,255).astype(np.uint8)).save('tex/track_h.png')
-medal(); dial(); track()
+medal(); medal('3','tex/medal3_h.png'); dial(); track()
 led(['NEW WR','9.58'],'tex/led_958.png'); led(['  '],'tex/led_off.png'); led(['WR'],'tex/led_wr2.png'); led(['9.77'],'tex/led_977.png'); led(['9.74'],'tex/led_974.png'); led(['WR'],'tex/led_wr.png',cols=17)
 import random
 for i in range(24): led(['NEW WR' if i>20 else '      ',f'{i*9.58/23:.2f}'],f'tex/run_{i:02d}.png')
