@@ -166,8 +166,8 @@
   },
   {
    "t": 31.5,
-   "src": "broll/dm_x93j3pq.mp4",
-   "ss": 16.2,
+   "src": "broll/dm_x93k1pc.mp4",
+   "ss": 76.0,
    "trans": "cut"
   },
   {
@@ -258,9 +258,15 @@
   },
   {
    "t": 90.04,
-   "src": "broll/dm_x93j3pq.mp4",
-   "ss": 10.5,
-   "trans": "cut"
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 84.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1920,
+    950
+   ]
   },
   {
    "t": 97.14,
@@ -399,9 +405,15 @@
   },
   {
    "t": 176.7,
-   "src": "broll/dm_x93j3pq.mp4",
-   "ss": 17.0,
-   "trans": "cut"
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 90.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1920,
+    950
+   ]
   },
   {
    "t": 180.34,
@@ -719,7 +731,7 @@
   {
    "t0": 31.5,
    "t1": 36.41,
-   "text": "Video: beIN SPORTS MENA \u00b7 EL MUNDO"
+   "text": "Video: beIN SPORTS MENA \u00b7 TIME"
   },
   {
    "t0": 36.41,
@@ -749,7 +761,7 @@
   {
    "t0": 90.04,
    "t1": 97.14,
-   "text": "Video: MARCA M\u00e9xico \u00b7 EL MUNDO"
+   "text": "Video: MARCA M\u00e9xico \u00b7 P\u00e1gina12"
   },
   {
    "t0": 102.38,
@@ -794,7 +806,7 @@
   {
    "t0": 163.0,
    "t1": 167.28,
-   "text": "Video: EL MUNDO \u00b7 P\u00e1gina12"
+   "text": "Video: TIME \u00b7 P\u00e1gina12"
   },
   {
    "t0": 167.28,
@@ -803,13 +815,8 @@
   },
   {
    "t0": 169.98,
-   "t1": 176.7,
-   "text": "Video: beIN SPORTS MENA \u00b7 P\u00e1gina12"
-  },
-  {
-   "t0": 176.7,
    "t1": 180.34,
-   "text": "Video: beIN SPORTS MENA \u00b7 EL MUNDO"
+   "text": "Video: beIN SPORTS MENA \u00b7 P\u00e1gina12"
   },
   {
    "t0": 180.34,
