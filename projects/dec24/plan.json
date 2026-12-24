@@ -223,6 +223,13 @@
    "trans": "cut",
    "nograde": true,
    "ss": 0.4
+  },
+  {
+   "t": 62.35,
+   "src": "gfx/scale_dim.mp4",
+   "trans": "cut",
+   "nograde": true,
+   "ss": 2.95
   }
  ],
  "top_over": [],
