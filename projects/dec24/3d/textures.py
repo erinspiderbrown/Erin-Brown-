@@ -63,6 +63,6 @@ def track():
 medal(); medal('3','tex/medal3_h.png'); dial(); track()
 led(['NEW WR','9.58'],'tex/led_958.png'); led(['  '],'tex/led_off.png'); led(['WR'],'tex/led_wr2.png'); led(['9.77'],'tex/led_977.png'); led(['9.74'],'tex/led_974.png'); led(['WR'],'tex/led_wr.png',cols=17)
 import random
-for i in range(24): led(['NEW WR' if i>20 else '      ',f'{i*9.58/23:.2f}'],f'tex/run_{i:02d}.png')
+for i in range(24): led(['NEW WR' if i==23 else '      ',f'{i*9.58/23:.2f}'],f'tex/run_{i:02d}.png')
 plaque('OLYMPIC GOLD','INDIVIDUAL','tex/pl_og.png'); plaque('OLYMPIC SILVER','INDIVIDUAL','tex/pl_os.png'); plaque('WORLDS GOLD','INDIVIDUAL','tex/pl_wg.png'); plaque('WORLDS SILVER','INDIVIDUAL','tex/pl_ws.png')
 plaque('WORLDS BRONZE','100 M · 2007','tex/pl_b1.png'); plaque('WORLDS BRONZE','100 M · 2009','tex/pl_b2.png'); plaque('ASAFA POWELL','','tex/pl_ap.png')

@@ -27,7 +27,6 @@ stats = [
     st(44.9, 2.0, '', 'Most sub-10s in history', y=1130),
     st(47.4, 2.6, '', 'June 2005 to May 2008', y=1570),
     st(50.5, 3.6, '', 'Individual medals only', 'He has a relay gold from Rio 2016', y=0),
-    st(56.9, 2.8, '', 'Individual medals only', y=0),
 ]
 end = lambda i: (shots[i + 1]['t'] if i + 1 < len(shots) else DUR) - .05
 cr = {'clips/k_port': 'David King / U.S. Trials', 'clips/k_lane': 'David King / U.S. Trials', 'up/k_sixth': 'David King / U.S. Trials', 'up/k_london': 'David King / Diamond League',
