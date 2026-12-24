@@ -49,4 +49,8 @@ Credit line: "Photos: Wikimedia Commons (CC BY / CC BY-SA). Clips: news sources 
 - The 86 MB file is also under Instagram's 100 MB cap.
 
 ## Posting
-Waiting for the owner's cover (CLAUDE.md 7a). Then post to TikTok, Instagram trial reel, Facebook and YouTube (private regular video plus a 16:9 thumbnail; he switches it to Members), all with #5minuteplus.
+- Cover: `cover/make_cover.py`, a line-scan photo-finish design made at the owner's request ("make a … cinematic cover"). Saved as `exports/thumbnails/lyles_photo_finish_thumb*.jpg`.
+- Upload copies with the cover as the first frame: `out/lyles_social_tiktok.mp4` (CRF 16, 357 MB) and `exports/lyles_photo_finish_social.mp4` (CRF 24, 92 MB).
+- The owner asked for **TikTok and Facebook only** (Dec 24, 2026). Instagram and YouTube were not posted.
+- TikTok "Erin Spider Brown", public, comments on: vidIQ post 5b492af1-fd62-4c17-a13e-044f3d82f6fe, status completed.
+- Facebook Page E.Diamondz: reel video_id 3775693522585907, PUBLISHED.
