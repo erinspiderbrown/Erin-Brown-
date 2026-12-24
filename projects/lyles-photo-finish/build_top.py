@@ -7,7 +7,7 @@ SEG = [(s[1], s[2][0], s[2][1], ("raw", s[2][2], 0)) for s in SH if s[0] == "S" 
 if SEG[0][0] > 0: SEG = [(0.0, JK, 5.0, ('raw', .5, 0))] + SEG
 
 
-SUBS = {'dm_x93ihxe.mp4', 'dm_x839zpg.mp4'}
+SUBS = {'dm_x93ihxe.mp4', 'dm_x839zpg.mp4', 'dm_x93im3y.mp4'}
 
 
 def vf(mode, d):

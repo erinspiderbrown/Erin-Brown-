@@ -41,8 +41,8 @@ SH = [
     card('track', a('Kishane', '3d')),
     ('S', T('3e') - .1, (IH, 40.0, .25), (JK, 102.0, JKC)),                                 # Thompson at the presser (no audio) / replay
     ('F', a('patient', '3e'), p('thompson_paris2024_a'), (.5, .45)),
-    ('S', T('4a') - .1, (PT, 64.5, .5), (TM, 46.4, {})),                                    # OMEGA photo finish / overhead lean
-    ('S', a('foot', '4a'), (JK, 96.0, .5), (TM, 30.0, {})),
+    ('S', T('4a') - .1, (JK, 94.5, .5), (TM, 46.4, {})),                                    # OMEGA photo finish / overhead lean
+    ('S', a('foot', '4a'), (JK, 97.0, .5), (TM, 30.0, {})),
     card('torso'),
     card('camera'),
     ('S', T('4d') - .1, (JK, 93.0, .5), (p('photofinish_ricoh1964_b'), 0, {'focus': [.5, .5]})),
@@ -67,14 +67,14 @@ SH = [
     ('F', a('got', '7b'), p('barshim_tamberi_tokyo2021'), (.45, .4)),
     card('ties', T('7c') - .1),
     ('S', T('7d') - .1, (JK, 104.0, .5), (TM, 57.3, {})),
-    ('S', a('separated', '7d'), (PT, 64.5, .5), (TM, 35.5, {})),
+    ('S', a('separated', '7d'), (JK, 97.5, .5), (TM, 35.5, {})),
     ('F', T('8a') - .1, p('felix_relay_london2012'), (.5, .4)),
     card('felix'),
     ('F', T('8c') - .1, p('felix_trials2008'), (.6, .4)),
     card('felix', a('make', '8c')),
     ('S', T('9a') - .1, (JK, 168.0, .5), (TM, 88.0, {})),                                   # official board / celebrations
     ('F', T('9b') - .1, p('photofinish_historic'), (.5, .5)),
-    ('S', a('Kishane', '9b'), (PT, 64.5, .5), (TM, 30.0, {})),
+    ('S', a('Kishane', '9b'), (JK, 93.4, .5), (TM, 30.0, {})),
     ('F', a('rule', '9b'), p('finish_kalevan2018'), (.3, .5)),
     ('F', T('9c') - .1, p('barshim_tamberi_tokyo2021'), (.55, .4)),
     card('stopwatch', a('5', '9c'), 3.6),
