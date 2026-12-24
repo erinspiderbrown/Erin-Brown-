@@ -25,3 +25,9 @@
 - **Asafa Powell does have an Olympic gold (4x100, Rio 2016), two World Championship relay golds (2009, 2015) and a relay silver (2007).** The claims hold for
   individual events only, so the cabinet plaques and the on-screen note say "Individual medals only" and name the Rio relay gold. The two medals in the cabinet are his 100 m bronzes (2007, 2009).
 - "Kenny Harrison" is captioned Keni Harrison.
+
+## Posted (Dec 24, 2026)
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7722948609863453965
+- YouTube Short: https://www.youtube.com/watch?v=Gy1arFANZNg
+- Instagram trial reel: https://www.instagram.com/reel/DhV6fUHvojV/
+- Dropbox: `/TikTok Exports/gold_vs_record_tiktok.mp4` + both covers (hashes match)
