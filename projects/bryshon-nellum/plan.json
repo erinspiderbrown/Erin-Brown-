@@ -1,0 +1,1065 @@
+{
+ "face": "work/top.mov",
+ "words": "work/words_final.json",
+ "duration": 301.76,
+ "punches": [],
+ "emph": [
+  "Halloween",
+  "2008",
+  "shotgun",
+  "3",
+  "legs",
+  "400",
+  "Olympics",
+  "Bryshon",
+  "Nellum",
+  "problem",
+  "2007",
+  "20.43",
+  "Jahvid",
+  "Best",
+  "Yohan",
+  "Blake",
+  "hamstring",
+  "wrong",
+  "person",
+  "hopped",
+  "19",
+  "breathing",
+  "alive",
+  "eyes",
+  "courtroom",
+  "closing",
+  "run",
+  "again",
+  "walk",
+  "gone",
+  "skip",
+  "metal",
+  "nerves",
+  "hurt",
+  "crying",
+  "showing",
+  "baby",
+  "2011",
+  "15",
+  "court",
+  "why",
+  "answer",
+  "2012",
+  "pain",
+  "45.18",
+  "18",
+  "5",
+  "Trials",
+  "top",
+  "London",
+  "Wariner",
+  "Mance",
+  "44.80",
+  "Third",
+  "Sixth",
+  "crazier",
+  "Manteo",
+  "Mitchell",
+  "breaks",
+  "finished",
+  "both",
+  "44.3",
+  "Bahamas",
+  "silver",
+  "medal",
+  "flag",
+  "Michael",
+  "Phelps",
+  "kid",
+  "NCAA",
+  "2015",
+  "world",
+  "champion",
+  "fast",
+  "real"
+ ],
+ "shots": [
+  {
+   "t": 0,
+   "src": "3d/street.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 2.33,
+   "src": "moves/poly.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 6.23,
+   "src": "broll/px_13641378.mp4",
+   "ss": 3,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 7.73,
+   "src": "3d/street.mp4",
+   "ss": 5.6,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 9.59,
+   "src": "broll/px_39322563.mp4",
+   "ss": 7,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 11.13,
+   "src": "broll/px_4352126.mp4",
+   "ss": 1,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 12.49,
+   "src": "broll/px_37264421.mp4",
+   "ss": 1.8,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 14.39,
+   "src": "moves/fire.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 17.6,
+   "src": "moves/face.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": true
+  },
+  {
+   "t": 19.86,
+   "src": "moves/poly2.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 23.73,
+   "src": "cards/state.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 33.44,
+   "src": "broll/px_37253080.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 36.1,
+   "src": "cards/state.mp4",
+   "ss": 12.377,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 40.45,
+   "src": "broll/px_37253080.mp4",
+   "ss": 2.4,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 44.39,
+   "src": "moves/usc.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 47.23,
+   "src": "broll/px_37264419.mp4",
+   "ss": 6.7,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 50.78,
+   "src": "broll/px_4604129.mp4",
+   "ss": 1,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": true
+  },
+  {
+   "t": 53.33,
+   "src": "cards/lock.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 54.82,
+   "src": "3d/street.mp4",
+   "ss": 0.8,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 57.6,
+   "src": "3d/street.mp4",
+   "ss": 6.4,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 60.46,
+   "src": "moves/usc2.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 63.58,
+   "src": "broll/px_33421812.mp4",
+   "ss": 4,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 67.98,
+   "src": "moves/tv1.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 76.21,
+   "src": "broll/px_29241126.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 80.67,
+   "src": "broll/px_30348368.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 82.22,
+   "src": "broll/px_39590073.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 85.52,
+   "src": "broll/px_20540592.mp4",
+   "ss": 1,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 88.63,
+   "src": "moves/usc.mp4",
+   "ss": 0.5,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": true
+  },
+  {
+   "t": 93.24,
+   "src": "broll/px_4352126.mp4",
+   "ss": 3,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 97.42,
+   "src": "broll/px_30352920.mp4",
+   "ss": 1,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 99.95,
+   "src": "broll/px_37264419.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 102.65,
+   "src": "broll/px_20540592.mp4",
+   "ss": 9,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 106.15,
+   "src": "broll/px_30352920.mp4",
+   "ss": 7,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 108.67,
+   "src": "broll/px_35829195.mp4",
+   "ss": 0.5,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 110.48,
+   "src": "moves/poly2.mp4",
+   "ss": 1,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 114.66,
+   "src": "broll/px_37264419.mp4",
+   "ss": 6.8,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 116.66,
+   "src": "broll/px_29241126.mp4",
+   "ss": 4,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 120.03,
+   "src": "cards/cal.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 123.06,
+   "src": "broll/px_30352920.mp4",
+   "ss": 11,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 126.92,
+   "src": "broll/px_39590073.mp4",
+   "ss": 4.5,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 131.87,
+   "src": "broll/px_5636768.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 136.42,
+   "src": "broll/px_5636768.mp4",
+   "ss": 5,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 139.26,
+   "src": "broll/px_12267994.mp4",
+   "ss": 20,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 140.74,
+   "src": "broll/px_35552572.mp4",
+   "ss": 5,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 143.88,
+   "src": "moves/tv2.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 158.55,
+   "src": "broll/px_32240945.mp4",
+   "ss": 4,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": true
+  },
+  {
+   "t": 161.53,
+   "src": "broll/px_37264421.mp4",
+   "ss": 0.8,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 163.81,
+   "src": "cards/watch.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 170.39,
+   "src": "moves/poly.mp4",
+   "ss": 1,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 173.41,
+   "src": "moves/usc2.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 177.57,
+   "src": "broll/px_40867851.mp4",
+   "ss": 2,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 180.45,
+   "src": "broll/px_31229040.mp4",
+   "ss": 60,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 182.09,
+   "src": "broll/px_32067871.mp4",
+   "ss": 1,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 184.53,
+   "src": "broll/px_35829195.mp4",
+   "ss": 2,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 187.63,
+   "src": "broll/px_40867851.mp4",
+   "ss": 12,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 190.08,
+   "src": "3d/trials.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 194.88,
+   "src": "broll/px_32067871.mp4",
+   "ss": 5.2,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 198.02,
+   "src": "3d/trials.mp4",
+   "ss": 4.9,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 201.36,
+   "src": "cards/trials.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 210.32,
+   "src": "broll/px_29241126.mp4",
+   "ss": 1,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 215.18,
+   "src": "moves/fire.mp4",
+   "ss": 0.5,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 218.48,
+   "src": "broll/px_35991478.mp4",
+   "ss": 2,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": true
+  },
+  {
+   "t": 221.7,
+   "src": "moves/london.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 225.37,
+   "src": "broll/px_37264419.mp4",
+   "ss": 5.2,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 228.57,
+   "src": "broll/px_20540592.mp4",
+   "ss": 11,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 231.23,
+   "src": "3d/relay.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 236.72,
+   "src": "cards/relay.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 248.82,
+   "src": "broll/px_12267995.mp4",
+   "ss": 4,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": true
+  },
+  {
+   "t": 252.12,
+   "src": "moves/flags.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 254.8,
+   "src": "broll/px_35991478.mp4",
+   "ss": 7,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 256.54,
+   "src": "moves/face.mp4",
+   "ss": 1,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 259.44,
+   "src": "broll/px_20540592.mp4",
+   "ss": 9,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 263.7,
+   "src": "moves/flags.mp4",
+   "ss": 1,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 265.68,
+   "src": "broll/px_12267994.mp4",
+   "ss": 4,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 268.29,
+   "src": "moves/tv3.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 278.16,
+   "src": "cards/after.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 285.55,
+   "src": "moves/usc.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  },
+  {
+   "t": 289.49,
+   "src": "broll/px_20540592.mp4",
+   "ss": 5,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
+  },
+  {
+   "t": 291.44,
+   "src": "moves/face2.mp4",
+   "ss": 0,
+   "trans": "cut",
+   "full": true,
+   "nograde": true,
+   "sfx": false
+  }
+ ],
+ "stats": [],
+ "credits": [
+  {
+   "t0": 0,
+   "t1": 2.33,
+   "text": "Recreation"
+  },
+  {
+   "t0": 2.33,
+   "t1": 6.23,
+   "text": "Photo: Getty via FOX Sports"
+  },
+  {
+   "t0": 7.73,
+   "t1": 9.59,
+   "text": "Recreation"
+  },
+  {
+   "t0": 14.39,
+   "t1": 17.6,
+   "text": "Photo: Getty via CBS News"
+  },
+  {
+   "t0": 17.6,
+   "t1": 19.86,
+   "text": "Photo: USATF"
+  },
+  {
+   "t0": 19.86,
+   "t1": 23.73,
+   "text": "Photo: Getty via FOX Sports"
+  },
+  {
+   "t0": 44.39,
+   "t1": 47.23,
+   "text": "Photo: Getty via FOX Sports"
+  },
+  {
+   "t0": 54.82,
+   "t1": 60.46,
+   "text": "Recreation"
+  },
+  {
+   "t0": 60.46,
+   "t1": 63.58,
+   "text": "Photo: Getty via FOX Sports"
+  },
+  {
+   "t0": 67.98,
+   "t1": 76.21,
+   "text": "NBC Los Angeles"
+  },
+  {
+   "t0": 88.63,
+   "t1": 93.24,
+   "text": "Photo: Getty via FOX Sports"
+  },
+  {
+   "t0": 110.48,
+   "t1": 114.66,
+   "text": "Photo: Getty via FOX Sports"
+  },
+  {
+   "t0": 143.88,
+   "t1": 158.55,
+   "text": "NBC Los Angeles"
+  },
+  {
+   "t0": 170.39,
+   "t1": 177.57,
+   "text": "Photo: Getty via FOX Sports"
+  },
+  {
+   "t0": 190.08,
+   "t1": 194.88,
+   "text": "Miniature, real finish times"
+  },
+  {
+   "t0": 198.02,
+   "t1": 201.36,
+   "text": "Miniature, real finish times"
+  },
+  {
+   "t0": 215.18,
+   "t1": 218.48,
+   "text": "Photo: Getty via CBS News"
+  },
+  {
+   "t0": 221.7,
+   "t1": 225.37,
+   "text": "Photo: Getty via CBS News"
+  },
+  {
+   "t0": 231.23,
+   "t1": 236.72,
+   "text": "Miniature, real finish times"
+  },
+  {
+   "t0": 252.12,
+   "t1": 254.8,
+   "text": "Photo: Getty via CBS News"
+  },
+  {
+   "t0": 256.54,
+   "t1": 259.44,
+   "text": "Photo: USATF"
+  },
+  {
+   "t0": 263.7,
+   "t1": 265.68,
+   "text": "Photo: Getty via CBS News"
+  },
+  {
+   "t0": 268.29,
+   "t1": 278.16,
+   "text": "NBC Los Angeles"
+  },
+  {
+   "t0": 285.55,
+   "t1": 289.49,
+   "text": "Photo: Getty via FOX Sports"
+  },
+  {
+   "t0": 291.44,
+   "t1": 301.76,
+   "text": "Photo: USATF"
+  }
+ ],
+ "poll": {
+  "t": 295.11,
+  "question": "DID WE EVER SEE|THE REAL NELLUM?",
+  "options": [
+   "WE DID",
+   "NEVER DID"
+  ]
+ },
+ "output": "out/bryshon_nellum_phone.mp4"
+}

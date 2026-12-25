@@ -15,6 +15,10 @@ for i, s in enumerate(SH):
         if s[2]: TOP[d['t']] = s[2][0]
     S.append(d)
 
+# soft air swish only at chapter changes: every shot here is full-screen, so the default rule would hit almost every cut
+for lab in S: lab['sfx'] = False
+for c in ('2a', '3a', '5a', '7a', '9a', '10a'): min(S, key=lambda s: abs(s['t'] - T(c)))['sfx'] = True
+
 CR = {'moves/tv': 'NBC Los Angeles', 'moves/face': 'Photo: USATF', 'moves/poly': 'Photo: Getty via FOX Sports', 'moves/usc': 'Photo: Getty via FOX Sports', 'moves/london': 'Photo: Getty via CBS News',
       'moves/flags': 'Photo: Getty via CBS News', 'moves/fire': 'Photo: Getty via CBS News', '3d/street': 'Recreation', '3d/': 'Miniature, real finish times'}
 cred = lambda src: next((v for k, v in CR.items() if src.startswith(k)), None)
@@ -30,7 +34,7 @@ for k, s in enumerate(S):
     if credits and credits[-1]['text'] == txt and abs(credits[-1]['t1'] - s['t']) < .01: credits[-1]['t1'] = round(t1, 2)
     else: credits.append(dict(t0=s['t'], t1=round(t1, 2), text=txt))
 
-emph = ['Halloween', '2008', 'shotgun', '3', 'legs', '400', 'Olympics', 'Bryshon', 'Nellum', 'problem', '2007', '20.43', 'Jahvid', 'Best', 'Yohan', 'Blake', 'hamstring', 'wrong', 'person', 'hopped', '19',
+emph = ['Halloween', '2008', 'shotgun', '3', 'legs', '400', 'Olympics', 'Bryshon', 'Nellum', 'problem', '2007', '20.43', 'Jahvid', 'Best', 'Yohan', 'Blake', 'hamstring', 'wrong', 'person', 'hopped', '19', 'breathing', 'alive', 'eyes', 'courtroom', 'closing',
         'run', 'again', 'walk', 'gone', 'skip', 'metal', 'nerves', 'hurt', 'crying', 'showing', 'baby', '2011', '15', 'court', 'why', 'answer', '2012', 'pain', '45.18', '18', '5', 'Trials', 'top', 'London', 'Wariner',
         'Mance', '44.80', 'Third', 'Sixth', 'crazier', 'Manteo', 'Mitchell', 'breaks', 'finished', 'both', '44.3', 'Bahamas', 'silver', 'medal', 'flag', 'Michael', 'Phelps', 'kid', 'NCAA', '2015', 'world', 'champion', 'fast', 'real']
 plan = dict(face='work/top.mov', words='work/words_final.json', duration=round(DUR, 2), punches=[], emph=emph, shots=S, stats=[], credits=credits,
