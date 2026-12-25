@@ -1,0 +1,13 @@
+CategoricalEncoder.expect_len was never called: assuming category count of 16 to be correct! Sanity check your encoder using `.expect_len`. Ensure that downstream code also uses the correct size. If you are sure this does not apply to you, use `.ignore_len`.
+PASS  3a_t6.mp3  accent=us 0.43  sim=0.852/0.821
+PASS  3a_t7.mp3  accent=us 0.42  sim=0.866/0.811
+PASS  3a_t8.mp3  accent=us 0.48  sim=0.855/0.807
+PASS  3a_t9.mp3  accent=us 0.46  sim=0.839/0.818
+FAIL  3b_t6.mp3  accent=us 0.66  sim=0.825/0.795  <- voice sim mean 0.825 < 0.825
+FAIL  3b_t7.mp3  accent=us 0.64  sim=0.811/0.747  <- voice sim mean 0.811 < 0.825; voice sim min 0.747 < 0.78
+FAIL  3b_t8.mp3  accent=us 0.64  sim=0.801/0.772  <- voice sim mean 0.801 < 0.825; voice sim min 0.772 < 0.78
+FAIL  3b_t9.mp3  accent=us 0.64  sim=0.782/0.717  <- voice sim mean 0.782 < 0.825; voice sim min 0.717 < 0.78
+PASS  4b_t6.mp3  accent=us 0.51  sim=0.847/0.824
+PASS  4b_t7.mp3  accent=us 0.55  sim=0.850/0.832
+PASS  4b_t8.mp3  accent=us 0.58  sim=0.836/0.835
+FAIL  4b_t9.mp3  accent=us 0.54  sim=0.852/0.839  <- 8s 'australia' (0.44)

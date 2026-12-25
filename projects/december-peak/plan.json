@@ -1,0 +1,349 @@
+{
+ "workdir": "/tmp/claude-0/-home-user-Erin-Brown-/353a917a-eedc-5fa9-9c7e-7d1a29f0affb/scratchpad/dec/build",
+ "output": "/tmp/claude-0/-home-user-Erin-Brown-/353a917a-eedc-5fa9-9c7e-7d1a29f0affb/scratchpad/dec/out/dec_v1.mp4",
+ "words": "/home/user/Erin-Brown-/projects/december-peak/work/words_final.json",
+ "voice_ss": 0.0,
+ "duration": 63.43,
+ "face": {
+  "src": "/home/user/Erin-Brown-/projects/december-peak/work/face_tight.mov",
+  "focus": [
+   0.5,
+   0.5
+  ]
+ },
+ "segments": [
+  {
+   "type": "full",
+   "start": 0.0,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/broll/train.mp4",
+    "ss": 2.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "hit": true
+  },
+  {
+   "type": "split",
+   "start": 5.79,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/work/clipB_up.mp4",
+    "ss": 2.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 11.73,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/broll/prep.mp4",
+    "ss": 0.5,
+    "focus": [
+     0.5,
+     0.45
+    ]
+   },
+   "hit": true
+  },
+  {
+   "type": "split",
+   "start": 14.55,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/raw/photo1.jpg",
+    "ss": 0,
+    "focus": [
+     0.5,
+     0.35
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 18.11,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/work/clipC_up.mp4",
+    "ss": 4.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 22.21,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/work/clipA_up.mp4",
+    "ss": 7.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 28.69,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/work/clipA_up.mp4",
+    "ss": 22.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 31.73,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/broll/train.mp4",
+    "ss": 9.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 35.67,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/broll/tie.mp4",
+    "ss": 0.3,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 37.75,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/broll/blocks.mp4",
+    "ss": 30.0,
+    "focus": [
+     0.5,
+     0.55
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 41.25,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/raw/photo2.jpg",
+    "ss": 0,
+    "focus": [
+     0.72,
+     0.45
+    ]
+   }
+  },
+  {
+   "type": "full",
+   "start": 44.41,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/broll/blocks.mp4",
+    "ss": 60.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 48.81,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/work/clipC_up.mp4",
+    "ss": 12.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 50.7,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/work/clipB_up.mp4",
+    "ss": 12.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  },
+  {
+   "type": "split",
+   "start": 55.72,
+   "broll": {
+    "src": "/home/user/Erin-Brown-/projects/december-peak/work/clipA_up.mp4",
+    "ss": 26.0,
+    "focus": [
+     0.5,
+     0.5
+    ]
+   }
+  }
+ ],
+ "zooms": [
+  [
+   25.4,
+   26.7,
+   1.08
+  ],
+  [
+   46.94,
+   48.24,
+   1.1
+  ]
+ ],
+ "graphics": [
+  {
+   "type": "motion",
+   "kind": "keyword",
+   "t": 0.4,
+   "dur": 2.4,
+   "text": "FIRST MEET \u00b7 DECEMBER"
+  },
+  {
+   "type": "motion",
+   "kind": "keyword",
+   "t": 7.18,
+   "dur": 2.6,
+   "text": "TRAINED FOR DECEMBER?"
+  },
+  {
+   "type": "motion",
+   "kind": "slam",
+   "t": 11.98,
+   "dur": 1.9,
+   "text": "SEASON OVER",
+   "hi": 1,
+   "anchor": "upper"
+  },
+  {
+   "type": "motion",
+   "kind": "flow",
+   "t": 14.8,
+   "dur": 7.260000000000002,
+   "items": [
+    "RUN DECENT",
+    "RUN CRAZY",
+    "IT'S OVER"
+   ],
+   "times": [
+    0.0,
+    3.56,
+    6.45
+   ]
+  },
+  {
+   "type": "data",
+   "kind": "counter",
+   "t": 22.86,
+   "dur": 3.6,
+   "value": "20.79",
+   "unit": "S",
+   "label": "Erin Brown \u00b7 200m indoor",
+   "sub": "December \u00b7 The Podium, Spokane"
+  },
+  {
+   "type": "motion",
+   "kind": "slam",
+   "t": 29.34,
+   "dur": 1.8,
+   "text": "NO BUSINESS",
+   "hi": 1,
+   "anchor": "upper"
+  },
+  {
+   "type": "motion",
+   "kind": "keyword",
+   "t": 34.36,
+   "dur": 2.2,
+   "text": "PEAKING IN DECEMBER?"
+  },
+  {
+   "type": "motion",
+   "kind": "board",
+   "t": 35.72,
+   "dur": 8.940000000000001,
+   "title": "SIGNS YOUR SEASON IS DONE",
+   "rows": [
+    {
+     "event": "SPIKES FOR MONTHS",
+     "value": "\u2717"
+    },
+    {
+     "event": "SKIPPING ACCELS",
+     "value": "\u2717"
+    },
+    {
+     "event": "SKIPPING HARD DAYS",
+     "value": "\u2717"
+    },
+    {
+     "event": "ONLY BLOCK DAYS",
+     "value": "\u2717"
+    }
+   ],
+   "times": [
+    0.6,
+    2.48,
+    3.56,
+    5.98
+   ]
+  },
+  {
+   "type": "motion",
+   "kind": "slam",
+   "t": 44.76,
+   "dur": 1.9,
+   "text": "IT'S OVER",
+   "hi": 1,
+   "anchor": "upper"
+  },
+  {
+   "type": "motion",
+   "kind": "keyword",
+   "t": 47.24,
+   "dur": 2.4,
+   "text": "WE ALL KNOW ONE"
+  },
+  {
+   "type": "motion",
+   "kind": "keyword",
+   "t": 49.16,
+   "dur": 2.0,
+   "text": "TAG THEM BELOW"
+  },
+  {
+   "type": "motion",
+   "kind": "keyword",
+   "t": 51.15,
+   "dur": 3.0,
+   "text": "OVER IN 2 WEEKS"
+  },
+  {
+   "type": "motion",
+   "kind": "poll",
+   "t": 55.57,
+   "dur": 7.859999999999997,
+   "question": "DID YOU PEAK IN DECEMBER?",
+   "options": [
+    "YES",
+    "NO"
+   ]
+  }
+ ]
+}

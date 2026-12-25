@@ -1,0 +1,56 @@
+{
+ "face": "work/face_test.mov",
+ "words": "work/w_test.json",
+ "duration": 14.0,
+ "emph": [
+  "marathon",
+  "useless",
+  "dangerous",
+  "collapse",
+  "permanent",
+  "die"
+ ],
+ "shots": [
+  {
+   "t": 0,
+   "src": "br/photo2.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 4.4,
+   "src": "br/photo1.jpg",
+   "focus": [
+    0.55,
+    0.3
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 8.3,
+   "src": "br/photo3.jpg",
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 11.6,
+   "src": "br/photo2.jpg",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "trans": "holo"
+  }
+ ],
+ "punches": [
+  1.9,
+  7.6
+ ],
+ "stats": [],
+ "output": "out/future_test.mp4"
+}

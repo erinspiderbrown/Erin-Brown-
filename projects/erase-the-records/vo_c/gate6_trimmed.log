@@ -1,0 +1,8 @@
+PASS  8a_t11.wav  accent=us 0.57  sim=0.838/0.822
+PASS  8b_t11.wav  accent=us 0.47  sim=0.848/0.832
+PASS  9b_t11.wav  accent=us 0.57  sim=0.877/0.861
+PASS  9b_t12.wav  accent=us 0.64  sim=0.850/0.820
+FAIL  9c_t11.wav  accent=us 0.57  sim=0.824/0.768  <- voice sim mean 0.824 < 0.825; voice sim min 0.768 < 0.78
+FAIL  9c_t13.wav  accent=us 0.55  sim=0.823/0.809  <- voice sim mean 0.823 < 0.825
+FAIL  9c_t14.wav  accent=us 0.57  sim=0.827/0.761  <- voice sim min 0.761 < 0.78
+PASS  9c_t16.wav  accent=us 0.51  sim=0.849/0.837

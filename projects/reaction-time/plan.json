@@ -1,0 +1,1019 @@
+{
+ "face": "work/top.mov",
+ "words": "work/words_final.json",
+ "duration": 307.79,
+ "punches": [],
+ "emph": [
+  "Bolt",
+  "early",
+  "0.1",
+  "line",
+  "Daegu",
+  "over",
+  "9.92",
+  "sensors",
+  "speaker",
+  "0.100",
+  "strict",
+  "2003",
+  "2010",
+  "done",
+  "Christie",
+  "0.086",
+  "Drummond",
+  "hour",
+  "Devon",
+  "0.099",
+  "thousandth",
+  "guessing",
+  "Finnish",
+  "9",
+  "5",
+  "cheating",
+  "higher",
+  "0.115",
+  "0.119",
+  "0.166",
+  "0.189",
+  "robbed",
+  "both",
+  "9.58",
+  "0.146",
+  "0.144",
+  "Lyles",
+  "slowest",
+  "0.178",
+  "0.108",
+  "9.784",
+  "9.789",
+  "11%",
+  "speed",
+  "0.06",
+  "12",
+  "edge",
+  "warning"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "clips/n1_falsestart.mp4",
+   "ss": 0.0,
+   "trans": "scan",
+   "full": true,
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 3.95,
+   "src": "broll/dm_x326yq8.mp4",
+   "ss": 2.0,
+   "trans": "holo",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    150,
+    1280,
+    570
+   ]
+  },
+  {
+   "t": 9.91,
+   "src": "broll/dm_x9qp54u.mp4",
+   "ss": 160.0,
+   "trans": "scan",
+   "crop": [
+    110,
+    50,
+    1060,
+    670
+   ]
+  },
+  {
+   "t": 11.0,
+   "src": "clips/n2_signal.mp4",
+   "ss": 0.0,
+   "trans": "scan",
+   "full": true,
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 15.0,
+   "src": "broll/dm_x7utlue.mp4",
+   "ss": 290.0,
+   "trans": "pixel",
+   "crop": [
+    0,
+    70,
+    1160,
+    650
+   ]
+  },
+  {
+   "t": 18.5,
+   "src": "broll/dm_x9qp54u.mp4",
+   "ss": 252.0,
+   "trans": "cut",
+   "crop": [
+    110,
+    50,
+    1060,
+    670
+   ]
+  },
+  {
+   "t": 24.24,
+   "src": "broll/dm_x326yq8.mp4",
+   "ss": 0.0,
+   "trans": "holo",
+   "crop": [
+    0,
+    150,
+    1280,
+    570
+   ]
+  },
+  {
+   "t": 28.5,
+   "src": "broll/dm_x326yq8.mp4",
+   "ss": 16.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    150,
+    1280,
+    570
+   ]
+  },
+  {
+   "t": 32.97,
+   "src": "broll/dm_x326yq8.mp4",
+   "ss": 27.0,
+   "trans": "scan",
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "crop": [
+    0,
+    150,
+    1280,
+    570
+   ]
+  },
+  {
+   "t": 35.67,
+   "src": "broll/dm_x326yq8.mp4",
+   "ss": 38.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    150,
+    1280,
+    570
+   ]
+  },
+  {
+   "t": 40.39,
+   "src": "broll/dm_x326yq8.mp4",
+   "ss": 70.0,
+   "trans": "pixel",
+   "crop": [
+    0,
+    150,
+    1280,
+    570
+   ]
+  },
+  {
+   "t": 41.43,
+   "src": "broll/dm_x326yq8.mp4",
+   "ss": 110.0,
+   "trans": "holo",
+   "crop": [
+    0,
+    150,
+    1280,
+    570
+   ]
+  },
+  {
+   "t": 48.72,
+   "src": "clips/s3_blocks.mp4",
+   "ss": 0.0,
+   "trans": "scan",
+   "full": true,
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 53.22,
+   "src": "broll/dm_x9qp54u.mp4",
+   "ss": 208.0,
+   "trans": "scan",
+   "crop": [
+    110,
+    50,
+    1060,
+    670
+   ]
+  },
+  {
+   "t": 55.96,
+   "src": "broll/dm_x9qp54u.mp4",
+   "ss": 240.0,
+   "trans": "pixel",
+   "crop": [
+    110,
+    50,
+    1060,
+    670
+   ]
+  },
+  {
+   "t": 60.5,
+   "src": "broll/dm_x7utlue.mp4",
+   "ss": 304.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    70,
+    1160,
+    650
+   ]
+  },
+  {
+   "t": 64.5,
+   "src": "broll/dm_x7utlue.mp4",
+   "ss": 288.0,
+   "trans": "holo",
+   "crop": [
+    0,
+    70,
+    1160,
+    650
+   ]
+  },
+  {
+   "t": 73.63,
+   "src": "broll/dm_x326yq8.mp4",
+   "ss": 76.0,
+   "trans": "scan",
+   "crop": [
+    0,
+    150,
+    1280,
+    570
+   ]
+  },
+  {
+   "t": 80.5,
+   "src": "broll/dm_x9qp54u.mp4",
+   "ss": 272.0,
+   "trans": "pixel",
+   "crop": [
+    110,
+    50,
+    1060,
+    670
+   ]
+  },
+  {
+   "t": 81.04,
+   "src": "broll/dm_x7utlue.mp4",
+   "ss": 496.0,
+   "trans": "holo",
+   "crop": [
+    0,
+    70,
+    1160,
+    650
+   ]
+  },
+  {
+   "t": 88.0,
+   "src": "broll/dm_x9qp54u.mp4",
+   "ss": 160.0,
+   "trans": "cut",
+   "crop": [
+    110,
+    50,
+    1060,
+    670
+   ]
+  },
+  {
+   "t": 94.97,
+   "src": "clips/n1_falsestart.mp4",
+   "ss": 1.3,
+   "trans": "scan",
+   "full": true,
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 97.67,
+   "src": "broll/dm_x326yq8.mp4",
+   "ss": 84.0,
+   "trans": "scan",
+   "crop": [
+    0,
+    150,
+    1280,
+    570
+   ]
+  },
+  {
+   "t": 101.86,
+   "src": "broll/dm_x7utlue.mp4",
+   "ss": 300.0,
+   "trans": "pixel",
+   "crop": [
+    0,
+    70,
+    1160,
+    650
+   ]
+  },
+  {
+   "t": 108.0,
+   "src": "broll/dm_x9qp54u.mp4",
+   "ss": 288.0,
+   "trans": "cut",
+   "crop": [
+    110,
+    50,
+    1060,
+    670
+   ]
+  },
+  {
+   "t": 115.23,
+   "src": "broll/dm_x7utlue.mp4",
+   "ss": 320.0,
+   "trans": "holo",
+   "crop": [
+    0,
+    70,
+    1160,
+    650
+   ]
+  },
+  {
+   "t": 121.0,
+   "src": "broll/dm_x9qp54u.mp4",
+   "ss": 434.0,
+   "trans": "cut",
+   "crop": [
+    110,
+    50,
+    1060,
+    670
+   ]
+  },
+  {
+   "t": 126.59,
+   "src": "broll/dm_x8cjnlk.mp4",
+   "ss": 7.0,
+   "trans": "scan",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "crop": [
+    0,
+    0,
+    1920,
+    820
+   ]
+  },
+  {
+   "t": 130.19,
+   "src": "broll/dm_x8cjnlk.mp4",
+   "ss": 17.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "crop": [
+    0,
+    0,
+    1920,
+    820
+   ]
+  },
+  {
+   "t": 133.92,
+   "src": "broll/dm_x8cjnlk.mp4",
+   "ss": 12.0,
+   "trans": "pixel",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "crop": [
+    0,
+    0,
+    1920,
+    820
+   ]
+  },
+  {
+   "t": 138.42,
+   "src": "broll/dm_x8cjnlk.mp4",
+   "ss": 9.0,
+   "trans": "cut",
+   "focus": [
+    0.4,
+    0.4
+   ],
+   "crop": [
+    0,
+    0,
+    1920,
+    820
+   ]
+  },
+  {
+   "t": 142.86,
+   "src": "clips/s6_brain.mp4",
+   "ss": 0.0,
+   "trans": "scan",
+   "full": true,
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 148.46,
+   "src": "broll/dm_x7utlue.mp4",
+   "ss": 248.0,
+   "trans": "holo",
+   "crop": [
+    0,
+    70,
+    1160,
+    650
+   ]
+  },
+  {
+   "t": 154.03,
+   "src": "broll/dm_x9qp54u.mp4",
+   "ss": 256.0,
+   "trans": "cut",
+   "crop": [
+    110,
+    50,
+    1060,
+    670
+   ]
+  },
+  {
+   "t": 159.16,
+   "src": "broll/dm_x7utlue.mp4",
+   "ss": 296.0,
+   "trans": "scan",
+   "crop": [
+    0,
+    70,
+    1160,
+    650
+   ]
+  },
+  {
+   "t": 165.0,
+   "src": "broll/dm_x9qp54u.mp4",
+   "ss": 264.0,
+   "trans": "cut",
+   "crop": [
+    110,
+    50,
+    1060,
+    670
+   ]
+  },
+  {
+   "t": 171.4,
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 0.5,
+   "trans": "pixel",
+   "crop": [
+    0,
+    60,
+    1720,
+    900
+   ]
+  },
+  {
+   "t": 180.13,
+   "src": "broll/dm_x9qp54u.mp4",
+   "ss": 288.0,
+   "trans": "holo",
+   "crop": [
+    110,
+    50,
+    1060,
+    670
+   ]
+  },
+  {
+   "t": 187.0,
+   "src": "broll/dm_x7utlue.mp4",
+   "ss": 322.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    70,
+    1160,
+    650
+   ]
+  },
+  {
+   "t": 195.4,
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 4.0,
+   "trans": "scan",
+   "crop": [
+    0,
+    60,
+    1720,
+    900
+   ]
+  },
+  {
+   "t": 200.5,
+   "src": "broll/dm_x9qp54u.mp4",
+   "ss": 292.0,
+   "trans": "cut",
+   "crop": [
+    110,
+    50,
+    1060,
+    670
+   ]
+  },
+  {
+   "t": 205.87,
+   "src": "broll/dm_x7utlue.mp4",
+   "ss": 312.0,
+   "trans": "pixel",
+   "crop": [
+    0,
+    70,
+    1160,
+    650
+   ]
+  },
+  {
+   "t": 210.5,
+   "src": "broll/dm_x326yq8.mp4",
+   "ss": 90.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    150,
+    1280,
+    570
+   ]
+  },
+  {
+   "t": 215.73,
+   "src": "clips/s7_nerves.mp4",
+   "ss": 0.0,
+   "trans": "scan",
+   "full": true,
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 220.6,
+   "src": "broll/dm_x7utlue.mp4",
+   "ss": 318.0,
+   "trans": "holo",
+   "crop": [
+    0,
+    70,
+    1160,
+    650
+   ]
+  },
+  {
+   "t": 225.52,
+   "src": "broll/dm_x7utlue.mp4",
+   "ss": 400.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    70,
+    1160,
+    650
+   ]
+  },
+  {
+   "t": 228.94,
+   "src": "broll/dm_x7utlue.mp4",
+   "ss": 466.0,
+   "trans": "scan",
+   "crop": [
+    0,
+    70,
+    1160,
+    650
+   ]
+  },
+  {
+   "t": 232.38,
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 0.0,
+   "trans": "pixel",
+   "crop": [
+    0,
+    60,
+    1720,
+    900
+   ]
+  },
+  {
+   "t": 240.1,
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 78.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    60,
+    1720,
+    900
+   ]
+  },
+  {
+   "t": 243.41,
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 90.0,
+   "trans": "holo",
+   "crop": [
+    0,
+    60,
+    1720,
+    900
+   ]
+  },
+  {
+   "t": 249.69,
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 42.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    60,
+    1720,
+    900
+   ]
+  },
+  {
+   "t": 254.28,
+   "src": "broll/dm_x9qp54u.mp4",
+   "ss": 290.0,
+   "trans": "scan",
+   "crop": [
+    110,
+    50,
+    1060,
+    670
+   ]
+  },
+  {
+   "t": 259.5,
+   "src": "broll/dm_x7utlue.mp4",
+   "ss": 498.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    70,
+    1160,
+    650
+   ]
+  },
+  {
+   "t": 266.5,
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 92.0,
+   "trans": "pixel",
+   "crop": [
+    0,
+    60,
+    1720,
+    900
+   ]
+  },
+  {
+   "t": 271.0,
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 36.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    60,
+    1720,
+    900
+   ]
+  },
+  {
+   "t": 276.59,
+   "src": "clips/n2_signal.mp4",
+   "ss": 0.4,
+   "trans": "scan",
+   "full": true,
+   "nograde": true,
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 280.19,
+   "src": "broll/dm_x9qp54u.mp4",
+   "ss": 434.0,
+   "trans": "holo",
+   "crop": [
+    110,
+    50,
+    1060,
+    670
+   ]
+  },
+  {
+   "t": 285.41,
+   "src": "broll/dm_x8cjnlk.mp4",
+   "ss": 7.0,
+   "trans": "scan",
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "crop": [
+    0,
+    0,
+    1920,
+    820
+   ]
+  },
+  {
+   "t": 291.0,
+   "src": "broll/dm_x8cjnlk.mp4",
+   "ss": 22.0,
+   "trans": "cut",
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "crop": [
+    0,
+    0,
+    1920,
+    820
+   ]
+  },
+  {
+   "t": 296.99,
+   "src": "broll/dm_x326yq8.mp4",
+   "ss": 120.0,
+   "trans": "pixel",
+   "crop": [
+    0,
+    150,
+    1280,
+    570
+   ]
+  },
+  {
+   "t": 302.5,
+   "src": "broll/dm_x93jkb4.mp4",
+   "ss": 46.0,
+   "trans": "cut",
+   "crop": [
+    0,
+    60,
+    1720,
+    900
+   ]
+  }
+ ],
+ "stats": [],
+ "credits": [
+  {
+   "t0": 3.95,
+   "t1": 9.91,
+   "text": "VIDEO: ARD \u00b7 DAEGU 2011"
+  },
+  {
+   "t0": 9.91,
+   "t1": 11.0,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 15.0,
+   "t1": 18.5,
+   "text": "VIDEO: IAAF \u00b7 BERLIN 2009"
+  },
+  {
+   "t0": 18.5,
+   "t1": 24.24,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 24.24,
+   "t1": 48.72,
+   "text": "VIDEO: ARD \u00b7 DAEGU 2011"
+  },
+  {
+   "t0": 53.22,
+   "t1": 60.5,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 60.5,
+   "t1": 73.63,
+   "text": "VIDEO: IAAF \u00b7 BERLIN 2009"
+  },
+  {
+   "t0": 73.63,
+   "t1": 80.5,
+   "text": "VIDEO: ARD \u00b7 DAEGU 2011"
+  },
+  {
+   "t0": 80.5,
+   "t1": 81.04,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 81.04,
+   "t1": 88.0,
+   "text": "VIDEO: IAAF \u00b7 BERLIN 2009"
+  },
+  {
+   "t0": 88.0,
+   "t1": 94.97,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 97.67,
+   "t1": 101.86,
+   "text": "VIDEO: ARD \u00b7 DAEGU 2011"
+  },
+  {
+   "t0": 101.86,
+   "t1": 108.0,
+   "text": "VIDEO: IAAF \u00b7 BERLIN 2009"
+  },
+  {
+   "t0": 108.0,
+   "t1": 115.23,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 115.23,
+   "t1": 121.0,
+   "text": "VIDEO: IAAF \u00b7 BERLIN 2009"
+  },
+  {
+   "t0": 121.0,
+   "t1": 126.59,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 126.59,
+   "t1": 142.86,
+   "text": "VIDEO: SPORTS ILLUSTRATED"
+  },
+  {
+   "t0": 148.46,
+   "t1": 154.03,
+   "text": "VIDEO: IAAF \u00b7 BERLIN 2009"
+  },
+  {
+   "t0": 154.03,
+   "t1": 159.16,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 159.16,
+   "t1": 165.0,
+   "text": "VIDEO: IAAF \u00b7 BERLIN 2009"
+  },
+  {
+   "t0": 165.0,
+   "t1": 171.4,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 171.4,
+   "t1": 180.13,
+   "text": "VIDEO: CLARO SPORTS \u00b7 PARIS 2024"
+  },
+  {
+   "t0": 180.13,
+   "t1": 187.0,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 187.0,
+   "t1": 195.4,
+   "text": "VIDEO: IAAF \u00b7 BERLIN 2009"
+  },
+  {
+   "t0": 195.4,
+   "t1": 200.5,
+   "text": "VIDEO: CLARO SPORTS \u00b7 PARIS 2024"
+  },
+  {
+   "t0": 200.5,
+   "t1": 205.87,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 205.87,
+   "t1": 210.5,
+   "text": "VIDEO: IAAF \u00b7 BERLIN 2009"
+  },
+  {
+   "t0": 210.5,
+   "t1": 215.73,
+   "text": "VIDEO: ARD \u00b7 DAEGU 2011"
+  },
+  {
+   "t0": 220.6,
+   "t1": 232.38,
+   "text": "VIDEO: IAAF \u00b7 BERLIN 2009"
+  },
+  {
+   "t0": 232.38,
+   "t1": 254.28,
+   "text": "VIDEO: CLARO SPORTS \u00b7 PARIS 2024"
+  },
+  {
+   "t0": 254.28,
+   "t1": 259.5,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 259.5,
+   "t1": 266.5,
+   "text": "VIDEO: IAAF \u00b7 BERLIN 2009"
+  },
+  {
+   "t0": 266.5,
+   "t1": 276.59,
+   "text": "VIDEO: CLARO SPORTS \u00b7 PARIS 2024"
+  },
+  {
+   "t0": 280.19,
+   "t1": 285.41,
+   "text": "VIDEO: WORLDS 2025 TOKYO"
+  },
+  {
+   "t0": 285.41,
+   "t1": 296.99,
+   "text": "VIDEO: SPORTS ILLUSTRATED"
+  },
+  {
+   "t0": 296.99,
+   "t1": 302.5,
+   "text": "VIDEO: ARD \u00b7 DAEGU 2011"
+  },
+  {
+   "t0": 302.5,
+   "t1": 307.79,
+   "text": "VIDEO: CLARO SPORTS \u00b7 PARIS 2024"
+  }
+ ],
+ "poll": {
+  "t": 297.35,
+  "question": "FALSE START RULE?",
+  "options": [
+   "ONE AND DONE",
+   "ONE WARNING"
+  ]
+ },
+ "output": "out/reaction_time_future.mp4"
+}

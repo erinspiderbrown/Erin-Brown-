@@ -1,0 +1,447 @@
+{
+ "face": "work/face_v.mov",
+ "words": "work/words_final.json",
+ "duration": 67.27,
+ "emph": [
+  "gout",
+  "birthday",
+  "16",
+  "40,000",
+  "youtube",
+  "stream",
+  "cake",
+  "confetti",
+  "celebration",
+  "party",
+  "different",
+  "extensions",
+  "memory",
+  "guests"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "broll/wc_monaco2025_herculis_gout.jpg",
+   "ss": 0,
+   "focus": [
+    0.33,
+    0.35
+   ],
+   "trans": "cut",
+   "full": true
+  },
+  {
+   "t": 3.0,
+   "src": "broll/dm_x9ibdhk.mp4",
+   "ss": 82,
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "trans": "scan",
+   "crop": [
+    0,
+    0,
+    1920,
+    860
+   ]
+  },
+  {
+   "t": 5.0,
+   "src": "raw/Photo Dec 21 2026, 7 23 32 PM.jpg",
+   "ss": 0,
+   "focus": [
+    0.3,
+    0.4
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 7.0,
+   "src": "raw/Photo Dec 21 2026, 7 24 30 PM.jpg",
+   "ss": 0,
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "trans": "holo"
+  },
+  {
+   "t": 9.0,
+   "src": "raw/Photo Dec 21 2026, 7 25 00 PM.jpg",
+   "ss": 0,
+   "focus": [
+    0.45,
+    0.35
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 12.0,
+   "src": "broll/dm_x9agycy.mp4",
+   "ss": 28,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "trans": "pixel",
+   "crop": [
+    0,
+    140,
+    1640,
+    940
+   ]
+  },
+  {
+   "t": 14.6,
+   "src": "broll/wc_bislett2026_interview_gout.jpg",
+   "ss": 0,
+   "focus": [
+    0.47,
+    0.5
+   ],
+   "trans": "holo",
+   "full": true
+  },
+  {
+   "t": 17.6,
+   "src": "broll/dm_x9hpyjk.mp4",
+   "ss": 16,
+   "focus": [
+    0.45,
+    0.55
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 19.4,
+   "src": "broll/dm_x9agycy.mp4",
+   "ss": 35,
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "trans": "scan",
+   "crop": [
+    0,
+    140,
+    1640,
+    940
+   ]
+  },
+  {
+   "t": 21.6,
+   "src": "broll/dm_x9qdoum.mp4",
+   "ss": 6,
+   "focus": [
+    0.75,
+    0.5
+   ],
+   "trans": "pixel",
+   "crop": [
+    0,
+    0,
+    1920,
+    860
+   ]
+  },
+  {
+   "t": 26.2,
+   "src": "broll/dm_x9ibdhk.mp4",
+   "ss": 130,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "trans": "holo",
+   "crop": [
+    0,
+    0,
+    1640,
+    1080
+   ]
+  },
+  {
+   "t": 29.9,
+   "src": "broll/wc_bislett2026_interview_mumenthaler_gout.jpg",
+   "ss": 0,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "trans": "scan",
+   "full": true
+  },
+  {
+   "t": 32.4,
+   "src": "broll/dm_x9ibdhk.mp4",
+   "ss": 136,
+   "focus": [
+    0.35,
+    0.5
+   ],
+   "trans": "pixel",
+   "crop": [
+    0,
+    0,
+    1640,
+    1080
+   ]
+  },
+  {
+   "t": 35.3,
+   "src": "broll/dm_x9hpyjk.mp4",
+   "ss": 21,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 38.4,
+   "src": "broll/dm_x9qdoum.mp4",
+   "ss": 12,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "holo",
+   "crop": [
+    0,
+    0,
+    1920,
+    860
+   ]
+  },
+  {
+   "t": 40.9,
+   "src": "broll/dm_x9hpyjk.mp4",
+   "ss": 28,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 43.5,
+   "src": "broll/dm_x9ibdhk.mp4",
+   "ss": 18,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "trans": "pixel",
+   "crop": [
+    0,
+    0,
+    1150,
+    1080
+   ]
+  },
+  {
+   "t": 46.5,
+   "src": "broll/dm_xa5bntc.mp4",
+   "ss": 31,
+   "focus": [
+    0.25,
+    0.5
+   ],
+   "trans": "holo",
+   "crop": [
+    0,
+    0,
+    1920,
+    960
+   ]
+  },
+  {
+   "t": 49.1,
+   "src": "broll/wc_bislett2026_200m_mumenthaler_richards_gout.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "trans": "scan"
+  },
+  {
+   "t": 53.0,
+   "src": "broll/dm_x9agycy.mp4",
+   "ss": 9,
+   "focus": [
+    0.4,
+    0.55
+   ],
+   "trans": "cut",
+   "crop": [
+    0,
+    140,
+    1640,
+    940
+   ]
+  },
+  {
+   "t": 58.2,
+   "src": "broll/wc_bislett2026_200m_mumenthaler_richards_gout_2.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "trans": "pixel"
+  },
+  {
+   "t": 60.6,
+   "src": "gfx/cake_bot.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "holo",
+   "nograde": true
+  },
+  {
+   "t": 63.6,
+   "src": "broll/wc_monaco2025_herculis_gout.jpg",
+   "ss": 0,
+   "focus": [
+    0.33,
+    0.4
+   ],
+   "trans": "scan"
+  }
+ ],
+ "punches": [],
+ "stats": [
+  {
+   "t": 9.6,
+   "dur": 2.6,
+   "value": "DEC 29",
+   "label": "GOUT GOUT'S BIRTHDAY",
+   "sub": "BORN 2007"
+  },
+  {
+   "t": 22.0,
+   "dur": 3.0,
+   "value": "39,900",
+   "label": "THE ERIN BROWN \u00b7 YOUTUBE",
+   "sub": "SUBSCRIBERS \u00b7 DEC 23, 2026"
+  },
+  {
+   "t": 54.9,
+   "dur": 3.2,
+   "value": "20.04",
+   "label": "200M AT AGE 16",
+   "sub": "DEC 7, 2024 \u00b7 BROKE A 56-YEAR AUS RECORD"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 3.0,
+   "text": "PHOTO: ERIK VAN LEEUWEN / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 3.0,
+   "t1": 5.0,
+   "text": "VIDEO: LE PARISIEN"
+  },
+  {
+   "t0": 12.0,
+   "t1": 14.6,
+   "text": "VIDEO: AUSTRALIAN COMMUNITY MEDIA"
+  },
+  {
+   "t0": 14.6,
+   "t1": 17.6,
+   "text": "PHOTO: SSU / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 17.6,
+   "t1": 19.4,
+   "text": "VIDEO: 247 SPORTS"
+  },
+  {
+   "t0": 19.4,
+   "t1": 21.6,
+   "text": "VIDEO: AUSTRALIAN COMMUNITY MEDIA"
+  },
+  {
+   "t0": 21.6,
+   "t1": 26.2,
+   "text": "VIDEO: BEIN SPORTS"
+  },
+  {
+   "t0": 26.2,
+   "t1": 29.9,
+   "text": "VIDEO: LE PARISIEN"
+  },
+  {
+   "t0": 29.9,
+   "t1": 32.4,
+   "text": "PHOTO: SSU / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 32.4,
+   "t1": 35.3,
+   "text": "VIDEO: LE PARISIEN"
+  },
+  {
+   "t0": 35.3,
+   "t1": 38.4,
+   "text": "VIDEO: 247 SPORTS"
+  },
+  {
+   "t0": 38.4,
+   "t1": 40.9,
+   "text": "VIDEO: BEIN SPORTS"
+  },
+  {
+   "t0": 40.9,
+   "t1": 43.5,
+   "text": "VIDEO: 247 SPORTS"
+  },
+  {
+   "t0": 43.5,
+   "t1": 46.5,
+   "text": "VIDEO: LE PARISIEN"
+  },
+  {
+   "t0": 46.5,
+   "t1": 49.1,
+   "text": "VIDEO: LA GAZZETTA DELLO SPORT"
+  },
+  {
+   "t0": 49.1,
+   "t1": 53.0,
+   "text": "PHOTO: SSU / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 53.0,
+   "t1": 58.2,
+   "text": "VIDEO: AUSTRALIAN COMMUNITY MEDIA"
+  },
+  {
+   "t0": 58.2,
+   "t1": 60.6,
+   "text": "PHOTO: SSU / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+  },
+  {
+   "t0": 63.6,
+   "t1": 67.266667,
+   "text": "PHOTO: ERIK VAN LEEUWEN / WIKIMEDIA \u00b7 CC BY-SA 4.0"
+  }
+ ],
+ "poll": {
+  "t": 63.6,
+  "question": "PULLING UP TO|THE STREAM?",
+  "options": [
+   "YES",
+   "NO"
+  ]
+ },
+ "output": "out/gout_birthday_future.mp4"
+}

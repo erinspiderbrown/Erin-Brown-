@@ -1,0 +1,32 @@
+PASS  10a.mp3  accent=us 0.57  sim=0.839/0.812
+PASS  10b.mp3  accent=us 0.49  sim=0.858/0.835
+PASS  11a.mp3  accent=us 0.49  sim=0.835/0.835
+PASS  11b.mp3  accent=us 0.47  sim=0.849/0.799
+PASS  1a.mp3  accent=us 0.58  sim=0.834/0.795
+PASS  2a.mp3  accent=us 0.53  sim=0.835/0.835
+PASS  2b.mp3  accent=us 0.53  sim=0.864/0.864
+PASS  2c.mp3  accent=us 0.52  sim=0.837/0.807
+PASS  2d.mp3  accent=us 0.55  sim=0.853/0.845
+PASS  3a.mp3  accent=us 0.58  sim=0.843/0.841
+PASS  3b.mp3  accent=us 0.57  sim=0.856/0.840
+PASS  4a.mp3  accent=us 0.69  sim=0.871/0.871
+PASS  4b.mp3  accent=us 0.61  sim=0.862/0.862
+PASS  5a.mp3  accent=us 0.56  sim=0.863/0.863
+PASS  5b.mp3  accent=us 0.38  sim=0.834/0.822
+PASS  5c.mp3  accent=us 0.52  sim=0.828/0.821
+PASS  5d.mp3  accent=us 0.53  sim=0.833/0.814
+PASS  5e.mp3  accent=us 0.58  sim=0.851/0.846
+PASS  6a.mp3  accent=us 0.42  sim=0.864/0.864
+PASS  6b.mp3  accent=us 0.68  sim=0.828/0.828
+FAIL  6c.mp3  accent=us 0.57  sim=0.797/0.797  <- voice sim mean 0.797 < 0.825
+PASS  7a.mp3  accent=us 0.41  sim=0.868/0.868
+PASS  7b.mp3  accent=us 0.42  sim=0.845/0.842
+PASS  7c.mp3  accent=us 0.51  sim=0.833/0.821
+FAIL  8a.mp3  accent=us 0.54  sim=0.824/0.790  <- voice sim mean 0.824 < 0.825
+PASS  8b.mp3  accent=us 0.58  sim=0.887/0.883
+FAIL  8c.mp3  accent=us 0.51  sim=0.804/0.767  <- voice sim mean 0.804 < 0.825; voice sim min 0.767 < 0.78
+PASS  8d.mp3  accent=us 0.63  sim=0.842/0.817
+FAIL  9a.mp3  accent=us 0.63  sim=0.826/0.775  <- voice sim min 0.775 < 0.78
+PASS  9b.mp3  accent=us 0.55  sim=0.834/0.834
+FAIL  9c.mp3  accent=us 0.57  sim=0.796/0.796  <- voice sim mean 0.796 < 0.825
+PASS  9d.mp3  accent=us 0.63  sim=0.833/0.833
