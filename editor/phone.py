@@ -81,7 +81,7 @@ class Stream:
         if len(b) == s.w * s.h * 3:
             im = Image.frombytes('RGB', (s.w, s.h), b); s.last = vivid(im) if s.grade else im
         return s.last
-    def close(s): s.p.stdout.close(); s.p.kill()
+    def close(s): s.p.stdout.close(); s.p.kill(); s.p.wait()
 
 
 def rgb_split(im, dx):
@@ -251,6 +251,7 @@ def main(pp):
     fsmall = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Black.otf', 34)
     for i in range(N):
         t = i / FPS; c = Image.new('RGB', (W, H))
+        for j_ in [j for j in streams if j + 1 < len(shots) and t > shots[j + 1]['t'] + 1]: streams.pop(j_).close()   # done shots: free their decoder (79 full-screen shots ran out of memory)
         fr = face.next()
         ov = next((o for o in tops if o['t0'] <= t < o['t1']), None)
         if ov:
