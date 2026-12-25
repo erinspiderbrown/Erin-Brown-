@@ -41,7 +41,11 @@ for p in tl: print(p['lab'], p['t0'], p['t1'])
 if '--no-tx' not in sys.argv:
     from faster_whisper import WhisperModel
     m = WhisperModel('medium.en', device='cpu', compute_type='int8'); raw = []
+    ONLY = next((a[7:].split(',') for a in sys.argv if a.startswith('--only=')), None)      # re-transcribe only these parts; shift the rest
+    if ONLY: OLD = json.load(open('work/words_raw.json')); OT = json.load(open('work/timeline_old.json'))
     for p in tl:
+        if ONLY and p['lab'] not in ONLY:
+            d = p['t0'] - OT[p['i']]['t0']; raw.append([dict(w=w['w'], s=round(w['s'] + d, 3), e=round(w['e'] + d, 3)) for w in OLD[p['i']]]); continue
         x = voice[int(p['t0'] * SR):int(p['t1'] * SR)]
         a = subprocess.run(['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-ar', '16000', '-f', 'f32le', '-'], input=x.tobytes(), capture_output=True).stdout
         segs, _ = m.transcribe(np.frombuffer(a, np.float32), word_timestamps=True, language='en', beam_size=5)

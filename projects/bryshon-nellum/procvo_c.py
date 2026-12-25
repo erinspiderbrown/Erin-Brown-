@@ -6,8 +6,8 @@ os.chdir(os.path.dirname(os.path.abspath(__file__)))
 YT = "/home/user/erinspiderbrown/youtube-/tools"; sys.path.insert(0, YT); from safe_cuts import safe_point
 S = "vo_c/raw"; SR = 44100
 PICK = dict(x.split(':') for x in """1a:1a_t72 2a:2a_t2 2b:2b_t1 2c:2c_t1 2d:2d_t2 3a:3a_t2 3b:3b_t71 4a:4a_t1 4b:4b_t1 5a:5a_t2 5b:5b_t1 5c:5c_t74 5d:5d_t14 5e:5e_t1
-6a:6a_t1 6b:6m_t2 7a:7a_t1 7b:7b_t2 7c:7c_t5 8a:8q_t14 8b:8b_t2 8c:8s_t3 8d:8d_t22 9a:9z_t2 9b:9n_t4 9c:9c_t1 9d:9d_t2 10a:10a_t3 10b:10b_t13 11a:11a_t1 11b:11b_t74""".split())
-KEEP = {'6b': [(0, 7.03)], '8a': [(0, 9.13)], '8c': [(0, None)], '9a': [(0, 6.22)], '9b': [(0, None)]}
+6a:6a_t1 6b:6m_t2 7a:7a_t1 7b:7b_t2 7c:7c_t5 8a:8q_t14 8b:8b_t2 8c:8s_t3 8d:8d_t22 9a:9z_t2 9b:9n_t4 9c:9c_t2 9d:9d_t2 10a:10a_t3 10b:10b_t13 11a:11a_t1 11b:11b_t74""".split())
+KEEP = {'6b': [(0, 7.03)], '8a': [(0, 9.13)], '8c': [(0, None)], '9a': [(0, 6.22)], '9b': [(0, None)], '9c': [(0, None)]}
 SP = json.load(open("work/spans.json"))
 P = json.load(open("parts_c.json")); assert set(P) == set(PICK), set(P) ^ set(PICK)
 os.makedirs("vo_c/parts", exist_ok=True)
