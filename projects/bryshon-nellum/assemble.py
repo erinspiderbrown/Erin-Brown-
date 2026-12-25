@@ -4,8 +4,9 @@ import json, subprocess, re, sys, os, difflib, numpy as np
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 SR = 44100
 # real soundbites (TikTok footage rights, CLAUDE.md): label -> (clip, in, out), inserted after the named part, loudness matched to the voice
-SB = {'3b_sb': ('broll/nbcla.mp4', 30.0, 37.0, '3b'),      # Nellum, NBC LA 2012: "First I knew I was breathing ... would I be able to run again"
-      '6c_sb': ('broll/nbcla.mp4', 98.0, 105.0, '6c')}    # "I wanted to look him in the eyes ... walking out the courtroom"
+SB = {'3b_sb': ('broll/nbcla.mp4', 30.0, 37.56, '3b'),      # Nellum, NBC LA 2012: "First I knew I was breathing ... would I be able to run again"
+      '6b_sb': ('broll/nbcla.mp4', 91.0, 105.0, '6b'),    # "I didn't know who shot me ... walking out the courtroom"
+      '10b_sb': ('broll/nbcla.mp4', 123.0, 132.0, '10b')}  # "I've been through a lot of ups and downs ... amazing feeling"
 LABS = []
 for l in json.load(open('parts_c.json')):
     LABS.append(l); LABS += [k for k, v in SB.items() if v[3] == l]
@@ -29,7 +30,7 @@ for i, lab in enumerate(LABS):
     x = x * 10 ** ((-14.0 - lufs(x)) / 20)
     tl.append(dict(i=i, lab=lab, t0=round(t, 3), t1=round(t + len(x) / SR, 3))); out.append(x); t += len(x) / SR
     if i + 1 < len(LABS): gap = (0.55 if sec(LABS[i + 1]) == sec(lab) else 0.95) + HOLD.get(lab, 0)   # CLAUDE.md voice C: 0.55 / 0.95 s gaps
-    else: gap = 5.5                     # room for the end poll
+    else: gap = 7.0                     # room for the end poll
     out.append(np.zeros(int(gap * SR), np.float32)); t += gap
 voice = np.concatenate(out)
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', 'alimiter=limit=0.84:attack=3:release=60:level=disabled', '-c:a', 'pcm_f32le', 'work/voice.wav'], input=voice.tobytes(), check=True)

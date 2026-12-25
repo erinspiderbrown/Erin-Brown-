@@ -3,6 +3,7 @@ Checked facts only (NOTES.md). 1080x1920; nothing in the caption band (y 1360-15
 usage: python3 gfx.py [name ...] | --still name t"""
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps
+import os, sys, math, json, subprocess, re
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 W, H, FPS = 1080, 1920, 30
@@ -180,7 +181,7 @@ JOBS = {
  'lock':   J(at('3a', "It's") - .15, 4.5, lock, {}),
  'cal':    J(TT('5e') - .15, 9.5, cal, dict(span=TT('5e') + 6.5)),
  'watch':  J(TT('7b') - .1, EE('7b') - TT('7b') + 1.2, watch, dict(new=at('7b', '45.18'), old=at('7b', 'faster'))),
- 'trials': J(at('8c', 'Third') - .3, EE('8c') - at('8c', 'Third') + 2, trials, dict(n=at('8c', 'Third'), j=at('8c', 'Josh'), w=at('8c', 'Wariner'))),
+ 'trials': J(at('8c', '44.80,') - .5, at('8d', 'less') - at('8c', '44.80,') + 1.2, trials, dict(n=at('8c', '44.80,'), j=at('8c', 'teammate'), w=at('8d', 'Wariner'))),
  'relay':  J(TT('9c') - .1, EE('9d') - TT('9c') + 1.6, relay, dict(n=at('9c', '44.3'), same=at('9c', 'Same'), fin=at('9d', 'Next'), sil=at('9d', 'silver'))),
  'after':  J(TT('11a') - .1, EE('11a') - TT('11a') + 1.2, after, dict(n=at('11a', 'NCAA'), w=at('11a', '2015'))),
 }
