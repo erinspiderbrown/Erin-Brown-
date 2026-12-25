@@ -22,3 +22,11 @@ Style: PHONE base (full-screen, plain captions), raised to a movie-style documen
 - 69.0-74.0 "It was like being a baby… crawl before I walked, before I ran"
 - 91.0-105.0 "I didn't know who shot me… I'm going to be walking out the courtroom"
 - 123.0-132.0 "I've been through a lot of ups and downs… amazing feeling"
+
+
+## Posted (Dec 25, 2026)
+Title: He Got Shot in Both Legs… Then Made the Olympics
+- TikTok (Erin Spider Brown): https://www.tiktok.com/@erinspiderbrown/video/7723076443021823246
+- Facebook Page E.Diamondz: posted right after TikTok. Not posted to Instagram or YouTube (owner asked for TikTok and Facebook only).
+- Cover: `cover/make_cover.py`, on the front of the upload copy.
+- The GitHub export is a smaller copy (SSIM 0.97); the full-quality one is in Dropbox `/TikTok Exports/`.
