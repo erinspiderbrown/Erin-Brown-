@@ -1,6 +1,8 @@
 # Bryshon Nellum: shot in both legs, made the Olympics (5 min, faceless, voice C)
 Working title: "They Shot Him 3 Times in the Legs… 4 Years Later He Made the Olympics"
-Status: script written, waiting for the owner's OK before generating voice. Script: `parts_c.json`.
+Status: script approved Dec 24, 2026. Final script: `parts_c.json`. Pipeline: `procvo_c.py` -> `assemble.py` -> `gfx.py` cards, `b3d/*.py` (Blender) -> `clips3d.py`, `moves.py` -> `make_plan.py` -> `editor/phone.py`.
+Changes after approval: short lines were merged or reworded so every take passes the accent gate (same facts); four short lines added to reach 5:00 (5d "put yourself in dat spot", 8a "Top three, or you watchin' it at home", 8d "less dan four years after...", 10b "Think about dat..."); NBC soundbites run longer than first planned (3b, 6b, 10b).
+3D scenes are miniatures. In the Trials scene the gaps between runners come from the real finish times; lane order is illustrative. Relay scene shows USA and Bahamas level (both 2:58.87).
 Style: PHONE base (full-screen, plain captions), raised to a movie-style documentary: cold open, acts with different music, 3D recreations, 2.5D photos, evidence close-ups. No gore; the shooters are not named or shown.
 
 ## Facts and sources

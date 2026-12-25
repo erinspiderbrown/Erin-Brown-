@@ -2,7 +2,7 @@
 (44.12, 44.49, 44.80, 44.88, 44.96, 45.24) at 8.0 m/s; lane order is illustrative. Scene 'relay': London heat anchor, USA and Bahamas level (both 2:58.87).
 usage: SCENE=trials|relay python track.py [frames]"""
 from lib import *
-SC = os.environ.get('SCENE', 'trials'); N = 255 if SC == 'trials' else 135
+SC = os.environ.get('SCENE', 'trials'); N = 255 if SC == 'trials' else 171
 s = reset(SC, N, spp=int(os.environ.get('SPP', 10)), exposure=.0); random.seed(2)
 world((.010, .014, .028), 1)
 red = mat('track', (.20, .030, .018), .85, bump=.5, bscale=70); white = mat('white', (.82, .82, .80), .6); grass = mat('grass', (.035, .11, .03), .9, bump=.6, bscale=30); conc = mat('conc', (.16, .16, .17), .8)

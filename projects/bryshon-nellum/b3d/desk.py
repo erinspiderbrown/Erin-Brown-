@@ -37,4 +37,4 @@ else:
     camera(lambda u: ((0, -4.8, .16), (0, .6, .02)), 1, 50, None)
     from bpy_extras.object_utils import world_to_camera_view as wv
     import json; bpy.context.view_layer.update(); json.dump([v for x, z in ((-1, 1), (1, -1)) for v in tuple(wv(s, s.camera, Vector((x * sc / 2, .592, .18 + z * sh / 2))))[:2]], open(os.path.join(HERE, '..', 'work', 'tv_screen.json'), 'w'))
-go(arg='1')
+go(arg=os.environ.get('FR', '1-1'))

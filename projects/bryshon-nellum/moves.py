@@ -34,6 +34,6 @@ def tv(ss, dur):
     return f
 JOBS = {'poly': lambda: (7, push('poly', (621, 1104, 1242), (690, 1010, 1085))), 'poly2': lambda: (6, push('poly', (750, 1000, 1085), (590, 1180, 1200))), 'usc': lambda: (7, push('usc', (621, 1200, 1242), (640, 1090, 1085))), 'usc2': lambda: (6, push('usc', (700, 1060, 1085), (580, 1130, 1160))),
         'london': lambda: (6, push('london', (621, 1104, 1242), (600, 1080, 1090))), 'flags': lambda: (7, push('flags', (621, 1104, 1242), (640, 1100, 1085))), 'fire': lambda: (7, push('fire', (640, 1100, 1085), (621, 1104, 1242))),
-        'face': lambda: (7, portrait(.90, 1.0)), 'face2': lambda: (13, portrait(1.0, .90)), 'tv1': lambda: (8.2, tv(30.0, 8.2)), 'tv2': lambda: (15.2, tv(91.0, 15.2)), 'tv3': lambda: (10.2, tv(123.0, 10.2))}
+        'face': lambda: (7, portrait(.90, 1.0)), 'face2': lambda: (13, portrait(1.0, .90)), 'tv1': lambda: (8.6, tv(30.0, 8.6)), 'tv2': lambda: (15.2, tv(91.0, 15.2)), 'tv3': lambda: (10.2, tv(123.0, 10.2))}
 if __name__ == '__main__':
     for n in (sys.argv[1:] or JOBS): enc(n, *JOBS[n]())
