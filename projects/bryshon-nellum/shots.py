@@ -89,5 +89,6 @@ SH = [
     F(T('11b') - .1, M('usc')),
     F(a('So', '11b'), LONE, 5),
     F(a('Do', '11b'), M('face2')),
+    F(E('11b') + .3, STAD, 3),      # the poll sits on the stadium, never on a face
 ]
 assert all(SH[i][1] < SH[i + 1][1] for i in range(len(SH) - 1)), [(x[1], x[2]) for x, y in zip(SH, SH[1:]) if x[1] >= y[1]]

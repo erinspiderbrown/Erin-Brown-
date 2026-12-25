@@ -923,6 +923,18 @@
    "full": true,
    "nograde": true,
    "sfx": false
+  },
+  {
+   "t": 295.21,
+   "src": "broll/px_40867851.mp4",
+   "ss": 3,
+   "trans": "cut",
+   "full": true,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "sfx": false
   }
  ],
  "stats": [],
@@ -1049,7 +1061,7 @@
   },
   {
    "t0": 291.59,
-   "t1": 301.91,
+   "t1": 295.21,
    "text": "Photo: USATF"
   }
  ],
