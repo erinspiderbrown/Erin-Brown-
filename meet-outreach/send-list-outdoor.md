@@ -1,4 +1,8 @@
-# 2027 outdoor send list (draft, not sent)
+# 2027 outdoor send list
+
+**Sent 26 Dec 2026** from bookingediamondz@gmail.com: all 58 emails, each with the media kit attached.
+
+Erin asked not to pitch US-based meets, but the message came in after these six had already gone out: #11 Prefontaine, #22 The TEN + Sunset Tour, #23 Oklahoma Throws, #25 Penn Relays, #30 USATF Throws Festival, #53 Ed Murphey. **No follow-ups to US meets.** #28 Coqui is in Puerto Rico (a US territory); Erin still needs to say whether it counts as US.
 
 Meets come from the World Athletics calendar (checked 26 Dec 2026). Every email address was printed on the official or public page it was found on; none were guessed.
 
