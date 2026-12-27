@@ -17,3 +17,7 @@ Format: ranking (#10 to #1), 100% full-screen, no split, not a documentary. Beri
 - Warholm, Tokyo: "The lactic acid is just crazy, I couldn't feel my legs."
 - Dos Santos 45.80, Zurich, Aug 27, 2026 (World Athletics lists it as the WR).
 - Van Niekerk, Beijing 2015: 43.48, stretcher, hospital, no lap of honour, released that evening.
+
+## Style sample (Dec 27, 2026)
+`exports/rank_style_sample.mp4`, 34 s: old 400m voice, existing clips and photos, no new spend. Built with `sample_plan.py` + `editor/rank.py`.
+Photo credits: Eric Salard (CC BY-SA 2.0); jenaragon94, Paul Rowlett, Indigo Nolan (CC BY 2.0); Filip Bossuyt (CC BY 4.0).
