@@ -28,4 +28,5 @@ Voice: polish + hot-take fix. **The take was clipping** (input −12.4 LUFS, pea
 ## Posted (v2, Dec 27, 2026, owner approved)
 - YouTube Short: https://www.youtube.com/watch?v=_ioRJF4jY_M
 - Facebook Page reel (E.Diamondz): video_id 1004996369061363
-- TikTok and Instagram trial reel: submitted via vidIQ (post 80425c52-ea7d-459f-a6cb-b630b8acde98), links below once processed.
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7723829486046727437
+- Instagram trial reel: https://www.instagram.com/reel/DhcBnkhI1km/
