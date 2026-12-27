@@ -202,7 +202,7 @@
    "t": 67.2,
    "src": "broll/dm/chambers_ea100.mp4",
    "full": false,
-   "ss": 82,
+   "ss": 62,
    "focus": [
     0.5,
     0.5
@@ -304,11 +304,6 @@
    "t0": 86.75,
    "t1": 90.14999999999999,
    "text": "Photo: Paul Foot / CC BY-SA 2.0"
-  },
-  {
-   "t0": 53.94,
-   "t1": 71.49,
-   "text": "Interview: The Running Channel podcast"
   }
  ],
  "output": "out/chambers_phone_v2.mp4"
