@@ -24,3 +24,8 @@ Voice: polish + hot-take fix. **The take was clipping** (input −12.4 LUFS, pea
 ## Footage wanted
 - Commons rate-limited downloads all session, so only one high-res photo of Chambers made it in. If you have Chambers race or interview clips (1080p+), send them and I'll swap out the repeats.
 - Skipped as too low-res: Dailymotion news clips of Chambers at 288p (ODN 2009 "hopes to leave drugs past behind", the 2008 9.96 race).
+
+## Posted (v2, Dec 27, 2026, owner approved)
+- YouTube Short: https://www.youtube.com/watch?v=_ioRJF4jY_M
+- Facebook Page reel (E.Diamondz): video_id 1004996369061363
+- TikTok and Instagram trial reel: submitted via vidIQ (post 80425c52-ea7d-459f-a6cb-b630b8acde98), links below once processed.
