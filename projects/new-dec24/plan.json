@@ -1,7 +1,7 @@
 {
- "face": "work/face.mov",
- "words": "work/words.json",
- "duration": 74.6,
+ "face": "work/face_g.mov",
+ "words": "work/words_g.json",
+ "duration": 92.2,
  "punches": [],
  "emph": [
   "doping",
@@ -13,7 +13,9 @@
   "protocol",
   "court",
   "oath",
-  "suppliers"
+  "suppliers",
+  "fridge",
+  "syringes"
  ],
  "shots": [
   {
@@ -173,7 +175,43 @@
    "trans": "cut"
   },
   {
-   "t": 54.4,
+   "t": 53.94,
+   "src": "gfx/cocktail960.mp4",
+   "full": false,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "nograde": true,
+   "trans": "cut"
+  },
+  {
+   "t": 60.8,
+   "src": "gfx/program960.mp4",
+   "full": false,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "nograde": true,
+   "trans": "cut"
+  },
+  {
+   "t": 67.2,
+   "src": "broll/dm/chambers_ea100.mp4",
+   "full": false,
+   "ss": 82,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "nograde": false,
+   "trans": "cut"
+  },
+  {
+   "t": 71.49,
    "src": "gfx/conte.mp4",
    "full": true,
    "ss": 0,
@@ -185,7 +223,7 @@
    "trans": "cut"
   },
   {
-   "t": 64.3,
+   "t": 81.85,
    "src": "broll/dm/chambers_ea100.mp4",
    "full": false,
    "ss": 70,
@@ -197,7 +235,7 @@
    "trans": "cut"
   },
   {
-   "t": 69.2,
+   "t": 86.75,
    "src": "broll/dl/c8.jpg",
    "full": true,
    "ss": 0,
@@ -209,7 +247,7 @@
    "trans": "cut"
   },
   {
-   "t": 72.6,
+   "t": 90.14999999999999,
    "src": "gfx/poll.mp4",
    "full": false,
    "ss": 0,
@@ -258,15 +296,20 @@
    "text": "Video: European Athletics"
   },
   {
-   "t0": 64.3,
-   "t1": 69.2,
+   "t0": 81.85,
+   "t1": 86.75,
    "text": "Video: European Athletics"
   },
   {
-   "t0": 69.2,
-   "t1": 72.6,
+   "t0": 86.75,
+   "t1": 90.14999999999999,
    "text": "Photo: Paul Foot / CC BY-SA 2.0"
+  },
+  {
+   "t0": 53.94,
+   "t1": 71.49,
+   "text": "Interview: The Running Channel podcast"
   }
  ],
- "output": "out/chambers_phone.mp4"
+ "output": "out/chambers_phone_v2.mp4"
 }

@@ -3,7 +3,7 @@
 **Title:** He Got Caught Doping… Then Told Everyone Exactly How He Did It
 
 Source: owner's talking head (Dropbox folder, Dec 24, 2026; `Video Dec 23 2026, 12 19 09 PM.mov`, 3840×2160, 78.3 s).
-Export: `exports/chambers_doping_tiktok_hq.mp4` (74.6 s, 1080×1920, CRF 16, −14.1 LUFS, SSIM 0.994 vs master, 0 decode errors, 58% full-screen). Not in git (LFS budget full). Dropbox: `/TikTok Exports/chambers_doping_tiktok_hq.mp4` (content_hash 584184de… verified).
+v2 (with the podcast clip): `exports/chambers_doping_tiktok_hq_v2.mp4`, ~92 s. v1: `exports/chambers_doping_tiktok_hq.mp4` (74.6 s, 1080×1920, CRF 16, −14.1 LUFS, SSIM 0.994 vs master, 0 decode errors, 58% full-screen). Not in git (LFS budget full). Dropbox: `/TikTok Exports/chambers_doping_tiktok_hq.mp4` (content_hash 584184de… verified).
 Cover: `exports/thumbnails/chambers_doping_thumb_916.jpg` / `chambers_doping_thumb.jpg` (`cover/make_cover.py`, wordless PHONE cover: Chambers cut out, white rim, over the Irish Times "drugs cocktail" page on a phone, blurred photo, grain).
 
 Style: PHONE (`editor/phone.py`). Build: `python3 voice.py work/raw.mov work/voice.wav` → crop 2430×2160 → 1080×960 face (`work/face_full.mov`) → `tighten.py` → `gfx.py` cards → `make_plan.py` → `python3 ../../editor/phone.py plan.json`.
@@ -18,7 +18,7 @@ Voice: polish + hot-take fix. **The take was clipping** (input −12.4 LUFS, pea
 
 ## Where the script differs from the record (tell the owner)
 - "Caught for doping a few times": he failed one test (THG, Aug 1, 2003). He admitted 18 months of use in Dec 2005, and his 2002 results were annulled in 2006. One positive, not several.
-- "He just did an interview recently": I couldn't find a 2026 interview, so nothing on screen claims one. He's spoken openly many times (2008 BBC, the 2009 book *Race Against Me*, a March 2025 podcast).
+- "He just did an interview recently": confirmed. It's The Running Channel podcast (Instagram reel DhPd5MntWOh, "Living a life of secrets comes at a cost"), which the owner sent on Dec 27. v2 cuts 17.6 s of it in (reel 2.05-19.60: the fridge, the girlfriend, the syringes, "so it didn't come easy") right after "this was the protocol". Chambers takes the top half as a native 1080×960 crop above the reel's burned-in captions; there's no upscale. Loudness matched (−14.3 vs −14.1 LUFS). Credit on screen: "Interview: The Running Channel podcast".
 - The "program" list on screen is from Conte's 2008 letter to UK Sport, as reported by the BBC.
 
 ## Footage wanted

@@ -61,19 +61,20 @@ def card_rows(title, sub, rows, src, H, bg_dark=.5, t_step=.55, t0=.5, bx=300):
         return im
     return draw
 
-def notes(t):
-    H = 1920; im = Image.new('RGB', (W, H), PAPER); d = ImageDraw.Draw(im); g.status_bar(d)
-    d.text((48, 110), '‹ Notes', font=F('sb', 38), fill=AMBER); d.text((W - 48, 110), 'Done', font=F('sb', 38), fill=AMBER, anchor='ra')
-    d.text((70, 200), 'The program', font=F('blk', 76), fill=INK)
-    d.text((70, 300), 'Conte\u2019s letter to UK Sport, 2008', font=F('md', 36), fill=GREY)
+def notes(t, H=1920):
+    k = 1 if H > 1000 else 0   # 960 = compact split version
+    im = Image.new('RGB', (W, H), PAPER); d = ImageDraw.Draw(im); g.status_bar(d)
+    d.text((48, 110 if k else 70), '‹ Notes', font=F('sb', 38), fill=AMBER); d.text((W - 48, 110 if k else 70), 'Done', font=F('sb', 38), fill=AMBER, anchor='ra')
+    d.text((70, 200 if k else 140), 'The program', font=F('blk', 76 if k else 64), fill=INK)
+    d.text((70, 300 if k else 222), 'Conte\u2019s letter to UK Sport, 2008', font=F('md', 36), fill=GREY)
     items = ['THG, \u201cthe clear\u201d', 'Testosterone / epitestosterone cream', 'EPO', 'HGH', 'Insulin', 'Modafinil', 'Liothyronine (thyroid hormone)']
     for i, s in enumerate(items):
-        u = ease((t - .5 - i * .42) / .3); y = 400 + i * 112
+        u = ease((t - .5 - i * .42) / .3); y = 400 + i * 112 if k else 290 + i * 86
         if u <= 0: continue
         d.ellipse([72, y + 8, 112, y + 48], outline=mix(PAPER, AMBER, u), width=4)
         if t > .5 + i * .42 + .25: d.ellipse([80, y + 16, 104, y + 40], fill=AMBER)
-        d.text((136, y + 2), s, font=fitf(s, 'md', 48, W - 200), fill=mix(PAPER, INK, u))
-    d.text((W - 48, 1280), 'Source: BBC, via Cyclingnews and The Irish Times', font=F('md', 24), fill=GREY, anchor='ra')
+        d.text((136, y + 2), s, font=fitf(s, 'md', 48 if k else 42, W - 200), fill=mix(PAPER, INK, u))
+    d.text((W - 48, 1280 if k else 905), 'Source: BBC, via Cyclingnews and The Irish Times', font=F('md', 24), fill=GREY, anchor='ra')
     return im
 
 def poll(t):
@@ -99,6 +100,8 @@ JOBS = {'banned': (4.6, 1920, safari('banned', 1920, 0)),
         'career': (4.5, 960, card_rows('Dwain Chambers', 'GREAT BRITAIN \u00b7 SPRINTS', CAREER, 'Source: World Athletics', 960, t_step=.5, t0=.3, bx=390)),
         'timeline': (4.6, 1920, card_rows('Dwain Chambers', 'DOPING CASE \u00b7 TIMELINE', TIMELINE, 'Sources: IAAF, The Irish Times, ESPN', 1920, t_step=.5, t0=.3)),
         'program': (4.5, 1920, notes),
+        'cocktail960': (6.4, 960, safari('cocktail', 960, 0)),
+        'program960': (6.6, 960, lambda t: notes(t, 960)),
         'poll': (2.3, 960, poll)}
 if __name__ == '__main__':
     for n in (sys.argv[1:] or JOBS): g.render(n, *JOBS[n])
