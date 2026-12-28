@@ -27,5 +27,5 @@ The sheets are redrawn from the leaked images the owner sent; other athletes' ro
 
 ## Export
 - 5:12.6, 1080x1920, 30 fps, -14.0 LUFS, peak -2.7 dBFS; no black or frozen frames.
-- `exports/passport_leak_tiktok.mp4` (90 MB, SSIM about 0.99). Dropbox `/TikTok Exports/passport_leak_tiktok.mp4`: larger copy (140 MB).
+- `exports/passport_leak_tiktok.mp4` (90 MB, SSIM about 0.99). Dropbox `/TikTok Exports/passport_leak_tiktok.mp4`: larger copy (140 MB), content_hash verified.
 - For upload, build from `out/passport_leak_master.mp4` with his cover (`editor/social_cover.sh`).
