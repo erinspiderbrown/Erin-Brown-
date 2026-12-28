@@ -1,5 +1,5 @@
 # I Ranked Every Track Event By How Bad It Hurts
-Status: owner approved the script and style Dec 28, 2026 ("Yes"). Built Dec 28; waiting for his cover before posting anywhere.
+Status: owner approved the script and style Dec 28, 2026 ("Yes"). Built and posted Dec 28 (see the end).
 Title: **I Ranked Every Track Event By How Bad It Hurts**
 Caption hashtags: include #5minuteplus (5:02).
 Format: ranking (#10 to #1), 100% full-screen, no split, not a documentary. Berian (`projects/boris-berian/`) is parked.
@@ -35,3 +35,8 @@ Photo credits: Eric Salard (CC BY-SA 2.0); jenaragon94, Paul Rowlett, Indigo Nol
 - 5:01.7, 1080x1920, 30 fps, -14.0 LUFS, peak -2.7 dBFS; no black or frozen frames.
 - Dropbox `/TikTok Exports/pain_ranking_tiktok.mp4`: full-quality copy (132 MB, CRF 24, SSIM about 0.98), content_hash verified. The GitHub copy is smaller (97 MB, SSIM about 0.97).
 - For upload, build from `out/pain_ranking_master.mp4` with his cover (`editor/social_cover.sh`).
+
+## Posted (Dec 28, 2026 UTC)
+- Owner: "Post that last video on Facebook and TikTok". No cover had been sent, so it went up without one. Not on Instagram or YouTube.
+- TikTok (Erin Spider Brown): vidIQ post 1b59e42c-b824-40f9-84f5-c346402f7032, uploaded from the master, public.
+- Facebook Page E.Diamondz: https://www.facebook.com/reel/1746277413763376/
