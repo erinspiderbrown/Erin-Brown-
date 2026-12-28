@@ -1,0 +1,98 @@
+{
+ "face": "work/face_ext.mov",
+ "words": "work/words_t.json",
+ "duration": 88.67,
+ "output": "out/gout_phone.mp4",
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "gfx/bday.mp4",
+   "full": true,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "nograde": true,
+   "trans": "cut"
+  },
+  {
+   "t": 2.9,
+   "src": "broll/photos/gout_a.jpg",
+   "full": false,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "nograde": false,
+   "trans": "cut"
+  },
+  {
+   "t": 5.9,
+   "src": "broll/photos/gout_b.jpg",
+   "full": false,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "nograde": false,
+   "trans": "cut"
+  },
+  {
+   "t": 8.8,
+   "src": "broll/photos/gout_c.jpg",
+   "full": false,
+   "ss": 0,
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "nograde": false,
+   "trans": "cut"
+  },
+  {
+   "t": 11.6,
+   "src": "gfx/season.mp4",
+   "full": true,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "nograde": true,
+   "trans": "cut"
+  },
+  {
+   "t": 15.0,
+   "src": "gfx/oslo.mp4",
+   "full": true,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "nograde": true,
+   "trans": "cut"
+  },
+  {
+   "t": 17.87,
+   "src": "broll/tt/tt.mp4",
+   "full": true,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "nograde": true,
+   "trans": "cut"
+  }
+ ],
+ "credits": [],
+ "emph": [
+  "birthday.",
+  "16.",
+  "2026"
+ ]
+}
