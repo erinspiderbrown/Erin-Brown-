@@ -30,3 +30,8 @@ Photo credits: Eric Salard (CC BY-SA 2.0); jenaragon94, Paul Rowlett, Indigo Nol
 - Wording changed after he read the script, so every line passed the accent gate: 00a, 02a (Kishane Thompson's name is no longer said; his time is on screen), 03a (two sentences longer, to get past 5:00), 06a, 06c, and 09a ("Under my four hundred video").
 - Stand-in pictures: the Farah, Warholm and Rudisha photos aren't all from the race he names (Farah is London 2012, Warholm is Budapest 2023 and Zurich 2026, one Rudisha photo is Heusden 2010). The Girma, van Niekerk, Lyles and Hawkins medical moments use stock paramedic/hospital clips. No photo shows Girma.
 - 28 + 7 counts the barriers and water jumps of a 3000 m steeplechase. The recap bars are the Gupta 2021 averages; the 5K bar shows 8.65 rounded to 8.7.
+
+## Export
+- 5:01.7, 1080x1920, 30 fps, -14.0 LUFS, peak -2.7 dBFS; no black or frozen frames.
+- Dropbox `/TikTok Exports/pain_ranking_tiktok.mp4`: full-quality copy (132 MB, CRF 24, SSIM about 0.98), content_hash verified. The GitHub copy is smaller (97 MB, SSIM about 0.97).
+- For upload, build from `out/pain_ranking_master.mp4` with his cover (`editor/social_cover.sh`).
