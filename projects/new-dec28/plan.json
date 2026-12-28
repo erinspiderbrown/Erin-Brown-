@@ -1,0 +1,277 @@
+{
+ "face": "work/face.mov",
+ "words": "work/words.json",
+ "duration": 75.37,
+ "punches": [],
+ "emph": [
+  "adults",
+  "adult",
+  "careers",
+  "college",
+  "16",
+  "17",
+  "21",
+  "30",
+  "free",
+  "bread"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "broll/photos/sdf_2024_athletics_a.jpg",
+   "full": true,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "nograde": false,
+   "trans": "cut",
+   "crop": [
+    1000,
+    0,
+    1200,
+    2133
+   ]
+  },
+  {
+   "t": 5.2,
+   "src": "broll/dm/x5v2u0m.mp4",
+   "full": false,
+   "ss": 40,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "nograde": false,
+   "trans": "cut"
+  },
+  {
+   "t": 9.6,
+   "src": "gfx/study.mp4",
+   "full": true,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "nograde": true,
+   "trans": "cut"
+  },
+  {
+   "t": 17.0,
+   "src": "broll/dm/x5v2u0m.mp4",
+   "full": false,
+   "ss": 48,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "nograde": false,
+   "trans": "cut"
+  },
+  {
+   "t": 22.4,
+   "src": "broll/dm/x83380v.mp4",
+   "full": false,
+   "ss": 10.5,
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "nograde": false,
+   "trans": "cut",
+   "crop": [
+    0,
+    0,
+    1920,
+    860
+   ]
+  },
+  {
+   "t": 27.0,
+   "src": "broll/photos/sdf_2024_athletics_a.jpg",
+   "full": true,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "nograde": false,
+   "trans": "cut",
+   "crop": [
+    2000,
+    0,
+    1200,
+    2133
+   ]
+  },
+  {
+   "t": 31.9,
+   "src": "broll/dm/x5v2u0m.mp4",
+   "full": false,
+   "ss": 31,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "nograde": false,
+   "trans": "cut"
+  },
+  {
+   "t": 39.2,
+   "src": "gfx/stopwatch_full.mp4",
+   "full": true,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "nograde": true,
+   "trans": "cut"
+  },
+  {
+   "t": 44.7,
+   "src": "broll/dm/x5v2u0m.mp4",
+   "full": false,
+   "ss": 71,
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "nograde": false,
+   "trans": "cut"
+  },
+  {
+   "t": 48.4,
+   "src": "gfx/ages.mp4",
+   "full": true,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "nograde": true,
+   "trans": "cut"
+  },
+  {
+   "t": 55.2,
+   "src": "broll/dm/x83380v.mp4",
+   "full": false,
+   "ss": 0.2,
+   "focus": [
+    0.55,
+    0.4
+   ],
+   "nograde": false,
+   "trans": "cut",
+   "crop": [
+    480,
+    0,
+    1440,
+    1080
+   ]
+  },
+  {
+   "t": 58.2,
+   "src": "broll/dm/x5v2u0m.mp4",
+   "full": false,
+   "ss": 56.5,
+   "focus": [
+    0.64,
+    0.5
+   ],
+   "nograde": false,
+   "trans": "cut"
+  },
+  {
+   "t": 61.0,
+   "src": "gfx/money.mp4",
+   "full": true,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "nograde": true,
+   "trans": "cut"
+  },
+  {
+   "t": 66.3,
+   "src": "broll/dm/x23oj7u.mp4",
+   "full": false,
+   "ss": 38,
+   "focus": [
+    0.55,
+    0.5
+   ],
+   "nograde": false,
+   "trans": "cut"
+  },
+  {
+   "t": 72.3,
+   "src": "gfx/poll.mp4",
+   "full": false,
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "nograde": true,
+   "trans": "cut"
+  }
+ ],
+ "credits": [
+  {
+   "t0": 0.0,
+   "t1": 5.2,
+   "text": "Photo: aschutz57 / CC BY-SA 2.0"
+  },
+  {
+   "t0": 5.2,
+   "t1": 9.6,
+   "text": "Video: Rio 2016 broadcast"
+  },
+  {
+   "t0": 17.0,
+   "t1": 22.4,
+   "text": "Video: Rio 2016 broadcast"
+  },
+  {
+   "t0": 22.4,
+   "t1": 27.0,
+   "text": "Video: beIN SPORTS"
+  },
+  {
+   "t0": 27.0,
+   "t1": 31.9,
+   "text": "Photo: aschutz57 / CC BY-SA 2.0"
+  },
+  {
+   "t0": 31.9,
+   "t1": 39.2,
+   "text": "Video: Rio 2016 broadcast"
+  },
+  {
+   "t0": 44.7,
+   "t1": 48.4,
+   "text": "Video: Rio 2016 broadcast"
+  },
+  {
+   "t0": 55.2,
+   "t1": 58.2,
+   "text": "Video: beIN SPORTS"
+  },
+  {
+   "t0": 58.2,
+   "t1": 61.0,
+   "text": "Video: Rio 2016 broadcast"
+  },
+  {
+   "t0": 66.3,
+   "t1": 72.3,
+   "text": "Video: Sports.fr"
+  }
+ ],
+ "output": "out/fastkids_phone.mp4"
+}
