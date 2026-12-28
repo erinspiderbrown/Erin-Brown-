@@ -4,7 +4,7 @@
 
 Source: owner's talking head (Dropbox, Dec 28, 2026; `Video Dec 23 2026, 12 16 58 PM.mov`, 4K, 22.2 s) + 5 photos of Gout, and his own TikTok (Jun 10, 2026, "Live reaction to Gout Gout 20.6 first race after running suspicious 19.6", 1080×1920, 70 s; https://www.tiktok.com/@erinspiderbrown/video/7649872672280644894) as "the moment".
 Export: `exports/gout_bday_tiktok_hq.mp4` (88.7 s, CRF 16, −14.6 LUFS, SSIM 0.995 vs master, 0 decode errors). Social copy `gout_bday_tiktok_social.mp4` (84 MB, used for every platform). Not in git (LFS budget full).
-Dropbox: `/TikTok Exports/gout_bday_tiktok_hq.mp4` (content_hash aa3a128e… verified). Posts drafted in vidIQ (post f03ec243-33e0-4c9b-9ad4-100425b9f2db), waiting for the owner's OK.
+Dropbox: `/TikTok Exports/gout_bday_tiktok_hq.mp4` (content_hash aa3a128e… verified). Posted Dec 28, 2026 (owner approved): TikTok https://www.tiktok.com/@erinspiderbrown/video/7724487501766790413 · YouTube https://www.youtube.com/watch?v=wT5p-HgwxBo · Instagram trial reel https://www.instagram.com/reel/Dhgl1buhLlQ/ · Facebook Page reel video_id 2270348196909846.
 Cover: `exports/thumbnails/gout_bday_thumb_916.jpg` / `gout_bday_thumb.jpg` (`cover/make_cover.py`): Gout cut out (owner photo, native scale) over the Calendar screen with Dec 29 circled, on his other photo blurred.
 
 Build: `voice.py` → crop 2430×2160 → 1080×960 → `tighten.py` → trim 3.4 s lead silence (`work/face_t.mov`, 17.87 s) → join the old TikTok (+8.7 dB, limiter; −22.7 → −14.5 LUFS) as `work/face_ext.mov` → `gfx.py` → `make_plan.py` → `phone.py`.
