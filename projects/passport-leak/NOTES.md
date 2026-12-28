@@ -34,3 +34,7 @@ The sheets are redrawn from the leaked images the owner sent; other athletes' ro
 - With the owner's own cover (`exports/thumbnails/passport_leak_thumb_owner.png`) as the first 0.1 s. Not on Instagram or YouTube.
 - TikTok (Erin Spider Brown): vidIQ post 6d5e3705-1ca4-42b9-a107-2b6634c0e0be, public.
 - Facebook Page E.Diamondz: https://www.facebook.com/reel/2240359846871631/
+
+## Voice redo (Dec 28, 2026)
+- Owner took the TikTok down: Sifan and Jakob were said wrong, and the voice did not match his YouTube chat. The Facebook reel still has the old voice.
+- New voice uses the YouTube recipe (see CLAUDE.md). Sample for his OK: `voice_yt/sample_youtube_voice.mp3` (raw take `voice_yt/raw/01_t4.mp3`). ElevenLabs flow Q7kX5QGYL8utMeFzQfdx, node "yt S1".
