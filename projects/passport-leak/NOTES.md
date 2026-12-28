@@ -27,12 +27,11 @@ The sheets are redrawn from the leaked images the owner sent; other athletes' ro
 ## Rebuild
 `parts_yt.py` -> `procvo_yt.py` (picks in `voice_yt/picks.json`) -> `assemble.py` -> `make_plan.py` (reads `shots.txt`) -> `python3 ../../editor/rank.py plan.json`; preview with `python3 tools/frames.py work/pv_`; `tools/credits_md.py` writes CREDITS.md.
 
-## Export
-- 5:12.6, 1080x1920, 30 fps, -14.0 LUFS, peak -2.7 dBFS; no black or frozen frames.
-- `exports/passport_leak_tiktok.mp4` (90 MB, SSIM about 0.99). Dropbox `/TikTok Exports/passport_leak_tiktok.mp4`: larger copy (140 MB), content_hash verified.
-- For upload, build from `out/passport_leak_master.mp4` with his cover (`editor/social_cover.sh`).
+## Export (v3)
+- 5:33, 1080x1920, 30 fps, -14.0 LUFS, peak -2.2 dBFS; no black or frozen frames.
+- `exports/passport_leak_tiktok.mp4` (92 MB, SSIM 0.978-0.987, just under the 0.98 target on one stretch). Best copy, with the owner's cover: Dropbox `/TikTok Exports/passport_leak_v2_tiktok.mp4` (235 MB, content_hash verified) = vidIQ upload 1c73b737-3706-4c2a-94de-69fae8e6b590. Post that one.
 
-## Posted (Dec 28, 2026 UTC)
+## Posted: v1 only (Dec 28, 2026 UTC)
 - With the owner's own cover (`exports/thumbnails/passport_leak_thumb_owner.png`) as the first 0.1 s. Not on Instagram or YouTube.
 - TikTok (Erin Spider Brown): vidIQ post 6d5e3705-1ca4-42b9-a107-2b6634c0e0be, public.
 - Facebook Page E.Diamondz: https://www.facebook.com/reel/2240359846871631/
