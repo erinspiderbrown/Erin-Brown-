@@ -83,7 +83,7 @@ for p in tl: q = [x for x in TL if x['lab'] in SUB[p['lab']]]; q[0]['t0'] = p['t
 json.dump(TL, open('work/timeline.json', 'w'), indent=1)
 for p in TL: print(p['lab'], round(p['t0'], 2), round(p['t1'], 2))
 T = {p['lab']: p for p in TL}
-cues = [('../bryshon-nellum/music/A.mp3', 0, T['06']['t0']), ('../bryshon-nellum/music/B.mp3', T['06']['t0'], T['12']['t0']), ('../bryshon-nellum/music/M3.mp3', T['12']['t0'], T['19']['t0']), ('../bryshon-nellum/music/M4.mp3', T['19']['t0'], DUR)]
+cues = [('../bryshon-nellum/music/A.mp3', 0, T['05']['t0']), ('../bryshon-nellum/music/B.mp3', T['05']['t0'], T['12']['t0']), ('../bryshon-nellum/music/M3.mp3', T['12']['t0'], T['19']['t0']), ('../bryshon-nellum/music/M4.mp3', T['19']['t0'], DUR)]
 music = np.zeros(len(voice) + SR, np.float32)
 for k, (f, a, b) in enumerate(cues):
     a0, b1 = max(0, a - 0.6), min(DUR, b + 0.6); x = load(f); n = int((b1 - a0) * SR)

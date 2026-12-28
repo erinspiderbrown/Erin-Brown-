@@ -43,12 +43,13 @@ for d in sh:
     if d['t']>0: d['t']=round(d['t']-.06,2)
 CL=[(a,b) for a,b in zip(sh,sh[1:]) if b['t']-a['t']<=.35]; assert not CL,'\n'.join(map(str,CL))
 q=lambda l,a='0': round(at(l,a)-.06,2)
-titles=[dict(t=q(l),dur=d,n=n,name=nm) for l,d,n,nm in [('06',1.8,6,'MO FARAH'),('07',1.7,5,'SIFAN HASSAN'),('08',1.7,4,'EVAN JAGER'),('09',2.2,3,'HENRIK INGEBRIGTSEN'),('12',1.7,2,'GALEN RUPP'),('17',2.0,1,'ASBEL KIPROP')]]
+titles=[dict(t=q(l),dur=d,n=n,name=nm) for l,d,n,nm in [('05',1.8,6,'MO FARAH'),('07',1.7,5,'SIFAN HASSAN'),('08',1.7,4,'EVAN JAGER'),('09',2.2,3,'HENRIK INGEBRIGTSEN'),('12',1.7,2,'GALEN RUPP'),('17',2.0,1,'ASBEL KIPROP')]]
 X=lambda l,a,dur,v,lb,y=1080: dict(t=q(l,a),dur=dur,value=v,label=lb,y=y)
-stats=[X('06','ain\'t',1.3,'73','SAMPLES, THE MOST ON THE SHEET'),X('10','18',1.7,'OCT 2019','NORWAY MAKES PARENTS SIGN OFF'),
- X('15','20',1.9,'1 LITER','THE LIMIT WAS 50 ML'),X('16','trials',1.6,'FEB 29','2020 OLYMPIC TRIALS MARATHON'),X('17','title',1.8,'3X CHAMP','WORLD 1500: 2011, 2013, 2015'),
- X('20','best',1.7,'KENYA','BLOOD TESTS, 2016'),X('24','country',1.7,'RUSSIA','23 ATHLETES, SUSPICIOUS BLOOD'),
- X('21','lab',2.0,'SEPT 2018','KENYA GETS ITS OWN BLOOD LAB'),X('22','people',1.6,'2011 STUDY','UP TO 12 WEEKS OF SMALL DOSES'),X('26','guilty',1.8,'4 YEARS','2 OF THEM SUSPENDED')]
+stats=[X('05','Olympic',1.6,'LONDON + RIO','5K AND 10K, 2012 AND 2016'),X('06','April',1.6,'APRIL 2016','THE FOLLOW-UP SHEET',620),X('07','Olympic',1.8,'TOKYO + PARIS','2021 AND 2024'),
+ X('08','silver',1.7,'RIO 2016','3000M STEEPLECHASE, 8:04.28'),X('10','18',1.7,'OCT 2019','NORWAY MAKES PARENTS SIGN OFF'),
+ X('15','20',1.7,'1 LITER','THE LIMIT WAS 50 ML'),X('16','trials',1.5,'FEB 29','2020 OLYMPIC TRIALS MARATHON'),X('17','titles',1.8,'WORLD 1500','2011, 2013, 2015'),
+ X('20','best',1.7,'KENYA','BLOOD TESTS, 2016'),X('21','lab',2.0,'SEPT 2018','KENYA GETS ITS OWN BLOOD LAB'),X('22','people',1.6,'2011 STUDY','UP TO 12 WEEKS OF SMALL DOSES'),
+ X('24','country',1.7,'RUSSIA','CASES SAT FROM 2011'),X('26','guilty',1.8,'SEPT 2020','4 YEARS, 2 OF THEM SUSPENDED')]
 e=T['29']['t0']
 lists=[dict(t=round(T['29']['t1']+.25,2),dur=round(D-T['29']['t1']-.25,2),title='STILL BELIEVE?',y=640,ty=200,step=230,x=300,times=[T['29']['t1']+.5,T['29']['t1']+1.1],rows=[['A','YES'],['B','NO']])]
 CR={}
