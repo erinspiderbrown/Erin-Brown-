@@ -80,7 +80,7 @@
 "w6": {
 "src": "x8zvpr8.mp4",
 "ss": 50,
-"dur": 3.6,
+"dur": 3.9,
 "crop": [
 1040,
 800,
@@ -204,7 +204,7 @@
 60,
 0
 ],
-"bg": "work/bg_stad.jpg",
+"bg": "work/bg_stand.jpg",
 "y": 290
 },
 "l5": {
@@ -230,7 +230,7 @@
 120,
 0
 ],
-"bg": "work/bg_stad.jpg",
+"bg": "work/bg_stand.jpg",
 "y": 290
 },
 "m1": {

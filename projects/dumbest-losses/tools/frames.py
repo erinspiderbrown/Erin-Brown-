@@ -1,4 +1,4 @@
-"""Preview: render one mid-shot frame per shot straight from plan.json through rank.py's own frame code. usage: frames.py out_prefix [n_procs]"""
+"""Preview: render one mid-shot frame per shot straight from plan.json through rank.py's own frame code. usage: frames.py out_prefix [shot,numbers,only]"""
 import sys,os,json,subprocess
 sys.path.insert(0,'../../editor'); import rank
 from concurrent.futures import ProcessPoolExecutor
@@ -10,7 +10,7 @@ def one(i):
     j=o[:-3]+'jpg'; subprocess.run(['ffmpeg','-v','error','-y','-i',o,'-frames:v','1','-vf','scale=216:-2',j]); return i,t,r.returncode,r.stderr[-300:]
 if __name__=='__main__':
     os.makedirs('work/pv',exist_ok=True)
-    with ProcessPoolExecutor(4) as ex: R=list(ex.map(one,range(len(sh))))
+    with ProcessPoolExecutor(4) as ex: R=list(ex.map(one,[int(x) for x in sys.argv[2].split(',')] if len(sys.argv)>2 else range(len(sh))))
     for r in R:
         if r[2]: print(r)
     n=45

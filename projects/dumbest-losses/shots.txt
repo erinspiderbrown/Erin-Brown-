@@ -1,26 +1,26 @@
 # label | anchor-word key value(video start s / photo centre x)
 01 | 0 bd_w2 0.3 | race bd_l1 0.2 | lose bd_j2 0 | dumb bd_k5 0 | rankin' bd_v5 0.5 | ways bd_d4 0 | from bd_l3 0 | down re_lap 2
-02 | 0 Gebrhiwet_winning .62 | really Course5000London .62 | run bd_l4 0.5 | worse bd_j4 0 | already px_37612700 1 | 'cause bd_m2 3 | district px_29996518 1
+02 | 0 Gebrhiwet_winning .62 | here Course5000London .62 | run bd_l4 0.5 | worse bd_j4 0 | already px_37612700 1 | 'cause bd_m2 3 | district px_29996518 1
 03 | 0 px_37612709 0 | This ph_mutai 0 | medal ph_mutai 1.6 | cross re_xc 0.2 | signs re_xc 1.4 | quit re_xc 2.2
-04 | 0 re_xc 3 | second re_xc 3.4 | instead ph_mutai 3.2 | pointed re_xc 4.8 | made re_xc 5.4 | teammate bd_k3 2.5 | winnin' px_37612700 4 | Nah bd_j3 0.4 | posted ph_mutai 4.5
-05 | 0 px_29977292 1 | Big bd_v1 0 | leaders bd_v2 0 | bike px_37041100 1 | they bd_v5 0 | Six bd_v3 0 | wrong bd_v4 0 | man px_36226373 1
-06 | 0 bd_v4 2.6 | about px_26052262 1 | local bd_v6 0 | stayed bd_v6 2.4 | won bd_v7 0 | next bd_v5 3 | stay px_19911837 1 | might bd_v4 1
+04 | 0 re_xc 3 | second re_xc 3.4 | instead ph_mutai 3.2 | pointed re_xc 4.8 | made re_xc 5.4 | teammate bd_k3 2.5 | behind px_37612700 4 | Nah px_31229039 4 | posted ph_mutai 4.5
+05 | 0 px_37041100 4.5 | Big bd_v1 0 | leaders bd_v2 0 | bike px_37041100 1 | they bd_v5 0 | Six bd_v3 0 | wrong bd_v4 0 | man px_36226373 1
+06 | 0 px_26052262 1 | local bd_v6 0 | stayed bd_v6 2.4 | won bd_v7 0 | next bd_v5 3 | stay px_19911837 1 | might bd_v4 1
 07 | 0 px_8555728 0 | This bd_o1 0 | 100 bd_o2 0 | Olympics stade_paris2024 .5 | name list_gone .5 | Nobody bd_o3 0
-08 | 0 bd_o4 0 | federation#2 px_8555728 3 | know list_gone .5 | lost bd_o5 0 | ain't bd_o3 0 | mad px_37612709 3 | put usa4x400_gold .5
-09 | 0 WKBO4498 .22 | Four relay_budapest .2 | hand re_zone 1.6 | Last athletics_paris2024_relay .48 | Kenny bednarek_zurich .5 | Christian re_zone 1.2 | time re_zone 3 | Disqualified simbine_relay .6
-10 | 0 relay_budapest .24 | dropped WKBO4498 .3 | took re_zone 2.4 | that's simbine_relay .6 | seventh px_35829195 0.5 | untied px_35829195 2.6 | years athletics_paris2024_relay .48 | handin' re_zone 1.4
-11 | 0 re_lap 0.3 | This Gebrhiwet_winning .62 | come re_lap 0.8 | hands Course5000London .62 | pull re_lap 2.2 | everybody re_lap 3 | whole re_lap 4.4
-12 | 0 re_lap 3.4 | finished Gebrhiwet_winning .62 | threw Course5000London .62 | middle re_lap 2.4 | ran Gebrhiwet_winning .62 | Your px_37612700 2 | minutes px_31229039 2 | stop px_12879363 1
+08 | 0 bd_o4 0 | federation#2 wc_paris_olympics_20240802 .5 | know list_gone .5 | lost bd_o5 0 | ain't bd_o3 0 | mad px_37612709 3 | put usa4x400_gold .5
+09 | 0 WKBO4498 .22 | Four simbine_relay .6 | hand re_zone 1.6 | Last athletics_paris2024_relay .48 | Kenny bednarek_zurich .5 | Christian re_zone 1.2 | time re_zone 2.2 | Disqualified athletics_paris2024_relay .48
+10 | 0 relay_budapest .24 | dropped re_zone 0 | took re_zone 2.4 | that's simbine_relay .6 | seventh px_35829195 0.5 | untied px_35829195 2.6 | years athletics_paris2024_relay .48 | handin' re_zone 1.4
+11 | 0 re_lap 0.3 | This Gebrhiwet_winning .62 | come re_lap 0.6 | pull re_lap 2.2 | everybody re_lap 3 | whole re_lap 4.4
+12 | 0 re_lap 3.4 | finished Gebrhiwet_winning .62 | threw re_lap 1.9 | ran Gebrhiwet_winning .62 | Your px_37612700 2 | minutes px_31229039 2 | stop px_37612709 5
 13 | 0 bd_w4 0 | top bd_l7 0.5 | dumbest px_6962433 1 | don't bd_l4 2 | what bd_j4 0.6 | teammates bd_k3 3 | there bd_l6 8
-14 | 0 bd_d1 0 | This px_19911837 3 | Carson bd_d1 1.2 | see bd_d4 0 | slow bd_d4 1 | here bd_d5 0.2 | took bd_d5 1.8
-15 | 0 bd_d4 0.6 | wasn't bd_d1 0.4 | dead bd_d4 1 | that's px_26052262 4 | minutes px_19911837 5 | lost bd_d5 1 | sneeze px_32469741 1 | Just px_26052262 8
-16 | 0 bd_w1 0 | bronze bd_w1 1.2 | already bd_w2 0 | smilin' bd_w5 0 | it's bd_w0 0.4 | homegirl bd_w2 1.6 | late bd_w3 0
-17 | 0 bd_w0 4 | exact bd_w3 1 | One bd_w6 1 | other bd_w4 1 | I bd_w4 3 | pointin' px_35117249 2 | stands px_35117249 8 |
-18 | 0 bd_j1 0 | This bd_j1 2 | winnin' bd_j1 3.6 | comin' bd_j2 0 | wavin' bd_j2 1.2 | louder#2 px_35117249 5 | Washington bd_j2 2.6
-19 | 0 bd_j2 1 | Lost bd_j3 0 | own bd_j4 0 | all px_35117249 11 | whole bd_j2 3.4 | tellin' bd_j2 0
+14 | 0 bd_d1 0 | This bd_d4 0 | marathon px_19911837 3 | Carson bd_d1 1.2 | see bd_d4 0 | slow bd_d4 0.7 | here bd_d5 0.2 | took bd_d5 1.8
+15 | 0 bd_d4 0.6 | wasn't bd_d1 0.4 | dead bd_d4 0.2 | that's px_26052262 4 | minutes px_19911837 5 | lost bd_d5 1 | sneeze px_29996518 3 | Just#2 px_26052262 8
+16 | 0 bd_w6 0 | race bd_w4 1 | bronze bd_w1 0 | already bd_w2 0 | smilin' bd_w5 0 | it's bd_w0 0.4 | homegirl bd_w2 1.6 | late bd_w3 0
+17 | 0 bd_w0 4 | exact bd_w3 0.9 | One bd_w6 1 | other bd_w4 1 | I bd_w4 3 | pointin' bd_w5 0.3 | stands stade_paris2024 .2
+18 | 0 bd_j1 0 | This bd_j1 2 | winnin' bd_j1 3.6 | comin' bd_j2 0 | wavin' bd_j2 1.2 | louder#2 wc_paris_olympics_20240802 .3 | Washington bd_j2 2.6
+19 | 0 bd_j2 1 | Lost bd_j3 0 | own bd_j4 0 | front bd_j1 2.6 | whole bd_j2 3.4 | tellin' bd_j2 0
 20 | 0 bd_k3 0 | World bd_k1 0 | 25 bd_k3 3 | Molly bd_k4 0 | arms bd_k4 1.4 | before bd_k2 0.6 | Emily bd_k5 0 | jersey bd_k3 1 | take bd_k2 0.8
 21 | 0 px_6344467 1 | hundredths bd_k2 1 | y'all bd_k3 2 | practice bd_k4 0.8 | somebody bd_k5 0.5 | ride px_19911837 0 | what bd_k3 4.4
 22 | 0 bd_l1 0 | This bd_l0 0 | like bd_l7 0 | come bd_l0 1.8 | take#2 bd_l1 0 | put bd_l1 1.2 | run bd_l7 2.6
-23 | 0 bd_l2 0 | line bd_l3 0 | two px_40867851 1 | medal px_6532225 1 | from px_6344467 3 | runnin' bd_l1 0.4 | lose bd_l5 1 | shirt px_36707274 2
+23 | 0 bd_l2 0 | line bd_l3 0 | two bd_l4 2 | medal px_6532225 1 | from px_6344467 3 | runnin' bd_l1 0.4 | lose bd_l5 1 | shirt px_36707274 2
 24 | 0 bd_l6 9 | Came bd_m1 0 | kept bd_m2 0 | won bd_m1 3
-25 | 0 bd_l1 1 | A bd_l1 2 | Or bd_k2 0.4 | Put bd_k4 0 | tag bd_j2 0 | gon' bd_w2 0.6 | next px_37612727 1
+25 | 0 bd_l1 0.4 | A bd_l3 0 | Or bd_k2 0.4 | get bd_k3 2 | Put bd_k4 0 | tag bd_j2 0 | gon' bd_w2 0.6 | next px_37612727 1

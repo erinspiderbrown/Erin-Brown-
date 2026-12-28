@@ -42,6 +42,11 @@ sh[0]['t']=0
 for d in sh:
     if d['t']>0: d['t']=round(d['t']-.06,2)
 CL=[(a,b) for a,b in zip(sh,sh[1:]) if b['t']-a['t']<=.35]; assert not CL,'\n'.join(map(str,CL))
+DU={}
+for a,b in zip(sh,sh[1:]+[dict(t=D)]):       # no clip may run out before its shot ends
+    if 'ss' in a:
+        f=a['src']; DU[f]=DU.get(f) or float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout)
+        if a['ss']+b['t']-a['t']>DU[f]+.02: print('RUNS OUT',a['t'],round(b['t']-a['t'],2),f,a['ss'],DU[f])
 q=lambda l,a='0': round(at(l,a)-.06,2)
 titles=[dict(t=q(l),dur=d,n=n,name=nm,sub='DUMBEST WAYS TO LOSE') for l,d,n,nm in [('03',1.9,10,'STOP BEFORE THE LINE'),('05',1.7,9,'FOLLOW THE MOTORCYCLE'),('07',1.6,8,"DON'T SIGN UP"),('09',1.9,7,'THE U.S. MEN + A BATON'),('11',1.8,6,"CAN'T COUNT LAPS"),('14',2.1,5,'ARMS UP AT MILE 26'),('16',1.6,4,'GRAB THE FLAG'),('18',1.6,3,'WAVE AT THE CROWD'),('20',1.9,2,'YOUR OWN TEAMMATE'),('22',1.8,1,'TAKE YOUR SHIRT OFF')]]
 X=lambda l,a,dur,v,lb,y=1175,size=112: dict(t=q(l,a),dur=dur,value=v,label=lb,y=y,size=size)     # names and checked facts he does not say
@@ -55,13 +60,15 @@ for f in glob.glob('../*/broll/credits.json')+['broll/credits.json']:
     for k,v in json.load(open(f)).items(): CR[k]=(v['by'],v['lic'])
 LC={'img_spikes_nike.jpg':('Santeri Viinamäki','CC BY-SA 4.0'),'wc_iten_gate.jpg':('Shadychiri','CC BY-SA 4.0'),'wc_iten_gate2.jpg':('Shadychiri','CC BY-SA 4.0'),'wc_iten_hill_ten.jpg':('Toby Tanser','CC BY-SA 3.0'),'wc_iten_keiyo_escarpment_v.jpg':('Dun Sang','CC BY-SA 4.0'),
  'wc_iten_trees_champions.jpg':('edskoch','CC BY 2.0'),'wc_iten_viewpoint.jpg':('Shadychiri','CC BY-SA 4.0'),'wc_riftvalley_subukia.jpg':('Daniel Case','CC BY-SA 4.0'),'wc_kerio_valley.jpg':('Brian Rutto','CC BY-SA 4.0'),'wc_kipyegon_budapest2023_5000b.jpg':('filip bossuyt','CC BY 2.0'),'wc_stade_paris2024.jpg':('Rmpb','CC BY-SA 4.0')}
+LC.update({'wc_athletics_paris2024_relay.jpg':('Indigo Nolan','CC BY 2.0'),'wc_kerley_relay_budapest2023.jpg':('Filip Bossuyt','CC BY 2.0'),'wc_simbine_relay_paris2024.jpg':('Daieuxetdailleurs','CC BY 4.0'),'img_bednarek_zurich2026_vertical.jpg':('Quejaytee','CC BY-SA 4.0'),'wc_usa4x400_gold_paris2024.jpg':('Citizen59','CC0')})
+LC['wc_paris_olympics_20240802.jpg']=('Aschutz57','CC BY-SA 2.0')
 for k,v in LC.items(): CR.setdefault(k,v)
 SRC=[('bd_w','RTVE TELEDEPORTE'),('bd_j','PAC-12 NETWORK'),('bd_l','FRANCE TELEVISIONS'),('bd_m','FRANCE TELEVISIONS'),('bd_k4','GETTY IMAGES, VIA THE FUMBLE'),('bd_k5','GETTY IMAGES, VIA THE FUMBLE'),('bd_k','EUROSPORT'),('bd_d1','MARCA'),('bd_d','BFM'),('bd_v','EURONEWS'),('bd_o','BRUT'),('re_','RECREATION'),('ph_','VIDEO: JB, VIA DAILYMOTION'),('list_','ILLUSTRATION')]
 credits=[]; miss=set()
 for i,d in enumerate(sh):
     b=os.path.basename(d['src']); t1=sh[i+1]['t'] if i+1<len(sh) else D
     n=os.path.basename(d['src'])[:-4]; w=next((x for p,x in SRC if n.startswith(p)),None)
-    if w: credits.append(dict(t0=d['t'],t1=t1,text=w)); continue
+    if w: credits.append(dict(t0=d['t'],t1=t1,text=w,**({'y':1530} if n.startswith('list_') else {}))); continue
     if not b.endswith('.jpg'): continue
     if b not in CR: miss.add(b); continue
     credits.append(dict(t0=d['t'],t1=t1,text=f"{re.sub(' from .*|, Wikimedia.*','',CR[b][0])[:44]}, {CR[b][1]}".upper()))

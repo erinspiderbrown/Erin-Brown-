@@ -162,13 +162,13 @@ def frames(P, PH, T, a0, a1, out):
         for j, p in enumerate(PH):
             end = min(p[-1]['e'] + .3, PH[j + 1][0]['s'] if j + 1 < len(PH) else 1e9)
             if p[0]['s'] <= t < end:
-                Ls = [text(re.sub(r'[.,]$', '', w['w']), 88, WHT) for w in p]; gap = -34; tw = sum(l.width for l in Ls) + gap * (len(Ls) - 1); k = min(1, 960 / tw); x = W / 2 - tw * k / 2
+                Ls = [text(re.sub(r'[.,]$', '', w['w']), 88, WHT) for w in p]; gap = -34; tw = sum(l.width for l in Ls) + gap * (len(Ls) - 1); cs = min(1, 960 / tw); x = W / 2 - tw * cs / 2
                 for w, l in zip(p, Ls):                            # every word waits for its own time, then pops in where it will stay
-                    if w['s'] <= t + .02: put(c, l, x + l.width * k / 2, P.get('cap_y', 1400), k * (.78 + .22 * ease((t + .02 - w['s']) / .11)))
-                    x += (l.width + gap) * k
+                    if w['s'] <= t + .02: put(c, l, x + l.width * cs / 2, P.get('cap_y', 1400), cs * (.78 + .22 * ease((t + .02 - w['s']) / .11)))
+                    x += (l.width + gap) * cs
                 break
         for cr in P.get('credits', []):
-            if cr['t0'] <= t < cr['t1']: L = text(cr['text'], 30, WHT, 2, FB); c.paste(L, (36, 112), L)
+            if cr['t0'] <= t < cr['t1']: L = text(cr['text'], 30, WHT, 2, FB); c.paste(L, (36, cr.get('y', 112)), L)
         enc.stdin.write(c.tobytes())
     S.close(); enc.stdin.close(); sys.exit(enc.wait())
 if __name__ == '__main__': main(sys.argv[1], (float(sys.argv[2]), float(sys.argv[3]), sys.argv[4]) if len(sys.argv) > 2 else None)
