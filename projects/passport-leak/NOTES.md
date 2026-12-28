@@ -1,7 +1,7 @@
 # Track's Secret Blood List Got Leaked. Only 1 of These 6 Got Caught
 Title: **Track's Secret Blood List Got Leaked. Only 1 of These 6 Got Caught**
-Caption hashtags: include #5minuteplus (5:12). YouTube, if used: private first, then members-only.
-Status: posted Dec 28, 2026 (see the end).
+Caption hashtags: include #5minuteplus (5:33). YouTube, if used: private first, then members-only.
+Status: v3 rebuilt Dec 28, 2026 after "the whole video is wrong"; not posted (see the end).
 Format: countdown (#6 to #1), RANK style, 100% full-screen, cloned voice C.
 
 ## Owner's notes while it was being made
@@ -9,13 +9,15 @@ Format: countdown (#6 to #1), RANK style, 100% full-screen, cloned voice C.
 - "Don't pronounce any of the names with any accents": every part with a drifting name was re-recorded with plain American respellings and checked with `tools/namegate.py`.
 - "I also don't want all that random stock footage of women and random people": no stock clips with strangers. Lab clips show tubes, machines and gloved hands only.
 
-## Where the script differs from what he said
-- Norway: the rule covers **under 18s**, not U20s. The ministry ruled it out in Oct 2019; none of them were tested unannounced in 2020. Jakob turned 18 in Sept 2018, so the video says he was already grown and there is no doping case on the family.
-- Rupp: no charge, and CAS found no evidence Salazar gave banned drugs to his athletes. The video says so.
-- Being on the sheet is not a doping finding; it takes three experts. Only Kiprop was later banned (EPO, sample Nov 2017, 4 years).
+## v3 angle (owner, Dec 28, 2026)
+"It's trying to make these guys seem innocent when they're clearly on this list for a reason." Script: `SCRIPT_v3.md`; exact words read: `parts_yt.py`.
+- Leads with what the experts wrote and his opinion of it. No "never been banned" lines. It never states "he doped" as fact except Kiprop (EPO, 4 years), and never says "levels elevated": the leaked sheets show expert opinions, not blood numbers.
+- Kept because leaving them out would be false: Farah's later sheet says "Now flagged as Normal"; the judges found no evidence Salazar gave his runners banned drugs; Jager says he never took anything; Diack appealed and died first.
+- Norway: the rule covers under 18s, not U20s.
+- Changed from the approved script: the blood explainer (part B) uses an earlier recorded wording, because every take of the new wording failed the voice check. Lost line: "he looked at everything else it could be and still picked doping".
 
 ## Checked facts
-Sources for every line are in `RESEARCH.md`. On-screen numbers: 73 samples (Farah), Oct 2019 (Norway), 1 liter vs 50 mL (Salazar case), Feb 29, 2020 (Trials marathon), Sept 2018 (Nairobi blood lab), 2011 study up to 12 weeks (Ashenden), 4 years with 2 suspended (Diack).
+Sources for every line are in `RESEARCH.md`. On-screen labels: London + Rio (Farah's 5K/10K golds), April 2016 follow-up sheet, Tokyo + Paris (Hassan), Rio 2016 8:04.28 (Jager silver), Oct 2019 (Norway), 1 liter vs 50 mL (Salazar case), Feb 29, 2020 (Trials marathon), 2011/2013/2015 (Kiprop), Sept 2018 (Kenya blood lab), 2011 study up to 12 weeks, Russia cases from 2011, Sept 2020 4 years with 2 suspended (Diack).
 The sheets are redrawn from the leaked images the owner sent; other athletes' rows are blurred. The Parker email quote is word for word from the 2019 ruling.
 
 ## Picture notes
@@ -23,7 +25,7 @@ The sheets are redrawn from the leaked images the owner sent; other athletes' ro
 - `Heat1500mMenOGRio2016_01` is Manangoi, not Kiprop: not used.
 
 ## Rebuild
-`procvo_c.py` -> `assemble.py` -> `make_plan.py` (reads `shots.txt`) -> `python3 ../../editor/rank.py plan.json`; preview with `python3 tools/frames.py work/pv_`; `tools/credits_md.py` writes CREDITS.md.
+`parts_yt.py` -> `procvo_yt.py` (picks in `voice_yt/picks.json`) -> `assemble.py` -> `make_plan.py` (reads `shots.txt`) -> `python3 ../../editor/rank.py plan.json`; preview with `python3 tools/frames.py work/pv_`; `tools/credits_md.py` writes CREDITS.md.
 
 ## Export
 - 5:12.6, 1080x1920, 30 fps, -14.0 LUFS, peak -2.7 dBFS; no black or frozen frames.
