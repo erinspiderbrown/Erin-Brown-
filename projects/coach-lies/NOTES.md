@@ -17,3 +17,4 @@
 
 ## Cover and posting
 - Cover (owner asked for one, "simple and hq", Dec 28, 2026): `exports/thumbnails/coach_lies_thumb.jpg`, `cover/make_cover.py`. One real photo, "COACH SAID / LIGHT DAY". Photo: Quejaytee (CC BY-SA 4.0). Blurred background extended 290 px at the top so the face stays in the 3:4 grid crop.
+- Posted Dec 28, 2026 (owner: "Post on TikTok and Facebook"): Facebook reel 1753680566550850; TikTok via vidIQ post 380d4097-6b72-405b-bef0-d30fd7a74d47. No AI label. Not on YouTube or Instagram.
