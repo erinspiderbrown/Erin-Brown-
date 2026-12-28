@@ -14,3 +14,6 @@
 - Numbers sit on a race bib; captions white Inter Display Black. No yellow, no slanted font, no video boards.
 - Added on screen, not in the voice: bib labels, "Houston Methodist, Sports Medicine, 2021" at the lactic-acid line, the three props, the end question.
 - Swapped after the preview: a car-race photo, two photos too small for full screen, and real athletes who sat under "one dude jogged" and "we lied to them too".
+
+## Cover and posting
+- Cover (owner asked for one, "simple and hq", Dec 28, 2026): `exports/thumbnails/coach_lies_thumb.jpg`, `cover/make_cover.py`. One real photo, "COACH SAID / LIGHT DAY". Photo: Quejaytee (CC BY-SA 4.0). Blurred background extended 290 px at the top so the face stays in the 3:4 grid crop.
