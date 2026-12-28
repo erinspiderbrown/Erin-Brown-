@@ -1,7 +1,7 @@
 # Track's Secret Blood List Got Leaked. Only 1 of These 6 Got Caught
 Title: **Track's Secret Blood List Got Leaked. Only 1 of These 6 Got Caught**
 Caption hashtags: include #5minuteplus (5:12). YouTube, if used: private first, then members-only.
-Status: built Dec 28, 2026. Waiting for the owner's cover before posting anywhere.
+Status: posted Dec 28, 2026 (see the end).
 Format: countdown (#6 to #1), RANK style, 100% full-screen, cloned voice C.
 
 ## Owner's notes while it was being made
@@ -29,3 +29,8 @@ The sheets are redrawn from the leaked images the owner sent; other athletes' ro
 - 5:12.6, 1080x1920, 30 fps, -14.0 LUFS, peak -2.7 dBFS; no black or frozen frames.
 - `exports/passport_leak_tiktok.mp4` (90 MB, SSIM about 0.99). Dropbox `/TikTok Exports/passport_leak_tiktok.mp4`: larger copy (140 MB), content_hash verified.
 - For upload, build from `out/passport_leak_master.mp4` with his cover (`editor/social_cover.sh`).
+
+## Posted (Dec 28, 2026 UTC)
+- With the owner's own cover (`exports/thumbnails/passport_leak_thumb_owner.png`) as the first 0.1 s. Not on Instagram or YouTube.
+- TikTok (Erin Spider Brown): vidIQ post 6d5e3705-1ca4-42b9-a107-2b6634c0e0be, public.
+- Facebook Page E.Diamondz: https://www.facebook.com/reel/2240359846871631/
