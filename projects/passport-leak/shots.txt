@@ -1,0 +1,29 @@
+01 | 0 8720756 1 | into 5742408 1 | leaked 8720746 24 | names z_sheetA_all .5 | looked 32810112 1 | somethin' 9573571 9 | blood 8381266 1 | names#2 Farah_celebrates_10000_m_1 .5 | grew Galen_Rupp_Celebrates_2012_Olympics_2 .5
+02 | 0 Farah_celebrates_10000_m_1 .5 | Sifan Payton_Jordan_Invitational_46977032284 .52 | Evan 2018_USATF .52 | Galen Rupp_2016 .82 | Jakob Bislett_Games_2024_4 .36 | Asbel Dream_mile_Bislett/Eliminat .5/.05 | Now z_sheetA_all .5 | caught 8381258 1 | ain't 37612709 16
+03 | 0 z_sheetA_all .5 | This 6631154 14 | They 8381258 2 | years 8381582 1 | computer 8720746 27 | normal z_sheetB_farah .5 | one 7034349 6.8 | look#2 8381714 8
+04 | 0 32810112 10 | expert 8479267 3 | Normal z_sheetB_farah .5 | Suspicious z_sheetA_kiprop .5 | two 8381266 5 | Likely z_sheetA_rupp .5
+05 | 0 z_sheetA_all .5 | three Lausanne_2 .5 | all 9573571 18 | sheet z_sheetA_jager .5 | nobody z_sheetA_henrik .5 | bein' 8381714 4 | mean#2 8490706 3
+06 | 0 Farah_celebrates_10000_m_1 .5 | 5K Final_2012_Olympics_4 .49 | Olympics Final_2012_Olympics_2 .42 | experts z_sheetA_farah .5 | But Final_2012_Olympics_3 .45 | sheet z_sheetB_farah .5 | ain't Farah_celebrates_10000_m_1 .5
+07 | 0 Payton_Jordan_Invitational_46977032284 .52 | even z_sheetA_hassan .5 | need kipyegon_budapest2023_5000b .52 | Never Women_s_5000_metres .14
+08 | 0 2018_USATF .52 | They z_sheetB_jager .5 | scale z_sheetB_rupp .5 | He z_sheetB_jager .5 | nobody Heats3000mSteepleRio2016_012 .54 | He#2 track_and_field_5381858 .5 | banned 2018_USATF .52
+09 | 0 Ingebrigtsen_x2/Henrik_Ingebrigtsen_3 .5 | Henrik Henrik_Ingebrigtsen_2 .6 | little Bislett_Games_2024_3 .38 | One z_sheetA_henrik .5 | suspicious z_sheetB_henrik .5 | never Henrik_Ingebrigtsen_3 .43 | their Ingebrigtsen_11 .82 | brothers Jakob_og_Filip .3
+10 | 0 30973616 1 | under 32989552 1 | needed 34692246 1 | drug 8490706 4 | 2020 8381258 4 | not 37612727 0.5 | country 30973616 6
+11 | 0 Bislett_Games_2024_4 .36 | dopin' wc_Jakob_Ingebrigtsen .45 | family Jakob_og_Filip .62 | rule 32989552 5 | decide 34692246 5 | tested 32810112 9
+12 | 0 Rupp_2016 .82 | expert z_sheetA_rupp .5 | Three z_sheetB_rupp .5 | charged Rupp_Celebrates_2012_Olympics .46 | talk Rupp_2016e .62
+13 | 0 Salazar/31229035 .5/1 | head Rupp_2016c .45 | gel 8490706 3 | sons 32810112 0.5 | lab 8381266 1 | see 9573571 5 | scared 37612709 20 | runners Rupp_2016c .45
+14 | 0 z_ruling .5 | find 8381582 3 | positive 32810112 12 | That's z_ruling .5
+15 | 0 34263157 1 | limit 9573571 1 | Salazar Salazar/31229035 .5/6 | Nike img_spikes_nike .5 | paid 4836578 2 | shut 37612709 28
+16 | 0 Lausanne_2 .5 | proof Sport_Lausanne .5 | illegal 31229035 1 | racin' Rupp_2016c .5 | Rupp Celebrates_2012_Olympics_2 .5 | feel Rupp_2016 .82
+17 | 0 Dream_mile_Bislett/Eliminat .5/.05 | title Eliminat .05 | Now z_sheetA_kiprop .5 | just 9573571 20 | said z_sheetB_kiprop .5
+18 | 0 6631154 14 | EPO 8490706 3 | Banned z_sheetA_kiprop .5 | still Dream_mile_Bislett/iten_gate .5 | So z_sheetB_kiprop .5 | got 8381266 2
+19 | 0 z_sheetA_all .5 | You 8381266 3 | talk 8381714 8.5
+20 | 0 iten_gate .5 | tests riftvalley_subukia .5 | Kenya iten_keiyo .5 | told 6631154 0.5 | came#2 iten_gate2 .5 | one 9573571 11
+21 | 0 32810112 5 | lab 8381266 1 | Kenya kerio_valley .5 | Best iten_trees_champions .6 | blood#2 8381258 1 | flight 11642475 2
+22 | 0 8381582 1 | doses 34263157 5 | passport z_sheetA_all .5 | gave 9573571 9 | weeks 8490706 4 | catch 8381714 8
+23 | 0 32810112 11 | show Palais_de_Justice_Paris_26 .5 | dope 31402662 1 | Russians 34812223 1 | court Paris_75001 .5
+24 | 0 Lamine_Diack_2015 .5 | whole Lamine_Diack_2011_07_28/Lamine_Diack_2011_07_28_02 .66 | 23 8381266 5 | cases 8381714 4 | still Shobukhova .47
+25 | 0 Shobukhova .47 | 450000 31402662 3 | make 4836578 1 | work Shobukhova .47 | refund 34812223 3 | refunds 31402662 6
+26 | 0 Palais_de_Justice_TGI .5 | Diack Lamine_Diack_2015 .5 | appealed Paris_75001 .5 | boss Palais_de_Justice_Paris_26 .3 | man 8490706 3
+27 | 0 z_sheetA_all .5 | Farah Farah_celebrates_10000_m_1 .5 | Rupp Rupp_2016 .82 | nobody 37612727 2 | sport Lamine_Diack_2015 .5 | ones iten_gate .5 | callin' iten_gate2 .5 | puttin' 15828510 2
+28 | 0 37612709 24 | clean#2 stade_paris2024 .5 | list z_sheetA_all .5
+29 | 0 Payton_Jordan_Invitational_46977032284 .52 | favorite Bislett_Games_2024_3 .38 | list z_sheetA_all .5 | believe Galen_Rupp_Celebrates_2012_Olympics_2 .5 | don't 8381258 4 | data z_sheetA_hassan .5 | said stade_paris2024 .5

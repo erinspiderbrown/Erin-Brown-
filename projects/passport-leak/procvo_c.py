@@ -5,11 +5,11 @@ import sys, subprocess, json, os, numpy as np
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 YT = "/home/user/erinspiderbrown/youtube-/tools"; sys.path.insert(0, YT); from safe_cuts import safe_point
 S = "vo_c/raw"; SR = 44100
-PICK = dict(x.split(':') for x in """01:01_t6 02:02_t8 03:03_t6 04:04_t2 05:05_t2 06:06_t13 07:07_t1 08:08_t2 09:09_t1 10:10_t2 11:11_t1 12:12_t1 13:13_t2 14:14_t2 15:15_t1 16:16_t2 17:17_t5 18:18_t1 19:19_t1
-20:20_t1 21:21_t2 22:22_t1 23:23_t2 24:24_t1 25:25_t2 26:26_t1 27:27_t1 28:28_t2 29:29_t2""".split())
+PICK = dict(x.split(':') for x in """01:01_t6 02:02_t12 03:03_t6 04:04_t2 05:05_t2 06:06_t13 07:07_t4 08:08_t4 09:09_t15 10:10_t2 11:11_t4 12:12_t3 13:13_t5 14:14_t2 15:15_t1 16:16_t2 17:17_t9 18:18_t1 19:19_t1
+20:20_t1 21:21_t2 22:22_t1 23:23_t2 24:24_t3 25:25_t2 26:26_t4 27:27_t1 28:28_t2 29:29_t2""".split())
 A = (0, None)
 KEEP = {k: [A] for k in PICK}
-KEEP.update({'04': [(0, 4.95), (9.7, 14.25)], '14': [(0, 8.7)], '17': [(0, 11.5)], '18': [(3.8, None)], '19': [(0, 6.0)], '21': [(3.7, 12.3)], '22': [(3.95, None)], '23': [(0, 8.3)], '24': [(0, 10.0)]})
+KEEP.update({'04': [(0, 4.95), (9.7, 14.25)], '14': [(0, 8.7)], '17': [(0, 11.5)], '18': [(3.8, None)], '19': [(0, 6.0)], '21': [(3.7, 12.3)], '22': [(3.95, None)], '23': [(0, 8.3)], '02': [(0, 5.8), (9.95, 17.4)]})
 P = json.load(open("parts_c.json")); assert set(P) == set(PICK), set(P) ^ set(PICK)
 os.makedirs("vo_c/parts", exist_ok=True)
 for lab, f in PICK.items():
