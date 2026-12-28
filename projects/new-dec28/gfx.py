@@ -23,8 +23,7 @@ STUDY = [('"Only 17% of the male and 21% of the', 'hl:Only 17% of the male and 2
          ('reached their peak performance later', 'circ:peak performance later'),
          ('compared with the top 50 ranked only', None),
          ('in U18."', None)]
-def study(t):
-    H = 1920; im = grad(H, (58, 60, 66), (24, 25, 29)); g.status_bar(ImageDraw.Draw(im), True)
+def study_page(t, rings=()):
     lines, LS = STUDY, 80
     pw = 980; ph = 300 + len(lines) * LS + 120; pg = Image.new('RGB', (pw, ph), (247, 245, 239)); d = ImageDraw.Draw(pg)
     d.text((50, 50), 'WORLD-CLASS SPRINTERS\u2019 CAREERS:', font=F('xb', 30), fill=INK)
@@ -54,8 +53,20 @@ def study(t):
             a = -2.6 + 2 * math.pi * 1.07 * j / 90; wob = 1 + .035 * math.sin(j * .8)
             pts.append((cx + rx * wob * math.cos(a), cy + ry * wob * math.sin(a)))
         if len(pts) > 1: ld.line(pts, fill=(215, 30, 30, 235), width=8, joint='curve')
+    for k, key in enumerate(rings):          # cover only: extra marker rings on line 0 (e.g. '17%', '21%')
+        s0 = lines[0][0]; x0 = 50 + f.getlength(s0[:s0.index(key)]); x1 = x0 + f.getlength(key)
+        cx, cy = (x0 + x1) / 2, 310 + 22; rx, ry = (x1 - x0) / 2 + 26, 42; pts = []
+        for j in range(97):
+            a = -2.3 - k + 2 * math.pi * 1.08 * j / 90; wob = 1 + .05 * math.sin(j * .7 + k)
+            pts.append((cx + rx * wob * math.cos(a), cy + ry * wob * math.sin(a)))
+        ld.line(pts, fill=(222, 26, 26, 245), width=11, joint='curve')
     pg = Image.alpha_composite(pg.convert('RGBA'), lay)
     ImageDraw.Draw(pg).text((pw - 50, ph - 56), 'Source: Int J Sports Physiol Perform 16(3), 2021', font=F('md', 22), fill=(120, 120, 125), anchor='ra')
+    return pg
+
+def study(t):
+    H = 1920; im = grad(H, (58, 60, 66), (24, 25, 29)); g.status_bar(ImageDraw.Draw(im), True)
+    pg = study_page(t)
     v = ease(t / .5); pg = pg.rotate(-1.4 + 1.0 * (1 - v), expand=True, resample=Image.BICUBIC)
     g.shadowed(im, pg, ((W - pg.width) // 2, 150 + int(50 * (1 - v))), r=30, off=(10, 26), a=170, rad=4)
     return g.grain(im, 3, int(t * 30))
