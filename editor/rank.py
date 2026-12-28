@@ -53,7 +53,7 @@ class Shot:
     def close(s):
         if s.p: s.p.stdout.close(); s.p.kill(); s.p.wait()
 def zoom(im, z):
-    if z <= 1.002: return im
+    if z <= 1.002: return im.copy()      # a copy: text is pasted onto the result, and the still is reused
     cw, ch = W / z, H / z; return im.transform((W, H), Image.AFFINE, (1 / z, 0, (W - cw) / 2, 0, 1 / z, (H - ch) / 2), Image.BICUBIC)
 def zblur(im, a):
     s = im.resize((W // 2, H // 2)); acc = np.zeros((H // 2, W // 2, 3), np.float32)
