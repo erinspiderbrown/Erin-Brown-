@@ -8,6 +8,8 @@ plan: audio (voice+music wav), words [{w,s,e}], duration, output,
   titles [{t, dur, n, name, sub}]                          #N card over the footage
   stats  [{t, dur, value, label}]                          checked numbers only
   circles[{t, dur, x, y, rx, ry}]                          hand-drawn ring
+  bars   [{t, dur, title, rows [[label, value]], hi, src}]    checked data, bars grow in one by one; hi = highlighted row
+  lists  [{t, dur, title, rows [[left, right]], times [..]}]  recap list or A/B/C question; times = when each row lands
   credits[{t0, t1, text}]
 """
 import sys, os, json, math, re, subprocess, wave
@@ -112,6 +114,19 @@ def frames(P, PH, T, a0, a1, out):
             if o['t'] <= t < o['t'] + o['dur']:
                 g = Image.new('RGBA', (W, H)); n = int(80 * ease((t - o['t']) / .35)); pts = [(o['x'] + o['rx'] * (1 + .04 * j / 80) * math.cos(-2 + j / 80 * 6.9), o['y'] + o['ry'] * (1 + .05 * j / 80) * math.sin(-2 + j / 80 * 6.9)) for j in range(n + 1)]
                 if n: ImageDraw.Draw(g).line(pts, fill=(235, 25, 25, 255), width=15, joint='curve'); c.paste(g, (0, 0), g)
+        for b in P.get('bars', []) + P.get('lists', []):
+            if not b['t'] <= t < b['t'] + b['dur']: continue
+            c = Image.blend(c, Image.new('RGB', (W, H)), .62); n = len(b['rows']); y0 = b.get('y', 330); st = min(b.get('step', 105), 900 // n); put(c, text(b['title'], 92, WHT), W / 2, y0 - b.get('ty', 85), 1)
+            for q, (l, v) in enumerate(b['rows']):
+                a = t - (b['times'][q] if 'times' in b else b['t'] + .12 * q)
+                if a < 0: continue
+                y = y0 + 45 + q * st; hi = q == b.get('hi'); sz = int(st * .74); co = YEL if hi else WHT
+                if 'src' in b:
+                    x1 = 300 + (W - 300 - 190) * v / max(r[1] for r in b['rows']) * ease(a / .5); ImageDraw.Draw(c).rounded_rectangle((300, y - st * .33, x1, y + st * .33), 10, fill=(226, 32, 28) if hi else (235, 235, 235))
+                    L = text(l, sz, co); c.paste(L, (int(290 - L.width + 20), int(y - L.height / 2)), L); L = text(f'{v + 1e-6:.1f}', sz, co); c.paste(L, (int(x1 - 10), int(y - L.height / 2)), L)
+                else:
+                    L = text(l, sz, YEL); c.paste(L, (int(b.get('x', 250) - L.width / 2), int(y - L.height / 2)), L); L = text(v, sz, co); c.paste(L, (b.get('x', 250) + 90, int(y - L.height / 2)), L)
+            if 'src' in b: put(c, text(b['src'], 36, WHT, 3), W / 2, y0 + 45 + n * st + 10, 1)
         for j, p in enumerate(PH):
             end = min(p[-1]['e'] + .3, PH[j + 1][0]['s'] if j + 1 < len(PH) else 1e9)
             if p[0]['s'] <= t < end:

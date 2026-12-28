@@ -1,5 +1,7 @@
 # I Ranked Every Track Event By How Bad It Hurts
-Status: script drafted Dec 27, 2026; waiting for the owner to read it. No voice generated.
+Status: owner approved the script and style Dec 28, 2026 ("Yes"). Built Dec 28; waiting for his cover before posting anywhere.
+Title: **I Ranked Every Track Event By How Bad It Hurts**
+Caption hashtags: include #5minuteplus (5:02).
 Format: ranking (#10 to #1), 100% full-screen, no split, not a documentary. Berian (`projects/boris-berian/`) is parked.
 
 ## Checked facts
@@ -21,3 +23,10 @@ Format: ranking (#10 to #1), 100% full-screen, no split, not a documentary. Beri
 ## Style sample (Dec 27, 2026)
 `exports/rank_style_sample.mp4`, 34 s: old 400m voice, existing clips and photos, no new spend. Built with `sample_plan.py` + `editor/rank.py`.
 Photo credits: Eric Salard (CC BY-SA 2.0); jenaragon94, Paul Rowlett, Indigo Nolan (CC BY 2.0); Filip Bossuyt (CC BY 4.0).
+
+## Build (Dec 28, 2026)
+- `procvo_c.py` -> `vo_c/parts` -> `assemble.py` -> `make_plan.py` -> `python3 ../../editor/rank.py plan.json`. Preview every shot first: `python3 tools/frames.py work/pv_`.
+- About 200 full-screen shots, average 1.5 s; nothing in a split.
+- Wording changed after he read the script, so every line passed the accent gate: 00a, 02a (Kishane Thompson's name is no longer said; his time is on screen), 03a (two sentences longer, to get past 5:00), 06a, 06c, and 09a ("Under my four hundred video").
+- Stand-in pictures: the Farah, Warholm and Rudisha photos aren't all from the race he names (Farah is London 2012, Warholm is Budapest 2023 and Zurich 2026, one Rudisha photo is Heusden 2010). The Girma, van Niekerk, Lyles and Hawkins medical moments use stock paramedic/hospital clips. No photo shows Girma.
+- 28 + 7 counts the barriers and water jumps of a 3000 m steeplechase. The recap bars are the Gupta 2021 averages; the 5K bar shows 8.65 rounded to 8.7.
