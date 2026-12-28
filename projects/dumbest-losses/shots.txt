@@ -13,7 +13,7 @@
 12 | 0 re_lap 3.4 | finished Gebrhiwet_winning .62 | threw Course5000London .62 | middle re_lap 2.4 | ran Gebrhiwet_winning .62 | Your px_37612700 2 | minutes px_31229039 2 | stop px_12879363 1
 13 | 0 bd_w4 0 | top bd_l7 0.5 | dumbest px_6962433 1 | don't bd_l4 2 | what bd_j4 0.6 | teammates bd_k3 3 | there bd_l6 8
 14 | 0 bd_d1 0 | This px_19911837 3 | Carson bd_d1 1.2 | see bd_d4 0 | slow bd_d4 1 | here bd_d5 0.2 | took bd_d5 1.8
-15 | 0 bd_d4 2 | wasn't bd_d1 0.4 | dead bd_d4 0.5 | that's px_26052262 4 | minutes px_19911837 5 | lost bd_d5 1 | sneeze px_32469741 1 | Just px_26052262 8
+15 | 0 bd_d4 0.6 | wasn't bd_d1 0.4 | dead bd_d4 1 | that's px_26052262 4 | minutes px_19911837 5 | lost bd_d5 1 | sneeze px_32469741 1 | Just px_26052262 8
 16 | 0 bd_w1 0 | bronze bd_w1 1.2 | already bd_w2 0 | smilin' bd_w5 0 | it's bd_w0 0.4 | homegirl bd_w2 1.6 | late bd_w3 0
 17 | 0 bd_w0 4 | exact bd_w3 1 | One bd_w6 1 | other bd_w4 1 | I bd_w4 3 | pointin' px_35117249 2 | stands px_35117249 8 |
 18 | 0 bd_j1 0 | This bd_j1 2 | winnin' bd_j1 3.6 | comin' bd_j2 0 | wavin' bd_j2 1.2 | louder#2 px_35117249 5 | Washington bd_j2 2.6
