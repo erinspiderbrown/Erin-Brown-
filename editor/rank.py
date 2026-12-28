@@ -5,7 +5,7 @@ the end question on a white card. Never again: Bangers or any slanted comic font
 
 usage: python3 editor/rank.py plan.json
 plan: audio (voice+music wav), words [{w,s,e}], duration, output, accent=[15,92,63] (bib strip colour, change it per video),
-  shots  [{t, src, ss=0, focus=[.5,.4], z=[from,to]}]      vertical >=1080x1920 video, or photo that covers 1080x1920
+  shots  [{t, src, ss=0, focus=[.5,.4], z=[from,to], cap_y}] (cap_y moves the captions for that shot only)      vertical >=1080x1920 video, or photo that covers 1080x1920
   titles [{t, dur, n, name, sub, y=620}]                   race-bib number card over the footage
   stats  [{t, dur, value, label}]                          checked numbers only
   circles[{t, dur, x, y, rx, ry}]                          hand-drawn ring
@@ -164,7 +164,7 @@ def frames(P, PH, T, a0, a1, out):
             if p[0]['s'] <= t < end:
                 Ls = [text(re.sub(r'[.,]$', '', w['w']), 88, WHT) for w in p]; gap = -34; tw = sum(l.width for l in Ls) + gap * (len(Ls) - 1); cs = min(1, 960 / tw); x = W / 2 - tw * cs / 2
                 for w, l in zip(p, Ls):                            # every word waits for its own time, then pops in where it will stay
-                    if w['s'] <= t + .02: put(c, l, x + l.width * cs / 2, P.get('cap_y', 1400), cs * (.78 + .22 * ease((t + .02 - w['s']) / .11)))
+                    if w['s'] <= t + .02: put(c, l, x + l.width * cs / 2, s.get('cap_y', P.get('cap_y', 1400)), cs * (.78 + .22 * ease((t + .02 - w['s']) / .11)))
                     x += (l.width + gap) * cs
                 break
         for cr in P.get('credits', []):

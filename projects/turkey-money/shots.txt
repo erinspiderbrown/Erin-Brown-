@@ -1,0 +1,36 @@
+# label | anchor-word key value(video start s / photo centre x)
+01 | 0 v_turk_flag 1 | 300000 v_cash_count 1 | stop gn_lanes .5 | country st_flag .5 | takin' v_moneybag 0.2 | don't v_cash_table 2 | Olympic st_roar .5 | 11 v_passports 3 | signed v_sign 1 | switch v_wing 1
+02 | 0 co_desk .5 | told v_gav3 0.3 | no co_podiumt .5 | dude ct_glas .5 | went ct_poloc .5 | threw gn_shot .5 | farther ct_yell .5 | anybody ct_wave .5
+03 | 0 v_ist_dusk 2 | 101 v_turk_flags 1 | Paris stade_paris2024 .5 | every sd_burst .5 | zero v_track_seats 2 | Zero#2 v_seats 1 | cousins v_wallet 1 | won v_tv 1
+04 | 0 v_track_drone 2 | find px_37612700 2 | patient v_calendar 0.5 | Turkey v_turk_flag2 2 | good st_wind .5 | cost v_cash_machine 2
+05 | 0 v_dumbbell 1 | bums st_facet .5 | Olympic st_roart .5 | discus st_throw1t .5 | Wayne pn_jump .5 | silver pn_sandt .5 | long pn_jumpt .5 | Campbell ct_glas .5 | shot gn_shot .5
+06 | 0 ct_head .5 | young sd_burst .5 | four st_flagt .5 | Jamaica pn_jump .5 | whole ct_polo .5 | team ct_head .5 | island st_flag .5
+07 | 0 v_turk_boat 1 | Five iten_gate2 .5 | one ks_win .5 | marathon gn_mara .5 | world ks_win .5 | Nigerian of_heat .5 | last of_heatt .5 | Olympics stade_paris2024 .5 | name of_heat .5 | 100 gn_lanes .5
+08 | 0 px_29996518 .5 | 11 v_passports 4 | recruitin' v_papers2 1 | fantasy gn_fb1 .5
+09 | 0 v_cash_machine 3 | man v_ist_sofia 4 | 3000 v_cash_table 0 | salary v_cash_count 4 | Some v_sign 4 | 300000 v_moneybag 0 | half v_calendar 2 | switch v_passports 5 | sit v_seats 3 | Olympics v_nightstad 2 | worlds gn_buda .5
+10 | 0 st_flex .5 | Turkey v_turk_flag 6 | 1000 v_goldpot 0 | coins v_goldpot 2.2 | over v_goldpot 4.6 | dollars v_cash_table 5
+11 | 0 ct_poloc .5 | heavy gn_shot .5 | livin' gn_ring .5 | Nobody v_seats 5 | commercial v_tv 4 | eat v_steak 1 | four v_steak 5
+12 | 0 v_phone 1 | pay v_cash_count 6 | doctor v_doc 2 | wear v_turk_flags 4 | hangin' v_phone 6 | ain't v_cash_table 7 | askin' v_redshirt 2 | size v_redshirt 5
+13 | 0 ct_polo .5 | livin' v_wallet 3 | Olympic ct_glas .5 | first ct_poloc .5 | shoe v_shoes 1 | Olympic#2 ct_wave .5 | buyin' v_shoes 4
+14 | 0 ct_poloc .5 | federation v_papers 1 | 40 v_moneybag 0.3 | 8 v_calendar 1 | turned v_papers2 4 | Puma st_facet .5
+15 | 0 pn_jumpt .5 | worlds gn_buda .5 | Olympics pn_jump .5 | never pn_sand .5 | nobody gx_inbox .5 | Not v_laptop 1 | dentist v_doc 5
+16 | 0 pn_sandt .5 | payin' v_wallet 5 | asked pn_jumpt .5 | love st_flagt .5 | loyalty pn_sand .5 | bills v_cash_machine 1 | can't v_papers 5
+17 | 0 v_turk_flag2 5 | comments v_phone 9 | 300000 v_cash_count 2 | never st_flag .5 | jersey pn_jump .5 | takin' v_moneybag 0.5 | stayin' st_flagt .5
+18 | 0 st_face .5 | bank v_laptop 4 | then v_wallet 0.5 | type v_laptop 7
+19 | 0 v_track_drone 6 | little iten_gate .5 | find px_37612700 5 | coach px_31229039 1 | feed v_steak 7 | meets v_track_seats 8 | 10 v_calendar 3 | good st_wind .5 | money v_cash_machine 3.4 | snatch v_passports 6
+20 | 0 v_hoop 0 | Duke v_hoop 2.4 | bag v_moneybag 0.2 | That's#2 co_podium .5 | protectin' co_deskt .5 | countries iten_gate .5
+21 | 0 v_calendar 4 | panel co_desk .5 | 11 v_papers2 7 | no v_gav3 1 | They v_gav3 0.6 | plan v_ist_dusk 5 | government v_turk_flags 6 | club v_ist_sofia 8 | pay v_cash_table 3
+22 | 0 co_full .5 | team st_flag .5 | buy v_cash_count 5 | Okay co_podiumt .5 | show v_turk_boat 3 | right v_papers 8
+23 | 0 gn_hurd .5 | Bahrain v_manama 1 | gold yv_arms .5 | Kenya iten_gate .5 | 15 yv_armst .5 | Turkey v_turk_flag 10 | man v_turk_boat 2 | another v_wing 4
+24 | 0 v_amst 1 | 2016 v_track_drone 10 | seven iten_gate2 .5 | European#2 v_ist_dusk 7 | every v_turk_flags 7
+25 | 0 v_calendar 0 | paperwork v_papers2 10 | 2025 v_papers 11 | March co_deskt .5 | rule v_gav3 1.5 | letter v_letter 0.5 | old v_papers2 14 | rules v_letter 2.5 | week v_calendar 4.6 | everybody v_gav3 0.2
+26 | 0 co_podium .5 | denied co_podiumt .5 | Maybe co_deskt .5 | teacher gx_exam .5 | turned v_papers 14 | callin' v_phone 12
+27 | 0 st_face .5 | paid pn_sand .5 | waitin' v_seats 7 | world v_tokyo 2 | went v_track_seats 14 | none ct_head .5 | four ct_polo .5
+28 | 0 st_board .5 | probably v_tv 6 | me v_tv 8 | whole st_look .5 | prime st_wind .5 | six v_calendar 5
+29 | 0 ct_polor .5 | helpin' v_turk_flag 14 | man ct_wave .5 | broke ct_poloc .5 | 5 ct_glas .5 | last gn_shot .5 | Diamond v_nightstad 14 | 2308 ct_yell .5 | whole ct_wave .5
+30 | 0 ct_poloc .5 | contract v_sign 6 | asked v_phone 15 | soon v_passports 7 | everybody v_phone 18
+31 | 0 ct_wave .5 | won ct_yell .5 | Turkey v_turk_flag2 8 | support v_doc 8 | paid v_goldpot 6 | still ct_glas .5 | Olympics v_ist_sofia 12
+32 | 0 v_cash_machine 5 | Jamaica ct_glas .5 | shirt v_redshirt 7 | helpin' ct_polor .5 | ex v_dumbbell 4 | gym v_plates 1 | girl v_plates 4
+33 | 0 st_roar .5 | go v_wing 7 | football gn_fb2 .5 | traded gn_fb3 .5 | coach v_laptop 9 | 5 v_wallet 7 | call gn_fb1 .5
+34 | 0 pn_jump .5 | Pay v_cash_count 0 | send gx_inbox .5 | free st_flagt .5 | country#2 st_flag .5
+35 | 0 v_turk_flag 16 | sports v_gav3 0.8 | over co_desk .5 | what st_facet .5 | takin' v_cash_table 9 | stayin' st_flag .5 | Let v_ist_dusk 0 | comments v_track_drone 12

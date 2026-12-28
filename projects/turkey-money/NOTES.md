@@ -1,3 +1,6 @@
+# Turkey Offered Them $300,000 to Quit Their Country
+Title / caption: **Turkey Offered Them $300,000 to Quit Their Country** #trackandfield #jamaica #5minuteplus
+
 # Turkey offered them $300,000 (faceless 5-min, RANK format, white text)
 Picked by the owner Dec 28, 2026 after a full check of @finnontrack (June 23 - Dec 28): not covered there.
 
@@ -14,3 +17,9 @@ Picked by the owner Dec 28, 2026 after a full check of @finnontrack (June 23 - D
 - "We'll pay your coach / doctor" is a hypothetical, not a reported term.
 ## Photo status
 - Pinnock: Commons 5260x3501. Stona and Campbell: only ~1000-1300 px news photos so far (soft full-screen). Commons API is rate-limiting; retry slowly.
+
+## Build
+6:23, RANK format, every shot full-screen, white Inter captions. 253 shots. Rebuild: `procvo_yt.py` -> `assemble.py` -> `tools/prep.py`, `tools/cut.py`, `tools/gfx.py` -> `make_plan.py` -> `editor/rank.py plan.json`.
+Voice: spliced takes in `voice_yt/picks.json`; all parts pass the accent gate. Loosest name: the second "Turkey" in part P.
+On-screen facts he does not say: 8 medals at Paris 2024 (3 silver, 5 bronze); Kosgei 2:14:04 world record 2019; Guliyev ran for Azerbaijan, 2017 world title in London; 2016 Europeans in Amsterdam; Yavi Paris 2024 gold; Campbell 4th all time after 23.08 (Jamaica Observer: only three Americans have thrown farther); worlds missed = Tokyo 2025; Nike signing July 2026.
+The $40 million Adidas offer is Campbell's claim and is labelled that way on screen.
