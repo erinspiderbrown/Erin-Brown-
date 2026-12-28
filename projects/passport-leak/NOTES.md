@@ -39,3 +39,9 @@ The sheets are redrawn from the leaked images the owner sent; other athletes' ro
 ## Voice redo (Dec 28, 2026)
 - Owner took the TikTok down: Sifan and Jakob were said wrong, and the voice did not match his YouTube chat. The Facebook reel still has the old voice.
 - New voice uses the YouTube recipe (see CLAUDE.md). Sample for his OK: `voice_yt/sample_youtube_voice.mp3` (raw take `voice_yt/raw/01_t4.mp3`). ElevenLabs flow Q7kX5QGYL8utMeFzQfdx, node "yt S1".
+
+## Posted: v3 (Dec 28, 2026 UTC, owner approved)
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7724343847236406542 (vidIQ post 2466dc0b-def0-4572-9b44-f6a064924b5e)
+- Facebook reel id 1055940700882424: https://www.facebook.com/reel/1055940700882424/
+- Caption: title + #trackandfield #track #running #mofarah #5minuteplus. Not on YouTube or Instagram.
+- v1 Facebook reel 2240359846871631 deleted the same day (owner approved).
