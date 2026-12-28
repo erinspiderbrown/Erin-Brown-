@@ -3,38 +3,31 @@ Outputs work/voice.wav, work/timeline.json, work/words_final.json, work/audio_fi
 import json, subprocess, re, sys, os, difflib, numpy as np
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 SR = 44100
-SB = {}
-LABS = []
-for l in json.load(open('parts_c.json')):
-    LABS.append(l); LABS += [k for k, v in SB.items() if v[3] == l]
-SEC = [('01','05'),('06','06'),('07','07'),('08','08'),('09','11'),('12','16'),('17','18'),('19','22'),('23','26'),('27','28'),('29','29')]   # chapters
-sec = lambda l: next(i for i,(a,b) in enumerate(SEC) if a<=l<=b)
-HOLD = {}   # gaps exactly 0.55 / 0.95 s (CLAUDE.md)
+import parts_yt
+LABS = list(parts_yt.V); SUB = {k: list(v) for k, v in parts_yt.P.items()}
+SEC = ['A', 'BC', 'D', 'E', 'F', 'GH', 'IJK', 'L', 'MN', 'OQ', 'R', 'S']      # chapters: 0.55 s inside, 0.95 s between (YouTube recipe)
+sec = lambda l: next(i for i, a in enumerate(SEC) if l in a)
 
-def load(src):
-    return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', src, '-vn', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).copy()
+def load(src, af=None):
+    return np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', src, '-vn'] + (['-af', af] if af else []) + ['-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True).stdout, np.float32).copy()
 def lufs(x):
     p = subprocess.run(['ffmpeg', '-v', 'info', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', 'ebur128', '-f', 'null', '-'], input=x.tobytes(), capture_output=True).stderr.decode()
     return float(re.findall(r'I:\s+(-?[\d.]+) LUFS', p)[-1])
-def trim(x):
-    e = np.sqrt(np.convolve(x ** 2, np.ones(441) / 441, mode='same')); on = np.where(e > 0.01)[0]
-    return x[max(0, on[0] - int(.06 * SR)):min(len(x), on[-1] + int(.12 * SR))]
+def trim(x):                             # YouTube assemble_vo.py: onset -0.10 s, last sound +0.30 s at a -50 dB floor, 30 ms in, 120 ms squared out
+    x = np.concatenate([x, np.zeros(int(.4 * SR), np.float32)]); e = np.sqrt(np.convolve(x ** 2, np.ones(441) / 441, mode='same')); on = np.where(e > 0.003)[0]
+    y = x[max(0, on[0] - int(.10 * SR)):min(len(x), on[-1] + int(.30 * SR))].copy(); fi, fo = int(.03 * SR), int(.12 * SR); y[:fi] *= np.linspace(0, 1, fi); y[-fo:] *= np.linspace(1, 0, fo) ** 2
+    return y
 
-out, tl, t = [np.zeros(int(.25 * SR), np.float32)], [], 0.25
+out, tl, t = [np.zeros(int(.1 * SR), np.float32)], [], 0.1
 for i, lab in enumerate(LABS):
-    if lab in SB:
-        src, a, b, _ = SB[lab]; x = load(src)[int(a * SR):int(b * SR)].copy(); fl = int(.04 * SR); x[:fl] *= np.linspace(0, 1, fl); x[-fl:] *= np.linspace(1, 0, fl)
-    else: x = trim(load(f'vo_c/parts/{lab}.mp3'))
-    x = x * 10 ** ((-14.0 - lufs(x)) / 20)
+    x = trim(load(f'voice_yt/parts/{lab}.mp3', 'loudnorm=I=-16:TP=-1.5'))
     tl.append(dict(i=i, lab=lab, t0=round(t, 3), t1=round(t + len(x) / SR, 3))); out.append(x); t += len(x) / SR
-    if i + 1 < len(LABS): gap = (0.55 if sec(LABS[i + 1]) == sec(lab) else 0.95) + HOLD.get(lab, 0)   # CLAUDE.md voice C: 0.55 / 0.95 s gaps
-    else: gap = 7.0                     # room for the end poll
+    gap = (0.55 if sec(LABS[i + 1]) == sec(lab) else 0.95) if i + 1 < len(LABS) else 7.0   # 7 s: end poll
     out.append(np.zeros(int(gap * SR), np.float32)); t += gap
-voice = np.concatenate(out)
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', 'alimiter=limit=0.84:attack=3:release=60:level=disabled', '-c:a', 'pcm_f32le', 'work/voice.wav'], input=voice.tobytes(), check=True)
-json.dump(tl, open('work/timeline.json', 'w'), indent=1)
+voice = np.concatenate(out) * 10 ** (2 / 20)
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-af', 'alimiter=limit=0.89:attack=3:release=60:level=disabled', '-c:a', 'pcm_f32le', 'work/voice.wav'], input=voice.tobytes(), check=True)
+json.dump(tl, open('work/timeline_parts.json', 'w'), indent=1)
 DUR = len(voice) / SR; print(f'voice {DUR:.2f}s')
-for p in tl: print(p['lab'], p['t0'], p['t1'])
 
 if '--no-tx' not in sys.argv:
     from faster_whisper import WhisperModel
@@ -52,7 +45,7 @@ if '--no-tx' not in sys.argv:
     json.dump(raw, open('work/words_raw.json', 'w'))
 raw = json.load(open('work/words_raw.json'))
 if '--tx-only' in sys.argv: sys.exit()
-CAP = json.load(open('captions.json'))
+CAPS = json.load(open('captions.json')); CAP = {k: ' '.join(CAPS[l] for l in v) for k, v in SUB.items()}
 def nz(w):
     w = w.lower().replace("’", "'").strip(".,?!'\"")
     if re.fullmatch(r"[\d.,%]+", w): w = w.replace(',', '').replace('%', '').lstrip('0').replace('.', '')
@@ -81,7 +74,15 @@ for p, seg in zip(tl, raw):
 json.dump(words, open('work/words_final.json', 'w'), indent=0)
 print(len(words), 'words')
 
-T = {p['lab']: p for p in tl}
+# split the voice parts back into the shot labels (01-29) that shots.txt uses
+i = 0; TL = []
+for k, v in SUB.items():
+    for l in v: n = len(CAPS[l].split()); TL.append(dict(lab=l, t0=words[i]['s'], t1=words[i + n - 1]['e'])); i += n
+assert i == len(words)
+for p in tl: q = [x for x in TL if x['lab'] in SUB[p['lab']]]; q[0]['t0'] = p['t0']; q[-1]['t1'] = p['t1'] - .2
+json.dump(TL, open('work/timeline.json', 'w'), indent=1)
+for p in TL: print(p['lab'], round(p['t0'], 2), round(p['t1'], 2))
+T = {p['lab']: p for p in TL}
 cues = [('../bryshon-nellum/music/A.mp3', 0, T['06']['t0']), ('../bryshon-nellum/music/B.mp3', T['06']['t0'], T['12']['t0']), ('../bryshon-nellum/music/M3.mp3', T['12']['t0'], T['19']['t0']), ('../bryshon-nellum/music/M4.mp3', T['19']['t0'], DUR)]
 music = np.zeros(len(voice) + SR, np.float32)
 for k, (f, a, b) in enumerate(cues):

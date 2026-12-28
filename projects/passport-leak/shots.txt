@@ -15,12 +15,12 @@
 15 | 0 34263157 1 | limit 8381258 1 | Salazar Salazar/31229035 .5/6 | Nike img_spikes_nike .5 | paid 4836578 2 | shut 37612709 28
 16 | 0 Lausanne_2 .5 | proof Sport_Lausanne .5 | illegal 31229035 1 | racin' Rupp_2016c .5 | Rupp Celebrates_2012_Olympics_2 .5 | feel Rupp_2016 .82
 17 | 0 Dream_mile_Bislett/Eliminat .5/.05 | title iten_gate .5 | Now z_sheetA_kiprop .5 | just 7034349 13 | said z_sheetB_kiprop .5
-18 | 0 6631154 14 | EPO 8490706 3 | Banned z_sheetA_kiprop .5 | still Dream_mile_Bislett/iten_gate .5 | So z_sheetB_kiprop .5 | got 8381266 2
+18 | 0 6631154 14 | EPO 8490706 3 | Banned z_sheetA_kiprop .5 | still Dream_mile_Bislett/iten_gate .5 | So z_sheetB_kiprop .5 | got#2 8381266 2
 19 | 0 z_sheetA_all .5 | You 8381266 3 | talk 8381714 8.5
-20 | 0 iten_gate .5 | tests riftvalley_subukia .5 | Kenya iten_keiyo .5 | told 6631154 0.5 | came#2 iten_gate2 .5 | one 6631154 5
-21 | 0 32810112 5 | lab 8381266 1 | Kenya kerio_valley .5 | Best iten_trees_champions .6 | blood#2 8381258 1 | flight 11642475 2
+20 | 0 iten_gate .5 | tests riftvalley_subukia .5 | best iten_keiyo .5 | told 6631154 0.5 | came#2 iten_gate2 .5 | one 6631154 5
+21 | 0 32810112 5 | lab 8381266 1 | ain't kerio_valley .5 | champions iten_trees_champions .6 | blood#2 8381258 1 | flight 11642475 2
 22 | 0 8381582 1 | doses 34263157 5 | passport z_sheetA_all .5 | gave 8381714 8 | weeks 8490706 4 | catch 8381714 8
-23 | 0 32810112 11 | show Palais_de_Justice_Paris_26 .5 | dope 31402662 1 | Russians 34812223 1 | court Paris_75001 .5
+23 | 0 32810112 11 | show Palais_de_Justice_Paris_26 .5 | dope 31402662 1 | some 34812223 1 | court Paris_75001 .5
 24 | 0 Lamine_Diack_2015 .5 | whole Lamine_Diack_2011_07_28/Lamine_Diack_2011_07_28_02 .66 | 23 8381266 5 | cases 8381714 4 | still 37612709 30
 25 | 0 Shobukhova .47 | 450000 31402662 3 | make 4836578 1 | work Shobukhova .47 | refund 34812223 3 | refunds 31402662 6
 26 | 0 Palais_de_Justice_TGI .5 | Diack Lamine_Diack_2015 .5 | appealed Paris_75001 .5 | boss Palais_de_Justice_Paris_26 .3 | man 8490706 3
