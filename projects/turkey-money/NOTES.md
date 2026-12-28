@@ -23,3 +23,6 @@ Picked by the owner Dec 28, 2026 after a full check of @finnontrack (June 23 - D
 Voice: spliced takes in `voice_yt/picks.json`; all parts pass the accent gate. Loosest name: the second "Turkey" in part P.
 On-screen facts he does not say: 8 medals at Paris 2024 (3 silver, 5 bronze); Kosgei 2:14:04 world record 2019; Guliyev ran for Azerbaijan, 2017 world title in London; 2016 Europeans in Amsterdam; Yavi Paris 2024 gold; Campbell 4th all time after 23.08 (Jamaica Observer: only three Americans have thrown farther); worlds missed = Tokyo 2025; Nike signing July 2026.
 The $40 million Adidas offer is Campbell's claim and is labelled that way on screen.
+
+## Posted Dec 28, 2026 (no cover, owner said "Post it")
+Facebook reel 3892390207604198. TikTok via vidIQ post 46187c5c-b1ae-4539-9994-267167f6c330.
