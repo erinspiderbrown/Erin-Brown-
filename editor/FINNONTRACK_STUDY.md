@@ -20,4 +20,4 @@ About 20.7K TikTok followers. Read 33 posts, 4 transcripts and 4 visual breakdow
 ## What we don't copy
 - His split screens (about 45% of the "last place" video). Ours are 100% full-screen.
 - His lines, jokes or list. His coloured captions (ours stay plain white).
-- **His look (owner, Dec 28, 2026).** No Bangers or slanted comic font, no yellow spoken word, no giant yellow "#N". `editor/rank.py` now uses upright Inter Display Black, plain white captions and a paper race bib for each number. Race clips too small for full screen play at their own size on a trackside video board (`projects/dumbest-losses/tools/board.py`).
+- **His look (owner, Dec 28, 2026).** No Bangers or slanted comic font, no yellow spoken word, no giant yellow "#N". `editor/rank.py` now uses upright Inter Display Black, plain white captions and a paper race bib for each number. No clips on drawn TV screens or boards (owner, Dec 28).
