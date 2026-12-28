@@ -13,10 +13,10 @@ for k,v in sorted(D.items(),key=lambda x:x[1]['w']<=3840):
     for a in range(3):
         u=v['th'].split('?')[0].replace('/1920px-','/3840px-') if v['w']>3840 else v['th'].split('?')[0] if v['h']*1920/v['w']>=1920 else v['url']; r=requests.get(u,headers=H,timeout=50)
         if r.ok: break
-        print('wait',r.status_code,k[:50],r.headers.get('Retry-After'),flush=True); time.sleep(min(20,int(r.headers.get('Retry-After') or 15)))
+        print('wait',r.status_code,k[:50],r.headers.get('Retry-After'),flush=True); time.sleep(min(620,int(r.headers.get('Retry-After') or 30))+3)
     if not r.ok: print('FAIL',k,r.status_code,flush=True); continue
     if v['w']>3840 and 'jpeg' not in r.headers.get('content-type',''): print('type',k); continue
     im=ImageOps.exif_transpose(Image.open(io.BytesIO(r.content))).convert('RGB'); s=max(3200/max(im.size),1920/im.height)
     if s<1: im=im.resize((round(im.width*s),round(im.height*s)),Image.LANCZOS)
     im.save(f,quality=93); M[os.path.basename(f)]=dict(title=k,lic=v['lic'],by=re.sub('<[^>]+>','',v['by']).strip()); json.dump(M,open(meta,'w'),indent=1,ensure_ascii=False)
-    print(im.size,os.path.basename(f),flush=True); time.sleep(4)
+    print(im.size,os.path.basename(f),flush=True); time.sleep(7)

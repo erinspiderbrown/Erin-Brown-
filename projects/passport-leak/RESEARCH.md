@@ -176,3 +176,56 @@ Owner's sentence: *"their coach was literally giving drugs and got suspended but
 - The AIU has posted no list newer than Jul 1, 2026, so the Kenya count excludes late-2026 cases such as Jepchirchir.
 - Pages that refused access and were not bypassed: LetsRun, Inside the Games, The Oregonian, some WADA and AIU files.
 - The full wording of the July 2017 IAAF statement was not read at source; quotes come through AP.
+
+---
+## Script fact-check (SCRIPT.md draft 1, checked Dec 28, 2026)
+Pages below were opened for this check unless marked [S] (search excerpt only) or [W] (Wikipedia).
+
+### A. Henrik Ingebrigtsen, Norway's under-18 rule, and Gjert
+**Owner's claim:** Norway wasn't allowed to test U20 athletes without parents' permission, and the dad trained all the brothers. **Verdict: partly right.** The consent rule was real, but it was **under 18, not under 20**, and the big testing gap came **after Jakob turned 18**.
+
+1. **The sheets (images re-read).** Sheet B: "Passport suspicious: further data is required; Passport suspicious: further data is required; Likely doping", last test 11/02/2016. Sheet A (April 6, 2016): 37 samples, second most on the list after Farah's 73; priority **++**; marked for pre-competition tests, intensive testing during the competition period, and "Agenda of Competitions needed". No written comment.
+   - NRK, Jul 6, 2017: never tested positive; the papers don't say he is doped. Gjert: "Vi synes det er ekstremt beklagelig at vi mistenkeliggjøres" (extremely regrettable to be put under suspicion). The federation president and Antidoping Norge declined to comment. https://www.nrk.no/sport/hevder-henrik-ingebrigtsen-har-vaert-dopingmistenkt-av-det-internasjonale-friidrettsforbundet-1.13591127
+   - Henrik didn't answer TV 2. https://www.tv2.no/a/9230817/ . No sanction found.
+2. **The rule.**
+   - March 2018: a law firm told Antidoping Norge that parents' consent was needed to test anyone under 18. One advance consent could cover later surprise tests. "Limited" unannounced testing of minors since March 2018, none in the two years to Aug 2022. NRK, Aug 24, 2022: https://www.nrk.no/sport/nrk-avslorer_-idrettsforbundet-har-visst-om-antidopingkrisen-i-tre-ar-1.16079245
+   - Antidoping Norge's Anders Solheim: **over 100** athletes aged 15-18 were tested in 2018. The ministry ruled out testing without parents' consent in 2019, and hardly any under-18s were tested after that; none unannounced in 2020. NRK, Apr 23, 2021: https://www.nrk.no/sport/tror-norsk-idrettsungdom-doper-seg-_-far-ikke-teste-dem-1.15468741
+   - The ministry letter is dated Oct 18, 2019. Consent is still required; a 2026 bill was out for comment until June 30, 2026, no passage found. https://www.regjeringen.no/contentassets/2b8ec4a1f8fb4247b081bf353c179b4f/horingsnotat-lovforslag-om-antidopingarbeidet-og-arbeidet-mot-manipulering-av-idrettskonkurranser.pdf
+   - Since Oct 1, 2022, minors at elite level need a signed parental consent on file to compete. https://s3.eu-west-1.amazonaws.com/anitidoping/Forskrift-om-innhenting-av-samtykke-14.09.2022.pdf
+   - The sources say "doping tests"; none separates blood from urine. It was a limit on the Norwegian agency; nothing found says it stopped the IAAF.
+3. **Jakob by name.** Dagbladet opinion piece (2022): the gap covers "in theory" someone like Jakob, European champion at 17, who "would have needed consent from both parents to be tested in Norway". https://www.dagbladet.no/sport/anklager-norge-for-juks/76961521
+   - He was born Sep 19, 2000 [W], so he turned 18 in Sept 2018, before the 2019 ministry ruling.
+   - **Against the insinuation:** a TV 2 item reportedly says Antidoping Norge had tested him since he was 15, a "rare exception" [S, quoted on a forum; TV 2 page not found]. No count of his junior tests found. No evidence his parents refused.
+4. **Gjert** coached Henrik, Filip and Jakob until Feb 2022, when Henrik announced the brothers would run their own training. https://www.newsinenglish.no/2022/02/03/patriarch-leaving-team-ingebrigtsen/ . Start year not confirmed.
+5. **Evidence against the family:** no doping finding found against any of them. Gjert's June 2025 court case was not about doping; leave it out.
+
+**Safe wording:** "Jakob Ingebrigtsen's big brother Henrik is on the list too. One expert said likely doping, two said suspicious, need more data. He was never banned. Their dad coached all three brothers until 2022. And Norway had a real hole: they needed the parents' OK to test anybody under eighteen. In 2020 they didn't surprise-test a single kid. That's not on the Ingebrigtsens. Jakob was already grown by then, and there's no doping case against any of them. That's on the system."
+**Don't say:** U20; "Norway couldn't test Jakob"; that the parents refused; or put Henrik's flag and the consent rule together as cause and effect.
+
+### B. Line by line
+| Line | Verdict |
+|---|---|
+| 1 | Fix: "they own doctors" to "they own experts". The reviewers are independent experts. |
+| 2 | OK. True of these five only. |
+| 3, 4, 6, 8 | OK. |
+| 5 | Mostly OK: no athlete has three "Likely doping" (recounted: max two). "Nothin' happen" clashes with line 6; say "can't nobody charge you off that". |
+| 7 | Fix two things. "Newer sheet": say "on the other sheet, dated April 2016"; Sheet B has no date. "Mo said": his **spokesperson** said he "has never failed a single one" (blood tests). Four golds and "normal" OK: https://www.irishtimes.com/sport/other-sports/mo-farah-was-suspected-then-cleared-of-doping-by-iaaf-expert-1.3144687 |
+| 9 | Fix: the scale "(+ to +++)" is in the **column heading at the top**, not a key at the bottom. Jager +++++ confirmed. "Ain't never explain it": say "I couldn't find nobody explainin' it". |
+| 10 | OK. One opinion, +++ confirmed. |
+| 11 | OK. CAS award paras 114, 126-128: https://www.usada.org/wp-content/uploads/CAS-Decision-Salazar-Brown.pdf |
+| 12 | Fix "court papers" to "the arbitration ruling". Exact email: "It will be interesting to determine the minimal amount of topical male hormone required to create a positive test." https://www.propublica.org/article/alberto-salazar-worlds-most-famous-track-coach-is-banned-for-4-years-for-doping-violations |
+| 13 | Fix: "twenty times **the** limit", not "over" (one litre vs 50 mL). Four years, Nike funding his arbitration defence (ProPublica, above) and the shutdown OK: https://www.staradvertiser.com/2019/10/11/sports/sports-breaking/nike-closing-oregon-project-in-wake-of-salazar-doping-ban/ |
+| 14 | OK. CAS para 113: "no evidence before the Panel establishes" he used the gel on NOP athletes; no over-limit infusion of an NOP athlete established. Sep 30, 2019 to Feb 29, 2020 is five months. https://nbcsports.com/olympics/news/galen-rupp-olympic-marathon-trials-atlanta |
+| 15 | OK. World titles 2011, 2013, 2015 [W]. They stand: only results from Nov 27, 2017 to Feb 3, 2018 were disqualified [S]. |
+| 16 | OK. Sample Nov 2017, 19 months after April 2016; ban from Feb 3, 2018; "I have been insisting that I did not dope" (2019). https://www.si.com/olympics/2019/04/22/asbel-kiprop-doping-ban-four-years-athletics-integrity-unity-innocence-claim |
+| 17 | **Risky.** "or da testin' ain't" implies the "likely doping" names got away with it. Safer: "So one expert's opinion can't tell you who dirty." |
+| 18 | Fix the title: Kyle Barber, IAAF **out-of-competition testing coordinator**, AP, Mar 26, 2016: "the majority have been advance notice". This is passport **blood** tests only; urine tests had no notice, and he called the manipulation risk "minimal". https://www.texarkanagazette.com/news/2016/mar/26/running-industry-thousands-miles-cover-rules-bent-/ |
+| 19 | OK. Same AP story: 36 hours; "Kenya has no capable lab of its own". |
+| 20 | OK; can say "up to twelve weeks". Ten subjects; the software "did not flag any subjects ... whilst they were receiving rhEPO". https://pubmed.ncbi.nlm.nih.gov/21336951/ (abstract read via NCBI) |
+| 21 | OK; say "for some of the Russians". |
+| 22 | Fix "ran" to "competed at": Kaniskina is a race walker. President Nov 1999 to Aug 2015, and 23 athletes, OK: https://www.themoscowtimes.com/2020/09/16/former-athletics-chief-guilty-of-russian-doping-corruption-a71467 . Stalled by Diack's adviser Cisse and anti-doping chief Dolle: WADA IC Report #2, printed p.10; Kaniskina and Shobukhova in London, p.18. |
+| 23 | OK. EUR 450,000 paid, EUR 300,000 returned March 2014: IC Report #2, section 10.6. |
+| 24 | **Fix.** Both were found guilty in 2020, but both later died and the cases against them were extinguished, so neither verdict became final. Say: "A Paris court found Diack guilty in 2020. He appealed, and died before it was heard. They found his anti-doping boss guilty too." https://www.france24.com/fr/info-en-continu/20211203-d%C3%A9c%C3%A8s-de-lamine-diack-fin-des-poursuites-p%C3%A9nales-%C3%A0-son-encontre ; https://lequotidien.sn/justice-affaire-du-dopage-russe-condamnation-annulee-pour-papa-massata-diack/ . Balakhnichev and Melnikov did not appeal; Papa Massata Diack (one count) and Cisse were sent for retrial, result not found. |
+| 25 | Change "got convicted" to "was found guilty in court". Rest OK. |
+| 26 | OK (opinion). |
+| 27 | **Risky.** Asking viewers which names they don't believe invites accusations against unsanctioned athletes. Safer: "Comment if you'd trust this list, yes or no." |

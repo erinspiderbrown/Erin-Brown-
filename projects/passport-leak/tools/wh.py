@@ -2,7 +2,7 @@
 import json, os, glob, subprocess, numpy as np, sys
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from faster_whisper import WhisperModel
-m = WhisperModel('small.en', device='cpu', compute_type='int8')
+m = WhisperModel('small.en', device='cpu', compute_type='int8', cpu_threads=2)
 out = json.load(open('work/wh.json')) if os.path.exists('work/wh.json') else {}
 for f in (sys.argv[1:] or sorted(glob.glob('vo_c/raw/*.mp3'))):
     b = os.path.basename(f)
