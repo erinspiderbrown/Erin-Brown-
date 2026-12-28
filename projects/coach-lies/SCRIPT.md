@@ -1,4 +1,4 @@
-# Every Lie Your Track Coach Told You, Ranked (script v1, waiting for the owner's OK)
+# Every Lie Your Track Coach Told You, Ranked (script v1, approved Dec 28, 2026)
 
 **1. Hook**
 Your track coach been lying to you since the first day of practice, and I'm finna rank every single lie, from the ones that's kinda funny to the one that can cost you a scholarship. And number one, I promise somebody in these comments still mad about it. And stay to the end, because the athletes ain't innocent neither, and I'm finna tell on myself.
