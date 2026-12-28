@@ -28,3 +28,8 @@ The overhead shots of #10, #7 and #6 are drawn, and are labelled RECREATION. The
 
 ## Delivery
 5:35, 1080x1920, 30 fps, -14 LUFS. Export: `exports/dumbest_losses_tiktok.mp4` (two-pass copy; upload copies come from the master in `out/`). Voice: every part passes the accent gate; every spoken name was closest to a US accent.
+
+## Posted (Dec 28, 2026)
+- Owner: "Post it". No cover was sent, so it went up without one. TikTok (vidIQ post 14a3e4a9-00a1-4ad6-bf7d-e2dae30a9901) and Facebook only.
+- Facebook Page E.Diamondz: https://www.facebook.com/reel/2262789011281599/
+- Owner disliked the clips on drawn TV screens. Next video: full-screen format of pain-ranking / passport-leak, white text.
