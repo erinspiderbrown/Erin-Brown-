@@ -9,7 +9,8 @@ Picked by the owner Dec 28, 2026 after a full check of @finnontrack (June 23 - D
 - Pinnock: silver Budapest 2023 and Paris 2024; "loyalty don't pay bills", "never got an email" (Pulse, Jul 2025).
 - None of the four at Tokyo 2025 worlds. Yavi switched at 15; Guliyev 200m 2017; 2016 Euros team had 7 born in Kenya (Reuters/RNZ).
 - Rule change effective Mar 27 2026, Apr 9 letter is what TURKEY says; Coe's answer Dec 8 (Gleaner Dec 10 2026). Turkey pursuing internal review, CAS possible.
-## To verify before recording
-- Campbell = Jamaica's first Olympic shot put medal. "We'll pay your coach / doctor" is a hypothetical, not a reported term.
+- Campbell = first Jamaican Olympic shot put medal (Observer/Gleaner Aug 2024). Ofili's missing 100m entry: cause disputed, so don't blame anyone.
+## Wording
+- "We'll pay your coach / doctor" is a hypothetical, not a reported term.
 ## Photo status
 - Pinnock: Commons 5260x3501. Stona and Campbell: only ~1000-1300 px news photos so far (soft full-screen). Commons API is rate-limiting; retry slowly.
