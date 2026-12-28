@@ -25,3 +25,6 @@ The overhead shots of #10, #7 and #6 are drawn, and are labelled RECREATION. The
 
 ## Build
 `parts_yt.py` -> takes -> `tools/wh.py`, accent gate, `tools/namegate.py` -> `procvo_yt.py` -> `assemble.py`; `gfx/recre.py`, `gfx/props.py`, `tools/board.py` -> `make_plan.py` -> `tools/frames.py work/pv_` -> `../../editor/rank.py plan.json`
+
+## Delivery
+5:35, 1080x1920, 30 fps, -14 LUFS. Export: `exports/dumbest_losses_tiktok.mp4` (two-pass copy; upload copies come from the master in `out/`). Voice: every part passes the accent gate; every spoken name was closest to a US accent.
