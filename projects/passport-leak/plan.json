@@ -6280,8 +6280,8 @@
   {
    "t": 69.15,
    "dur": 1.3,
-   "value": "73 SAMPLES",
-   "label": "MOST OF ANYBODY ON THE SHEET",
+   "value": "73",
+   "label": "SAMPLES, THE MOST ON THE SHEET",
    "y": 1080
   },
   {
@@ -6301,15 +6301,15 @@
   {
    "t": 177.98,
    "dur": 1.6,
-   "value": "FEB 29, 2020",
-   "label": "OLYMPIC TRIALS MARATHON",
+   "value": "FEB 29",
+   "label": "2020 OLYMPIC TRIALS MARATHON",
    "y": 1080
   },
   {
    "t": 185.63,
    "dur": 1.8,
-   "value": "2011, 2013, 2015",
-   "label": "WORLD 1500 TITLES",
+   "value": "3X CHAMP",
+   "label": "WORLD 1500: 2011, 2013, 2015",
    "y": 1080
   },
   {
