@@ -46,8 +46,8 @@ q=lambda l,a='0': round(at(l,a)-.06,2)
 titles=[dict(t=q(l),dur=d,n=n,name=nm) for l,d,n,nm in [('06',1.8,6,'MO FARAH'),('07',1.7,5,'SIFAN HASSAN'),('08',1.7,4,'EVAN JAGER'),('09',2.2,3,'HENRIK INGEBRIGTSEN'),('12',1.7,2,'GALEN RUPP'),('17',2.0,1,'ASBEL KIPROP')]]
 X=lambda l,a,dur,v,lb,y=1080: dict(t=q(l,a),dur=dur,value=v,label=lb,y=y)
 stats=[X('06','ain\'t',1.3,'73 SAMPLES','MOST OF ANYBODY ON THE SHEET'),X('10','18',1.7,'OCT 2019','NORWAY MAKES PARENTS SIGN OFF'),
- X('15','20',1.9,'1 LITER','THE LIMIT WAS 50 ML'),X('16','trials',1.6,'FEB 29, 2020','OLYMPIC TRIALS MARATHON',1190),X('17','title',1.8,'2011, 2013, 2015','WORLD 1500 TITLES'),
- X('21','lab',2.0,'SEPT 2018','KENYA GETS ITS OWN BLOOD LAB'),X('22','people',1.6,'2011 STUDY','UP TO 12 WEEKS OF SMALL DOSES'),X('26','guilty',1.8,'4 YEARS','2 OF THEM SUSPENDED',1190)]
+ X('15','20',1.9,'1 LITER','THE LIMIT WAS 50 ML'),X('16','trials',1.6,'FEB 29, 2020','OLYMPIC TRIALS MARATHON'),X('17','title',1.8,'2011, 2013, 2015','WORLD 1500 TITLES'),
+ X('21','lab',2.0,'SEPT 2018','KENYA GETS ITS OWN BLOOD LAB'),X('22','people',1.6,'2011 STUDY','UP TO 12 WEEKS OF SMALL DOSES'),X('26','guilty',1.8,'4 YEARS','2 OF THEM SUSPENDED')]
 e=T['29']['t0']
 lists=[dict(t=round(T['29']['t1']+.25,2),dur=round(D-T['29']['t1']-.25,2),title='STILL BELIEVE?',y=640,ty=200,step=230,x=300,times=[T['29']['t1']+.5,T['29']['t1']+1.1],rows=[['A','YES'],['B','NO']])]
 CR={}

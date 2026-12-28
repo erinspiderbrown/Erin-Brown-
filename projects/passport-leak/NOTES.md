@@ -1,0 +1,26 @@
+# Track's Secret Blood List Got Leaked. Only 1 of These 6 Got Caught
+Title: **Track's Secret Blood List Got Leaked. Only 1 of These 6 Got Caught**
+Caption hashtags: include #5minuteplus (5:12). YouTube, if used: private first, then members-only.
+Status: built Dec 28, 2026. Waiting for the owner's cover before posting anywhere.
+Format: countdown (#6 to #1), RANK style, 100% full-screen, cloned voice C.
+
+## Owner's notes while it was being made
+- Highlight Jakob's brother, Norway's parent-permission rule, and the dad coaching the brothers (parts 09-11).
+- "Don't pronounce any of the names with any accents": every part with a drifting name was re-recorded with plain American respellings and checked with `tools/namegate.py`.
+- "I also don't want all that random stock footage of women and random people": no stock clips with strangers. Lab clips show tubes, machines and gloved hands only.
+
+## Where the script differs from what he said
+- Norway: the rule covers **under 18s**, not U20s. The ministry ruled it out in Oct 2019; none of them were tested unannounced in 2020. Jakob turned 18 in Sept 2018, so the video says he was already grown and there is no doping case on the family.
+- Rupp: no charge, and CAS found no evidence Salazar gave banned drugs to his athletes. The video says so.
+- Being on the sheet is not a doping finding; it takes three experts. Only Kiprop was later banned (EPO, sample Nov 2017, 4 years).
+
+## Checked facts
+Sources for every line are in `RESEARCH.md`. On-screen numbers: 73 samples (Farah), Oct 2019 (Norway), 1 liter vs 50 mL (Salazar case), Feb 29, 2020 (Trials marathon), Sept 2018 (Nairobi blood lab), 2011 study up to 12 weeks (Ashenden), 4 years with 2 suspended (Diack).
+The sheets are redrawn from the leaked images the owner sent; other athletes' rows are blurred. The Parker email quote is word for word from the 2019 ruling.
+
+## Picture notes
+- Photos aren't always from the race he mentions: Farah is London 2012, Hassan is Stanford 2019 / Budapest 2023 / Paris 2024, Henrik is Bislett 2026, Shobukhova is London 2012.
+- `Heat1500mMenOGRio2016_01` is Manangoi, not Kiprop: not used.
+
+## Rebuild
+`procvo_c.py` -> `assemble.py` -> `make_plan.py` (reads `shots.txt`) -> `python3 ../../editor/rank.py plan.json`; preview with `python3 tools/frames.py work/pv_`; `tools/credits_md.py` writes CREDITS.md.

@@ -4947,7 +4947,7 @@
   },
   {
    "t": 5.79,
-   "src": "broll/px_9573571.mp4",
+   "src": "broll/px_6631154.mp4",
    "ss": 9.0
   },
   {
@@ -5005,9 +5005,9 @@
   },
   {
    "t": 16.64,
-   "src": "broll/wc_Jakob_Ingebrigtsen_at_Bislett_Games_2024_4.jpg",
+   "src": "broll/wc_Bislett_Games_2026_Henrik_Ingebrigtsen_3.jpg",
    "focus": [
-    0.258,
+    0.379,
     0.35
    ]
   },
@@ -5168,8 +5168,8 @@
   },
   {
    "t": 48.0,
-   "src": "broll/px_9573571.mp4",
-   "ss": 18.0
+   "src": "broll/px_32810112.mp4",
+   "ss": 11.0
   },
   {
    "t": 49.44,
@@ -5561,9 +5561,9 @@
   },
   {
    "t": 137.71,
-   "src": "broll/wc_Chelimo_Kipchirchir_Rupp_2016e.jpg",
+   "src": "broll/wc_Chelimo_Kipchirchir_Rupp_2016.jpg",
    "focus": [
-    0.692,
+    1,
     0.35
    ]
   },
@@ -5574,9 +5574,9 @@
   },
   {
    "t": 140.66,
-   "src": "broll/wc_Chelimo_Kipchirchir_Rupp_2016c.jpg",
+   "src": "../flojo-super-spikes/broll/img_spikes_nike.jpg",
    "focus": [
-    0.42,
+    0.5,
     0.35
    ]
   },
@@ -5597,8 +5597,8 @@
   },
   {
    "t": 146.56,
-   "src": "broll/px_9573571.mp4",
-   "ss": 5.0
+   "src": "broll/px_6631154.mp4",
+   "ss": 17.0
   },
   {
    "t": 149.04,
@@ -5607,9 +5607,9 @@
   },
   {
    "t": 150.84,
-   "src": "broll/wc_Chelimo_Kipchirchir_Rupp_2016c.jpg",
+   "src": "broll/wc_Galen_Rupp_Celebrates_2012_Olympics.jpg",
    "focus": [
-    0.42,
+    0.436,
     0.35
    ]
   },
@@ -5654,7 +5654,7 @@
   },
   {
    "t": 164.0,
-   "src": "broll/px_9573571.mp4",
+   "src": "broll/px_8381258.mp4",
    "ss": 1.0
   },
   {
@@ -5735,9 +5735,9 @@
   },
   {
    "t": 185.63,
-   "src": "broll/wc_Rio_2016_Eliminat_rias_1500m_Masculino_29065931035.jpg",
+   "src": "../kenya-distance/broll/wc_iten_gate.jpg",
    "focus": [
-    0,
+    0.5,
     0.35
    ]
   },
@@ -5755,8 +5755,8 @@
   },
   {
    "t": 191.03,
-   "src": "broll/px_9573571.mp4",
-   "ss": 20.0
+   "src": "broll/px_7034349.mp4",
+   "ss": 13.0
   },
   {
    "t": 192.25,
@@ -5878,8 +5878,8 @@
   },
   {
    "t": 218.42,
-   "src": "broll/px_9573571.mp4",
-   "ss": 11.0
+   "src": "broll/px_6631154.mp4",
+   "ss": 5.0
   },
   {
    "t": 219.85,
@@ -5941,8 +5941,8 @@
   },
   {
    "t": 232.85,
-   "src": "broll/px_9573571.mp4",
-   "ss": 9.0
+   "src": "broll/px_8381714.mp4",
+   "ss": 8.0
   },
   {
    "t": 233.99,
@@ -6013,11 +6013,8 @@
   },
   {
    "t": 253.59,
-   "src": "broll/wc_Liliya_Shobukhova_2012.jpg",
-   "focus": [
-    0.452,
-    0.35
-   ]
+   "src": "broll/px_37612709.mp4",
+   "ss": 30.0
   },
   {
    "t": 256.06,
@@ -6189,9 +6186,9 @@
   },
   {
    "t": 299.19,
-   "src": "broll/wc_Jakob_Ingebrigtsen_at_Bislett_Games_2024_3.jpg",
+   "src": "broll/wc_2024_United_States_Olympic_trials_track_and_field_5381858.jpg",
    "focus": [
-    0.292,
+    0.5,
     0.35
    ]
   },
@@ -6306,7 +6303,7 @@
    "dur": 1.6,
    "value": "FEB 29, 2020",
    "label": "OLYMPIC TRIALS MARATHON",
-   "y": 1190
+   "y": 1080
   },
   {
    "t": 185.63,
@@ -6334,7 +6331,7 @@
    "dur": 1.8,
    "value": "4 YEARS",
    "label": "2 OF THEM SUSPENDED",
-   "y": 1190
+   "y": 1080
   }
  ],
  "circles": [],
@@ -6403,7 +6400,7 @@
   {
    "t0": 16.64,
    "t1": 19.0,
-   "text": "PREMEDITATED, CC BY-SA 4.0"
+   "text": "SSU, CC BY-SA 4.0"
   },
   {
    "t0": 19.0,
@@ -6633,12 +6630,12 @@
   {
    "t0": 140.66,
    "t1": 143.36,
-   "text": "U.S. ARMY, CC BY 2.0"
+   "text": "SANTERI VIINAM\u00c4KI, CC BY-SA 4.0"
   },
   {
    "t0": 150.84,
    "t1": 151.8,
-   "text": "U.S. ARMY, CC BY 2.0"
+   "text": "CITIZEN59, CC BY-SA 3.0"
   },
   {
    "t0": 151.8,
@@ -6688,7 +6685,7 @@
   {
    "t0": 185.63,
    "t1": 188.37,
-   "text": "RICARDO AUGUSTO, CC BY-SA 2.0"
+   "text": "SHADYCHIRI, CC BY-SA 4.0"
   },
   {
    "t0": 188.37,
@@ -6776,11 +6773,6 @@
    "text": "GOVERNMENT.RU, CC BY 4.0"
   },
   {
-   "t0": 253.59,
-   "t1": 256.06,
-   "text": "AURELIEN GUICHARD, CC BY-SA 2.0"
-  },
-  {
    "t0": 256.06,
    "t1": 258.57,
    "text": "AURELIEN GUICHARD, CC BY-SA 2.0"
@@ -6858,7 +6850,7 @@
   {
    "t0": 299.19,
    "t1": 300.19,
-   "text": "PREMEDITATED, CC BY-SA 4.0"
+   "text": "JENARAGON94, CC BY 2.0"
   },
   {
    "t0": 300.19,
