@@ -3,7 +3,7 @@
 **Title:** Fast Kids Don't Make Fast Adults… Only 1 in 5 Teen Stars Make It
 
 Source: owner's talking head (Dropbox folder, Dec 28, 2026; `Video Dec 23 2026, 12 21 15 PM.mov`, 3840×2160, 77.3 s).
-Export: `exports/fastkids_tiktok_hq.mp4` (75.4 s, 1080×1920, CRF 16, −14.1 LUFS, SSIM 0.992 vs master, 0 decode errors, 47% full-screen). Social copy `fastkids_tiktok_social.mp4`; IG/FB copy (8 Mbps, <100 MB) `fastkids_tiktok_ig.mp4`. Not in git (LFS budget full).
+Export: `exports/fastkids_tiktok_hq.mp4` (75.4 s, 1080×1920, CRF 16, −14.1 LUFS, SSIM 0.992 vs master, 0 decode errors, 47% full-screen). Social copy `fastkids_tiktok_social.mp4`; IG/FB copy (8 Mbps, <100 MB) `fastkids_tiktok_ig.mp4`. Not in git (LFS budget full). Dropbox: `/TikTok Exports/fastkids_tiktok_hq.mp4` (content_hash 575d0955… verified). Posts drafted in vidIQ (post fcfbb0dc-ed98-4eb2-b110-6d4fd2e94ffd), waiting for the owner's OK.
 Cover: `exports/thumbnails/fastkids_thumb_916.jpg` / `fastkids_thumb.jpg` (`cover/make_cover.py`): Bolt at Beijing 2008 (age 21) cut out over the Stopwatch-app screen (9.58, age 22) on the blurred Stade de France.
 
 Style: PHONE. Build: `python3 voice.py work/raw.mov work/voice.wav` → crop 2430×2160 → 1080×960 (`work/face_full.mov`) → `tighten.py` (75.37 s) → `gfx.py` → `make_plan.py` → `python3 ../../editor/phone.py plan.json`.
