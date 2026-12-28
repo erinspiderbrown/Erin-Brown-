@@ -25,3 +25,6 @@ projects/mj-super-spikes/cover/mj_cut.png
 projects/mj-super-spikes/cover/mj.png
 projects/mj-super-spikes/cover/bg.jpg
 projects/mj-super-spikes/cover/*.html
+
+# unused voice takes
+projects/*/vo_c/raw/
