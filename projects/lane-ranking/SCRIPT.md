@@ -1,4 +1,4 @@
-# Every Lane On The Track, Ranked: script (not recorded yet)
+# Every Lane On The Track, Ranked: script (as recorded)
 
 **01** If your coach put you in lane 1, he already gave up on you. And I can prove it.
 
@@ -30,11 +30,11 @@
 
 **15** But go look at the last Olympics. Men's 400 final, lane 4, Michael Norman, one of the most talented dudes to ever do it, and he finished last. Next year, world championships, men's 400 final, lane 4. Last again.
 
-**16** Lane 4 is like bein' the number 1 recruit. Everybody know your name, and then you gotta actually go run. And yeah, Bolt ran 9.58 out of lane 4. Bolt woulda ran 9.58 in the parkin' lot.
+**16** Lane 4 is like bein' the number 1 recruit. Everybody know who you is, but you still gotta go out there and run. And yeah, Bolt ran 9.58 out of lane 4, but Bolt woulda ran 9.58 in the parkin' lot.
 
 **17** 4 is lane 5, and this the safe pick. Bolt ran the 200 world record out of lane 5. Sydney ran 47.78 out of lane 5. You got somebody to chase, and you got somebody chasin' you.
 
-**18** So if you lose in lane 5, that's on you. Don't blame the curve, don't blame the wind, don't blame your shoes. You just got beat.
+**18** So if you lose in lane 5, that's on you. You can't blame the curve or the wind or your shoes, you just got beat.
 
 **19** 3 is lane 7, and now we gettin' to the good part. The 2012 Olympics, 200 final, they put Yohan Blake in lane 4, the pretty lane, and they put Bolt in 7. And Bolt won it with his finger on his lips, tellin' everybody to be quiet.
 
@@ -44,7 +44,7 @@
 
 **22** And the people runnin' track know it too. In 2023 they changed it. It used to be the fastest people get 3, 4, 5, or 6. Now in the 200, the top three get 5, 6, and 7. They took lane 4 off the list and ain't tell your coach.
 
-**23** 2 is lane 8. Go 'head and cuss me out. I know what you been sayin' all season. Coach, I was in lane 8, I couldn't see nobody. Lane 8 been your whole personality.
+**23** 2 is lane 8, and go 'head and cuss me out, 'cause I know what you been tellin' your coach all season. I was in lane 8, I couldn't see nobody. Lane 8 been your whole personality.
 
 **24** The 400 world record came out of lane 8. 43.03, at the Olympics. And the last Olympics, Quincy Hall, lane 8. He was in fourth comin' home, and he ran every last one of 'em down and took the gold.
 

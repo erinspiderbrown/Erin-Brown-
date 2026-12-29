@@ -1,7 +1,7 @@
 # Every Lane On The Track, Ranked
 **Title:** I Ranked Every Lane On The Track… Lane 4 Is NOT The Best 👀
 
-Status: script, facts, 27 AP photos and lane graphics done. Blocked on voice: ElevenLabs had 102 characters left on Dec 29, 2026 (refills Jan 25, 2027); two takes of every part need about 18,000.
+Status: recorded and built Dec 29, 2026, 6:25. Export: `exports/lane_ranking.mp4`.
 
 Order, worst to best: 1, 2, 3, 9, 4, 5, 7, 8, 6. The order is his opinion; every number below is checked.
 
@@ -21,7 +21,9 @@ Order, worst to best: 1, 2, 3, 9, 4, 5, 7, 8, 6. The order is his opinion; every
 - Draw change: World Athletics, Budapest 2023: top group in the 200 is 5, 6, 7 (was 3, 4, 5, 6).
 - Lanes for finals come from the Wikipedia result tables; Hall in 8, Tebogo in 7 and Lyles in 5 are also visible in the AP photos.
 
+## Voice
+- YouTube-chat recipe. Every part used passes the accent gate; every spoken name passes `tools/namegate.py`. Picks are in `voice_yt/picks.json`.
+- Lines 16, 18, 19 and 23 were reworded slightly (same facts) because every take of the first wording failed the voice match.
+
 ## Still to do
-- Voice (YouTube-chat recipe), accent gate, Whisper, name check: Sha'Carri, Yohan, Norman, Kori, Quincy.
-- Photos still wanted: Blake, Norman, Carter, van Niekerk racing. Wikimedia Commons was rate-limiting on Dec 29.
-- shots.txt, make_plan.py titles/stats (still the track-beef ones), render, cover, post to TikTok and Facebook.
+- Cover and posting, when the owner says so.

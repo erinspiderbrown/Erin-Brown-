@@ -1,31 +1,31 @@
 # label | anchor-word key value(video start s / photo centre x)
 01 | 0 gx_lane1 .5 | gave num2 0.7 | prove ap_noah_shrug .45
-02 | 0 v_track_drone 2 | 9 gx_lane0 .5 | looked write 1 | fastest ap_par200_side .75 | every#2 num3 2 | fight gx_lane4 .5 | top ap_noah_yell .52
+02 | 0 v_track_drone 2 | 9 gx_lane0 .5 | looked write 1 | fastest ap_par200_side .75 | every#2 num3 2 | fight gx_lane4 .5 | top ap_noah_yell .6
 03 | 0 gx_lane1 .5 | mailbox track2 14 | leanin ap_tok21_200 .55 | everybody ap_hall_overhead .5 | won ap_syd_line .6
-04 | 0 num2 8 | lane gx_lane1 .5 | world ap_bolt_rio .45 | distance track2 30 | second clock 0.3
-05 | 0 gx_lane1 .5 | Usain ap_bolt_talk .63 | world v_track_drone 7 | hurt ankle 0.5 | dead num2 5 | cousin lanes 2 | lost num1 11 | Bolt#2 ap_bolt_pose .3
+04 | 0 num2 8 | lane gx_lane1 .5 | world ap_bolt_rio .3 | distance track2 30 | second clock 0.3
+05 | 0 gx_lane1 .5 | Usain ap_bolt_talk .63 | world v_track_drone 7 | hurt ankle 0.5 | dead num2 5 | cousin lanes 2 | lost num1 10 | Bolt#2 ap_bolt_pose .3
 06 | 0 gx_lane2 .5 | manners num3 20 | tight track2 18 | front ap_hall_overhead .4
-07 | 0 bus 1 | program gs_sheet .5 | So locker 3 | warmed laces 1
+07 | 0 bus 1 | program gs_sheet .5 | save gx_lane1 .5 | 8 gx_lane8 .5 | So locker 3 | warmed laces 1
 08 | 0 v_nightstad 2 | 437 gx_lane2 .5 | championships v_track_drone 12 | 437#2 timer 1 | done ap_noah_clap .47 | Just num2 0.7
-09 | 0 gx_lane3 .5 | middle v_track_drone 4 | mad num3 40 | called texting 5 | neither ap_noah_shrug .45
-10 | 0 ap_mj_arms .5 | lane gx_lane3 .5 | gold ap_mj_arms .5 | world timer 6 | Noah ap_tok21_200 .3 | third ap_dg_smile .55 | third#2 gx_lane3 .5 | Thats ap_noah_cover .4
-11 | 0 gx_lane9 .5 | hate ap_noah_yell .52 | nachos v_nachos 1 | nobody track2 40 | camera v_track_seats 2 | scared ap_noah_tok25 .45
+09 | 0 gx_lane3 .5 | middle v_track_drone 4 | mad num3 40 | called texting 5 | neither ap_noah_clap .47
+10 | 0 ap_mj_arms .5 | lane gx_lane3 .5 | gold ap_mj_arms .5 | world timer 6 | Noah ap_tok21_200 .3 | third#2 gx_lane3 .5 | Thats ap_noah_cover .4
+11 | 0 gx_lane9 .5 | hate ap_noah_yell .6 | nachos v_nachos 1 | nobody track2 40 | camera v_track_seats 2 | scared ap_noah_tok25 .45
 12 | 0 ap_shacarri_gold .55 | 9 ap_shacarri_flag .5 | 1065 ap_shacarri_medal .5 | 100 v_track_drone 14 | Kori gx_lane9 .5 | way track2 24 | everybody num3 60
-13 | 0 write 6 | fastest gx_lane9 .5 | nobody num1 0.4 | said write2 3 | excited#2 ap_noah_shrug .45
-14 | 0 gx_lane4 .5 | Everybody num2 0.7 | mama texting 9 | 4#4 gs_sheet .5 | walkin ap_noah_carpet .3
-15 | 0 stade_paris2024 .5 | Mens ap_hall_line .5 | Michael ap_norman .45 | talented gx_lane4 .5 | last#2 clock 1 | Next v_nightstad 10 | 4#2 gx_lane4 .5 | Last#3 ap_noah_shrug .45
-16 | 0 notif 2 | Everybody ap_noah_carpet .68 | actually ap_noah_tok25 .45 | Bolt ap_bolt_rio .45 | 4#2 gx_lane4 .5 | Bolt#2 ap_bolt_pose2 .4 | parkin v_parking 1
+13 | 0 write 6 | fastest gx_lane9 .5 | nobody num1 0.4 | said write2 3 | excited#2 ap_dg_point .5
+14 | 0 gx_lane4 .5 | Everybody num2 0.7 | mama texting 9 | 4#4 gs_sheet .5 | walkin ap_noah_yell .6
+15 | 0 stade_paris2024 .5 | Mens ap_hall_line .5 | Michael ap_norman .45 | talented gx_lane4 .5 | finished ap_norman .45 | Next v_nightstad 10 | 4#2 gx_lane4 .5 | Last#3 lanes 7
+16 | 0 notif 2 | Everybody ap_noah_carpet .68 | gotta ap_noah_tok25 .45 | Bolt ap_bolt_rio .3 | 4#2 gx_lane4 .5 | Bolt#2 ap_bolt_pose2 .4 | parkin v_parking 1
 17 | 0 gx_lane5 .5 | Bolt img_bolt_2011 .6 | lane#2 gx_lane5 .5 | Sydney ap_syd_run .65 | lane#3 ap_syd_blocks .65 | somebody ap_syd_line .5 | chasin ap_syd_rain .5
-18 | 0 ap_noah_five .5 | curve track2 30 | wind sky 1 | shoes laces 1 | beat ap_noah_knees .5
-19 | 0 gx_lane7 .5 | good ap_bolt_rio .45 | 2012 ap_bolt_london .3 | Yohan gx_lane4 .5 | Bolt gx_lane7 .5 | won ap_bolt_london .3 | everybody img_bolt_brussels .5
+18 | 0 gx_lane5 .5 | curve track2 30 | wind sky 1 | shoes laces 1 | beat ap_noah_cover .4
+19 | 0 gx_lane7 .5 | good ap_bolt_rio .3 | 2012 ap_bolt_london .3 | Yohan gx_lane4 .5 | Bolt gx_lane7 .5 | won ap_bolt_london .3 | everybody img_bolt_brussels .5
 20 | 0 ap_par200_lanes .3 | won ap_par200_side .75 | Noah ap_noah_five .5 | third ap_noah_bronze .5 | COVID ap_noah_wheel .5 | alone ap_noah_maskwave .55
-21 | 0 gx_lane0 .5 | curve track2 14 | drivin v_ramp 1 | see v_ramp 8 | wide v_hwy 1 | fries v_fries 1
+21 | 0 gx_lane0 .5 | curve track2 14 | drivin v_ramp 1 | wide v_hwy 1 | fries v_fries 1
 22 | 0 v_track_seats 8 | changed gs_draw .5 | Now ap_noah_tok .5 | took gx_lane4 .5 | coach whistle 0.1
-23 | 0 gx_lane8 .5 | cuss notif 3 | season texting 9 | Coach whistle 0.1 | nobody num1 0.4 | Lane#2 gx_lane8 .5
+23 | 0 gx_lane8 .5 | cuss notif 3 | coach whistle 0.1 | season texting 9 | nobody num1 0.4 | Lane#3 gx_lane8 .5
 24 | 0 img_vanniekerk .5 | 4303 timer 1 | Olympics v_nightstad 16 | Quincy ap_hall_flag .5 | lane#2 ap_hall_overhead .32 | fourth ap_hall_line .5 | gold ap_hall_flag .5
 25 | 0 ap_hall_overhead .32 | cryin ap_hall_floor .6 | study write 9 | 8 gx_lane8 .5 | 2 gx_lane2 .5 | tenth#2 clock 0.3 | gift v_gift 3 | receipt v_gift 14
 26 | 0 gx_lane6 .5 | open track2 40 | somebody ap_noah_tok25 .45 | everybody ap_noah_kenny_trials .7
-27 | 0 ap_noah_arms .5 | last v_track_drone 3 | Noah ap_noah_rip .5 | three ap_noah_tokflag .45 | 1931 ap_noah_rip2 .55 | American ap_noah_rip3 .5 | lane#2 gx_lane6 .5
-28 | 0 ap_overheadv .5 | Noah ap_noah_clap .47 | fair ap_noah_shrug .45 | Noah#3 ap_noah_salute .5 | 1 gx_lane1 .5 | find num2 5
+27 | 0 ap_noah_arms .5 | last v_track_drone 3 | 6 gx_lane6 .5 | Noah ap_noah_rip .5 | three ap_noah_tokflag .45 | 1931 ap_noah_rip2 .55 | American ap_noah_rip3 .5 | lane#2 gx_lane6 .5
+28 | 0 ap_overheadv .5 | Noah ap_noah_clap .47 | fair ap_noah_shrug .45 | Noah#3 ap_noah_arms .5 | 1 gx_lane1 .5 | find num2 5
 29 | 0 v_track_drone 3 | Screenshot notif 2 | coach whistle 0.1
-30 | 0 gx_lane8 .5 | nothin ap_noah_cover .4 | run ap_noah_tok25 .45 | lose ap_noah_five .5 | comments texting 1 | excuse ap_noah_shrug .45
+30 | 0 gx_lane8 .5 | nothin ap_noah_cover .4 | run ap_noah_tok25 .45 | lose num2 5 | comments texting 1 | excuse num3 40

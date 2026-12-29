@@ -52,7 +52,7 @@ for a,b in zip(sh,sh[1:]+[dict(t=D)]):       # no clip may run out before its sh
 q=lambda l,a='0': round(at(l,a)-.06,2)
 titles=[dict(t=q(l),dur=1.5,n=n,y=1030,name=nm,sub='LANES, RANKED') for l,n,nm in [('03',9,'LANE 1'),('06',8,'LANE 2'),('09',7,'LANE 3'),('11',6,'LANE 9'),('14',5,'LANE 4'),('17',4,'LANE 5'),('19',3,'LANE 7'),('23',2,'LANE 8'),('26',1,'LANE 6')]]
 X=lambda l,a,dur,v,lb,y=1175,size=112: dict(t=q(l,a),dur=dur,value=v,label=lb,y=y,size=size)     # checked facts he does not say
-stats=[X('08','silver',1.6,'43.72','JEREEM RICHARDS, TOKYO 2025'),X('10','third',1.6,'19.74','LYLES, TOKYO 2021'),X('12','title#2',1.8,'53.07','KORI CARTER, LONDON 2017',300),X('15','finished',1.6,'45.62','NORMAN, PARIS 2024'),X('15','Last#3',1.6,'44.77','LEE EPPIE, TOKYO 2025'),X('19','won',1.7,'19.32','BOLT, LONDON 2012'),X('20','won',1.7,'19.46','TEBOGO, PARIS 2024'),X('24','gold',1.6,'43.40','HALL, PARIS 2024')]
+stats=[X('08','silver',1.6,'43.72','JEREEM RICHARDS, TOKYO 2025'),X('10','third',1.6,'19.74','LYLES, TOKYO 2021'),X('12','title#2',1.8,'53.07','KORI CARTER, LONDON 2017',300),X('15','finished',1.6,'45.62','NORMAN, PARIS 2024'),X('15','Last#3',1.6,'44.77','LEE EPPIE, TOKYO 2025'),X('19','Bolt',1.5,'19.32','BOLT, LONDON 2012'),X('20','won',1.7,'19.46','TEBOGO, PARIS 2024'),X('24','gold',1.6,'43.40','HALL, PARIS 2024')]
 # the list lands row by row on each spoken lane, best to worst
 LN=['6','8','7','5','4','9','3','2','1']; ts=[q('29',n) for n in LN]
 lists=[dict(t=round(ts[0]-.35,2),dur=round(q('30')-ts[0]+.3,2),title='BEST TO WORST',y=330,times=ts,rows=[[f'{i+1}.',f'LANE {n}'] for i,n in enumerate(LN)])]
@@ -68,6 +68,7 @@ LC={'img_spikes_nike.jpg':('Santeri Viinamäki','CC BY-SA 4.0'),'wc_iten_gate.jp
 LC.update({'wc_athletics_paris2024_relay.jpg':('Indigo Nolan','CC BY 2.0'),'wc_kerley_relay_budapest2023.jpg':('Filip Bossuyt','CC BY 2.0'),'wc_simbine_relay_paris2024.jpg':('Daieuxetdailleurs','CC BY 4.0'),'img_bednarek_zurich2026_vertical.jpg':('Quejaytee','CC BY-SA 4.0'),'wc_usa4x400_gold_paris2024.jpg':('Citizen59','CC0')})
 LC['wc_paris_olympics_20240802.jpg']=('Aschutz57','CC BY-SA 2.0')
 LC.update({'img_thompsonherah_brussels2017_vertical.jpg':('Arian Zwegers','CC BY 2.0'),'img_fraserpryce_brussels2013_vertical.jpg':('Arian Zwegers','CC BY 2.0'),'img_shericka_jackson_lausanne_vertical.jpg':('Quejaytee','CC BY-SA 4.0'),'img_jeffersonwooden_zurich2026_vertical.jpg':('Quejaytee','CC BY-SA 4.0'),'img_jeffersonwooden_zurich2026_vertical2.jpg':('Quejaytee','CC BY-SA 4.0'),'img_richardson_trials2021.jpg':('jenaragon94','CC BY 2.0')})
+LC.update({'img_bolt_brussels2013_vertical.jpg':('Arian Zwegers','CC BY 2.0'),'img_bolt_2011.jpg':('Stephane Kempinaire','CC BY 3.0'),'img_vanniekerk_brussels2015_vertical.jpg':('Arian Zwegers','CC BY 2.0')})
 for k,v in LC.items(): CR.setdefault(k,v)
 SRC=[('gx_','ILLUSTRATION'),('gs_sheet','SOURCE: MUNRO, PLOS ONE 2022'),('gs_draw','SOURCE: WORLD ATHLETICS')]
 credits=[]; miss=set()
