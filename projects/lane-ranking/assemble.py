@@ -1,4 +1,4 @@
-"""Track beef: voice timeline (voice-C clone parts, voice_yt/parts), caption words, music-bed mix.
+"""Lane ranking: voice timeline (voice-C clone parts, voice_yt/parts), caption words, music-bed mix.
 Outputs work/voice.wav, work/timeline.json, work/words_final.json, work/audio_final.wav.   usage: python3 assemble.py [--no-tx]"""
 import json, subprocess, re, sys, os, difflib, numpy as np
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
@@ -6,7 +6,7 @@ SR = 44100
 import parts_yt
 LABS = list(parts_yt.V); SUB = {k: list(v) for k, v in parts_yt.P.items()}
 SEC = 'ABCDEFGHIJKLMNOPQRS'      # 0.55 s inside a section, 0.95 s when the subject changes (YouTube recipe)
-JOIN = {'IJ', 'JK', 'KL'}
+JOIN = set()
 sec = lambda l: l[0]
 
 def load(src, af=None):
@@ -84,7 +84,7 @@ for p in tl: q = [x for x in TL if x['lab'] in SUB[p['lab']]]; q[0]['t0'] = p['t
 json.dump(TL, open('work/timeline.json', 'w'), indent=1)
 for p in TL: print(p['lab'], round(p['t0'], 2), round(p['t1'], 2))
 T = {p['lab']: p for p in TL}
-cues = [('music/M1.mp3', 0, T['11']['t0']), ('music/M2.mp3', T['11']['t0'], T['17']['t0']), ('music/M1.mp3', T['17']['t0'], T['22']['t0']), ('music/M2.mp3', T['22']['t0'], DUR)]
+cues = [('music/M1.mp3', 0, T['14']['t0']), ('music/M2.mp3', T['14']['t0'], T['23']['t0']), ('music/M1.mp3', T['23']['t0'], DUR)]
 music = np.zeros(len(voice) + SR, np.float32)
 for k, (f, a, b) in enumerate(cues):
     a0, b1 = max(0, a - 0.6), min(DUR, b + 0.6); x = load(f); n = int((b1 - a0) * SR)

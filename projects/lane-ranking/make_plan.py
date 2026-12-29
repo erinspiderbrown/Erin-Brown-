@@ -1,4 +1,4 @@
-"""Shot list for "Every Track Beef, Ranked By Who Really Won" (RANK format, own look, full-screen only). Each shot: anchor key value. Anchor = a caption word in that part (word#2 = 2nd time it is said), or 0.
+"""Shot list for "Every Lane On The Track, Ranked" (RANK format, own look, full-screen only). Each shot: anchor key value. Anchor = a caption word in that part (word#2 = 2nd time it is said), or 0.
 Value: photo -> subject centre x (0-1), video -> start time."""
 import json,glob,os,re,subprocess
 from PIL import Image
@@ -11,7 +11,7 @@ assert i==len(WD),(i,len(WD))
 IDX={}; BAD=[]
 for f in glob.glob('../*/broll/*.jpg')+glob.glob('../*/broll/px_*.mp4')+glob.glob('../turkey-money/broll/v_*.mp4')+glob.glob('../flojo-super-spikes/broll/vid_*vertical.mp4'): IDX.setdefault(os.path.basename(f).rsplit('.',1)[0],f)
 for f in glob.glob('broll/*'): IDX[os.path.basename(f).rsplit('.',1)[0]]=f
-AL={'timer': 9944854, 'watch': 36124120, 'cones': 38997490, 'whistle': 6767306, 'woods': 29142354, 'xray': 7423724, 'hat': 27529435, 'foot1': 6479608, 'foot2': 34561859, 'race': 37253080, 'clock': 11267667, 'stairs': 16554272, 'laces': 35829195, 'lap': 5528007, 'lap2': 40123799, 'grass': 36527608, 'grass2': 39917136, 'ankle': 7986040, 'water': 36044316, 'sky': 39536271, 'sky2': 12222644, 'toilet': 7593981, 'laundry': 8453549, 'locker': 9145017, 'write': 8061108, 'write2': 7953576, 'sprint': 37264421, 'run': 32240945, 'trail': 36578163, 'trail2': 31673749, 'env': 7317430, 'hall': 15365449, 'notif': 7822022, 'texting': 9898435, 'ring': 8060394, 'lanes': 37612700, 'track2': 37612709, 'track3': 37612727, 'bus': 41368156, 'feet': 6892549, 'tubes': 8381266}
+AL={'num1': 31229029, 'num2': 31229035, 'num3': 31229042, 'timer': 9944854, 'watch': 36124120, 'cones': 38997490, 'whistle': 6767306, 'woods': 29142354, 'xray': 7423724, 'hat': 27529435, 'foot1': 6479608, 'foot2': 34561859, 'race': 37253080, 'clock': 11267667, 'stairs': 16554272, 'laces': 35829195, 'lap': 5528007, 'lap2': 40123799, 'grass': 36527608, 'grass2': 39917136, 'ankle': 7986040, 'water': 36044316, 'sky': 39536271, 'sky2': 12222644, 'toilet': 7593981, 'laundry': 8453549, 'locker': 9145017, 'write': 8061108, 'write2': 7953576, 'sprint': 37264421, 'run': 32240945, 'trail': 36578163, 'trail2': 31673749, 'env': 7317430, 'hall': 15365449, 'notif': 7822022, 'texting': 9898435, 'ring': 8060394, 'lanes': 37612700, 'track2': 37612709, 'track3': 37612727, 'bus': 41368156, 'feet': 6892549, 'tubes': 8381266}
 def find(k):
     if k in AL: k=str(AL[k])
     for n,c in enumerate(k.split('/')):      # a/b = use a when it is there, else b
@@ -36,7 +36,7 @@ for ln in S.strip().splitlines():
         if not f.endswith('.mp4'):
             im=Image.open(f); r=max(1080/im.width,1920/im.height); w=im.width*r; d['focus']=[round(min(1,max(0,(float(v)*w-540)/max(1,w-1080))),3) if w>1081 else .5,.35]
         else: d['ss']=float(v)
-        if 'gx_' in f: d['z']=[1.0,1.0]
+        if 'gx_' in f or 'gs_' in f: d['z']=[1.0,1.0]
         sh.append(d); used.append(os.path.basename(f))
 assert not BAD,'\n'.join(map(str,BAD))
 D=round(float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0','work/audio_final.wav'],capture_output=True,text=True).stdout),2)
@@ -50,10 +50,13 @@ for a,b in zip(sh,sh[1:]+[dict(t=D)]):       # no clip may run out before its sh
         f=a['src']; DU[f]=DU.get(f) or float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',f],capture_output=True,text=True).stdout)
         if a['ss']+b['t']-a['t']>DU[f]+.02: print('RUNS OUT',a['t'],round(b['t']-a['t'],2),f,a['ss'],DU[f])
 q=lambda l,a='0': round(at(l,a)-.06,2)
-titles=[dict(t=q(l),dur=1.5,n=n,y=1030,name=nm,sub='TRACK BEEFS, RANKED') for l,n,nm in [('03',7,'NOAH vs TYREEK'),('05',6,'NOAH vs THE NBA'),('08',5,'FRED vs EVERYBODY'),('11',4,"SHA'CARRI vs MELISSA"),('14',3,"SHA'CARRI vs JAMAICA"),('17',2,'JAKOB vs JOSH'),('22',1,'NOAH vs KENNY')]]
+titles=[dict(t=q(l),dur=1.5,n=n,y=1030,name=nm,sub='LANES, RANKED') for l,n,nm in [('03',9,'LANE 1'),('06',8,'LANE 2'),('09',7,'LANE 3'),('11',6,'LANE 9'),('14',5,'LANE 4'),('17',4,'LANE 5'),('19',3,'LANE 7'),('23',2,'LANE 8'),('26',1,'LANE 6')]]
 X=lambda l,a,dur,v,lb,y=1175,size=112: dict(t=q(l,a),dur=dur,value=v,label=lb,y=y,size=size)     # checked facts he does not say
-stats=[X('07','five',2.2,'9.784 / 9.789','PARIS 2024, 100 M'),X('12','hundredth',1.6,'10.78 / 10.79','PRE CLASSIC 2026'),X('19','gold',1.8,'3:27.65','PARIS 2024, 1500 M'),X('22','run',1.6,'19.63 / 19.67','US NATIONALS 2025'),X('23','beat',1.8,'19.52 / 19.58','TOKYO 2025, 200 M')]
-e=q('29','this')+.5; lists=[dict(t=round(e,2),dur=round(D-e,2),title='Who won the beef?',y=470,card=True,times=[e+.2,e+.8],rows=[['A','Noah'],['B','Kenny']])]
+stats=[X('08','silver',1.6,'43.72','JEREEM RICHARDS, TOKYO 2025'),X('10','third',1.6,'19.74','LYLES, TOKYO 2021'),X('12','title#2',1.8,'53.07','KORI CARTER, LONDON 2017',300),X('15','finished',1.6,'45.62','NORMAN, PARIS 2024'),X('15','Last#3',1.6,'44.77','LEE EPPIE, TOKYO 2025'),X('19','won',1.7,'19.32','BOLT, LONDON 2012'),X('20','won',1.7,'19.46','TEBOGO, PARIS 2024'),X('24','gold',1.6,'43.40','HALL, PARIS 2024')]
+# the list lands row by row on each spoken lane, best to worst
+LN=['6','8','7','5','4','9','3','2','1']; ts=[q('29',n) for n in LN]
+lists=[dict(t=round(ts[0]-.35,2),dur=round(q('30')-ts[0]+.3,2),title='BEST TO WORST',y=330,times=ts,rows=[[f'{i+1}.',f'LANE {n}'] for i,n in enumerate(LN)])]
+e=T['30']['t1']+.7; lists.append(dict(t=round(e,2),dur=round(D-e,2),title='What lane was you in?',y=470,card=True,times=[e+.3,e+.9],rows=[['A','Lane 1 or 2'],['B','Lane 8 or 9']]))
 for x in stats:
     k=max(i for i,d in enumerate(sh) if d['t']<=x['t']+.1); n=sh[k+1]['t'] if k+1<len(sh) else D
     if 'cap_y' in sh[k]: x['y']=300; x['dur']=round(min(x['dur'],n-x['t']),2) if n-x['t']>.7 else x['dur']
@@ -66,7 +69,7 @@ LC.update({'wc_athletics_paris2024_relay.jpg':('Indigo Nolan','CC BY 2.0'),'wc_k
 LC['wc_paris_olympics_20240802.jpg']=('Aschutz57','CC BY-SA 2.0')
 LC.update({'img_thompsonherah_brussels2017_vertical.jpg':('Arian Zwegers','CC BY 2.0'),'img_fraserpryce_brussels2013_vertical.jpg':('Arian Zwegers','CC BY 2.0'),'img_shericka_jackson_lausanne_vertical.jpg':('Quejaytee','CC BY-SA 4.0'),'img_jeffersonwooden_zurich2026_vertical.jpg':('Quejaytee','CC BY-SA 4.0'),'img_jeffersonwooden_zurich2026_vertical2.jpg':('Quejaytee','CC BY-SA 4.0'),'img_richardson_trials2021.jpg':('jenaragon94','CC BY 2.0')})
 for k,v in LC.items(): CR.setdefault(k,v)
-SRC=[('gx_','ILLUSTRATION')]
+SRC=[('gx_','ILLUSTRATION'),('gs_sheet','SOURCE: MUNRO, PLOS ONE 2022'),('gs_draw','SOURCE: WORLD ATHLETICS')]
 credits=[]; miss=set()
 for i,d in enumerate(sh):
     b=os.path.basename(d['src']); t1=sh[i+1]['t'] if i+1<len(sh) else D
@@ -78,4 +81,4 @@ for i,d in enumerate(sh):
 print('no credit:',sorted(miss)); G=[round(b['t']-a['t'],2) for a,b in zip(sh,sh[1:]+[dict(t=D)])]
 print(D,len(sh),'shots, mean',round(D/len(sh),2),'max',max(G),[(round(sh[i]['t'],1),g) for i,g in enumerate(G) if g>3],'| distinct',len(set(used)))
 from collections import Counter; print(Counter(used).most_common(14))
-json.dump(dict(audio='work/audio_final.wav',words=WD,duration=D,output='out/track_beef_master.mp4',sfx_level=.08,accent=[176,46,34],crf=16,jobs=3,shots=sh,titles=titles,stats=stats,circles=[],bars=[],lists=lists,credits=credits),open('plan.json','w'),indent=1)
+json.dump(dict(audio='work/audio_final.wav',words=WD,duration=D,output='out/lane_ranking_master.mp4',sfx_level=.08,accent=[176,46,34],crf=16,jobs=3,shots=sh,titles=titles,stats=stats,circles=[],bars=[],lists=lists,credits=credits),open('plan.json','w'),indent=1)

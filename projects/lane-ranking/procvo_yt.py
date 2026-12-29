@@ -1,4 +1,4 @@
-"""Coach lies VO, YouTube chat recipe (owner, Dec 28, 2026): Erin Brown Real, eleven_v4, stab .35, sim .95, laid-back tag, long parts.
+"""Lane ranking VO, YouTube chat recipe (owner, Dec 28, 2026): Erin Brown Real, eleven_v4, stab .35, sim .95, laid-back tag, long parts.
 Picked takes PASS accent_gate.py raw. Repeats cut in silence (safe_point), then match_rhythm.py (raw speed, pauses ~0.70 s). -> voice_yt/parts"""
 import sys,subprocess,json,os,numpy as np
 os.chdir(os.path.dirname(os.path.abspath(__file__))); YT='/home/user/erinspiderbrown/youtube-/tools'; sys.path.insert(0,YT); from safe_cuts import safe_point

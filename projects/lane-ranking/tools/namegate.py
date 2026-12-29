@@ -4,7 +4,7 @@ import sys, json, re, os, numpy as np, torch
 sys.path.insert(0, '/home/user/erinspiderbrown/youtube-/tools'); torch.set_num_threads(2)
 import accent_gate as G
 W = json.load(open('work/wh.json'))
-NAME = re.compile(r"^(ya[ck]|jaco|jako|josh|ker|car|sha|care|carr|fred|curl|lyle|noah|kenn|tyr|dray|mel|aaron|gord|kd)", re.I)
+NAME = re.compile(r"^(bolt|usain|noah|lyle|mich|john|norm|kori|cori|cor[ie]y|cart|sha|care|carr|sydn|yohan|johan|blake|quin|hall)", re.I)
 lab = list(G.acc.hparams.label_encoder.ind2lab.values()); us = lab.index('us')
 def p(s):
     with torch.no_grad(): o = G.acc.classify_batch(torch.tensor(s.copy()).unsqueeze(0))
