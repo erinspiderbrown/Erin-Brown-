@@ -25,5 +25,7 @@ Order, worst to best: 1, 2, 3, 9, 4, 5, 7, 8, 6. The order is his opinion; every
 - YouTube-chat recipe. Every part used passes the accent gate; every spoken name passes `tools/namegate.py`. Picks are in `voice_yt/picks.json`.
 - Lines 16, 18, 19 and 23 were reworded slightly (same facts) because every take of the first wording failed the voice match.
 
-## Still to do
-- Cover and posting, when the owner says so.
+## Posted (Dec 29, 2026)
+- Cover: Sydney McLaughlin-Levrone, lane 5 (AP photo), `exports/thumbnails/lane_ranking_thumb.jpg`.
+- Facebook: https://www.facebook.com/reel/1752240439568589/
+- TikTok: posted through vidIQ, post e6d77859-0f8a-42f1-a682-0ab1c6ffc8de. Not posted to YouTube or Instagram.
