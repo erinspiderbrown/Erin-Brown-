@@ -17,5 +17,7 @@
 - Photos: about 85 AP news photos, people and races confirmed from AP's own captions (`broll/credits.json`), at native size. Two that were under 1920 px tall were left out.
 - On-screen numbers he does not say: 9.784/9.789, 10.78/10.79, 3:27.65, 19.63/19.67, 19.52/19.58.
 
+- Render checked: 6:58, -14 LUFS, -2.3 dBTP, no black frames, 257 shots (about 1.6 s each).
+
 ## Cover
 - `exports/thumbnails/track_beef_thumb.jpg` (`cover/make_cover.py`): one person, no words. AP / Ashley Landis photo of Noah Lyles being shoved, Aug 3, 2025. Not enlarged; blurred background carried up 235 px.
