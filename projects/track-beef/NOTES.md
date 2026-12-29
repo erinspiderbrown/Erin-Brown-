@@ -21,3 +21,6 @@
 
 ## Cover
 - `exports/thumbnails/track_beef_thumb.jpg` (`cover/make_cover.py`): one person, no words. AP / Ashley Landis photo of Noah Lyles being shoved, Aug 3, 2025. Not enlarged; blurred background carried up 235 px.
+
+## Posting
+- Posted Dec 29, 2026 (owner: "And post on Facebook and TikTok when you're done"): Facebook reel 1467947368834217; TikTok via vidIQ post 35951219-5517-40ae-aef3-ea8de860c81f. No AI label. Not on YouTube or Instagram. Also in Dropbox `/TikTok Exports/` (content_hash checked).
