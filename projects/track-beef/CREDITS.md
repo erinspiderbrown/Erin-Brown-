@@ -1,0 +1,139 @@
+# Track beef: credits
+
+## Photos (each also credited on screen)
+- ap_shove.jpg: AP / Ashley Landis. Kenny Bednarek pushes Noah Lyles after the men's 200-meter finals during the U.S. Championships athletics meet in Eugene, Ore.,Sunday, Aug. 3, 2025. (AP Photo/Ashley Landis)
+- ap_natfinish.jpg: AP / Abbie Parr. Noah Lyles wins the men's 200-meter final at the U.S. Championships athletics meet in Eugene, Ore., Sunday, Aug. 3, 2025. (AP Photo/Abbie Parr)
+- ap_stare.jpg: AP / Abbie Parr. Noah Lyles wins the men's 200-meter final at the U.S. Championships athletics meet in Eugene, Ore., Sunday, Aug. 3, 2025. (AP Photo/Abbie Parr)
+- ap_talk.jpg: AP / Abbie Parr. Noah Lyles and Kenny Bednarek talk after the men's 200-meter final at the U.S. Championships athletics meet in Eugene, Ore., Sunday, Aug. 3, 2025. (AP Photo/Abbie Parr)
+- ap_kerr_jakob.jpg: AP / Petr David Josek. Josh Kerr, of Great Britain crosses the line ahead of Jakob Ingebrigtsen, of Norway to win the gold medal in the Men's 1500-meters final during the World Athletics Championships in Budapest, Hungary, Wednesday, Aug. 23, 2023. (AP Photo/Petr David Josek)
+- ap_overheadv.jpg: AP / David J. Phillip. Noah Lyles, of the United States, in lane seven, wins the men's 100-meter final at the 2024 Summer Olympics, Sunday, Aug. 4, 2024, in Saint-Denis, France. (AP Photo/David J. Phillip)
+- ap_dray_scuffle.jpg: AP / Jed Jacobsohn. FILE - Golden State Warriors guard Klay Thompson, front, and Draymond Green, left, gets into an altercation with Minnesota Timberwolves center Rudy Gobert, back, during the first half of an in-season NBA tournament basketball game in San Francisco, Nov. 14, 2023. Green has been suspended indefinitely by the NBA on Wednesday, Dec. 13. (AP Photo/Jed Jacobsohn, File)
+- ap_fred_press.jpg: AP Photo. 
+- ap_noah_yell.jpg: AP / Rebecca Blackwell. Noah Lyles of the United States shouts as he arrives in the stadium for the men's 100-meter final at the 2024 Summer Olympics, Sunday, Aug. 4, 2024, in Saint-Denis, France. (AP Photo/Rebecca Blackwell)
+- ap_parisfinish.jpg: AP / David J. Phillip. Noah Lyles, of the United States, second left, celebrates as he wins the men's 100-meter final ahead of Kishane Thompson, of Jamaica, at the 2024 Summer Olympics, Sunday, Aug. 4, 2024, in Saint-Denis, France. (AP Photo/David J. Phillip)
+- ap_noah_wave.jpg: AP / Louise Delmotte. FILE - United States' Noah Lyles gold medalist celebrates after the men's 200 meters final at the World Athletics Championships in Tokyo, Sept. 19, 2025. (AP Photo/Louise Delmotte, File)
+- ap_kenny_ult.jpg: AP / Armin Durgut. Kenneth Bednarek, of the United States, reacts after winning the men's 100 meters final during the World Athletics Ultimate Championship in Budapest, Hungary, Saturday, Sept. 12, 2026. (AP Photo/Armin Durgut) CORRECTION: Corrects ID to Kenneth Bednarek instead of Melissa Jefferson-Wooden and competition to Men's 100 meters instead of Women's 100 meters
+- ap_noah_clap.jpg: AP Photo. 
+- ap_tyreek_drill.jpg: AP / Marta Lavandier. Miami Dolphins wide receiver Tyreek Hill (10) runs drills during an NFL football practice, Wednesday, May 28, 2025, in Miami Gardens, Fla. (AP Photo/Marta Lavandier)
+- ap_noah_bud.jpg: AP Photo. 
+- ap_tyreek_run.jpg: AP / Kirk Irwin. Miami Dolphins wide receiver Tyreek Hill (10) runs past Cleveland Browns safety Juan Thornhill (1) during an NFL football game, Sunday, Dec. 29, 2024, in Cleveland. (AP Photo/Kirk Irwin)
+- ap_tyreek_talk.jpg: AP / Marta Lavandier. Miami Dolphins wide receiver Tyreek Hill gestures during an interview following an NFL football practice, Wednesday, May 28, 2025, in Miami Gardens, Fla. (AP Photo/Marta Lavandier)
+- ap_noah_bib.jpg: AP / Matthias Schrader. Noah Lyles, of the United States, celebrates after winning the men's 100-meters final at the 2024 Summer Olympics, Sunday, Aug. 4, 2024, in Saint-Denis, France. (AP Photo/Matthias Schrader)
+- ap_noah_flagstick.jpg: AP / Charlie Neibergall. Noah Lyles celebrates after winning the men's 200-meter final during the U.S. Track and Field Olympic Team Trials Saturday, June 29, 2024, in Eugene, Ore. (AP Photo/Charlie Neibergall)
+- ap_noah_shrug.jpg: AP / Denes Erdos. Noah Lyles, of the United States, celebrates after winning the Men's 100 meters during the World Athletics Championships in Budapest, Hungary, Sunday, Aug. 20, 2023. (AP Photo/Denes Erdos)
+- ap_noah_salute.jpg: AP / Aurelien Morissard. Noah Lyles, of the United States, gestures after finishing second in the men's 100 meters at the Meeting de Paris Diamond League athletics meet in Paris, Sunday, June 28, 2026. (AP Photo/Aurelien Morissard)
+- ap_noah_relay.jpg: AP Photo. 
+- ap_gordon_dunk.jpg: AP Photo. 
+- ap_kd_armsup.jpg: AP / Ashley Landis. Houston Rockets forward Kevin Durant (7) reacts after winning against the Miami Heat in an NBA basketball game in Houston, Saturday, March 21, 2026. (AP Photo/Ashley Landis)
+- ap_finals_trophy.jpg: AP / Wilfredo Lee. Miami Heat forward Kevin Love (42) defends Denver Nuggets guard Jamal Murray (27) during the second half of Game 4 of the basketball NBA Finals, Friday, June 9, 2023, in Miami. (AP Photo/Wilfredo Lee)
+- ap_noah_arms.jpg: AP Photo. 
+- ap_kd_shake.jpg: AP / Ashley Landis. Houston Rockets forward Kevin Durant (7) greets a fan during the second half of an NBA basketball game Miami Heat in Houston, Saturday, March 21, 2026. (AP Photo/Ashley Landis)
+- ap_kd_run.jpg: AP / Ashley Landis. Houston Rockets forward Kevin Durant (7) celebrates after a 3-pointer during the second half of an NBA basketball game against the Miami Heat in Houston, Saturday, March 21, 2026. (AP Photo/Ashley Landis)
+- ap_dray_beal.jpg: AP / Rick Scuteri. Phoenix Suns guard Bradley Beal (3) drives on Golden State Warriors forward Draymond Green (23) during the second half of an NBA basketball game, Tuesday, Dec. 12, 2023, in Phoenix. (AP Photo/Rick Scuteri)
+- ap_gordon_ball.jpg: AP / David Zalubowski. Denver Nuggets forward Aaron Gordon fields a pass in the second half of an NBA basketball game against the Sacramento Kings in Denver, Sunday, Dec. 6, 2026. (AP Photo/David Zalubowski)
+- ap_gordon_tangle.jpg: AP / David Zalubowski. Sacramento Kings forward Domantas Sabonis, left, gets tangled up while pursuing a loose ball with Denver Nuggets forward Aaron Gordon in the second half of an NBA basketball game in Denver, Sunday, Dec. 6, 2026. (AP Photo/David Zalubowski)
+- ap_paris100.jpg: AP / Petr David Josek. Noah Lyles, of the United States, left, wins the men's 100-meter final ahead of Kishane Thompson, of Jamaica, second from right, at the 2024 Summer Olympics, Sunday, Aug. 4, 2024, in Saint-Denis, France. (AP Photo/Petr David Josek)
+- ap_overhead.jpg: AP Photo. 
+- ap_noah_leap.jpg: AP / Petr David Josek. Noah Lyles, of the United States, celebrates as he wins the men's 100-meter final at the 2024 Summer Olympics, Sunday, Aug. 4, 2024, in Saint-Denis, France. (AP Photo/Petr David Josek)
+- ap_noah_flag.jpg: AP / Matthias Schrader. Noah Lyles, of the United States, celebrates after winning the men's 100-meters final at the 2024 Summer Olympics, Sunday, Aug. 4, 2024, in Saint-Denis, France. (AP Photo/Matthias Schrader)
+- ap_gordon_drive.jpg: AP / Wilfredo Lee. Denver Nuggets forward Aaron Gordon (50) drives to the basket as Miami Heat forward Jimmy Butler (22) defends during the first half of Game 4 of the basketball NBA Finals, Friday, June 9, 2023, in Miami. (AP Photo/Wilfredo Lee)
+- ap_fred_seville.jpg: AP Photo. Oblique Seville, of Jamaica, left, who wins his Men's-100 meter semi-final runs past Fred Kerley, of the United States, who placed third as they slow down after the race during the World Athletics Championships in Budapest, Hungary, Sunday, Aug. 20, 2023. (AP Photo/)
+- ap_fred_paris.jpg: AP Photo. 
+- ap_fred_flag.jpg: AP Photo. 
+- wc_kerley_usaindoor2018.jpg: JENARAGON94, CC BY 2.0
+- ap_fred_squat.jpg: AP / Ashley Landis. Fred Kerley, of the United States, reacts after he placed third in his who wins his Men's-100 meter semi-final during the World Athletics Championships in Budapest, Hungary, Sunday, Aug. 20, 2023. (AP Photo/Ashley Landis)
+- ap_fred_enh.jpg: AP Photo. 
+- ap_fred_enhwin.jpg: AP / Jae C. Hong. Fred Kerley, of the United States, wins the men's 100-meter final at the Enhanced Games in Las Vegas, Sunday, May 24, 2026. (AP Photo/Jae C. Hong)
+- ap_shacarri_pre24.jpg: AP Photo. 
+- ap_melissa_carpet.jpg: AP / Matthias Schrader. Sprinter Melissa Jefferson-Wooden, of the United States, poses on the red carpet for the formal opening of the World Athletics Ultimate Championship in Budapest, Hungary, Thursday, Sept. 10, 2026. (AP Photo/Matthias Schrader)
+- img_jeffersonwooden_zurich2026_vertical2.jpg: QUEJAYTEE, CC BY-SA 4.0
+- ap_shacarri_tok.jpg: AP Photo. 
+- ap_shacarri_wave.jpg: AP / Petr David Josek. Sha'Carri Richardson, of the United States gestures as she wins a women's 100-meters heat during the World Athletics Championships in Budapest, Hungary, Sunday, Aug. 20, 2023. (AP Photo/Petr David Josek)
+- ap_shacarri_relay.jpg: AP / Martin Meissner. Sha'Carri Richardson, of the United States celebrates anchoring her team to gold ahead of Shericka Jackson, of Jamaica in the Women's 4x100-meters relay final during the World Athletics Championships in Budapest, Hungary, Saturday, Aug. 26, 2023. (AP Photo/Martin Meissner)
+- img_jeffersonwooden_zurich2026_vertical.jpg: QUEJAYTEE, CC BY-SA 4.0
+- ap_melissa_tok.jpg: AP / Bernat Armangue. United States' Melissa Jefferson-Wooden, right, wins the women's 200 meters final at the World Athletics Championships in Tokyo, Friday, Sept. 19, 2025. (AP Photo/Bernat Armangue)
+- ap_shacarri_paris.jpg: AP Photo. 
+- ap_shacarri_reporters.jpg: AP / Thomas Boyd. Sha'Carri Richardson talks with reporters after winning the women's 100 meters at the Prefontaine Classic track and field meet Saturday, May 25, 2024, in Eugene, Ore. (AP Photo/Thomas Boyd)
+- ap_melissa_one.jpg: AP / Armin Durgut. Melissa Jefferson-Wooden, of the United States, celebrates after winning the women's 100 meters final and posting a world-leading time during the World Athletics Ultimate Championship in Budapest, Hungary, Saturday, Sept. 12, 2026. (AP Photo/Armin Durgut)
+- ap_melissa_trophy.jpg: AP / Matthias Schrader. Melissa Jefferson-Wooden, of the United States, poses with her trophy after winning the women's 200 meters final at the World Athletics Ultimate Championship in Budapest, Hungary, Sunday, Sept. 13, 2026. (AP Photo/Matthias Schrader)
+- ap_shacarri_stool.jpg: AP / Thomas Boyd. Sha'carri Richardson attends a news conference Friday, Aug. 20, 2021, a day before competing in the 100 meters at the Pre Classic track and field meet in Eugene, Ore. (AP Photo/Thomas Boyd)
+- ap_pre21_b.jpg: AP / Thomas Boyd. Jamaica's Elaine Thompson-Herah, left, wins the 100 meters, as American track and field sprinter Sha'carri Richardson, center, also competes, Saturday, Aug. 21, 2021, at the Prefontaine Classic track and field meet in Eugene, Ore. Richardson finished in last place. (AP Photo/Thomas Boyd)
+- ap_shacarri_peace.jpg: AP Photo. 
+- ap_shacarri_press.jpg: AP / Thomas Boyd. Sha'carri Richardson attends a news conference Friday, Aug. 20, 2021, a day before competing in the 100 meters at the Pre Classic track and field meet in Eugene, Ore. (AP Photo/Thomas Boyd)
+- ap_pre21_a.jpg: AP Photo. 
+- img_thompsonherah_brussels2017_vertical.jpg: ARIAN ZWEGERS, CC BY 2.0
+- img_shericka_jackson_lausanne_vertical.jpg: QUEJAYTEE, CC BY-SA 4.0
+- img_fraserpryce_brussels2013_vertical.jpg: ARIAN ZWEGERS, CC BY 2.0
+- ap_shacarri_leave.jpg: AP / Thomas Boyd. American sprinter Sha'carri Richardson leaves the meet after running the 100 meters, Saturday, Aug. 21, 2021, at the Prefontaine Classic track and field meet in Eugene, Ore. (AP Photo/Thomas Boyd)
+- img_richardson_trials2021.jpg: JENARAGON94, CC BY 2.0
+- ap_shacarri_eyes.jpg: AP / Petr David Josek. Sha'Carri Richardson, of the United States gestures as she wins a women's 100-meters heat during the World Athletics Championships in Budapest, Hungary, Sunday, Aug. 20, 2023. (AP Photo/Petr David Josek)
+- ap_shacarri_bud.jpg: AP Photo. 
+- ap_shacarri_kick.jpg: AP / Ashley Landis. Sha'Carri Richardson, of the United States, celebrates winning the women's 100 meters during the World Athletics Championships in Budapest, Hungary, Monday, Aug. 21, 2023. (AP Photo/Ashley Landis)
+- ap_shacarri_medal.jpg: AP / Ashley Landis. Sha'Carri Richardson, of the United States, shouts out as she celebrates with her gold medal for winning the women's 100 meters during the World Athletics Championships in Budapest, Hungary, Monday, Aug. 21, 2023. (AP Photo/Ashley Landis)
+- ap_shacarri_gold.jpg: AP / Matthias Schrader. Sha'Carri Richardson, of the United States, poses after winning the gold medal in the Women's 100-meter final during the World Athletics Championships in Budapest, Hungary, Monday, Aug. 21, 2023. (AP Photo/Matthias Schrader)
+- ap_shacarri_flag.jpg: AP / Ashley Landis. Sha'Carri Richardson, of the United States, celebrates winning the women's 100 meters during the World Athletics Championships in Budapest, Hungary, Monday, Aug. 21, 2023. (AP Photo/Ashley Landis)
+- wc_paris1500_02.jpg: DAIEUXETDAILLEURS, CC BY 4.0
+- ap_jakob_eighth.jpg: AP / Abbie Parr. Britain's Jake Wightman, second right, competes in a men's 1,500 meters heat as Norways Jakob Ingebrigtsen, rear right, finishes in 8th at the World Athletics Championships in Tokyo, Sunday, Sept. 14, 2025. (AP Photo/Abbie Parr)
+- ap_kerr_yell.jpg: AP / Martin Meissner. Josh Kerr, of Great Britain celebrates after winning the gold medal in the Men's 1500-meters final during the World Athletics Championships in Budapest, Hungary, Wednesday, Aug. 23, 2023. (AP Photo/Martin Meissner)
+- ap_kerr_cross.jpg: AP / Martin Meissner. Josh Kerr, of Great Britain crosses the line to win the gold medal in the Men's 1500-meters final during the World Athletics Championships in Budapest, Hungary, Wednesday, Aug. 23, 2023. (AP Photo/Martin Meissner)
+- ap_kerr_ear.jpg: AP / Martin Meissner. Josh Kerr, of Great Britain celebrates after winning the gold medal in the Men's 1500-meters final during the World Athletics Championships in Budapest, Hungary, Wednesday, Aug. 23, 2023. (AP Photo/Martin Meissner)
+- ap_jakob_5k.jpg: AP / Denes Erdos. Jakob Ingebrigtsen, of Norway crosses the line to win the men's 5,000 meters final during the World Athletics Ultimate Championship in Budapest, Hungary, Friday, Sept. 11, 2026. (AP Photo/Denes Erdos)
+- ap_kerr_hands.jpg: AP / Ashley Landis. FILE - Josh Kerr, of Great Britain, reacts after winning the men's 1500-meters final during the World Athletics Championships in Budapest, Hungary, Wednesday, Aug. 23, 2023. (AP Photo/Ashley Landis, file)
+- ap_kerr_suit.jpg: AP / Denes Erdos. Josh Kerr of Britain poses on the red carpet during the formal opening of the World Athletics Ultimate Championship in Budapest, Hungary, Thursday, Sept. 10, 2026. (AP Photo/Denes Erdos)
+- ap_jakob_trophy.jpg: AP / Armin Durgut. Jakob Ingebrigtsen, of Norway, celebrates winning the men's 5,000 meters final during the World Athletics Ultimate Championship in Budapest, Hungary, Friday, Sept. 11, 2026. (AP Photo/Armin Durgut)
+- ap_jakob_point.jpg: AP / Petr David Josek. Jakob Ingebrigtsen, of Norway, celebrates after winning the men's 5000-meter final at the 2024 Summer Olympics, Saturday, Aug. 10, 2024, in Saint-Denis, France. (AP Photo/Petr David Josek)
+- ap_jakob_look.jpg: AP Photo. 
+- wc_Jakob_Ingebrigtsen_at_Bislett_Games_2024_3.jpg: PREMEDITATED, CC BY-SA 4.0
+- ap_jakob_head.jpg: AP / Petr David Josek. Norway's Jakob Ingebrigtsen reacts after finishing a men's 1,500 meters heat at the World Athletics Championships in Tokyo, Sunday, Sept. 14, 2025. (AP Photo/Petr David Josek)
+- wc_stade_paris2024.jpg: RMPB, CC BY-SA 4.0
+- ap_hocker_kerr.jpg: AP / Petr David Josek. Cole Hocker, right, of the United States, runs with Josh Kerr, of Britain, and Yared Nuguse, left, of the United States, to the line to win the men's 1500-meters final at the 2024 Summer Olympics, Tuesday, Aug. 6, 2024, in Saint-Denis, France.(AP Photo/Petr David Josek)
+- wc_paris1500_05.jpg: DAIEUXETDAILLEURS, CC BY 4.0
+- ap_hocker_wide.jpg: AP / Petr David Josek. Cole Hocker, of the United States, celebrates after winning the men's 1500-meters final at the 2024 Summer Olympics, Tuesday, Aug. 6, 2024, in Saint-Denis, France. (AP Photo/Petr David Josek)
+- ap_hocker_arms.jpg: AP Photo. 
+- ap_hocker_shake.jpg: AP / Martin Meissner. Gold medal winner Cole Hocker, of the United States, right, shakes hands with fourth placed Jakob Ingebrigtsen, of Norway, following the men's 1500 meters final at the 2024 Summer Olympics, Tuesday, Aug. 6, 2024, in Saint-Denis, France. (AP Photo/Martin Meissner)
+- ap_kerr_ult.jpg: AP / Denes Erdos. Josh Kerr, of Britain, wins the men's 1,500 meters final during the World Athletics Ultimate Championship in Budapest, Hungary, Sunday, Sept. 13, 2026. (AP Photo/Denes Erdos)
+- wc_Jakob_Ingebrigtsen_at_Bislett_Games_2024_4.jpg: PREMEDITATED, CC BY-SA 4.0
+- wc_WKBO3597_1500m_M_final_53173580668.jpg: FILIP BOSSUYT, CC BY 2.0
+- wc_WKBO3604_1500m_M_final_53173094081.jpg: FILIP BOSSUYT, CC BY 2.0
+- ap_tokfinish.jpg: AP / Matthias Schrader. United States' Noah Lyles crosses the finish line ahead of United States' Kenneth Bednarek to win the men's 200 meters final at the World Athletics Championships in Tokyo, Friday, Sept. 19, 2025. (AP Photo/Matthias Schrader)
+- ap_noah_tok.jpg: AP Photo. 
+- ap_noah_tokflag.jpg: AP / Petr David Josek. United States' Noah Lyles celebrates after winning the gold in the men's 200 meters final at the World Athletics Championships in Tokyo, Friday, Sept. 19, 2025. (AP Photo/Petr David Josek)
+- ap_noah_kenny_trials.jpg: AP / George Walker IV. Noah Lyles celebrates after winning the men's 200-meter final with Kenny Bednarek and Erriyon Knighton during the U.S. Track and Field Olympic Team Trials Saturday, June 29, 2024, in Eugene, Ore. (AP Photo/George Walker IV)
+- img_bednarek_zurich2026_vertical.jpg: QUEJAYTEE, CC BY-SA 4.0
+- ap_paris200.jpg: AP Photo. 
+- ap_tebogo_kenny.jpg: AP / David J. Phillip. Letsile Tebogo, of Botswana, right, wins the men's 200-meters final at the 2024 Summer Olympics, Thursday, Aug. 8, 2024, in Saint-Denis, France. (AP Photo/David J. Phillip)
+- ap_noah_knees.jpg: AP / Petr David Josek. Noah Lyles, of the United States, rests on the track following the men's 200-meters final at the 2024 Summer Olympics, Thursday, Aug. 8, 2024, in Saint-Denis, France.(AP Photo/Petr David Josek)
+- ap_noah_chair.jpg: AP / Petr David Josek. Noah Lyles, of the United States, is taken from the track following the men's 200-meters final at the 2024 Summer Olympics, Thursday, Aug. 8, 2024, in Saint-Denis, France. (AP Photo/Petr David Josek)
+- ap_noah_paris26.jpg: AP / Aurelien Morissard. Noah Lyles, of the United States, crosses the finish line in second place, ahead of Akani Simbine, of South Africa, and the men's 1500 meters in the men's 100 meters at the Meeting de Paris Diamond League athletics meet in Paris, Sunday, June 28, 2026. (AP Photo/Aurelien Morissard)
+- ap_noah_cover.jpg: AP / Ashley Landis. Noah Lyles, of the United States, runs across the field celebrating after winning the gold medal in in the men's 100 meters final at the 2024 Summer Olympics, Sunday, Aug. 4, 2024, in Saint-Denis, France. (AP Photo/Ashley Landis)
+- ap_noah_carpet.jpg: AP / Matthias Schrader. Sprinter Noah Lyles, of the United States, poses on the red carpet for the formal opening of the World Athletics Ultimate Championship in Budapest, Hungary, Thursday, Sept. 10, 2026. (AP Photo/Matthias Schrader)
+
+## Video
+- px_37612700.mp4: Pexels stock (objects and places)
+- px_9898435.mp4: Pexels stock (objects and places)
+- px_9944854.mp4: Pexels stock (objects and places)
+- v_calendar.mp4: Pexels stock (objects and places)
+- v_track_drone.mp4: Pexels stock (objects and places)
+- v_track_seats.mp4: Pexels stock (objects and places)
+- px_8061108.mp4: Pexels stock (objects and places)
+- px_27529435.mp4: Pexels stock (objects and places)
+- px_7986040.mp4: Pexels stock (objects and places)
+- px_7423724.mp4: Pexels stock (objects and places)
+- v_hoop.mp4: Pexels stock (objects and places)
+- px_8381266.mp4: Pexels stock (objects and places)
+- v_doc.mp4: Pexels stock (objects and places)
+- v_cash_machine.mp4: Pexels stock (objects and places)
+- v_cash_table.mp4: Pexels stock (objects and places)
+- v_cash_count.mp4: Pexels stock (objects and places)
+- px_6767306.mp4: Pexels stock (objects and places)
+- px_37612727.mp4: Pexels stock (objects and places)
+- px_7822022.mp4: Pexels stock (objects and places)
+- px_11267667.mp4: Pexels stock (objects and places)
+- vid_jeffersonwooden_bednarek_budapest2026_vertical.mp4: Budapest 2026 news clip, on-screen credit "INFRONT (VIA REUTERS)"
+- px_41368156.mp4: Pexels stock (objects and places)
+- v_nightstad.mp4: Pexels stock (objects and places)
+- px_37612709.mp4: Pexels stock (objects and places)
+- px_40123799.mp4: Pexels stock (objects and places)
+- v_goldpot.mp4: Pexels stock (objects and places)
+
+AP photos are news photos used under the owner's TikTok footage rule (Nov 12, 2026); they are not licensed for YouTube.
