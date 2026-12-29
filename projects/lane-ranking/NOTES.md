@@ -28,4 +28,4 @@ Order, worst to best: 1, 2, 3, 9, 4, 5, 7, 8, 6. The order is his opinion; every
 ## Posted (Dec 29, 2026)
 - Cover: Sydney McLaughlin-Levrone, lane 5 (AP photo), `exports/thumbnails/lane_ranking_thumb.jpg`.
 - Facebook: https://www.facebook.com/reel/1752240439568589/
-- TikTok: posted through vidIQ, post e6d77859-0f8a-42f1-a682-0ab1c6ffc8de. Not posted to YouTube or Instagram.
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7724853848593976589. Not posted to YouTube or Instagram.
