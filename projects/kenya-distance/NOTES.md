@@ -18,3 +18,6 @@ Caption: title + `#5minuteplus #kenya #running #marathon #trackandfield`
 ## Gaps
 - No World Cross Country footage or photos; the XC beat is a data scene.
 - No solo Beatrice Chebet photo >=2000 px; the women beat is a data scene.
+
+## Cover (Dec 29, 2026)
+- Owner: "Make a high quality cover. Don't put words on it. Just use a singular person." Made `exports/thumbnails/kenya_distance_thumb_nowords.jpg` (`cover/make_cover_nowords.py`). Photo: Bob Ramsak (CC BY-SA 4.0).
