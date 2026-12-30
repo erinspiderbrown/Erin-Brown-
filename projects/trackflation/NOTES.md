@@ -1,7 +1,7 @@
 # Trackflation: Is Your PR Still Fast? (Dec 30, 2026)
 Status: v3 script approved Dec 30 ("Yes"), voice cloned, built. Owner: "Post it on TikTok and Facebook when it's done." Picked by owner from 4 pitches ("3").
 Title: Trackflation: Is Your PR Still Fast?
-Posted Dec 30, 2026: TikTok "Erin Spider Brown" (vidIQ post 6c0825cb-df47-4bd2-aa3e-9d9780f26fd8) and Facebook https://www.facebook.com/reel/1530748985619131/ . Not on YouTube or Instagram.
+Posted Dec 30, 2026: TikTok "Erin Spider Brown" https://www.tiktok.com/@erinspiderbrown/video/7725096031334976798 and Facebook https://www.facebook.com/reel/1530748985619131/ . Not on YouTube or Instagram.
 The GitHub export is a 93 MB copy (SSIM 0.962 to the master); the posted and Dropbox copy is the 436 MB one.
 Length 7:16. Cover: `exports/thumbnails/trackflation_thumb.jpg` (Joshua Shelton, Pearland, 2026 Texas state meet).
 
