@@ -2,7 +2,7 @@
 
 **01** Your PR ain't fast no more. I'm sorry. It was fast when you ran it, and then these kids got a hold of it.
 
-**02** They call it trackflation. So I went and got the list of everybody who made the Texas state meet in 2010, the biggest schools, and I put it next to this year's list. Same meet, same track, same state, sixteen years apart. And I ranked every event by how much your time went down in value. And number 1, my own PR would get me third place. At a high school meet.
+**02** They call it trackflation. So I went and got the list of everybody who made the Texas state meet in 2010, the biggest schools, and I put it next to this year's list. Same meet, same track, same state, sixteen years apart. And I ranked every event by how much your time went down in value. And number 1, my own PR would have me sittin' in third. At a high school meet.
 
 **03** Number 10, the throws. Throwers, y'all good. Y'all money still good everywhere. The best shot putter goin' in back in 2010 was at 64 feet. This year, 61. The discus went backwards too. Ain't nobody made a magic shoe for the big fellas yet.
 
@@ -18,7 +18,7 @@
 
 **09** Number 6, the 4x4. The best team in 2010 came in at 3:15. This year, every team in the race was faster than that. Every last one. The best team in the biggest schools in Texas would've came in here and been seeded dead last.
 
-**10** Number 5, the two mile. In 2010, 9:01 had you walkin' around like you owned the place. This year it took 8:45, and one of the boys who made it was a freshman. A freshman! He was in diapers when they ran the other one.
+**10** Number 5, the two mile. In 2010, 9:01 had you walkin' around like you owned the place. This year it took 8:45, and one of the boys who made it was a freshman. A freshman! That boy probably wasn't even born when they ran the other one.
 
 **11** Number 4, the 800. In 2010, a 1:57 got you to state. This year, everybody who made it ran 1:53 or better. And it ain't just Texas. In 2019, about 300 boys in the whole country broke 1:55. This year, over 800. So that 1:56 you been tellin' everybody about, they got a whole line of kids for that now.
 
