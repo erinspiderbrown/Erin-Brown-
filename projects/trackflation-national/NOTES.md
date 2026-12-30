@@ -1,5 +1,6 @@
 # Trackflation: Is Your High School PR Still Fast? (national version, Dec 30, 2026)
 Title: Trackflation: Is Your High School PR Still Fast?
+Status: POSTED to TikTok only, Dec 30, 2026 (vidIQ post 783cc02f, public, 6:48). Export `exports/trackflation_v2.mp4`; Dropbox `/TikTok Exports/trackflation_v2_tiktok.mp4` (content_hash c5ee8f0f verified).
 Redo of `projects/trackflation/` (owner deleted that TikTok because it used Texas state-meet seeds as "fastest"). Every mark here is from the national lists below.
 Owner, Dec 30: "Yeah, redo the video with the right information. And put it out when it's done. And make Jackson Spencer from Utah the cover."
 Post to TikTok only. The old Facebook reel (wrong numbers) stays up at the owner's request.
