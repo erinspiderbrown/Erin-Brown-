@@ -22,7 +22,7 @@
 
 **K** So if you ran 47 flat back in 2010, you was top ten in the whole country. You was the man. They got your picture up in the hallway and everything. You run 47 flat this year and you ain't nowhere near the top 25. And you still bring it up every Thanksgiving, and don't nobody at that table got the heart to tell you.
 
-**L** Number three, the 110 hurdles. The best kid in 2010 ran 13.46. This year that don't even make the top ten. The top one ran 12.98, and that tied the fastest any high school kid ever ran it. And that hurdle is still 39 inches. They ain't lower it for nobody.
+**L** Number three, the 110 hurdles. The best kid in 2010 ran 13.46. This year that don't even make the top ten. The top one ran 12.98, and that's the high school record. And that hurdle is still 39 inches. They ain't lower it for nobody.
 
 **M** Number two, the 200. The best in 2010 was 20.82. This year that ain't top 25. And here come Tate Taylor again. He ran 19.75, the fastest any high school kid ever ran, and he did it in a race full of pros, and he won it. That man was in class a couple months before that.
 
