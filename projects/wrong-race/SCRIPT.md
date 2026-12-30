@@ -8,15 +8,15 @@
 
 **04** So he go get silver at the Olympics in 9.84. Next year he win the whole world championship. So he left the event that make you throw up, and went to the one that's over in 9 seconds, and got better. That ain't the wrong race, that's a man who finally got some sense.
 
-**05** 7, the 800 runner in the 4x4. Now at your school, this the kid the coach throw in 'cause somebody ain't show up. But at the Tokyo Olympics they gave the last leg to Athing Mu, 19 years old, and she had just won the 800. And look who else on the team. Sydney, Allyson Felix, Dalilah. All them legends.
+**05** 7, the 800 runner in the 4x4. Now at your school, this the kid the coach throw in 'cause somebody ain't show up. But at the Tokyo Olympics they gave the last leg to Athing Mu, 19 years old, and she had just won the 800. And look who else on the team. Sydney. Allyson Felix. Legends.
 
 **06** And the 800 girl ran the fastest leg out of all of 'em. 48.32. Over a whole second faster than anybody else on that team, and they won by more than 3 seconds. So be nice to your 800 runners. They ain't slow, they just make bad decisions.
 
-**07** 6, the 200 runner in the 4x4. Letsile Tebogo win the Olympic 200, go to sleep, wake up, and two days later his country need him on the anchor. And he run 43.04. That's the fastest leg anybody ran in that whole race, and it ain't even his event.
+**07** 6, the 200 runner in the 4x4. My boy from Botswana win the Olympic 200, go to sleep, wake up, and two days later his country need him on the anchor. And he run 43.04. That's the fastest leg anybody ran in that whole race, and it ain't even his event.
 
 **08** And they still lost, by one tenth, to the USA. But next year they lined up again at the worlds, and they beat us by seven hundredths. So shout out to Botswana, but I ain't happy about it.
 
-**09** 5, the hurdler in the 800. Femke Bol was winnin' everything in the 400 hurdles, two world titles, and she woke up one day and said, you know what, I want the 800. Nobody do that on purpose. That's like quittin' a good job to go work outside.
+**09** 5, the hurdler in the 800. This lady from the Netherlands was winnin' everything in the 400 hurdles, two world titles, and she woke up one day and said, you know what, I want the 800. Nobody do that on purpose. That's like quittin' a good job to go work outside.
 
 **10** First one she ever ran as a pro, 1:59. Then she get bronze at Europeans in 1:55. Then third again at the Ultimate Championship. So it's workin'. But she went from first place every week to third place and more pain. So I had to put her in the middle.
 
@@ -26,7 +26,7 @@
 
 **13** Then the anchor got caught right at the line, and USA lost by six hundredths. And who everybody blame? The 100 runner. He ain't even have the stick! So he did his job and still got cooked, and that's why it's number 4. You can't win with this one.
 
-**14** 3, the miler in the half marathon. Jakob Ingebrigtsen. Olympic champion, just won a big 1500 on a Friday night. And that Sunday he said, let me go run 13 miles right quick, with the best road runners in the world.
+**14** 3, the miler in the half marathon. Jakob. Olympic champion, just won a big 1500 on a Friday night. And that Sunday he said, let me go run 13 miles right quick, with the best road runners in the world.
 
 **15** And for 6 miles he right there with 'em. He go through 10K in 27:27, that's a Norwegian record. And right after that his body said, no sir. He stopped. In the middle of the street. And them dudes just kept goin'.
 
@@ -40,7 +40,7 @@
 
 **20** And number 1. The shot putter in the hurdles. This a real race, at the European team championships, in 2023. Belgium had two hurdlers get hurt, and if nobody run, the whole team get disqualified. So they need a body. And the lady who throw the shot put raised her hand.
 
-**21** So the gun go off, and them girls gone. And she just walk up to the first hurdle, and step over it. Like it's a baby gate. Then she go to the next one, and step over that one too. All ten of 'em.
+**21** So the gun go off, and them girls gone. And she just jog up to the first hurdle, and step over it. Like it's a baby gate. Then she go to the next one, and step over that one too. All ten of 'em.
 
 **22** The winner ran 13.22. She ran 32.81. The winner could've ran it, got her sweats on, and came back to watch the end. And the whole time this lady smilin'. And when she crossed the line, all them other girls came and hugged her.
 
