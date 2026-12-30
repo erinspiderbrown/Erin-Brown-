@@ -1,0 +1,25 @@
+# label | anchor-word key value(video start s / photo centre x)
+01 | 0 ap_bolt_rio .3 | 800 lap 1 | lost ap_bolt_talk .63 | sellin cars 2 | serious key 2 | even ap_noah_yell .6 | list num1 0.7
+02 | 0 ap_overheadv .5 | put ap_teb_rai .5 | ranked write 1 | good ap_fred_sky .5 | wrong#2 timer 1 | ugly jb_step .5 | coach whistle 0.1 | need v_track_drone 2 | this num2 5
+03 | 0 track2 14 | Fred ap_fred_arms .45 | ran wc_kerley_usaindoor2018 .5 | set wc_kerley_relay_budapest2023 .5 | everybody ap_fred_press .5 | runnin ap_fred_paris .4 | internet notif 2 | coach whistle 0.1 | comments texting 1 | throwin ap_fred_squat .4
+04 | 0 ap_fred_flag .5 | 984 timer 1 | Next ap_fred_win22 .47 | championship ap_fred_cam .15 | left track2 30 | throw toilet 1 | went ap_fred_blur .5 | 9 clock 0.3 | better ap_fred_sky .5 | sense ap_fred_seville .85
+05 | 0 v_track_seats 2 | 800 lap 3 | school v_track_drone 7 | somebody num3 2 | Olympics v_tokyo 1 | last ap_mu_run .4 | 19 ap_usa21_four .63 | won ap_usa21_hug .7 | look ap_usa21_flag .5 | Sydney ap_syd_run .65 | Allyson ap_felix_side .5 | Legends ap_usa21_four .4
+06 | 0 ap_mu_run .4 | 4832 timer 3 | Over ap_felix_pass .4 | won ap_usa21_flag .4 | nice ap_usa21_four .63 | slow lap2 1 | bad stairs 1
+07 | 0 track2 40 | Botswana wc_tebogo_paris2024 .5 | Olympic ap_par200_lanes .3 | two v_nightstad 2 | country ap_teb_rai .2 | 4304 timer 6 | fastest ap_teb_rai_top .5 | even ap_par200_side .75
+08 | 0 ap_rai_leap .6 | tenth ap_teb_rai_top .5 | USA ap_rai_point .5 | next v_tokyo 5 | beat wc_tebogo_greene_paris2024 .6 | shout ap_par200_side .75 | happy ap_noah_cover .4
+09 | 0 hurd1 1 | This ap_bol_tok25 .45 | two hurd3 2 | woke sky 1 | know bol_side .5 | Nobody lap 5 | quittin v_laptop 1 | work shovel 1
+10 | 0 track3 3 | 159 timer 1 | bronze bol_medal .5 | 155 bol_800 .2 | third num3 20 | workin bol_side .5 | first ap_bol_tok25 .45 | third#2 bol_800 .2 | pain stairs 3 | middle num2 8
+11 | 0 track2 18 | everybody grass 1 | 100 race 0.5 | know lanes 2 | First sprint 1 | Michael ap_mj_arms .5 | last track2 30 | refrigerator fridge 1.6
+12 | 0 ap_noah_shrug .45 | world v_track_seats 8 | mad notif 3 | Fred ap_fred_press .5 | favorites texting 9 | look ap_noah_clap .47 | baton ap_noah_relay .7 | handed ap_noah_tok25 .45 | 456 timer 6
+13 | 0 num1 10 | line ap_overheadv .5 | USA ap_noah_cover .4 | Noah ap_noah_jog .5 | job ap_noah_arms .5 | silver ap_noah_wave .5 | half ap_noah_yell .6 | fault texting 5 | 4 num2 0.7 | win ap_noah_knees .5
+14 | 0 road1 1 | Jakob ap_jakob_look .5 | Olympic ap_jakob_5k .6 | 1500 ap_jakob_trophy .4 | Friday v_nightstad 10 | Sunday cph 3 | run road2 1 | best run 1
+15 | 0 jakob_cph .5 | 10K timer 1 | country ap_kerr_jakob .85 | right#2 ap_jakob_head .4 | stopped road1 4 | street road2 5 | dudes feet 1
+16 | 0 road1 6 | worst ap_jakob_look .5 | car cars 5 | finish cph 8 | 34th jakob_cph .5 | laid road2 8 | said ap_jakob_head .4 | crowd v_track_seats 8 | finished jakob_cph .5
+17 | 0 race 0.5 | Bolt ap_bolt_london .3 | retired img_bolt_2011 .6 | car cars 2 | laps track2 14 | Before ap_bolt_talk .63 | 205 timer 3 | spikes laces 1 | under clock 0.3
+18 | 0 lap 1 | 74 timer 1 | auntie grass2 1 | finished ap_bolt_pose2 .4 | person cars 8 | phone v_phone 1 | offer texting 1 | beat key 2
+19 | 0 ap_bolt_pose .3 | paid v_cash_count 1 | hear ap_bolt_talk .63 | coulda ap_bolt_london .3 | coulda#2 ap_bolt_rio .3 | 800 lap 4 | alone img_bolt_brussels2013_vertical .5
+20 | 0 jb_knee .5 | shot jb_shot .4 | hurdles hurd1 3 | real jb_step .53 | Belgium jb_wave .5 | hurt ankle 0.5 | nobody hurd3 4 | disqualified whistle 0.1 | body num2 5 | shot#2 jb_shot .4 | hand jb_wave .5
+21 | 0 hurd4 2.6 | gone hurd3 6 | jog jb_run2 .5 | step jb_knee .5 | gate jb_step .53 | next hurd1 5 | over jb_run2 .5 | ten hurd3 1
+22 | 0 hurd2 7 | She jb_smile .5 | 3281 timer 3 | sweats v_shirt 1 | watch v_track_seats 2 | this jb_step .53 | biggest jb_smile .5 | girls jb_five .38
+23 | 0 jb_wave .5 | only jb_five .55 | half num3 40 | 4x4 ap_noah_relay .7 | limpin ankle 0.5 | clipboard write 6
+24 | 0 v_track_drone 3 | coach whistle 0.1 | run timer 1 | lie notif 2 | thrower jb_shot .4 | hurdles jb_knee .5 | first jb_smile .5
