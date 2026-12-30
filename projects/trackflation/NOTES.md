@@ -1,5 +1,5 @@
 # Trackflation: Is Your PR Still Fast? (Dec 30, 2026)
-Status: script waiting for owner's OK. Picked by owner from 4 pitches ("3").
+Status: v3 script waiting for owner's OK. Picked by owner from 4 pitches ("3").
 
 ## Method
 Seed marks of the state-meet qualifiers, biggest class: 2010 5A (8 per event) vs 2026 6A (9 per event; top 8 used for averages). `tools/compare_texas.py`.
@@ -28,5 +28,10 @@ Field, best seed 2010 vs 2026: HJ 7-0 / 6-11; PV 16-3 / 16-0; TJ 50-4.5 / 50-2.2
 - Camden Capehart, Winnsboro, 3A state: 10.02 (+1.9). London 2012 "A" standards: 100 10.18, 400 45.30 (Wikipedia).
 - 2010 400 seed #6: Bralon Taplin, 48.52; 7th in the Rio 2016 Olympic 400 final, 44.45, for Grenada. Name on screen only.
 - Freshman in the 2026 3200: 9th grader listed with a 9:13.06 seed.
-- Owner's 45.85 PR: from his own TikTok caption. Seeds ahead of it: 45.21, 45.82.
+- Owner (Dec 30): "Don't talk about me in this video or my personal best." No PR, no personal lines, no photos of him.
+- 47.0 in the 400: ahead of 2010's best seed (47.57); in 2026 seven seeds were faster (7th 46.86, 8th 48.14).
 - "Better coaches / phones" is his opinion, not a stat.
+
+## Voice rewrite (v3, Dec 30)
+Owner: "go study my videos, how I talk about myself, the lingo that I use, and incorporate that into the script so it won't seem robotic or AI." Read 73 of his real takes (29K words, clone videos left out). What went in: mind you (27 uses), damn / damn near, rolled, the real deal, "it's ridiculous", "a hell of a", "he ain't no junior, he ain't no senior" and "that boy different" (Dewagan video), "Good luck, Charlie", "man", "now", "it was" for "there was", dropped is/are, long and-chained sentences, a jab right after each fact. No stories about him.
+New facts: girls 1600 in 2010 had one seed under 5:00 (4:55.61, next 5:00.05); all nine 2026 seeds are under 4:58. Freshman is Avinash Dewagan, 9:13.06 seed. The 2010 4x1 best (40.93) slots 8th in 2026 (8th seed 40.94). "Every school got four fast kids", "history teacher" and the hallway picture are jokes.
