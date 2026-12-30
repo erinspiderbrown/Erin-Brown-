@@ -13,3 +13,6 @@
 - Lyles: anchor Christopher Bailey was caught by Alexander Doom. No source found that fans blamed Noah, so the line is his opinion ("half of y'all still gon' say it's his fault").
 - Changed from the approved script: 05 "at the Olympics in 2021"; 08 "shout out to them"; 09 no country named; 13 and 22 as above; 15 "his country's record"; 20 no year (shown on screen).
 - Photos: AP (WTOP/Graham/KSL galleries), Belga/AFP (Boumkwo), NOS/ANP (Bol), Sparta/CPH Half (Jakob), Commons, Pexels object clips. Sources in broll/credits.json.
+
+**Title:** Usain Bolt lost an 800 to somebody selling their car, and that's not even #1
+**Posted Dec 30, 2026:** Facebook reel 1048472044976304; TikTok post id dce94153-d385-4ad5-a6cc-52642a7c8705 (vidIQ). No AI label, public.
