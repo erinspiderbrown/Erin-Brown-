@@ -18,7 +18,7 @@
 
 **I** Number five, the two mile. In 2010, if you ran 8:57, you was top ten in America. You was the real deal. This year 8:57 don't even get you in the top 25. And the best one ran 8:34. Remember that kid, 'cause he comin' back.
 
-**J** Number four, the 400, and man, this one is just disrespectful. The best kid in 2010 ran 45.9. This year that's ninth. The top one ran 44.47, and he beat Quincy Wilson to do it, and Quincy already got a Olympic gold medal.
+**J** Number four, the 400. Man, this one just disrespectful. The best kid in 2010 ran 45.9, and this year that's ninth. The top one ran 44.47, and he beat Quincy Wilson to do it, and Quincy already got a Olympic gold medal.
 
 **K** So if you ran 47 flat back in 2010, you was top ten in the whole country. You was the man. They got your picture up in the hallway and everything. You run 47 flat this year and you ain't nowhere near the top 25. And you still bring it up every Thanksgiving, and don't nobody at that table got the heart to tell you.
 

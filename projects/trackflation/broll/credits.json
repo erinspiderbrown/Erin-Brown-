@@ -220,5 +220,85 @@
   "by": "AP PHOTO",
   "lic": "",
   "src": "AP23231745433047"
+ },
+ "hs_sptape.jpg": {
+  "by": "Scott G Winterton, Deseret News",
+  "lic": "",
+  "src": "js/d800tape"
+ },
+ "hs_sprun.jpg": {
+  "by": "Scott G Winterton, Deseret News",
+  "lic": "",
+  "src": "js/d800"
+ },
+ "hs_sppack.jpg": {
+  "by": "Scott G Winterton, Deseret News",
+  "lic": "",
+  "src": "js/d800fol"
+ },
+ "hs_spxc.jpg": {
+  "by": "Isaac Hale, Deseret News",
+  "lic": "",
+  "src": "js/xcfin"
+ },
+ "hs_spxcrun.jpg": {
+  "by": "Isaac Hale, Deseret News",
+  "lic": "",
+  "src": "js/xcrun"
+ },
+ "hs_spmedal.jpg": {
+  "by": "Isaac Hale, Deseret News",
+  "lic": "",
+  "src": "js/thumbs"
+ },
+ "hs_spusa.jpg": {
+  "by": "Kirby Lee, Imagn Images",
+  "lic": "",
+  "src": "js/si1"
+ },
+ "hs_spusa2.jpg": {
+  "by": "Kirby Lee, Imagn Images",
+  "lic": "",
+  "src": "tfn/01khys73ky3xbxh7vq2d"
+ },
+ "hs_uthamb.jpg": {
+  "by": "Scott G Winterton, Deseret News",
+  "lic": "",
+  "src": "js/hamb"
+ },
+ "hs_uthurd.jpg": {
+  "by": "Scott G Winterton, Deseret News",
+  "lic": "",
+  "src": "js/hurdc"
+ },
+ "hs_ut100.jpg": {
+  "by": "Scott G Winterton, Deseret News",
+  "lic": "",
+  "src": "js/b100"
+ },
+ "hs_ut400.jpg": {
+  "by": "Scott G Winterton, Deseret News",
+  "lic": "",
+  "src": "js/b400b"
+ },
+ "hs_utgirl.jpg": {
+  "by": "Scott G Winterton, Deseret News",
+  "lic": "",
+  "src": "js/g800"
+ },
+ "hs_tatepress.jpg": {
+  "by": "Imagn Images",
+  "lic": "",
+  "src": "oth/si/01ktfjapfr0revp6xxmn"
+ },
+ "hs_taterun.jpg": {
+  "by": "Imagn Images",
+  "lic": "",
+  "src": "oth/si/01krmydatkxj1qmmbeqe"
+ },
+ "hs_txpack.jpg": {
+  "by": "Imagn Images",
+  "lic": "",
+  "src": "oth/si/01ks0x7vm7fyfaqpek6y"
  }
 }

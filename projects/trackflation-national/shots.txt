@@ -1,0 +1,23 @@
+# label | anchor-word key value(video start s / photo centre x)
+A | 0 hs_txhurd .63 | braggin v_track_seats 2 | ran timer 1 | back hs_wisc .65 | hate watch 1 | PR key 2 | rolled hs_shock .48 | fast num2 5 | kid hs_sptape .45 | mind px_5301816 0.5
+B1 | 0 v_track_drone 2 | real hs_flagrace .62 | went write 1 | 2010 hs_txhurd .35 | whole hs_sppack .42 | put hs_dash .18 | year hs_ut100 .72
+B2 | 0 track2 14 | how hs_ut400 .72 | make px_6265092 1 | number#1 num3 2 | bad hs_shock .48 | kid hs_medals .45 | wouldnt lanes 4
+C | 0 hs_cr_throw .5 | kinda hs_vault .45 | best hs_highj .62 | exact cones 1 | best#2 hs_shotgirl .48 | long hs_txjump .56 | still px_37518976 14 | mind hs_cr_flag .5 | shot#2 grass 1 | same#2 hs_cr3 .42 | third hs_cr_throw .52 | monsters px_37518976 1 | discus grass2 1 | somebody px_6265092 3
+D | 0 hs_anchors .58 | best hs_relay3 .7 | second track2 40 | country track3 8 | team#3 hs_quincy .5 | brag px_37518976 10 | used watch 2 | top hs_anchors .3 | now#2 hs_relay3 .17
+E | 0 hs_pella .55 | best timer 1 | fourth hs_wisc .2 | held lanes 2 | Cooper hs_coop .47 | 17 hs_coopflag .5 | ran#2 track3 5 | beatin hs_coop .47 | bills v_cash_count 1 | holdin px_5899705 1 | Good hs_shock .48
+F | 0 hs_relay3 .7 | 4x1 bus 1 | fastest hs_anchors .58 | 4066 watch 3 | walkin hs_medals .45 | year track2 5 | Its cones 1 | faster hs_relay3 .17 | scared hs_dash .18 | askin notif 2 | used hs_wisc .65 | three stairs 1 | Now hs_ut100 .3
+G | 0 hs_ut100 .72 | fastest hs_dash .18 | 1034 clock 0.3 | year lanes 6 | top#2 hs_tate .65 | ran#2 hs_taterace .56 | teenager hs_tatepress .48 | wasnt hs_taterace .15
+H | 0 road1 1 | Winnsboro road2 5 | 1002 track3 3 | wind sky2 1 | mind ap_bolt_london .3 | 1018 num1 8 | high hs_dash .88 | Seven#2 lanes 3 | Olympics hs_medals .45 | raise px_37892573 4 | bathroom toilet 1
+I | 0 hs_belen .5 | 2010 track2 16 | 857 timer 6 | real hs_nauman .43 | year track2 30 | get clock 0.3 | best hs_spusa .5 | Remember hs_spxc .53
+J | 0 hs_ut400 .72 | 400 track3 8 | disrespectful hs_shock .48 | best watch 3 | year lanes 1 | top hs_wisc .2 | beat hs_quincy .5 | Olympic px_6265092 5
+K | 0 track2 22 | flat hs_dash .18 | top hs_wisc .65 | man hs_medals .45 | picture hall 5 | run num2 8 | nowhere hs_ut400 .13 | Thanksgiving px_5848635 3 | table px_5899705 4 | heart px_5848635 0.3
+L | 0 hs_uthurd .5 | best hs_hurdboy .48 | 1346 hurd2 1 | year hurd3 2 | top#2 hs_hurdrow .55 | high hs_uthamb .5 | hurdle hurd4 2.2 | inches hs_hurdtun .5 | nobody hs_hurdboy .48
+M | 0 hs_taterace .85 | best hs_dash .88 | year lanes 5 | Tate hs_tate .65 | fastest hs_taterace .55 | did lanes 3 | race v_track_seats 2 | won hs_tatepress .48 | class px_37892573 1
+N | 0 v_track_drone 3 | comments texting 1 | year hall 2 | lyin v_phone 1 | track hs_flagrace .62 | look v_laptop 1
+O | 0 hs_sppack .42 | 2010 track3 8 | ran watch 1 | hell hs_marist .45 | year hs_nauman .43 | Twentyfive hs_belen .3 | top hs_sptape .45 | Jackson hs_sprun .47 | same hs_spxcrun .53
+P | 0 hs_flagrace .62 | 1964 track3 3 | four hs_nauman .43 | America v_track_drone 9 | broke watch 2 | Four#3 timer 6 | thirtyfive lanes 5 | five hs_spusa2 .6 | Three hs_sppack .42 | used hs_marist .45 | legend px_37518976 6 | magazine px_6265092 3 | Now#2 hs_belen .5 | might hs_spmedal .5
+Q | 0 hs_utgirl .5 | best hs_girlspack .35 | year track3 5 | one hs_lincoln .5 | make lanes 6 | So notif 2 | arguin texting 1 | sister hs_girlwhite .5 | actual hs_girlswin .55
+R | 0 v_track_seats 2 | shoes laces 1 | shoes#2 img_spikes_nike .5 | think hs_uthurd .5 | real whistle 0.1 | workout v_phone 1 | 2010 px_37892573 1
+S | 0 num1 3 | time clock 0.3 | here v_phone 1 | Take hs_tate .65 | Take#2 hs_taterace .55 | Take#3 hs_ut400 .72 | Almost hs_coop .47 | eight hs_sptape .45
+T | 0 hs_girlspack .35 | go watch 1 | quit stairs 3 | boy write 1 | ninth track2 30 | 47 watch 3 | faster v_track_seats 8 | six road1 3 | Olympic hs_taplin .555 | know hs_wisc .2
+U | 0 v_track_drone 9 | spend v_cash_count 1 | comments texting 1 | year timer 1 | kids hs_sppack .42 | worth hs_sprun .47
