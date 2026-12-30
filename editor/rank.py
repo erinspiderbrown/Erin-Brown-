@@ -60,7 +60,7 @@ class Shot:
         s.d, s.p, s.last = d, None, None; fx, fy = d.get('focus', (.5, .4))
         if d['src'].lower().endswith(IMG):
             im = Image.open(d['src']).convert('RGB'); k = max(W / im.width, H / im.height)
-            if k > 1: sys.exit(f"too small for full-screen: {d['src']} {im.size}")
+            if k > 1.01: sys.exit(f"too small for full-screen: {d['src']} {im.size}")
             w, h = int(im.width * k + .999), int(im.height * k + .999); im = im.resize((w, h), Image.LANCZOS)
             x, y = int((w - W) * fx), int((h - H) * fy); s.last = im.crop((x, y, x + W, y + H))
         else:

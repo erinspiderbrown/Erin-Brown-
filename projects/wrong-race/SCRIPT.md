@@ -30,7 +30,7 @@
 
 **15** And for 6 miles he right there with 'em. He go through 10K in 27:27, and that's his country's record. And right after that his body said, no sir. He stopped. In the middle of the street. And them dudes just kept goin'.
 
-**16** And he still had 7 miles left! That's the worst part, you can't even go home, your car at the finish line. He got 34th, more than 5 minutes behind, and laid down flat on his back in the road. He said if it wasn't for the crowd, he never woulda finished.
+**16** And he still had 7 miles left! That's the worst part, you can't even go home, your car at the finish line. He got 34th, more than 5 minutes behind, and laid down flat on his back. He said if it wasn't for the crowd, he never woulda finished.
 
 **17** 2, the sprinter in the 800. Here go Bolt. Fastest man that ever lived, retired, and a car company pay him to run two laps. Before the race he said his best was 2:05, and if he put some spikes on, he'd go under 2 minutes.
 
