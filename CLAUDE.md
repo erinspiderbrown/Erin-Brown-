@@ -132,6 +132,19 @@ The owner's 5:43 "Prime Usain Bolt in Today's Super Spikes: Could He Break 9.50?
 - **No AI label on TikTok posts (owner, Dec 28, 2026: "when you post these videos on TikTok, do not label them AI").** Leave `isAiGenerated` unset on the TikTok draft. He was told that TikTok's rules ask for a label on realistic AI voices and that TikTok can add one or limit the video itself; it's his account and his call. If he or TikTok asks whether a video uses AI, answer truthfully.
 - **Picking topics (owner, Dec 24, 2026: "I've covered these things"; "I prefer stuff from the last 20 years"):** only stories from roughly the last 20 years (2006 on), which also means HD footage exists. Before pitching anything, check it against his full YouTube upload list (`vidiq_user_videos`, title search on `UCiMHg3V2Q414zFIjb8PyTcg`), his recent TikToks and both repos' `projects/`, not only the project folders.
 
+## 2-minute videos, Facebook first (owner, Dec 30, 2026)
+Owner: "The 5-minute plus program ends on TikTok tomorrow. So we're going to start doing 2-minute videos instead of 5-minute videos. And we're going to put them on Facebook, really target the Facebook audience to grow there, and do multiple, maybe 5 per day."
+- **Length:** about 2 minutes (roughly 1:45 to 2:15), replacing the 5-minute format. No `#5minuteplus`. Every other rule for faceless videos above still applies: full-screen, RANK look, his lingo, checked facts, no documentaries, the Noah rule.
+- **Volume:** aim for up to 5 a day. Research, script and check them as a batch.
+- **Page:** E.Diamondz (`506309812910570`), 42,850 followers on Dec 30, 2026, daily views up from about 9K to 58K during December.
+- **What his page's last 200 reels show (Oct 31 to Dec 30, 2026):**
+  - Winners are one famous name plus a fall, a fight or money: Mary Cain 85K, Allyson Felix 75K, Roy Martin 71K, Asafa Powell 66K, broke Olympic champions 56K, prime Michael Johnson in super spikes 53K, Tyrese Cooper 47K, lane ranking 42K.
+  - Names from the 80s to the 2000s do well on Facebook.
+  - Weak: news recaps, how-to tips, little-known names, East Germany clips (under 700).
+  - December medians: 1,323 views for 75-150 s reels, 2,568 for reels over 5 minutes. Topic matters more than length, so give 2-minute videos the big-name stories.
+- **Voice cost:** clone credits can't carry 5 a day. Check `account_get_usage` before planning a batch; his own recordings cost nothing and are the preferred voice anyway.
+- **Meta originality (March 2026):** pages that mostly post other people's clips or photos with only minor changes can lose recommendations and monetization. The argument, voice and graphics have to be his.
+
 ## Current house style (owner, Dec 23, 2026): PHONE (`editor/phone.py`)
 **The primary editing style for every TikTok, in every TikTok editing chat** (owner, Dec 23, 2026, after rejecting the FUTURE cut as "look[s] Claude asf. Do something different": "Much better editing save that style and just make it where a lot of the B roll comes out of the split screen and covers the full screen for future videos save this style in all my TikTok chats"). It replaces FUTURE. All hard rules, fact-checking, voice, no-caption-echo, posting and cover rules still apply. First video: `projects/new-dec23/` (Oregon / Kidali); cards in `projects/new-dec23/gfx2.py`.
 - Same plan format as FUTURE/VIVID, run with `python3 editor/phone.py plan.json`. Talking head top half (untouched except the vignette), hard 50/50 split.
