@@ -16,3 +16,5 @@
 
 **Title:** Usain Bolt lost an 800 to somebody selling their car, and that's not even #1
 **Posted Dec 30, 2026:** Facebook reel 1048472044976304; TikTok post id dce94153-d385-4ad5-a6cc-52642a7c8705 (vidIQ). No AI label, public.
+
+- Owner feedback after posting (Dec 30, 2026): the Noah entry (#4) was too positive. See the Noah Lyles rule in CLAUDE.md.
