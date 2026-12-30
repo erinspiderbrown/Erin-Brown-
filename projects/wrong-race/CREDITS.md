@@ -19,8 +19,8 @@
 | v_track_drone.mp4 | Pexels | Pexels licence |  |
 | px_31229035.mp4 | Pexels | Pexels licence |  |
 | ap_fred_arms.jpg | AP Photo |  | https://bc.gmg.io/image/upload/q_auto,c_lfill,w_3891,h_2595,f_webp/media/gmg/JED64YD26ZHRNN3BEY3MLRUCTQ.jpg |
-| wc_kerley_usaindoor2018.jpg | ? |  |  |
-| wc_kerley_relay_budapest2023.jpg | ? |  |  |
+| wc_kerley_usaindoor2018.jpg | Jenaragon94 | CC BY 2.0 |  |
+| wc_kerley_relay_budapest2023.jpg | Filip Bossuyt | CC BY 2.0 |  |
 | ap_fred_press.jpg | AP Photo |  | https://bc.gmg.io/image/upload/q_auto,c_lfill,w_2560,h_1707,f_webp/media/gmg/6LQWWC4PSJHWBN3Y5NOFJ4DUO4.jpg |
 | ap_fred_paris.jpg | AP Photo |  | https://bc.gmg.io/image/upload/q_auto,d_https%3A%3A%3Acloudfront-us-east-1.images.arcpublishing.com%3Agmg%3APCSHFAWDC5AOXK4LA5R5FYA2C4.png,c_lfill,w_2560,h_1708,f_webp/media/gmg/U4UE7DFRZNDBTLIW7ZFLPIRVZI.jpg |
 | px_7822022.mp4 | RDNE Stock project | Pexels License |  |
@@ -87,14 +87,14 @@
 | ap_jakob_head.jpg | AP / Petr David Josek |  | https://bc.gmg.io/image/upload/q_auto,c_lfill,w_2560,h_1707,f_webp/media/gmg/SZIIRWJIGRFDDCZGE2RKK5I7QY.jpg |
 | px_6892549.mp4 | Pexels | Pexels licence |  |
 | ap_bolt_london.jpg | AP Photo, London 2012 100 m final |  | https://bc.gmg.io/image/upload/q_auto,c_lfill,w_2560,h_1797,f_webp/media/gmg/P35LCXL6VRG7FGKTAG43KN673Y.jpg |
-| img_bolt_2011.jpg | ? |  |  |
+| img_bolt_2011.jpg | Stephane Kempinaire | CC BY 3.0 |  |
 | px_35829195.mp4 | Pexels | Pexels licence |  |
 | px_39917136.mp4 | Nothing Ahead | Pexels License |  |
 | ap_bolt_pose2.jpg | AP Photo |  | https://bc.gmg.io/image/upload/q_auto,c_lfill,w_2560,h_1707,f_webp/media/gmg/L7Q2GYGVTJGMXAEOXBWQ6WGZUA.jpg |
 | v_phone.mp4 | Pexels | Pexels licence |  |
 | ap_bolt_pose.jpg | AP Photo |  | https://bc.gmg.io/image/upload/q_auto,c_lfill,w_2560,h_1707,f_webp/media/gmg/OYRFYGE67RBZHGVRAQWBVZXQ4Y.jpg |
 | v_cash_count.mp4 | Pexels | Pexels licence |  |
-| img_bolt_brussels2013_vertical.jpg | ? |  |  |
+| img_bolt_brussels2013_vertical.jpg | Arian Zwegers | CC BY 2.0 |  |
 | jb_knee.jpg | BELGA / AFP |  | dhnet.be / whyy.org |
 | jb_shot.jpg | BELGA / AFP |  | dhnet.be / whyy.org |
 | jb_wave.jpg | BELGA / AFP |  | https://cloudfront-eu-central-1.images.arcpublishing.com/ipmgroup/EUQHPSNDC5DZPEUF3H7ZFPK4OE.jpg |
