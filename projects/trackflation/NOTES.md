@@ -1,5 +1,7 @@
 # Trackflation: Is Your PR Still Fast? (Dec 30, 2026)
-Status: v3 script waiting for owner's OK. Picked by owner from 4 pitches ("3").
+Status: v3 script approved Dec 30 ("Yes"), voice cloned, built. Owner: "Post it on TikTok and Facebook when it's done." Picked by owner from 4 pitches ("3").
+Title: Trackflation: Is Your PR Still Fast?
+Length 7:16. Cover: `exports/thumbnails/trackflation_thumb.jpg` (Joshua Shelton, Pearland, 2026 Texas state meet).
 
 ## Method
 Seed marks of the state-meet qualifiers, biggest class: 2010 5A (8 per event) vs 2026 6A (9 per event; top 8 used for averages). `tools/compare_texas.py`.
@@ -35,3 +37,9 @@ Field, best seed 2010 vs 2026: HJ 7-0 / 6-11; PV 16-3 / 16-0; TJ 50-4.5 / 50-2.2
 ## Voice rewrite (v3, Dec 30)
 Owner: "go study my videos, how I talk about myself, the lingo that I use, and incorporate that into the script so it won't seem robotic or AI." Read 73 of his real takes (29K words, clone videos left out). What went in: mind you (27 uses), damn / damn near, rolled, the real deal, "it's ridiculous", "a hell of a", "he ain't no junior, he ain't no senior" and "that boy different" (Dewagan video), "Good luck, Charlie", "man", "now", "it was" for "there was", dropped is/are, long and-chained sentences, a jab right after each fact. No stories about him.
 New facts: girls 1600 in 2010 had one seed under 5:00 (4:55.61, next 5:00.05); all nine 2026 seeds are under 4:58. Freshman is Avinash Dewagan, 9:13.06 seed. The 2010 4x1 best (40.93) slots 8th in 2026 (8th seed 40.94). "Every school got four fast kids", "history teacher" and the hallway picture are jokes.
+
+## Build (Dec 30)
+- Voice: clone, YouTube-chat recipe. Final takes in `voice_yt/picks.json`; every picked piece passes the accent gate.
+- Added on screen (not spoken): the seed marks, names and averages above, Cooper Lutkenhaus 1:42.27 at 16, Shadow Creek 3:08.98, Cypress Springs 39.97, Caden Leonard 8:45.14, Joshua Shelton (45.21), and the 2010 vs 2026 list with the percentages from the table.
+- B-roll photos show high school athletes from other states and years too (Arcadia 2019, Marist, Belen, Pella and others); only the named people are captioned. Ryan Crouser stands in for the throws, Bolt London 2012 for the Olympic standard. No Noah Lyles, no photos of the owner.
+- Photo credits (on screen too): Imagn Images / SI, AP Photo, Defender Network, Atlanta Journal-Constitution, Texas A&M Athletics, Santeri Viinamaki CC BY-SA 4.0; Pexels clips. Full list `broll/credits.json`.
