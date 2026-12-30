@@ -1,43 +1,43 @@
-# Trackflation: Is Your PR Still Fast? (v3, rewritten from his real takes, Dec 30, 2026)
+# Trackflation: Is Your PR Still Fast? (v4, national lists, Dec 30, 2026)
 
-**A** If you still braggin' about what you ran in high school back in 2010, I hate to be the one to tell you, but your PR is rolled. It ain't fast no more. A freshman is runnin' that right now, and mind you, he got homework.
+**A** If you still braggin' about what you ran in high school back in 2010, I hate to be the one to tell you, but your PR is rolled. It ain't fast no more. It's some kid runnin' that right now, and mind you, he got homework.
 
-**B** They call it trackflation, and it's a real thing. So check it out, I took everybody who made it to the Texas state meet in 2010, the biggest schools, and put 'em next to everybody who made it this year. Same meet, same track, same damn heat. And I ranked every event by which one got rolled the worst. And number one is so bad that if you was the best in the whole state of Texas back then, you'd be eighth right now. Eighth!
+**B** They call it trackflation, and it's a real thing. So check it out, I went and got the national list from 2010, the fastest high school boys in the whole country, and put it next to the list from this year. Then I ranked every event by how much faster you gotta be now just to make the top ten. And number one is so bad that the fastest kid in America back then wouldn't even be top 25 right now.
 
-**C** Number ten, the throws. Now throwers, y'all good, y'all can keep on braggin'. The best shot putter comin' in back in 2010 was damn near at 65 feet, and this year the best one was at 61. The discus went backwards too. They got a super shoe for everybody else and them big boys still out there in the same shoes they granddaddy had on.
+**C** Number ten, the field events, and y'all kinda all over the place. The best high jump is the exact same height it was in 2010. The best shot put and the best long jump from 2010 would still be number one this year. And mind you, Ryan Crouser was on that 2010 shot put list, the same dude who got the world record now, and he was third. So y'all had some monsters back then. But the discus went up almost seventeen feet, so somebody been eatin'.
 
-**D** Number nine, the jumps. In 2010 the top high jumper came in at seven feet. This year, 6-11. The pole vault is down, the triple jump is down, and the long jump is the only one where the best kid actually went further. So if your uncle always talkin' about how he used to jump out the gym, leave that man alone. He might be tellin' the truth.
+**D** Number nine, the four by four. The best team in 2010 ran 3:08, and that's still the second best team in the country right now. So if you was on that team, go ahead and brag, you earned it. But it used to take 3:13 to be top ten, and now it's 3:11.
 
-**E** Number eight, the 110 hurdles. Now it did get faster, but it ain't nothin' crazy. Only two kids this year came in ahead of the best one from 2010. 'Cause you can go buy the most expensive spikes on the planet, but that hurdle is still 39 inches, and it don't care nothin' about your shoes.
+**E** Number eight, the 800. The best kid in 2010 ran 1:48.2, and that's still fourth this year, so the 800 held up. But that ain't even countin' Cooper. He 17, he already went pro, and he ran 1:42. He out there beatin' grown men with bills. So that 1:56 you been holdin' on to? Good luck, Charlie.
 
-**F** Number seven, the mile, and I know what y'all thinkin', the mile gotta be number one. Nah. In 2010 the best boy came in at 4:13, and this year it's 4:05, and that's a hell of a run. But when you look at the whole field, the boys only got about five seconds better.
+**F** Number seven, the four by one. The fastest team in 2010 ran 40.66, and I know they was walkin' around like they owned the place. This year they not even top 25. It's 25 schools faster than that. They went from everybody scared of 'em to everybody askin', who is that? It used to be one fast kid and three of his friends. Now they got four of 'em.
 
-**G** Now the girls, though? The girls got thirteen seconds better. In 2010 it was one girl in the whole state field under five minutes. One. This year it was all of 'em, all nine. So fellas, y'all been on the internet all day arguin' about who the fastest, and y'all sister out there doin' the actual work.
+**G** Number six, the 100. The fastest kid in the whole country in 2010 ran 10.34. This year he ain't top 25 neither. And the top one, Tate Taylor, ran 9.94. That's a teenager. And he wasn't by hisself.
 
-**H** And up at the very top, it's just ridiculous. From 1964 all the way to 2010, it was four high school boys in the history of America who broke four minutes. Four. Now it's thirty-five, and five of 'em did it this year. You used to do that and be a legend, they put you in the magazine and all of that. Now you do it and somebody in the comments talkin' about, what was the splits?
+**H** It's a kid from a little bitty town called Winnsboro who ran 10.02 at the state meet, and the wind was legal. Now mind you, the Olympic standard back in 2012 was 10.18. It was seven high school boys faster than that this year. Seven. They fast enough for them Olympics, and they still gotta raise they hand to go to the bathroom.
 
-**I** Number six, the four by four. The best team in 2010 came in at 3:15. And this year every single team in the field was faster than that. Every one of 'em. So you take the best team from the biggest schools in Texas, and you bring 'em to this year's meet, and they the slowest ones there. They came to win the state title and they just gettin' in everybody way.
+**I** Number five, the two mile. In 2010, if you ran 8:57, you was top ten in America. You was the real deal. This year 8:57 don't even get you in the top 25. And the best one ran 8:34. Remember that kid, 'cause he comin' back.
 
-**J** Number five, the two mile. In 2010, nine flat had you thinkin' you was the real deal. This year the best one came in at 8:45, and one of the boys who made it to state was a freshman. Ninth grade! He ain't no senior, he ain't no junior, he can't even drive hisself to practice, and he runnin' 9:13. Hey man, that boy different.
+**J** Number four, the 400, and man, this one is just disrespectful. The best kid in 2010 ran 45.9. This year that's ninth. The top one ran 44.47, and he beat Quincy Wilson to do it, and Quincy already got a Olympic gold medal.
 
-**K** Number four, the 800. Back then you could run 1:57 and go to state, get the little t-shirt and everything. This year everybody who made it ran 1:53 or faster. And it ain't just Texas. In 2019 it was about 300 boys in the whole country under 1:55, and this year it was over 800. So that 1:56 you been holdin' on to? Good luck, Charlie.
+**K** So if you ran 47 flat back in 2010, you was top ten in the whole country. You was the man. They got your picture up in the hallway and everything. You run 47 flat this year and you ain't nowhere near the top 25. And you still bring it up every Thanksgiving, and don't nobody at that table got the heart to tell you.
 
-**L** Number three, I had to put the 100 and the 200 together, 'cause it's damn near a tie. In 2010 you run 10.61 and you third in the state of Texas. You somebody. You got the coaches callin'. This year 10.66 came in eighth. Same speed, and now you just the dude in the outside lane that don't nobody know.
+**L** Number three, the 110 hurdles. The best kid in 2010 ran 13.46. This year that don't even make the top ten. The top one ran 12.98, and that tied the fastest any high school kid ever ran it. And that hurdle is still 39 inches. They ain't lower it for nobody.
 
-**M** And it ain't just the big schools neither. It's a kid from a little bitty town called Winnsboro who ran 10.02 at the state meet, and the wind was legal. Now mind you, the Olympic standard back in 2012 was 10.18. So he fast enough for them Olympics, and he still gotta raise his hand to go to the bathroom.
+**M** Number two, the 200. The best in 2010 was 20.82. This year that ain't top 25. And here come Tate Taylor again. He ran 19.75, the fastest any high school kid ever ran, and he did it in a race full of pros, and he won it. That man was in class a couple months before that.
 
-**N** Number two, the four by one. The best team in 2010 came in at 40.93, and I know they was walkin' around that meet like they owned the place. This year that's eighth. They went from everybody scared of 'em to everybody askin', who is that? And it's 'cause every school got four fast kids now. It used to be one fast kid and three of his friends.
+**N** Now before number one, go down in the comments and put your PR and what year you ran it. And don't be lyin' either, 'cause this is track, we can look all that up.
 
-**O** Now before number one, go down in the comments and put your PR and what year you ran it. And don't be lyin' either, 'cause this is track, we can look all that up.
+**O** Number one is the mile. In 2010, the fastest high school boy in the country ran 4:04. That's a hell of a run. This year it was 25 kids faster than that. Twenty-five. And the top one ran 3:57. That's Jackson Spencer out of Utah, the same one from the two mile.
 
-**P** Number one is the 400, and man, this one is just disrespectful. In 2010, the best kid in Texas came in at 47.5. That's a good time, that's somethin' legit. This year it was seven kids faster than that. Seven! The top one ran 45.21, and mind you, the Olympic standard in 2012 was 45.30. That's a high school kid.
+**P** And look at this. From 1964 all the way to 2010, it was four high school boys in the history of America who broke four minutes. Four. Now it's thirty-five, and five of 'em did it this year. Three of 'em did it in the same race. You used to do that and be a legend, they put you in the magazine and all of that. Now you do it and you might get third.
 
-**Q** So if you ran 47 flat back in 2010, you was the man. They got your picture up in the hallway and everything. You run 47 flat this year and you eighth. You might not even get no medal. And you still bring it up every Thanksgiving, and don't nobody at that table got the heart to tell you.
+**Q** And the girls ain't playin' either. The best girl in 2010 ran 4:41. This year the best one ran 4:27, and that 4:41 wouldn't even make the top ten. So fellas, y'all been on the internet all day arguin' about who the fastest, and y'all sister out there doin' the actual work.
 
-**R** So what happened? Everybody wanna say it's the shoes, and yeah, it's the shoes. Look at the list. All the runnin' got faster, and the throwers, who ain't get no new shoes, they stayed right where they was. But it's not even just that. These kids got real coaches now, and they can pull up any workout in the world on they phone. In 2010 your coach was the history teacher.
+**R** So what happened? Everybody wanna say it's the shoes, and yeah, the shoes a big part of it. But I don't think it's just that. These kids got real coaches now, and they can pull up any workout in the world on they phone. In 2010 your coach was the history teacher.
 
-**S** So if you ran back then and you wanna know what your time worth today, here you go. Take three tenths off your 100. Take six tenths off your 200. Take 1.7 off that 400, I know, I know. Three seconds off the 800, and five seconds off the mile. Now this is just Texas, so don't take it to the bank, but it's a whole lot closer than what you been tellin' people.
+**S** So if you ran back then and you wanna know what your time worth today, here you go. To hold the same spot in the country, take two tenths off your 100. Take half a second off your 200. Take a whole second off that 400, I know, I know. Almost two seconds off the 800, and damn near eight seconds off the mile. Eight.
 
-**T** And for the kids runnin' right now, don't go lookin' at these times and wanna quit. It was a boy on that 2010 list who came in sixth in the 400. 48.5. Wasn't nobody talkin' about him. And six years later that same dude was in the Olympic final. Sixth in Texas to the Olympic final, so you never know.
+**T** And for the kids runnin' right now, don't go lookin' at these times and wanna quit. It was a boy on that 2010 list who was ninth in the 400. 47 flat. Eight kids in the country was faster than him. And six years later he was in the Olympic final. So you never know.
 
 **U** So your PR ain't trash. It just don't spend like it used to. Y'all let me know down in the comments what you ran and what year, and let these kids tell you what it's worth.
