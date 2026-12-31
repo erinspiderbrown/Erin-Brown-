@@ -32,3 +32,7 @@
 - Instagram trial reel: https://www.instagram.com/reel/DhV6fUHvojV/
 - Dropbox: `/TikTok Exports/gold_vs_record_tiktok.mp4` + both covers (hashes match)
 - Facebook reel: https://www.facebook.com/reel/1514618710733662
+
+## Re-cut in the MANUAL style (Dec 31, 2026)
+- `plan_manual.py` + `editor/manual.py` -> `exports/gold_vs_record_manual_style.mp4`. Same take; real footage and photos only, no 3D, stats, labels or credits on screen. Style test for the owner; not posted.
+- Extra footage: Keni at 1080p from Dailymotion xbdpclu; Asafa's 9.77 in Athens 2005 from x23it (512x384 source, AI-upscaled, the softest shot).

@@ -7,3 +7,4 @@
 - Wayde van Niekerk, Rio 2016 photo: Sports Illustrated
 - Asafa Powell, London 2012: Olympic broadcast clip (Dailymotion x8ms9si)
 - 3D lighting and wood/velvet textures: Poly Haven (CC0); models built in code for this video
+- Manual-style re-cut: Keni Harrison London 2016 (Dailymotion xbdpclu); Asafa Powell, Athens 2005 (Dailymotion x23it, Eurosport broadcast)
