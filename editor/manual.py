@@ -6,10 +6,17 @@ spoken turns yellow. NOTHING else on screen: no credits, stats, labels, cards, 3
 usage: python3 editor/manual.py plan.json [t0 t1]        (t0 t1: render only that range, for a quick check)
 plan: face      1080x960 talking-head video; its audio is the voice
       words     json [{w,s,e}] on the face timeline;  duration  seconds;  output  path
-      shots     [{t, src, ss=0, full=false, focus=[.5,.5], trans='cut'|'dots', pan=0}]   real footage or photos; src 1080+ wide for the split
+      shots     [{t, src, ss=0, full=false, focus=[.5,.5], trans=auto|'cut'|'dots'|'whip'|'zoom'|'flash'|'burn'|'glitch'|'swipe', pan=0, crop=[x,y,w,h]}]
+                real footage or photos; src 1080+ wide for the split. crop: pre-crop the source (drop burned-in captions/logos)
+                trans left out = auto-picked movie-style transition (owner, Dec 31, 2026: "high quality transitions, movie style
+                transitions, sound effects that's not too repetitive, and transition noises"), never the same one twice in a row:
+                into full-screen zoom/whip/burn/dots, out of it whip/flash/zoom/glitch, full->full whip/glitch/burn,
+                split->split every other swap a bottom-half 'swipe' (the face never moves), the rest plain cuts
                 pan: slow drift for a photo (fraction of its size over the shot), default 0 = held still like his
       breaks    [word index, ...]  force a new caption at these words (optional)
-      sfx       quiet swish on 'dots' wipes (default true)
+      sfx       transition noises (default true): a sound matched to each transition, quiet under the voice, never the same file
+                twice in a row, least-recently-used first, at least sfx_gap (default 1.6 s) apart; plain cuts are silent
+      auto_trans  false = only the transitions written in the plan (default true)
 """
 import sys, os, json, re, subprocess
 from concurrent.futures import ThreadPoolExecutor
@@ -58,21 +65,31 @@ def caption(ws, on):
 
 
 class Clip:
-    def __init__(s, src, ss, w, h, focus=(.5, .5)):
-        s.w, s.h, s.last = w, h, None
-        vf = f'fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos:out_color_matrix=bt709,crop={w}:{h}:(iw-{w})*{focus[0]}:(ih-{h})*{focus[1]}'
+    def __init__(s, src, ss, w, h, focus=(.5, .5), crop=None):
+        s.w, s.h, s.last, s.vf = w, h, None, None
+        vf = (f'crop={crop[2]}:{crop[3]}:{crop[0]}:{crop[1]},' if crop else '') + f'fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos:out_color_matrix=bt709,crop={w}:{h}:(iw-{w})*{focus[0]}:(ih-{h})*{focus[1]}'
+        s.vf = vf
         s.p = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{ss:.3f}', '-i', src, '-an', '-vf', vf + ',scale=in_color_matrix=bt709,format=bgr24', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, bufsize=10 ** 8); s.src = src
+    def tail(s):
+        """last frame of the source: used when a part of the render opens a clip that has already ended (outgoing shot under a transition)"""
+        r = subprocess.run(['ffmpeg', '-v', 'error', '-sseof', '-0.6', '-i', s.src, '-an', '-vf', s.vf + ',scale=in_color_matrix=bt709,format=bgr24', '-f', 'rawvideo', '-'], capture_output=True).stdout
+        n = s.w * s.h * 3
+        if len(r) < n: raise RuntimeError(f'no frames could be read from {s.src}')
+        return np.frombuffer(r[(len(r) // n - 1) * n:][:n], np.uint8).reshape(s.h, s.w, 3)
     def read(s):
         b = s.p.stdout.read(s.w * s.h * 3)
         if len(b) == s.w * s.h * 3: s.last = np.frombuffer(b, np.uint8).reshape(s.h, s.w, 3)
         elif not getattr(s, 'ended', 0): s.ended = 1; print('WARNING: clip ran out, holding last frame:', s.src, flush=True)
+        if s.last is None: s.last = s.tail()
         return s.last
     def close(s): s.p.stdout.close(); s.p.kill(); s.p.wait()
 
 
 class Photo:
-    def __init__(s, src, w, h, focus, pan, n):
-        im = cv2.imread(src); s.im, s.w, s.h, s.f, s.pan, s.n, s.i = im, w, h, focus, pan, n, 0; ih, iw = im.shape[:2]
+    def __init__(s, src, w, h, focus, pan, n, crop=None):
+        im = cv2.imread(src)
+        if crop: im = im[crop[1]:crop[1] + crop[3], crop[0]:crop[0] + crop[2]]
+        s.im, s.w, s.h, s.f, s.pan, s.n, s.i = im, w, h, focus, pan, n, 0; ih, iw = im.shape[:2]
         s.k = max(w / iw, h / ih)
         if s.k > 1.02: print(f'WARNING: {src} is enlarged {s.k:.2f}x')
         s.still = s.make(0) if not pan else None
@@ -101,6 +118,89 @@ def dots(a, b, u):
     return (x * (1 - m2) + b * m2).astype(np.uint8)
 
 
+# ---- movie-style transitions (owner, Dec 31, 2026). a = outgoing frame, b = incoming, u = 0..1 progress ----
+DUR = dict(dots=.6, whip=.32, swipe=.3, zoom=.42, flash=.36, burn=.7, glitch=.3)
+ease = lambda u: u * u * (3 - 2 * u)
+def _mblur(x, k, axis=1):
+    k = int(k) | 1
+    return x if k < 3 else cv2.blur(x, (k, 1) if axis else (1, k))
+def whip(a, b, u, d=1):
+    """whip-pan: both shots slide with a motion-blur streak that peaks at the cut, so each shot is sharp at its ends"""
+    h, w = a.shape[:2]; o = int(w * ease(u)); c = np.empty_like(a)
+    if d > 0: c[:, :w - o] = a[:, o:]; c[:, w - o:] = b[:, :o]
+    else: c[:, o:] = a[:, :w - o]; c[:, :o] = b[:, w - o:]
+    return _mblur(c, 150 * np.sin(np.pi * u) ** 2)
+def _scale(x, k):
+    h, w = x.shape[:2]
+    if k >= 1:
+        r = cv2.resize(x, None, fx=k, fy=k, interpolation=cv2.INTER_LINEAR); y0, x0 = (r.shape[0] - h) // 2, (r.shape[1] - w) // 2
+        return r[y0:y0 + h, x0:x0 + w]
+    return cv2.warpAffine(x, np.float32([[k, 0, w * (1 - k) / 2], [0, k, h * (1 - k) / 2]]), (w, h), borderMode=cv2.BORDER_REFLECT)
+def _zblur(x, amt):
+    """cheap radial zoom blur: average of a few slightly enlarged copies"""
+    if amt < .01: return x
+    acc = x.astype(np.float32)
+    for j in (1, 2, 3): acc += _scale(x, 1 + amt * j / 3)
+    return (acc / 4).astype(np.uint8)
+def zoom(a, b, u):
+    """zoom-through: punch into the old shot, land out of the new one, with radial blur and a soft light pop at the cut"""
+    if u < .5: v = ease(u * 2); f = _zblur(_scale(a, 1 + .55 * v), .12 * v)
+    else: v = ease((1 - u) * 2); f = _zblur(_scale(b, 1 + .45 * v), .1 * v)
+    g = max(0, 1 - abs(u - .5) * 5) * .35
+    return cv2.addWeighted(f, 1, np.full_like(f, 255), g, 0) if g > 0 else f
+def flash(a, b, u):
+    """camera flash: a fast white-hot exposure bloom between the shots"""
+    x = a if u < .35 else b; g = np.exp(-((u - .35) / .13) ** 2)
+    return cv2.addWeighted(x, 1 - .25 * g, np.full_like(x, 255), .95 * g, 0)
+_leak = {}
+def burn(a, b, u):
+    """film burn / light leak: a warm orange flare sweeps across and the new shot comes up out of it"""
+    h, w = a.shape[:2]
+    if (h, w) not in _leak:
+        yy, xx = np.mgrid[0:h, 0:w].astype(np.float32); _leak[(h, w)] = (xx / w * .8 + yy / h * .35)
+    p = _leak[(h, w)]; front = u * 1.9 - .3
+    m = np.clip(1 - np.abs(p - front) / .38, 0, 1) ** 1.6
+    base = (a.astype(np.float32) * (1 - ease(np.clip((u - .3) / .4, 0, 1))) + b.astype(np.float32) * ease(np.clip((u - .3) / .4, 0, 1)))
+    col = np.float32([40, 140, 255]) * m[..., None] * 1.15 + np.float32([200, 230, 255]) * (m[..., None] ** 4) * .9
+    return np.clip(base + col, 0, 255).astype(np.uint8)
+_rng = np.random.default_rng(7)
+def glitch(a, b, u):
+    """digital glitch: RGB split and sliced offsets for a few frames, then the new shot"""
+    x = (a if u < .5 else b).copy(); h, w = x.shape[:2]; amt = np.sin(np.pi * u)
+    sh = int(26 * amt); x[..., 2] = np.roll(x[..., 2], sh, 1); x[..., 0] = np.roll(x[..., 0], -sh, 1)
+    for _ in range(int(9 * amt)):
+        y = int(_rng.integers(0, h - 40)); hh = int(_rng.integers(8, 60)); x[y:y + hh] = np.roll(x[y:y + hh], int(_rng.integers(-90, 90)), 1)
+    return x
+def swipe(a, b, u): return whip(a, b, u, 1)
+FX = dict(dots=dots, whip=lambda a, b, u: whip(a, b, u, 1), whipl=lambda a, b, u: whip(a, b, u, -1), swipe=swipe, zoom=zoom, flash=flash, burn=burn, glitch=glitch)
+
+SFX = dict(                                                           # transition noises, picked so no file repeats back to back
+    whip=['whoosh_cine_fast', 'whoosh_fast_trans', 'whoosh_fast_sweep', 'air_fast_sweeping', 'whoosh_cine_fast2'],
+    whipl=['whoosh_cine_fast', 'whoosh_fast_trans', 'whoosh_fast_sweep', 'air_fast_sweeping', 'whoosh_cine_fast2'],
+    swipe=['whoosh_small_sweep', 'air_flying_swoosh', 'whoosh_air_sweep', 'air_wind_passing'],
+    zoom=['air_zoom_vacuum', 'whoosh_speeding', 'whoosh_flying_fast'],
+    flash=['click_camera_shutter', 'whoosh_quick_accent'],
+    burn=['air_cine_wind', 'air_windy_swoosh', 'whoosh_air_sweep'],
+    glitch=['whoosh_fast_trans2', 'tick_scifi'],
+    dots=['air_short_wind', 'air_flying_swoosh'])
+LEVEL = dict(whip=.26, whipl=.26, swipe=.16, zoom=.26, flash=.22, burn=.2, glitch=.18, dots=.22)
+
+
+def pick_transitions(shots, auto=True):
+    """fill in a movie-style transition for every shot whose plan leaves trans out; never the same kind twice in a row"""
+    last, nsplit, used = None, 0, {}
+    for k, s in enumerate(shots):
+        if k == 0: s.setdefault('trans', 'cut'); continue
+        if 'trans' in s or not auto:
+            s.setdefault('trans', 'cut'); last = s['trans'] if s['trans'] != 'cut' else last; continue
+        pf, nf = bool(shots[k - 1].get('full')), bool(s.get('full'))
+        if not pf and not nf:
+            nsplit += 1; s['trans'] = 'swipe' if nsplit % 2 else 'cut'; continue
+        opts = ['zoom', 'whip', 'burn', 'whipl'] if nf and not pf else ['whip', 'flash', 'zoom', 'glitch'] if pf and not nf else ['whipl', 'glitch', 'burn', 'flash']
+        opts = [o for o in opts if o.rstrip('l') != (last or '').rstrip('l')] or opts
+        s['trans'] = min(opts, key=lambda o: (used.get(o.rstrip('l'), 0), opts.index(o))); last = s['trans']; used[last.rstrip('l')] = used.get(last.rstrip('l'), 0) + 1
+
+
 def render(P, caps, f0, f1, out):
     shots, dur = P['shots'], P['duration']; T = lambda i: i / FPS
     face = Clip(P['face'], f0 / FPS, W, SEAM); live = {}
@@ -111,14 +211,18 @@ def render(P, caps, f0, f1, out):
         s = shots[k]; h = H if s.get('full') else SEAM
         if k not in live:
             off = (i - starts[k]) / FPS; fo = s.get('focus', (.5, .5))
-            live[k] = Photo(s['src'], W, h, fo, s.get('pan', 0), starts[k + 1] - starts[k]) if s['src'].lower().endswith(IMG) else Clip(s['src'], s.get('ss', 0) + off, W, h, fo)
+            live[k] = Photo(s['src'], W, h, fo, s.get('pan', 0), starts[k + 1] - starts[k], s.get('crop')) if s['src'].lower().endswith(IMG) else Clip(s['src'], s.get('ss', 0) + off, W, h, fo, s.get('crop'))
             if isinstance(live[k], Photo): live[k].i = i - starts[k]
         v = live[k].read()
         return v if s.get('full') else np.concatenate([fc, v])
     for i in range(f0, f1):
         fc = face.read(); k = max(j for j in range(len(shots)) if starts[j] <= i)
-        n = round(WIPE * FPS); a = i - starts[k]
-        if shots[k].get('trans') == 'dots' and k and a < n: c = dots(frame(k - 1, i), frame(k, i), (a + 1) / n)     # the old shot keeps playing under the wipe
+        tr = shots[k].get('trans', 'cut'); n = round(DUR.get(tr, 0) * FPS); a = i - starts[k]
+        if tr in FX and k and a < n:                                    # the old shot keeps playing under the transition
+            A, B = frame(k - 1, i), frame(k, i)
+            if not shots[k - 1].get('full') and not shots[k].get('full') and tr != 'dots':    # split -> split: only the bottom moves, his face never does
+                c = np.concatenate([B[:SEAM], FX[tr](A[SEAM:], B[SEAM:], (a + 1) / n)])
+            else: c = FX[tr](A, B, (a + 1) / n)
         else:
             c = frame(k, i)
             for j in [j for j in live if j < k]: live.pop(j).close()
@@ -137,18 +241,29 @@ def voice(P, tmp):
     I = float(re.findall(r'I:\s+(-?[\d.]+) LUFS', log)[-1]); pk = float(re.findall(r'Peak:\s+(-?[\d.]+|-inf) dBFS', log)[-1])
     g = -14 - I if I < -14 else min(0, -.5 - pk); lim = ',alimiter=limit=0.944:level=disabled' if I < -14 and pk + g > -.5 else ''
     print(f'voice: {I} LUFS, peak {pk} dBFS -> gain {g:+.2f} dB{" + limiter" if lim else ""}')
-    hits = [s['t'] for s in P['shots'] if s.get('trans') == 'dots'] if P.get('sfx', True) else []
-    sw = os.path.join(HERE, 'assets', 'sfx', 'air_short_wind.wav'); cmd = ['ffmpeg', '-v', 'error', '-y', '-i', P['face']]
-    if hits and not os.path.exists(sw): print('NOTE: swish sound missing, wipes will be silent (run editor/setup.sh to get it)'); hits = []
+    hits = []
+    if P.get('sfx', True):
+        used, lastt, lastf = {}, -9, None
+        for s in P['shots']:
+            tr = s.get('trans', 'cut')
+            if tr not in SFX or s['t'] - lastt < P.get('sfx_gap', 1.6): continue
+            c = [f for f in SFX[tr] if f != lastf and os.path.exists(os.path.join(HERE, 'assets', 'sfx', f + '.wav'))]
+            if not c: continue
+            f = min(c, key=lambda f: used.get(f, -1)); used[f] = s['t']; lastt, lastf = s['t'], f
+            lead = DUR.get(tr, .3) * .5 - .12 if tr != 'flash' else DUR['flash'] * .3 - .02
+            hits.append((max(0, s['t'] + lead), f, LEVEL[tr] * (1 + .12 * ((len(hits) % 3) - 1))))
+        print('SFX:', ', '.join(f'{t:.1f}s {f}' for t, f, _ in hits) or 'none')
+    cmd = ['ffmpeg', '-v', 'error', '-y', '-i', P['face']]
     fl = f'[0:a]aresample=48000,volume={g:.3f}dB{lim},aformat=channel_layouts=stereo[v];'; mix = '[v]'
-    for j, t in enumerate(hits):
-        cmd += ['-i', sw]; ms = int(max(0, t - .1) * 1000); fl += f'[{j + 1}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:1.0,afade=t=out:st=0.6:d=0.4,volume=0.2,adelay={ms}|{ms}[s{j}];'; mix += f'[s{j}]'
+    for j, (t, f, lv) in enumerate(hits):
+        cmd += ['-i', os.path.join(HERE, 'assets', 'sfx', f + '.wav')]; ms = int(t * 1000); r = 1 + .04 * ((j % 3) - 1)
+        fl += f'[{j + 1}:a]aresample=48000,aformat=channel_layouts=stereo,asetrate={round(48000 * r)},aresample=48000,atrim=0:1.2,afade=t=out:st=0.8:d=0.4,volume={lv:.3f},adelay={ms}|{ms}[s{j}];'; mix += f'[s{j}]'
     fl += f'{mix}amix=inputs={len(hits) + 1}:normalize=0:duration=first[a]' if hits else '[v]anull[a]'
     subprocess.run(cmd + ['-filter_complex', fl, '-map', '[a]', '-t', str(P['duration']), '-c:a', 'pcm_s16le', tmp + '/a.wav'], check=True)
 
 
 def main(pp, rng=None):
-    P = json.load(open(pp)); os.chdir(os.path.dirname(os.path.abspath(pp))); P['shots'].sort(key=lambda s: s['t'])
+    P = json.load(open(pp)); os.chdir(os.path.dirname(os.path.abspath(pp))); P['shots'].sort(key=lambda s: s['t']); pick_transitions(P['shots'], P.get('auto_trans', True))
     caps = list(chunks(json.load(open(P['words'])), P.get('breaks', ()))); out = P['output']; os.makedirs(os.path.dirname(out) or '.', exist_ok=True)
     tmp = 'work/manual_parts'; os.makedirs(tmp, exist_ok=True)
     a, b = [round(x * FPS) for x in rng] if rng else (0, round(P['duration'] * FPS))
@@ -168,6 +283,7 @@ def main(pp, rng=None):
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-i', tmp + '/l.txt', '-i', tmp + '/a.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '256k', '-movflags', '+faststart', out], check=True)
     fs = sum((P['shots'] + [dict(t=P['duration'])])[k + 1]['t'] - s['t'] for k, s in enumerate(P['shots']) if s.get('full'))
     print(f"wrote {out}: {P['duration']:.1f} s, {len(P['shots'])} shots, full-screen {fs / P['duration']:.0%}")
+    print('transitions:', ' '.join(f"{s['t']:.1f}:{s['trans']}" for s in P['shots'][1:]))
 
 
 if __name__ == '__main__': main(sys.argv[1], [float(x) for x in sys.argv[2:4]] if len(sys.argv) > 3 else None)

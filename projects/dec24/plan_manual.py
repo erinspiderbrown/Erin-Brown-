@@ -8,4 +8,4 @@ shots = [
     S(33.7, 'v2/src/boltrun.mp4', ss=.3), S(35.65, 'ph/wvn_si.jpg', full=True, focus=[.52, .2], trans='dots'), S(37.35, 'v2/src/boltdrone.mp4'),
     S(40.3, 'v2/src/asafa1.mp4'), S(43.05, 'v2/src/athens2.mp4', ss=.2), S(50.1, 'v2/src/asafa2.mp4', ss=.53), S(53.35, 'v2/src/asafa4.mp4'), S(57.7, 'v2/src/endrace2.mp4'),
 ]
-json.dump(dict(face='work/aroll.mov', words='work/words_final.json', duration=64.12, breaks=[130], shots=shots, output='out/gold_vs_record_manual.mp4'), open('plan_manual.json', 'w'), indent=1)
+json.dump(dict(auto_trans=False,face='work/aroll.mov', words='work/words_final.json', duration=64.12, breaks=[130], shots=shots, output='out/gold_vs_record_manual.mp4'), open('plan_manual.json', 'w'), indent=1)

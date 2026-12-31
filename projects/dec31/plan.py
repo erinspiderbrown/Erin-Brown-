@@ -8,4 +8,4 @@ shots=[
  dict(t=37.0,src='br/lab2.mp4',ss=1,full=True,trans='dots'),
  S(39.4,'jump',ss=1.35), S(42.95,'night',ss=1.7), S(49.4,'sprint',ss=5), S(53.9,'wide',ss=.2), S(56.05,'app',ss=1), S(58.3,'long',ss=8.0),
 ]
-json.dump(dict(face='work/aroll.mov',words='work/words_final.json',duration=63.36,shots=shots,output='out/fence_jump.mp4'),open('plan.json','w'),indent=1)
+json.dump(dict(auto_trans=False,face='work/aroll.mov',words='work/words_final.json',duration=63.36,shots=shots,output='out/fence_jump.mp4'),open('plan.json','w'),indent=1)
