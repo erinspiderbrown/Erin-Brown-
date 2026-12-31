@@ -1,0 +1,106 @@
+{
+ "face": "work/aroll.mov",
+ "words": "work/words_final.json",
+ "duration": 63.36,
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "src/jumpb.mp4"
+  },
+  {
+   "t": 4.4,
+   "src": "src/reelA.mp4",
+   "ss": 0.2
+  },
+  {
+   "t": 8.25,
+   "src": "src/run.mp4",
+   "ss": 3.05
+  },
+  {
+   "t": 10.0,
+   "src": "src/app.mp4",
+   "ss": 0.1
+  },
+  {
+   "t": 11.95,
+   "src": "src/fin.mp4",
+   "ss": 0.1
+  },
+  {
+   "t": 14.2,
+   "src": "src/win.mp4",
+   "ss": 0.1
+  },
+  {
+   "t": 17.4,
+   "src": "br/lab1.mp4",
+   "ss": 6.2,
+   "full": true,
+   "trans": "dots"
+  },
+  {
+   "t": 21.05,
+   "src": "src/reelA.mp4",
+   "ss": 10.1
+  },
+  {
+   "t": 23.95,
+   "src": "src/long.mp4",
+   "ss": 3.9
+  },
+  {
+   "t": 26.6,
+   "src": "src/long.mp4",
+   "ss": 9.6
+  },
+  {
+   "t": 30.1,
+   "src": "src/reelB.mp4",
+   "ss": 2.2
+  },
+  {
+   "t": 32.3,
+   "src": "src/reelA.mp4",
+   "ss": 3.9
+  },
+  {
+   "t": 37.0,
+   "src": "br/lab2.mp4",
+   "ss": 1,
+   "full": true,
+   "trans": "dots"
+  },
+  {
+   "t": 39.4,
+   "src": "src/jump.mp4",
+   "ss": 1.35
+  },
+  {
+   "t": 42.95,
+   "src": "src/night.mp4",
+   "ss": 1.7
+  },
+  {
+   "t": 49.4,
+   "src": "src/sprint.mp4",
+   "ss": 5
+  },
+  {
+   "t": 53.9,
+   "src": "src/wide.mp4",
+   "ss": 0.2
+  },
+  {
+   "t": 56.05,
+   "src": "src/app.mp4",
+   "ss": 1
+  },
+  {
+   "t": 58.3,
+   "src": "src/long.mp4",
+   "ss": 8.0
+  }
+ ],
+ "output": "out/fence_jump.mp4"
+}
