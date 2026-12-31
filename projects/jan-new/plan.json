@@ -31,22 +31,18 @@
   },
   {
    "t": 14.7,
-   "src": "br/mk_50639.mp4",
+   "src": "br/mk_2374.mp4",
    "full": true,
+   "ss": 3,
    "trans": "dots"
   },
   {
    "t": 17.5,
-   "src": "br/mk_2374.mp4",
-   "full": true,
-   "ss": 3
-  },
-  {
-   "t": 19.0,
    "src": "src/raw/photo.webp",
+   "full": true,
    "focus": [
-    0.5,
-    0.35
+    0.42,
+    0.3
    ]
   },
   {
@@ -56,39 +52,11 @@
   },
   {
    "t": 24.8,
-   "src": "br/dm_x656b5x.mp4",
-   "ss": 10
+   "src": "br/dm_x9rltt6.mp4",
+   "ss": 817.8
   },
   {
    "t": 28.2,
-   "src": "br/mk_32812.mp4"
-  },
-  {
-   "t": 30.6,
-   "src": "br/mk_42566.mp4",
-   "full": true,
-   "trans": "dots"
-  },
-  {
-   "t": 33.9,
-   "src": "br/mk_47517.mp4"
-  },
-  {
-   "t": 36.4,
-   "src": "br/mk_4446.mp4",
-   "full": true,
-   "ss": 2
-  },
-  {
-   "t": 38.6,
-   "src": "br/gd/2017_6_10_2017_06_10_TF_NCAA_s_0730EE.JPG",
-   "focus": [
-    0.4,
-    0.4
-   ]
-  },
-  {
-   "t": 43.1,
    "src": "br/gd/2024_6_8_2024-06-08__ncaa_day_4_2760.jpg",
    "focus": [
     0.5,
@@ -96,10 +64,40 @@
    ]
   },
   {
+   "t": 30.6,
+   "src": "br/dm_x9rltt6.mp4",
+   "ss": 395.0
+  },
+  {
+   "t": 33.9,
+   "src": "br/mk_18296.mp4",
+   "full": true,
+   "ss": 1
+  },
+  {
+   "t": 36.4,
+   "src": "br/mk_4280.mp4",
+   "ss": 2
+  },
+  {
+   "t": 38.6,
+   "src": "src/raw/photo.webp",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "t": 43.1,
+   "src": "br/dm_x9rltt6.mp4",
+   "ss": 715.0
+  },
+  {
    "t": 46.2,
    "src": "br/mk_588.mp4",
    "full": true,
-   "ss": 10.6
+   "ss": 10.6,
+   "trans": "dots"
   },
   {
    "t": 49.0,
@@ -119,9 +117,12 @@
   },
   {
    "t": 57.5,
-   "src": "br/dm_x656b5x.mp4",
-   "ss": 36.5
+   "src": "br/gd/2017_6_10_2017_06_10_TF_NCAA_s_0730EE.JPG",
+   "focus": [
+    0.4,
+    0.4
+   ]
   }
  ],
- "output": "out/oregon_girls_manual.mp4"
+ "output": "out/oregon_girls_manual_v2.mp4"
 }

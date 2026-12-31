@@ -1,5 +1,7 @@
 # Where Do Oregon Track Girls Go After College? 🦆
 
+**v2 (after owner: "low quality, bullshit edit"):** dropped all 720p clips (Mt. SAC relay, money pile) and the cheesy stock (yacht at night, models, Mexican-league football player). New B-roll: real Autzen Stadium game-day footage (1080p Eugene travel video, only subtitle-free stretches), the 4807 px relay photo full-screen, 4K counting-cash and a daytime superyacht. Export `exports/oregon_girls_after_track_tiktok_v2.mp4` (51 MB, SSIM 0.987). New covers: `oregon_girls_thumb_A` (wordless, full-bleed sharp photo) and `_B` ("AFTER OREGON?" headline). v1 stays posted (owner: keep it up).
+
 Dec 31, 2026 take (62.8 s, no dead-air cut needed). MANUAL style, `python3 make_plan.py && python3 ../../editor/manual.py plan.json`.
 
 - Voice: -10.0 LUFS, sample peak -2.3 dBFS, passed through untouched (no trim, no limiter).

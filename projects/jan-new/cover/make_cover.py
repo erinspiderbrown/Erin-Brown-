@@ -1,29 +1,39 @@
-"""Wordless cover (house cover style): the owner's Oregon relay photo, the four athletes cut out (downscaled only, never enlarged)
-with a white rim over a blurred, darkened copy of the same photo. Grain. -> exports/thumbnails/oregon_girls_thumb(_3x4).jpg"""
+"""Cover v2: full-bleed, sharp 9:16 slice of the owner's 4807 px Oregon relay photo (downscaled only), punchy grade, vignette, grain.
+A: wordless.  B: 'AFTER / OREGON?' headline set behind the athletes (person mask from rembg).
+-> exports/thumbnails/oregon_girls_thumb_{A,B}(_3x4).jpg"""
 import os
 import numpy as np
-from PIL import Image, ImageFilter, ImageEnhance
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageEnhance
 from rembg import remove, new_session
-from scipy import ndimage
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 ph = Image.open('src/raw/photo.webp').convert('RGB')
-# background: a 9:16 slice of the same photo, downscaled, blurred and darkened
-k = 1920 / ph.height; bgw = round(ph.width * k)
-bg = ph.resize((bgw, 1920), Image.LANCZOS).crop(((bgw - 1080) // 2, 0, (bgw - 1080) // 2 + 1080, 1920))
-bg = ImageEnhance.Brightness(bg.filter(ImageFilter.GaussianBlur(28))).enhance(.55)
-# subjects: cut out at a downscaled size (photo is 4807 px wide)
-sw = 1500; small = ph.resize((sw, round(ph.height * sw / ph.width)), Image.LANCZOS)
-cut = remove(small, session=new_session('u2net_human_seg'))
-a0 = np.asarray(cut)[..., 3]; full = ndimage.binary_fill_holes(ndimage.binary_closing(a0 > 100, structure=np.ones((41, 41)), iterations=1))
-cut = small.convert('RGBA'); cut.putalpha(Image.fromarray(np.where(full & (a0 < 200), 255, a0).astype(np.uint8)))
-cut = cut.crop(cut.getbbox()); x, y = (1080 - cut.width) // 2, 1920 - cut.height + 4
-sh = Image.new('RGBA', bg.size, (0, 0, 0, 0)); sh.paste((0, 0, 0, 180), (x + 16, y + 12), cut.split()[3])
-sh = sh.filter(ImageFilter.GaussianBlur(26)); bg.paste(sh, (0, 0), sh)
-rim = cut.split()[3].filter(ImageFilter.MaxFilter(11)); bg.paste((255, 255, 255), (x, y), rim)
-bg.paste(cut, (x, y), cut)
-a = np.asarray(bg).astype(np.float32); rng = np.random.default_rng(1)
-a = np.clip(a + rng.normal(0, 6, a.shape[:2])[..., None], 0, 255).astype(np.uint8); bg = Image.fromarray(a)
+k = 1920 / ph.height; W = round(ph.width * k); x0 = round((W - 1080) * .42)
+bg = ph.resize((W, 1920), Image.LANCZOS).crop((x0, 0, x0 + 1080, 1920))
+bg = ImageEnhance.Contrast(bg).enhance(1.12); bg = ImageEnhance.Color(bg).enhance(1.12)
+a = np.asarray(bg).astype(np.float32)
+yy, xx = np.mgrid[0:1920, 0:1080]; r = np.hypot((xx - 540) / 760, (yy - 900) / 1250)
+a *= np.clip(1.15 - .55 * r ** 2, .45, 1)[..., None]                               # vignette
+a[..., 0] *= 1.03; a[..., 2] *= .97                                                # slight warmth
+def grain(a, s=7):
+    return np.clip(a + np.random.default_rng(3).normal(0, s, a.shape[:2])[..., None], 0, 255).astype(np.uint8)
+base = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+mask = remove(base, session=new_session('u2net_human_seg'), only_mask=True).filter(ImageFilter.GaussianBlur(1.2))
 os.makedirs('../../exports/thumbnails', exist_ok=True)
-bg.save('../../exports/thumbnails/oregon_girls_thumb.jpg', quality=93)
-bg.crop((0, 240, 1080, 1680)).save('../../exports/thumbnails/oregon_girls_thumb_3x4.jpg', quality=93)
-print('ok', cut.size, (x, y))
+def save(im, tag, top=240):
+    im = Image.fromarray(grain(np.asarray(im).astype(np.float32)))
+    im.save(f'../../exports/thumbnails/oregon_girls_thumb_{tag}.jpg', quality=94)
+    im.crop((0, top, 1080, top + 1440)).save(f'../../exports/thumbnails/oregon_girls_thumb_{tag}_3x4.jpg', quality=94)
+save(base, 'A')
+# B: headline behind the subjects
+F = ImageFont.truetype('../../editor/assets/fonts/Anton-Regular.ttf', 330)
+txt = Image.new('RGBA', base.size, (0, 0, 0, 0)); d = ImageDraw.Draw(txt)
+for line, y, col in (('AFTER OREGON?', 235, (255, 225, 26)),):
+    w = d.textlength(line, font=F); fs = min(1, 1040 / w)
+    f2 = ImageFont.truetype('../../editor/assets/fonts/Anton-Regular.ttf', int(330 * fs)); w = d.textlength(line, font=f2)
+    sh = Image.new('RGBA', base.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).text(((1080 - w) / 2 + 8, y + 10), line, font=f2, fill=(0, 0, 0, 200), anchor='ls')
+    txt = Image.alpha_composite(txt, sh.filter(ImageFilter.GaussianBlur(10))); d = ImageDraw.Draw(txt)
+    d.text(((1080 - w) / 2, y), line, font=f2, fill=col, anchor='ls', stroke_width=4, stroke_fill=(0, 0, 0))
+B = Image.alpha_composite(base.convert('RGBA'), txt)
+B.paste(base, (0, 0), mask)
+save(B.convert('RGB'), 'B', top=0)
+print('ok')
