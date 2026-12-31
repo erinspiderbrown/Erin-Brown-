@@ -245,6 +245,12 @@ The owner said viewers called the old edits "regular Claude editing" with "stick
    - **Extras when they help the story:** a circle inset with a white/red ring and glow, a short red label tag, and a curved red arrow with a white outline pointing at the subject.
    - **Checks:** photos at native resolution, never enlarged. Faces, hands and gestures must not be cut off or covered.
    - **Example:** `projects/matthew-boling/thumbnail.py`.
+   - **Current thumbnail standard (owner, Dec 31, 2026, overrides the cover notes above where they differ): `exports/thumbnails/reference/fence_jump_owner_thumb.png`.** He made it himself: "These are how I want my thumbnails to look. High quality, enhanced, clear, etc. … Not that blurry slop you be making."
+     - Clean photo collage: 2-3 real photos of the actual moment, edge to edge, split by thin white lines (two side by side on top, one wide below). Full 9:16.
+     - Everything crisp and clear: enhanced photos with sharp faces, bibs and fabric, natural bright colour. No blurred or darkened backdrops, no cut-outs with glow, no waxy upscales, no blurred bars above and below.
+     - Red circle plus a bold red arrow with a white outline on the key moment. No headline text.
+     - Small web photos (about 1200 px) must be properly enhanced first. A plain resize or `upscale.py` alone looked soft or waxy. If they can't be made clear, tell him and ask for his own thumbnail or better photos; don't ship a blurry one.
+     - If he sends his own thumbnail, use it as the cover unchanged.
 - **Exports too big for GitHub's 100 MB limit at full quality** go through Git LFS (`exports/*_hq.mp4`). Measure SSIM against the master and keep it at 0.98 or higher, rather than squeezing under 100 MB and losing quality.
 
 ## Setup in a fresh session
