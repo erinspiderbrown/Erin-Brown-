@@ -66,13 +66,21 @@ def caption(ws, on):
 
 class Clip:
     def __init__(s, src, ss, w, h, focus=(.5, .5), crop=None):
-        s.w, s.h, s.last = w, h, None
+        s.w, s.h, s.last, s.vf = w, h, None, None
         vf = (f'crop={crop[2]}:{crop[3]}:{crop[0]}:{crop[1]},' if crop else '') + f'fps={FPS},scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos:out_color_matrix=bt709,crop={w}:{h}:(iw-{w})*{focus[0]}:(ih-{h})*{focus[1]}'
+        s.vf = vf
         s.p = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f'{ss:.3f}', '-i', src, '-an', '-vf', vf + ',scale=in_color_matrix=bt709,format=bgr24', '-f', 'rawvideo', '-'], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, bufsize=10 ** 8); s.src = src
+    def tail(s):
+        """last frame of the source: used when a part of the render opens a clip that has already ended (outgoing shot under a transition)"""
+        r = subprocess.run(['ffmpeg', '-v', 'error', '-sseof', '-0.6', '-i', s.src, '-an', '-vf', s.vf + ',scale=in_color_matrix=bt709,format=bgr24', '-f', 'rawvideo', '-'], capture_output=True).stdout
+        n = s.w * s.h * 3
+        if len(r) < n: raise RuntimeError(f'no frames could be read from {s.src}')
+        return np.frombuffer(r[(len(r) // n - 1) * n:][:n], np.uint8).reshape(s.h, s.w, 3)
     def read(s):
         b = s.p.stdout.read(s.w * s.h * 3)
         if len(b) == s.w * s.h * 3: s.last = np.frombuffer(b, np.uint8).reshape(s.h, s.w, 3)
         elif not getattr(s, 'ended', 0): s.ended = 1; print('WARNING: clip ran out, holding last frame:', s.src, flush=True)
+        if s.last is None: s.last = s.tail()
         return s.last
     def close(s): s.p.stdout.close(); s.p.kill(); s.p.wait()
 
