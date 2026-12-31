@@ -139,6 +139,7 @@ def voice(P, tmp):
     print(f'voice: {I} LUFS, peak {pk} dBFS -> gain {g:+.2f} dB{" + limiter" if lim else ""}')
     hits = [s['t'] for s in P['shots'] if s.get('trans') == 'dots'] if P.get('sfx', True) else []
     sw = os.path.join(HERE, 'assets', 'sfx', 'air_short_wind.wav'); cmd = ['ffmpeg', '-v', 'error', '-y', '-i', P['face']]
+    if hits and not os.path.exists(sw): print('NOTE: swish sound missing, wipes will be silent (run editor/setup.sh to get it)'); hits = []
     fl = f'[0:a]aresample=48000,volume={g:.3f}dB{lim},aformat=channel_layouts=stereo[v];'; mix = '[v]'
     for j, t in enumerate(hits):
         cmd += ['-i', sw]; ms = int(max(0, t - .1) * 1000); fl += f'[{j + 1}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:1.0,afade=t=out:st=0.6:d=0.4,volume=0.2,adelay={ms}|{ms}[s{j}];'; mix += f'[s{j}]'
