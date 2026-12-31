@@ -1,0 +1,119 @@
+{
+ "face": "work/aroll.mov",
+ "words": "work/words_final.json",
+ "duration": 64.12,
+ "breaks": [
+  130
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "ph/flo_npr1.jpg",
+   "focus": [
+    0.5,
+    0.32
+   ]
+  },
+  {
+   "t": 1.95,
+   "src": "v2/src/boltwr.mp4",
+   "ss": 0.75
+  },
+  {
+   "t": 4.68,
+   "src": "v2/src/keni1.mp4"
+  },
+  {
+   "t": 8.4,
+   "src": "v2/src/k_sixth.mp4"
+  },
+  {
+   "t": 11.75,
+   "src": "v2/src/keni2.mp4",
+   "ss": 1
+  },
+  {
+   "t": 14.95,
+   "src": "v2/src/keni3.mp4",
+   "ss": 0.55
+  },
+  {
+   "t": 17.0,
+   "src": "v2/src/keni4.mp4",
+   "ss": 0.25
+  },
+  {
+   "t": 18.75,
+   "src": "v2/src/race2.mp4"
+  },
+  {
+   "t": 26.05,
+   "src": "ph/safp08a.jpg",
+   "full": true,
+   "focus": [
+    0.33,
+    0.4
+   ],
+   "trans": "dots"
+  },
+  {
+   "t": 28.9,
+   "src": "ph/safp08b.jpg",
+   "focus": [
+    0.42,
+    0.4
+   ]
+  },
+  {
+   "t": 30.95,
+   "src": "ph/flo_npr2.jpg",
+   "full": true,
+   "focus": [
+    0.55,
+    0.3
+   ]
+  },
+  {
+   "t": 33.7,
+   "src": "v2/src/boltrun.mp4",
+   "ss": 0.3
+  },
+  {
+   "t": 35.65,
+   "src": "ph/wvn_si.jpg",
+   "full": true,
+   "focus": [
+    0.52,
+    0.2
+   ],
+   "trans": "dots"
+  },
+  {
+   "t": 37.35,
+   "src": "v2/src/boltdrone.mp4"
+  },
+  {
+   "t": 40.3,
+   "src": "v2/src/asafa1.mp4"
+  },
+  {
+   "t": 43.05,
+   "src": "v2/src/athens2.mp4",
+   "ss": 0.2
+  },
+  {
+   "t": 50.1,
+   "src": "v2/src/asafa2.mp4",
+   "ss": 0.53
+  },
+  {
+   "t": 53.35,
+   "src": "v2/src/asafa4.mp4"
+  },
+  {
+   "t": 57.7,
+   "src": "v2/src/endrace2.mp4"
+  }
+ ],
+ "output": "out/gold_vs_record_manual.mp4"
+}
