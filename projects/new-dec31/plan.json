@@ -1,0 +1,171 @@
+{
+ "face": "work/face_ext.mov",
+ "words": "work/words_ext.json",
+ "duration": 84.86,
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "broll/ph/bud4626.jpg",
+   "full": true,
+   "focus": [
+    0.164,
+    0.4
+   ]
+  },
+  {
+   "t": 4.5,
+   "src": "broll/dm/xaxf4ii.mp4",
+   "ss": 50.0,
+   "crop": [
+    520,
+    0,
+    880,
+    780
+   ]
+  },
+  {
+   "t": 6.3,
+   "src": "broll/dm/x9n6xqm.mp4",
+   "ss": 20.0,
+   "crop": [
+    0,
+    0,
+    1920,
+    780
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  {
+   "t": 8.4,
+   "src": "broll/dm/x8cnqax.mp4",
+   "ss": 73.9
+  },
+  {
+   "t": 14.0,
+   "src": "broll/dm/x8cnqax.mp4",
+   "ss": 150.0
+  },
+  {
+   "t": 24.6,
+   "src": "broll/dm/x8cnqax.mp4",
+   "ss": 140.0
+  },
+  {
+   "t": 26.8,
+   "src": "broll/dm/x762yww.mp4",
+   "ss": 133.5,
+   "crop": [
+    0,
+    0,
+    1920,
+    860
+   ]
+  },
+  {
+   "t": 29.6,
+   "src": "broll/ph/bud4627.jpg",
+   "full": true,
+   "focus": [
+    1.0,
+    0.35
+   ]
+  },
+  {
+   "t": 33.3,
+   "src": "dl/clip.mp4",
+   "ss": 6.2
+  },
+  {
+   "t": 36.3,
+   "src": "broll/dm/x8cnqax.mp4",
+   "ss": 135.5
+  },
+  {
+   "t": 39.9,
+   "src": "broll/ph/indoor2019.jpg",
+   "full": true,
+   "focus": [
+    0.08,
+    0.4
+   ],
+   "trans": "dots"
+  },
+  {
+   "t": 45.2,
+   "src": "broll/dm/x8cnqax.mp4",
+   "ss": 161.0
+  },
+  {
+   "t": 48.6,
+   "src": "broll/dm/x8cnqax.mp4",
+   "ss": 120.0
+  },
+  {
+   "t": 52.6,
+   "src": "broll/ph/trials19.jpg",
+   "full": true,
+   "focus": [
+    0,
+    0.55
+   ]
+  },
+  {
+   "t": 57.9,
+   "src": "dl/clip.mp4",
+   "ss": 10.6
+  },
+  {
+   "t": 61.0,
+   "src": "dl/clip.mp4",
+   "ss": 8.6
+  },
+  {
+   "t": 64.2,
+   "src": "dl/clip.mp4",
+   "ss": 31.0
+  },
+  {
+   "t": 67.0,
+   "src": "dl/clip.mp4",
+   "ss": 15.4
+  },
+  {
+   "t": 70.2,
+   "src": "dl/clip.mp4",
+   "ss": 22.4
+  },
+  {
+   "t": 73.0,
+   "src": "dl/clip.mp4",
+   "ss": 24.3
+  },
+  {
+   "t": 74.8,
+   "src": "broll/ph/bud4626.jpg",
+   "full": true,
+   "focus": [
+    0.3,
+    0.4
+   ]
+  },
+  {
+   "t": 77.5,
+   "src": "dl/clip.mp4",
+   "ss": 12.3
+  },
+  {
+   "t": 80.3,
+   "src": "dl/clip.mp4",
+   "ss": 16.8
+  },
+  {
+   "t": 82.6,
+   "src": "dl/clip.mp4",
+   "ss": 35.6
+  }
+ ],
+ "output": "out/athing_mu_back.mp4"
+}
