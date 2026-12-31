@@ -35,5 +35,5 @@ for line, y, col in (('AFTER OREGON?', 235, (255, 225, 26)),):
     d.text(((1080 - w) / 2, y), line, font=f2, fill=col, anchor='ls', stroke_width=4, stroke_fill=(0, 0, 0))
 B = Image.alpha_composite(base.convert('RGBA'), txt)
 B.paste(base, (0, 0), mask)
-save(B.convert('RGB'), 'B', top=0)
+# B (headline) was rejected: owner chose A, the wordless zoomed photo
 print('ok')
