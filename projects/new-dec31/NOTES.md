@@ -25,3 +25,10 @@ Owner, Jan 1, 2027: "should not be a collage. It should be a high quality photo 
 
 ## Sources below 1080p
 - Mu's own video is 960×720. It's used as-is in the top slot (her soundbite) and the split, with only plain fit-to-slot scaling (1.33×), never upscaled. Ask her channel's full-res upload if he has it.
+
+## Posted (Jan 1, 2027, after the owner's "posted everywhere")
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7725626325557382414
+- YouTube Short: https://www.youtube.com/watch?v=hwj8mZoKRWs (title "Pregnant Athing Mu Isn't Done Yet", cover set)
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/Dhof2YtBj5y/ (79 MB copy, IG caps at 100 MB; SSIM 0.990)
+- Facebook Page reel: video_id 1836948644026196
+- Dropbox: /TikTok Exports/athing_mu_back_tiktok_hq.mp4 (content hash verified)
