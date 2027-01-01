@@ -1,6 +1,6 @@
 # Athing Mu is back (Dec 31, 2026)
 
-**Title:** Olympic Champ Athing Mu Is Pregnant… and Says She's Not Done
+**Title:** Pregnant Athing Mu Isn't Done Yet  (first draft "Olympic Champ Athing Mu Is Pregnant… and Says She's Not Done" was too long: owner wants ~6 words max)
 
 Style: MANUAL (only footage and captions, 50/50 split, about a quarter full-screen) with the new movie-style transitions and transition noises (owner, Dec 31, 2026). 84.9 s, −14.0 LUFS.
 

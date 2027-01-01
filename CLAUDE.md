@@ -312,7 +312,10 @@ Learned on the Asafa Powell video (Nov 2026); details in `projects/asafa-powell/
    - Files over about 150 MB can't go through `DROPBOX_UPLOAD_FILE`. Use `DROPBOX_SAVE_URL` with the file's GitHub LFS URL (`https://media.githubusercontent.com/media/<owner>/<repo>/<branch>/exports/<file>`), so Dropbox fetches it server-side.
    - Check the returned `content_hash` against the local file (SHA-256 of the per-4 MB-block SHA-256s) before telling the owner it's there.
    - He can also put raw footage in his Dropbox and name the folder; read it from there instead of asking for share links.
-6b. **Post every finished video on all four platforms right away, without asking** (owner, 1 Dec 2026, answering in this chat: "Post + always auto-post"; it matches his Nov 17 and Nov 24 instructions to other chats).
+6b. **When to post (owner, Jan 1, 2027):** "automatically post them when you're done when I agree with the thumbnails. Or if you just make the thumbnails a high quality photo of what I'm talking about, I don't have to come in and manually approve."
+   - If the cover is one high-quality real photo of the subject / what he's talking about (little to no words, no collage: his Jan 1 note on the Athing Mu cover), post on all four platforms as soon as the video is done, without asking.
+   - Any other kind of cover: show it to him first, and post as soon as he OKs it.
+   **Post every finished video on all four platforms** (owner, 1 Dec 2026, answering in this chat: "Post + always auto-post"; it matches his Nov 17 and Nov 24 instructions to other chats).
    - TikTok "Erin Spider Brown" (`_000ssAV0cJxYmcJ0XSxwm8rgS87rI5_tVPx`): `PUBLIC_TO_EVERYONE`, comments on, `musicUsageConfirmed: true`. Post now even if vidIQ suggests a later pacing time.
    - YouTube Short, Instagram trial reel (SS_PERFORMANCE: auto-shares to followers when it performs), and the Facebook Page reel (check `FACEBOOK_LIST_PAGE_REELS` for a duplicate first). All the details are below.
    - Upload the `editor/social_cover.sh` copy (cover as the first 0.1 s) where a platform takes no cover image.
@@ -331,7 +334,7 @@ Learned on the Asafa Powell video (Nov 2026); details in `projects/asafa-powell/
 7. **Write a title** for every video: a one-line, YouTube Shorts style hook (the owner asked for this on all of them).
    - **Standing rule (owner, Dec 15, 2026, all TikTok videos, all chats):** "be sure for the video to post a very interesting title to do well on YouTube Shorts, as well as a cover … do that for all of my TikTok videos and all the chats." Every video gets a scroll-stopping Shorts title AND a finished cover (step 8), and both are used when it's posted (the title on YouTube and in every caption; the cover as the upload cover / first 0.1 s).
    - Lead with a name people search plus the conflict or twist (e.g. "He Refused to Leave the Track… 11 Years Later, Track Banned Him").
-   - Keep it under about 70 characters so it isn't cut off in the Shorts feed. One emoji at most.
+   - **About 6 words max** (owner, Jan 1, 2027, after "Olympic Champ Athing Mu Is Pregnant… and Says She's Not Done": "That title is too long for YouTube. It should be around 6 words max"). E.g. "Pregnant Athing Mu Isn't Done Yet". One emoji at most.
    - No claim the video doesn't back up.
    - Put it at the top of the project's `NOTES.md` and give it to the owner with the finished video.
 8. **Thumbnail for every video.**
