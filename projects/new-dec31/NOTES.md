@@ -10,6 +10,9 @@ Style: MANUAL (only footage and captions, 50/50 split, about a quarter full-scre
 - B-roll, all of Mu or the rivals he names: Mu's own video (Texas A&M, training while pregnant), the 2022 World Championships 800m final (beIN Sports), the Runner's World 2019 feature (the 600m AR board), Commons photos (2023 Worlds final with Hodgkinson and Reekie; 2019 USATF Indoors high-school-record board; her Nike billboard at the 2024 Trials), Audrey Werro (L'Équipe, French text cropped off) and Femke Bol (London press conference, subtitles cropped off).
 - Transitions: whip, zoom-through, camera flash, dotted wipe, glitch, film burn, bottom-half swipes. Sounds: 16 different transition noises, none twice in a row.
 
+## Cover
+Owner, Jan 1, 2027: "should not be a collage. It should be a high quality photo of her with little to no words on the screen." Mu racing in the 2023 Worlds final (Commons, filip bossuyt, CC BY 2.0), cropped on her, downscaled only, no added text or graphics (`cover/make_cover.py`).
+
 ## Check against the record (tell the owner)
 - **"She said Keely Hodgkinson, Audrey Werro and Femke Bol…"**: in the clip he sent she doesn't name anyone ("Enjoy these moments that you guys have on your own"). I couldn't confirm she named the three; LetsRun was blocked. His line is kept as he said it.
 - **"19 years old, 20 years old broke the American record"**: her first 800m AR was 1:55.04 at the 2021 Prefontaine (age 19); her current AR is 1:54.97 (Sept 17, 2023, age 21).
