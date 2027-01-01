@@ -1,4 +1,4 @@
-# Title: Tripled My Income. Now 1 Million.
+# Title: I Tripled My Income. What's Next?
 
 Owner's take (4K, 62.3 s), Jan 1, 2027. He asked for a futuristic, cinematic edit with his TikTok account, YouTube channel, growth and graphs on screen, so this video goes past MANUAL's "nothing on screen but footage and captions". One-off look, not the new default.
 
@@ -19,3 +19,5 @@ Owner's take (4K, 62.3 s), Jan 1, 2027. He asked for a futuristic, cinematic edi
 - No TikTok follower history was available, so the growth curve is YouTube's. The 214.2K -> 1,000,000 bar is to scale.
 - "Tripled my income" is his claim; no income figure is shown. The cash stacks (1 -> 3) are an illustration.
 - The comment box types example topics, not real comments.
+
+Status: finished and in Dropbox `/TikTok Exports/`. Not posted: needs a cover (one sharp photo of him; the best one online is a 1024 px headshot).
