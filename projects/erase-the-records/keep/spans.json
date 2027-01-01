@@ -1,0 +1,839 @@
+{
+ "10a_t1.mp3": {
+  "part": "10a",
+  "ratio": 0.938,
+  "a": 0.0,
+  "b": 4.78,
+  "whole": 0.517,
+  "gate": "PASS",
+  "text": "So what you think? Erase the 80's records or keep em? Let me know down below."
+ },
+ "10a_t2.mp3": {
+  "part": "10a",
+  "ratio": 0.938,
+  "a": 0.0,
+  "b": 4.42,
+  "whole": 0.938,
+  "gate": "PASS",
+  "text": "So what you think? Erase the 80s Records or keep them? Let me know down below!"
+ },
+ "1a_t1.mp3": {
+  "part": "1a",
+  "ratio": 0.857,
+  "a": 4.4,
+  "b": 15.42,
+  "whole": 0.675,
+  "gate": "PASS",
+  "text": "a world record and track that's older than most of the people watching this video. 1983. And in 43 years, with super spikes, better tracks, better everything, nobody then touched it."
+ },
+ "1a_t2.mp3": {
+  "part": "1a",
+  "ratio": 0.889,
+  "a": 0.4,
+  "b": 11.06,
+  "whole": 0.862,
+  "gate": "FAIL",
+  "text": "a world record and track that's older than most of the people watching this video. 1983. And in 43 years, with super spikes, better tracks, better everything, nobody done touched it."
+ },
+ "1b_t1.mp3": {
+  "part": "1b",
+  "ratio": 0.867,
+  "a": 0.0,
+  "b": 11.54,
+  "whole": 0.867,
+  "gate": "FAIL",
+  "text": "So either this woman was the greatest runner who ever lived, or something else was going on. And I'ma be honest, I've been going back and forth on this one."
+ },
+ "1b_t2.mp3": {
+  "part": "1b",
+  "ratio": 0.867,
+  "a": 0.0,
+  "b": 8.4,
+  "whole": 0.867,
+  "gate": "PASS",
+  "text": "So either this woman was the greatest runner who ever lived or something else was going on. And I'ma be honest, I've been going back and forth on this one."
+ },
+ "2a_t1.mp3": {
+  "part": "2a",
+  "ratio": 0.833,
+  "a": 0.0,
+  "b": 7.82,
+  "whole": 0.694,
+  "gate": "FAIL",
+  "text": "Jarmila Kratosvilova ran 153 -28 in the 800, in 1983. That's the oldest individual world record in the"
+ },
+ "2a_t2.mp3": {
+  "part": "2a",
+  "ratio": 0.889,
+  "a": 1.24,
+  "b": 8.1,
+  "whole": 0.872,
+  "gate": "FAIL",
+  "text": "ran 153 -28 in the 800 in 1983. That's the oldest individual world record in the whole sport."
+ },
+ "2b_t1.mp3": {
+  "part": "2b",
+  "ratio": 0.926,
+  "a": 4.62,
+  "b": 12.1,
+  "whole": 0.562,
+  "gate": "PASS",
+  "text": "that same summer she won the 4 and the 8 at the 1st World Championships ever, and she became the 1st woman under 48 in the 400."
+ },
+ "2b_t2.mp3": {
+  "part": "2b",
+  "ratio": 1.0,
+  "a": 4.64,
+  "b": 12.14,
+  "whole": 0.771,
+  "gate": "PASS",
+  "text": "That same summer she won the 4 and the 8 at the first world championships ever. And she became the first woman under 48 in the 400."
+ },
+ "2c_t1.mp3": {
+  "part": "2c",
+  "ratio": 0.882,
+  "a": 0.0,
+  "b": 7.58,
+  "whole": 0.667,
+  "gate": "PASS",
+  "text": "And she ain't the only one. The women's four hundred forty seven sixty. Marita Coach 1985. That one still standing too."
+ },
+ "2c_t2.mp3": {
+  "part": "2c",
+  "ratio": 0.812,
+  "a": 6.36,
+  "b": 13.06,
+  "whole": 0.578,
+  "gate": "FAIL",
+  "text": "And she ain't the only one. The women's 400, 4760, Marita Kock, 1985. That one's still"
+ },
+ "2d_t1.mp3": {
+  "part": "2d",
+  "ratio": 1.0,
+  "a": 0.0,
+  "b": 8.4,
+  "whole": 1.0,
+  "gate": "FAIL",
+  "text": "The men's hammer, 1986. The women's shot put, 1987. The women's discus, 1988. All still the world records today."
+ },
+ "2d_t2.mp3": {
+  "part": "2d",
+  "ratio": 1.0,
+  "a": 0.0,
+  "b": 8.42,
+  "whole": 1.0,
+  "gate": "FAIL",
+  "text": "The men's hammer, 1986, the women's shot put, 1987, the women's discus, 1988, all still the world records today."
+ },
+ "2e_t1.mp3": {
+  "part": "2e",
+  "ratio": 0.971,
+  "a": 0.0,
+  "b": 8.94,
+  "whole": 0.971,
+  "gate": "PASS",
+  "text": "Now look at the years, all of them come from the same little window, and almost all of them come from the eastern block. That ain't no coincidence, and everybody in track know it."
+ },
+ "2e_t2.mp3": {
+  "part": "2e",
+  "ratio": 0.955,
+  "a": 3.98,
+  "b": 12.9,
+  "whole": 0.805,
+  "gate": "FAIL",
+  "text": "look at the years. All of them come from the same little window. And almost all of them come from the eastern block. That ain't no coincidence. And everybody in track know it."
+ },
+ "4a_t1.mp3": {
+  "part": "4a",
+  "ratio": 0.897,
+  "a": 2.26,
+  "b": 11.56,
+  "whole": 0.642,
+  "gate": "PASS",
+  "text": "So here go what we actually know. After the Berlin Wall fell, two researchers, Werner Franka and Brigitte Berendank, got their hands on the East German government's secret files."
+ },
+ "4a_t2.mp3": {
+  "part": "4a",
+  "ratio": 0.931,
+  "a": 0.0,
+  "b": 9.38,
+  "whole": 0.931,
+  "gate": "PASS",
+  "text": "So here go what we actually know. After the Berlin Wall fell, two researchers, Werner Franke and Brigitte Berendank, got their hands on the East German government's secret files."
+ },
+ "4c_t1.mp3": {
+  "part": "4c",
+  "ratio": 0.923,
+  "a": 0.0,
+  "b": 9.24,
+  "whole": 0.741,
+  "gate": "PASS",
+  "text": "Athletes getting steroids, a little blue pill called oral terenibal, and the doses written down like a workout plan. Some of them was teenagers, and they ain't even know what they was"
+ },
+ "4c_t2.mp3": {
+  "part": "4c",
+  "ratio": 0.909,
+  "a": 0.0,
+  "b": 9.24,
+  "whole": 0.714,
+  "gate": "PASS",
+  "text": "Athletes getting steroids, a little blue pill called oral tyrena ball, and the doses written down like a workout plan. Some of them was teenagers, and they ain't even know what they was"
+ },
+ "4d_t1.mp3": {
+  "part": "4d",
+  "ratio": 0.889,
+  "a": 4.34,
+  "b": 14.26,
+  "whole": 0.762,
+  "gate": "PASS",
+  "text": "When they published it in 1997, Merida Coach's name was in there. They even reported a letter she wrote to the company that made the pills, complaining somebody else was getting a stronger dose than her."
+ },
+ "4d_t2.mp3": {
+  "part": "4d",
+  "ratio": 0.917,
+  "a": 0.0,
+  "b": 9.94,
+  "whole": 0.917,
+  "gate": "PASS",
+  "text": "When they published it in 1997, Marita Cox's name was in there. They even reported a letter she wrote to the company that made the pills, complaining somebody else was getting a stronger dose than her."
+ },
+ "4e_t1.mp3": {
+  "part": "4e",
+  "ratio": 0.955,
+  "a": 0.0,
+  "b": 6.02,
+  "whole": 0.955,
+  "gate": "PASS",
+  "text": "And the man who ran that program, they got convicted in court, so this ain't a conspiracy theory, the program was real."
+ },
+ "4e_t2.mp3": {
+  "part": "4e",
+  "ratio": 0.85,
+  "a": 0.0,
+  "b": 4.9,
+  "whole": 0.712,
+  "gate": "PASS",
+  "text": "And the man who ran that program, they got convicted in court, so this ain't a conspiracy theory."
+ },
+ "5a_t1.mp3": {
+  "part": "5a",
+  "ratio": 0.927,
+  "a": 0.0,
+  "b": 6.34,
+  "whole": 0.905,
+  "gate": "FAIL",
+  "text": "Now here go the problem, marita coke never failed a drug test, not one, and she ain't never admitted to"
+ },
+ "5a_t2.mp3": {
+  "part": "5a",
+  "ratio": 0.927,
+  "a": 0.0,
+  "b": 6.6,
+  "whole": 0.905,
+  "gate": "FAIL",
+  "text": "Now here go the problem, Marita coach never failed a drug test, not one, and she ain't never admitted to"
+ },
+ "5b_t1.mp3": {
+  "part": "5b",
+  "ratio": 0.933,
+  "a": 0.82,
+  "b": 9.02,
+  "whole": 0.921,
+  "gate": "PASS",
+  "text": "ain't even from East Germany, she from Czechoslovakia. She always says she was clean, and she never failed a test neither. Ain't no files with her name in them."
+ },
+ "5b_t2.mp3": {
+  "part": "5b",
+  "ratio": 0.935,
+  "a": 4.32,
+  "b": 13.42,
+  "whole": 0.806,
+  "gate": "FAIL",
+  "text": "And Kritokfilova ain't even from East Germany, she from Czechoslovakia. She always says she was clean, and she never failed a test neither. Ain't no files with her name in them."
+ },
+ "5c_t1.mp3": {
+  "part": "5c",
+  "ratio": 0.88,
+  "a": 6.32,
+  "b": 14.0,
+  "whole": 0.687,
+  "gate": "FAIL",
+  "text": "So if you erase these records, you're erasing them off suspicion and paperwork, not a positive test. And track don't do that for nobody else."
+ },
+ "5c_t2.mp3": {
+  "part": "5c",
+  "ratio": 0.88,
+  "a": 6.06,
+  "b": 13.48,
+  "whole": 0.687,
+  "gate": "PASS",
+  "text": "So if you erase these records, you're erasing them off suspicion and paperwork, not a positive test. And track don't do that for nobody else."
+ },
+ "5d_t1.mp3": {
+  "part": "5d",
+  "ratio": 0.885,
+  "a": 0.0,
+  "b": 6.94,
+  "whole": 0.885,
+  "gate": "PASS",
+  "text": "Cause if we start taking records off what people think, where'd it stop? Every great time ever ran got somebody in the comments saying it's fake."
+ },
+ "5d_t2.mp3": {
+  "part": "5d",
+  "ratio": 0.885,
+  "a": 0.0,
+  "b": 7.04,
+  "whole": 0.885,
+  "gate": "PASS",
+  "text": "Cause if we start taking records off what people think, where'd it stop? Every great time ever ran got somebody in the comments saying it's fake."
+ },
+ "6a_t1.mp3": {
+  "part": "6a",
+  "ratio": 1.0,
+  "a": 0.0,
+  "b": 8.02,
+  "whole": 0.75,
+  "gate": "PASS",
+  "text": "And Track actually tried it. In 2017, European Athletics came up with a plan. Wipe out every record set before 2005."
+ },
+ "6a_t2.mp3": {
+  "part": "6a",
+  "ratio": 0.95,
+  "a": 5.74,
+  "b": 13.1,
+  "whole": 0.714,
+  "gate": "PASS",
+  "text": "actually tried it. In 2017, European Athletics came up with a plan. Wipe out every record set before 2005."
+ },
+ "6b_t1.mp3": {
+  "part": "6b",
+  "ratio": 0.952,
+  "a": 0.0,
+  "b": 5.92,
+  "whole": 0.69,
+  "gate": "PASS",
+  "text": "Cause 2005 is when they started saving everybody's samples, so they could go back and test them later with new science."
+ },
+ "6b_t2.mp3": {
+  "part": "6b",
+  "ratio": 0.905,
+  "a": 0.0,
+  "b": 5.8,
+  "whole": 0.905,
+  "gate": "PASS",
+  "text": "Cuz 2005 is when they started saving everybody samples, so they could go back and test them later with new science."
+ },
+ "6c_t1.mp3": {
+  "part": "6c",
+  "ratio": 0.95,
+  "a": 0.0,
+  "b": 5.82,
+  "whole": 0.95,
+  "gate": "PASS",
+  "text": "That plan would've wiped out about half the world records in the sport, clean ones and dirty ones. Everybody gone."
+ },
+ "6c_t2.mp3": {
+  "part": "6c",
+  "ratio": 0.95,
+  "a": 0.0,
+  "b": 5.84,
+  "whole": 0.95,
+  "gate": "PASS",
+  "text": "That plan would've wiped out about half the world records in the sport, clean ones and dirty ones. Everybody gone."
+ },
+ "6d_t1.mp3": {
+  "part": "6d",
+  "ratio": 0.954,
+  "a": 0.0,
+  "b": 10.7,
+  "whole": 0.738,
+  "gate": "FAIL",
+  "text": "And people went crazy. Paula Radcliffe, her marathon record would have got wiped and she called the plan cowardly. Even the man who wrote it said some clean athletes would be collateral damage."
+ },
+ "6d_t2.mp3": {
+  "part": "6d",
+  "ratio": 0.906,
+  "a": 7.14,
+  "b": 17.64,
+  "whole": 0.69,
+  "gate": "FAIL",
+  "text": "And people went crazy. Paula Radcliffe her marathon record would have got white and she called the plan cowardly. Even the man who wrote it said some clean athletes would be collateral"
+ },
+ "6e_t1.mp3": {
+  "part": "6e",
+  "ratio": 0.917,
+  "a": 3.78,
+  "b": 11.1,
+  "whole": 0.733,
+  "gate": "PASS",
+  "text": "so the plan got shelved and now almost 10 years later them 80s records still sitting right there at the top of the list"
+ },
+ "6e_t2.mp3": {
+  "part": "6e",
+  "ratio": 0.917,
+  "a": 4.32,
+  "b": 10.86,
+  "whole": 0.746,
+  "gate": "PASS",
+  "text": "so the plan got shelved, and now, almost 10 years later, them 80s records still sitting right there at the top of the list."
+ },
+ "7a_t1.mp3": {
+  "part": "7a",
+  "ratio": 0.857,
+  "a": 4.14,
+  "b": 11.66,
+  "whole": 0.667,
+  "gate": "PASS",
+  "text": "But here go why this matter right now, Tokyo 2025. Sydney McLaughlin -Lavrone ran 4778 into 400."
+ },
+ "7a_t2.mp3": {
+  "part": "7a",
+  "ratio": 0.857,
+  "a": 4.14,
+  "b": 11.76,
+  "whole": 0.667,
+  "gate": "PASS",
+  "text": "But here go why this matter right now. Tokyo 2025. Sydney McLaughlin -Lavrone ran 47 -78 into 400."
+ },
+ "7b_t1.mp3": {
+  "part": "7b",
+  "ratio": 0.927,
+  "a": 0.54,
+  "b": 7.24,
+  "whole": 0.644,
+  "gate": "FAIL",
+  "text": "fastest ever, the first woman under 48 in 40 years, .18 off cotch, and she did it in the rain."
+ },
+ "7b_t2.mp3": {
+  "part": "7b",
+  "ratio": 0.952,
+  "a": 0.0,
+  "b": 7.5,
+  "whole": 0.952,
+  "gate": "FAIL",
+  "text": "Second fastest ever, the first woman under 48 in 40 years, .18 off cock, and she did it in the rain."
+ },
+ "7c_t1.mp3": {
+  "part": "7c",
+  "ratio": 0.864,
+  "a": 5.18,
+  "b": 11.82,
+  "whole": 0.71,
+  "gate": "FAIL",
+  "text": "48 in the same race. That's two women under 48 in one night. And they both still lost to 1985."
+ },
+ "7c_t2.mp3": {
+  "part": "7c",
+  "ratio": 0.898,
+  "a": 0.0,
+  "b": 8.42,
+  "whole": 0.898,
+  "gate": "PASS",
+  "text": "And Marylady Paulino ran $47 .98 in the same race. That's two women under 48 in one night and they both still lost to 1985."
+ },
+ "7d_t1.mp3": {
+  "part": "7d",
+  "ratio": 0.962,
+  "a": 0.0,
+  "b": 9.16,
+  "whole": 0.962,
+  "gate": "PASS",
+  "text": "In the 800, Audrey Warrow ran 153 .70 this year. .42 off a record from 1983. The closest anybody done got since the day it was set."
+ },
+ "7d_t2.mp3": {
+  "part": "7d",
+  "ratio": 0.962,
+  "a": 4.3,
+  "b": 13.34,
+  "whole": 0.82,
+  "gate": "FAIL",
+  "text": "In the 800, Audrey Warrow ran 153 .70 this year. .42 off a record from 1983, the closest anybody done got since the day it was set."
+ },
+ "7e_t1.mp3": {
+  "part": "7e",
+  "ratio": 0.872,
+  "a": 0.38,
+  "b": 6.06,
+  "whole": 0.85,
+  "gate": "FAIL",
+  "text": "women running in the best spikes ever made, on the fastest tracks ever made, and they still chasing ghosts."
+ },
+ "7e_t2.mp3": {
+  "part": "7e",
+  "ratio": 0.872,
+  "a": 0.32,
+  "b": 6.16,
+  "whole": 0.607,
+  "gate": "PASS",
+  "text": "women running in the best spikes ever made, on the fastest tracks ever made, and they still chasing ghosts."
+ },
+ "8a_t1.mp3": {
+  "part": "8a",
+  "ratio": 0.969,
+  "a": 6.16,
+  "b": 15.32,
+  "whole": 0.765,
+  "gate": "FAIL",
+  "text": "And that's my problem. Sydney might be the best 400 runner, man or woman, we ever seen. And she might retire and never see her name at the top of that list."
+ },
+ "8a_t2.mp3": {
+  "part": "8a",
+  "ratio": 0.969,
+  "a": 0.0,
+  "b": 9.36,
+  "whole": 0.765,
+  "gate": "FAIL",
+  "text": "And that's my problem. Sydney might be the best 400 runner, man or woman, we ever seen. And she might retire and never see her name at the top of that list."
+ },
+ "8b_t1.mp3": {
+  "part": "8b",
+  "ratio": 0.882,
+  "a": 0.0,
+  "b": 4.64,
+  "whole": 0.588,
+  "gate": "PASS",
+  "text": "Not cuz somebody beat her, cuz the whole government had a lab working on the other side."
+ },
+ "8b_t2.mp3": {
+  "part": "8b",
+  "ratio": 0.882,
+  "a": 0.0,
+  "b": 4.84,
+  "whole": 0.882,
+  "gate": "FAIL",
+  "text": "Not could somebody beat her, cause a whole government had a lab working on the other side."
+ },
+ "9a_t1.mp3": {
+  "part": "9a",
+  "ratio": 0.947,
+  "a": 4.12,
+  "b": 9.22,
+  "whole": 0.581,
+  "gate": "PASS",
+  "text": "So here go where I land, I don't think you erase somebody's name off paperwork. That ain't fair either."
+ },
+ "9a_t2.mp3": {
+  "part": "9a",
+  "ratio": 1.0,
+  "a": 0.0,
+  "b": 5.44,
+  "whole": 0.679,
+  "gate": "PASS",
+  "text": "So here go where I land. I don't think you erase somebody name off paperwork. That ain't fair either."
+ },
+ "9b_t1.mp3": {
+  "part": "9b",
+  "ratio": 0.944,
+  "a": 3.62,
+  "b": 7.88,
+  "whole": 0.618,
+  "gate": "FAIL",
+  "text": "but I also don't think Sidney should have to beat a government lab to get in the book,"
+ },
+ "9b_t2.mp3": {
+  "part": "9b",
+  "ratio": 1.0,
+  "a": 0.0,
+  "b": 4.12,
+  "whole": 0.667,
+  "gate": "FAIL",
+  "text": "but I also don't think Sydney should have to beat a government lab to get in the book."
+ },
+ "9c_t1.mp3": {
+  "part": "9c",
+  "ratio": 0.966,
+  "a": 4.1,
+  "b": 11.7,
+  "whole": 0.757,
+  "gate": "PASS",
+  "text": "So if it was up to me, keep the times, put a mark next to him, and start a clean list from 2005 when the testing actually got real."
+ },
+ "9c_t2.mp3": {
+  "part": "9c",
+  "ratio": 1.0,
+  "a": 3.04,
+  "b": 10.3,
+  "whole": 0.853,
+  "gate": "PASS",
+  "text": "So if it was up to me, keep the times. Put a mark next to them and start a clean list from 2005 when the testing actually got real."
+ },
+ "9d_t1.mp3": {
+  "part": "9d",
+  "ratio": 0.909,
+  "a": 0.0,
+  "b": 6.08,
+  "whole": 0.635,
+  "gate": "PASS",
+  "text": "That way, nobody lose nothing they ain't proven to have stole, and the girls running clean right now finally get they flowers."
+ },
+ "9d_t2.mp3": {
+  "part": "9d",
+  "ratio": 0.909,
+  "a": 0.0,
+  "b": 5.92,
+  "whole": 0.645,
+  "gate": "PASS",
+  "text": "That way, nobody lose nothing they ain't proven to have stole, and the girls running clean right now finally get they flowers."
+ },
+ "2a_t3.mp3": {
+  "part": "2a",
+  "ratio": 0.889,
+  "a": 1.42,
+  "b": 8.44,
+  "whole": 0.872,
+  "gate": "PASS",
+  "text": "ran 153 -28 in the 800 in 1983. That's the oldest individual world record in the whole sport."
+ },
+ "2a_t4.mp3": {
+  "part": "2a",
+  "ratio": 0.889,
+  "a": 1.38,
+  "b": 8.34,
+  "whole": 0.842,
+  "gate": "FAIL",
+  "text": "ran 153 -28 in the 800 in 1983. That's the oldest individual world record in the whole sport."
+ },
+ "2a_t5.mp3": {
+  "part": "2a",
+  "ratio": 0.895,
+  "a": 0.0,
+  "b": 8.32,
+  "whole": 0.895,
+  "gate": "FAIL",
+  "text": "Jarmila Kratokvilova ran 153 -28 in the 800 in 1983. That's the oldest individual world record in the whole sport."
+ },
+ "2d_t3.mp3": {
+  "part": "2d",
+  "ratio": 0.947,
+  "a": 4.5,
+  "b": 14.08,
+  "whole": 0.766,
+  "gate": "PASS",
+  "text": "the men's hammer 1986 the women's shot put 1987 the women's discus 1988 all steal the world records today"
+ },
+ "2d_t4.mp3": {
+  "part": "2d",
+  "ratio": 0.857,
+  "a": 3.64,
+  "b": 11.52,
+  "whole": 0.735,
+  "gate": "PASS",
+  "text": "1987. The women's shot put, 1987. The women's discus, 1988. All steal the world records today."
+ },
+ "2d_t5.mp3": {
+  "part": "2d",
+  "ratio": 0.865,
+  "a": 0.0,
+  "b": 8.42,
+  "whole": 0.865,
+  "gate": "FAIL",
+  "text": "The Men's Hammer, 1986. The Women's Shotput, 1987. The Women's Discus, 1988. All steal the world records today."
+ },
+ "5a_t3.mp3": {
+  "part": "5a",
+  "ratio": 0.927,
+  "a": 4.04,
+  "b": 10.28,
+  "whole": 0.576,
+  "gate": "FAIL",
+  "text": "Now here go the problem, Marita Coach never failed a drug test, not one. And she ain't never admitted to"
+ },
+ "5a_t4.mp3": {
+  "part": "5a",
+  "ratio": 0.927,
+  "a": 0.0,
+  "b": 6.52,
+  "whole": 0.905,
+  "gate": "PASS",
+  "text": "Now here go the problem, Marita Cox never failed a drug test, not one, and she ain't never admitted to"
+ },
+ "5a_t5.mp3": {
+  "part": "5a",
+  "ratio": 0.976,
+  "a": 0.0,
+  "b": 6.68,
+  "whole": 0.952,
+  "gate": "FAIL",
+  "text": "Now here go the problem, Marita Koch never failed a drug test, not one, and she ain't never admitted to"
+ },
+ "6d_t3.mp3": {
+  "part": "6d",
+  "ratio": 0.969,
+  "a": 0.0,
+  "b": 10.32,
+  "whole": 0.969,
+  "gate": "FAIL",
+  "text": "And people went crazy. Paula Radcliffe, her marathon record would've got white and she called the plan cowardly. Even the man who wrote it said some clean athletes would be collateral damage."
+ },
+ "6d_t4.mp3": {
+  "part": "6d",
+  "ratio": 0.923,
+  "a": 0.0,
+  "b": 10.54,
+  "whole": 0.723,
+  "gate": "FAIL",
+  "text": "And people went crazy. Paula Radcliffe, her marathon record would have got wiped, and she called the plan cowardly. Even the man who wrote it says some clean athletes would be collateral damage."
+ },
+ "6d_t5.mp3": {
+  "part": "6d",
+  "ratio": 0.903,
+  "a": 0.0,
+  "b": 9.6,
+  "whole": 0.729,
+  "gate": "PASS",
+  "text": "And people went crazy. Paula Radcliffe, her marathon record would have got wiped and she called the plan cowardly. Even the man who wrote it said some clean athletes would"
+ },
+ "7b_t3.mp3": {
+  "part": "7b",
+  "ratio": 0.927,
+  "a": 0.74,
+  "b": 7.22,
+  "whole": 0.679,
+  "gate": "FAIL",
+  "text": "fastest ever. The first woman under 48 in 40 years. .18 off cotch. And she did it in the rain."
+ },
+ "7b_t4.mp3": {
+  "part": "7b",
+  "ratio": 0.952,
+  "a": 4.74,
+  "b": 11.6,
+  "whole": 0.755,
+  "gate": "PASS",
+  "text": "Second fastest ever. The first woman under 48 in 40 years. .18 off Coke. And she did it in the rain."
+ },
+ "7b_t5.mp3": {
+  "part": "7b",
+  "ratio": 0.927,
+  "a": 0.62,
+  "b": 7.44,
+  "whole": 0.905,
+  "gate": "FAIL",
+  "text": "fastest ever, the first woman under 48 in 40 years, .18 off cock, and she did it in the rain."
+ },
+ "8a_t3.mp3": {
+  "part": "8a",
+  "ratio": 0.969,
+  "a": 6.16,
+  "b": 14.86,
+  "whole": 0.765,
+  "gate": "PASS",
+  "text": "And that's my problem. Sydney might be the best 400 runner, man or woman we ever seen. And she might retire and never see her name at the top of that list."
+ },
+ "8a_t4.mp3": {
+  "part": "8a",
+  "ratio": 0.969,
+  "a": 6.32,
+  "b": 15.5,
+  "whole": 0.765,
+  "gate": "FAIL",
+  "text": "And that's my problem. Sydney might be the best 400 runner, man or woman, we ever seen. And she might retire and never see her name at the top of that list."
+ },
+ "8a_t5.mp3": {
+  "part": "8a",
+  "ratio": 0.969,
+  "a": 6.14,
+  "b": 14.98,
+  "whole": 0.765,
+  "gate": "PASS",
+  "text": "And that's my problem. Sydney might be the best 400 runner, man or woman we ever seen. And she might retire and never see her name at the top of that list."
+ },
+ "9b_t3.mp3": {
+  "part": "9b",
+  "ratio": 1.0,
+  "a": 0.0,
+  "b": 4.14,
+  "whole": 0.667,
+  "gate": "FAIL",
+  "text": "But I also don't think Sydney should have to beat a government lab to get in the book."
+ },
+ "9b_t4.mp3": {
+  "part": "9b",
+  "ratio": 1.0,
+  "a": 3.54,
+  "b": 7.5,
+  "whole": 0.59,
+  "gate": "PASS",
+  "text": "but I also don't think Sydney should have to beat a government lab to get in the book."
+ },
+ "9b_t5.mp3": {
+  "part": "9b",
+  "ratio": 1.0,
+  "a": 0.0,
+  "b": 4.36,
+  "whole": 1.0,
+  "gate": "PASS",
+  "text": "But I also don't think Sydney should have to beat a government lab to get in the book."
+ },
+ "3a_t6.mp3": {
+  "part": "3a",
+  "ratio": 0.794,
+  "a": 0.0,
+  "b": 10.02,
+  "whole": 0.794,
+  "gate": "PASS",
+  "text": "I ran sub 46 in the full honey, and a woman running 4760 back in 1985, and them old spikes on them old tracks, she beating a lot of high school boys, and that's real."
+ },
+ "3a_t7.mp3": {
+  "part": "3a",
+  "ratio": 0.866,
+  "a": 0.0,
+  "b": 10.8,
+  "whole": 0.659,
+  "gate": "PASS",
+  "text": "I ran sub 46 in the 400 and a woman running 47 60 back in 1985 in them old spikes on them old tracks She beating a lot of high school boys and that's real"
+ },
+ "3a_t8.mp3": {
+  "part": "3a",
+  "ratio": 0.824,
+  "a": 0.0,
+  "b": 10.92,
+  "whole": 0.636,
+  "gate": "PASS",
+  "text": "I ran sub 46 in the full honey, and a woman running 4760 back in 1985, and them old spikes on them old tracks, she beatin a lot of high school boys, and that's real."
+ },
+ "3a_t9.mp3": {
+  "part": "3a",
+  "ratio": 0.866,
+  "a": 0.0,
+  "b": 11.08,
+  "whole": 0.707,
+  "gate": "PASS",
+  "text": "I ran sub 46 in the 400 and a woman running 47 60 back in 1985 in them old spikes on them old tracks She beating a lot of high school boys and that's real"
+ },
+ "4b_t6.mp3": {
+  "part": "4b",
+  "ratio": 1.0,
+  "a": 0.0,
+  "b": 7.38,
+  "whole": 1.0,
+  "gate": "PASS",
+  "text": "Over a hundred and fifty documents, and them files laid out a doping program that the government ran itself, not just one coach or one athlete."
+ },
+ "4b_t7.mp3": {
+  "part": "4b",
+  "ratio": 0.939,
+  "a": 0.0,
+  "b": 7.72,
+  "whole": 0.708,
+  "gate": "PASS",
+  "text": "Over 150 documents and them files laid out a doping program that the government ran itself. Not just one coach or one athlete."
+ },
+ "4b_t8.mp3": {
+  "part": "4b",
+  "ratio": 0.939,
+  "a": 0.0,
+  "b": 7.44,
+  "whole": 0.939,
+  "gate": "PASS",
+  "text": "Over 150 documents, and them files laid out a doping program that the government ran itself, not just one coach or one athlete."
+ },
+ "4b_t9.mp3": {
+  "part": "4b",
+  "ratio": 0.939,
+  "a": 0.0,
+  "b": 7.7,
+  "whole": 0.708,
+  "gate": "FAIL",
+  "text": "Over 150 documents and them files laid out a doping program that the government ran itself, not just one coach or one athlete."
+ }
+}

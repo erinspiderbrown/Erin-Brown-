@@ -1,0 +1,84 @@
+# Credits
+
+- ap_bolt_london.jpg: AP Photo, London 2012 100 m final
+- ap_bolt_pose.jpg: AP Photo
+- ap_bolt_pose2.jpg: AP Photo
+- ap_bolt_rio.jpg: AP Photo
+- ap_bolt_talk.jpg: AP Photo
+- ap_dg_point.jpg: AP Photo
+- ap_hall_flag.jpg: AP Photo
+- ap_hall_floor.jpg: AP Photo
+- ap_hall_line.jpg: AP Photo
+- ap_hall_overhead.jpg: AP Photo
+- ap_mj_arms.jpg: AP Photo
+- ap_noah_arms.jpg: AP Photo.
+- ap_noah_bronze.jpg: AP Photo
+- ap_noah_carpet.jpg: AP / Matthias Schrader. Sprinter Noah Lyles, of the United States, poses on the red carpet for the formal opening of the World Athletics Ultimate Championship in Budapest, Hungary, Thursday, Sept. 10, 2026. (AP Photo/Matthias Schrader)
+- ap_noah_clap.jpg: AP Photo.
+- ap_noah_cover.jpg: AP / Ashley Landis. Noah Lyles, of the United States, runs across the field celebrating after winning the gold medal in in the men's 100 meters final at the 2024 Summer Olympics, Sunday, Aug. 4, 2024, in Saint-Denis, France. (AP Photo/Ashley Landis)
+- ap_noah_five.jpg: AP Photo
+- ap_noah_kenny_trials.jpg: AP / George Walker IV. Noah Lyles celebrates after winning the men's 200-meter final with Kenny Bednarek and Erriyon Knighton during the U.S. Track and Field Olympic Team Trials Saturday, June 29, 2024, in Eugene, Ore. (AP Photo/George Walker IV)
+- ap_noah_maskwave.jpg: AP Photo
+- ap_noah_rip.jpg: AP Photo
+- ap_noah_rip2.jpg: AP Photo
+- ap_noah_rip3.jpg: AP Photo
+- ap_noah_shrug.jpg: AP / Denes Erdos. Noah Lyles, of the United States, celebrates after winning the Men's 100 meters during the World Athletics Championships in Budapest, Hungary, Sunday, Aug. 20, 2023. (AP Photo/Denes Erdos)
+- ap_noah_tok.jpg: AP Photo.
+- ap_noah_tok25.jpg: AP Photo
+- ap_noah_tokflag.jpg: AP / Petr David Josek. United States' Noah Lyles celebrates after winning the gold in the men's 200 meters final at the World Athletics Championships in Tokyo, Friday, Sept. 19, 2025. (AP Photo/Petr David Josek)
+- ap_noah_wheel.jpg: AP Photo
+- ap_noah_yell.jpg: AP / Rebecca Blackwell. Noah Lyles of the United States shouts as he arrives in the stadium for the men's 100-meter final at the 2024 Summer Olympics, Sunday, Aug. 4, 2024, in Saint-Denis, France. (AP Photo/Rebecca Blackwell)
+- ap_norman.jpg: AP Photo
+- ap_overheadv.jpg: AP / David J. Phillip. Noah Lyles, of the United States, in lane seven, wins the men's 100-meter final at the 2024 Summer Olympics, Sunday, Aug. 4, 2024, in Saint-Denis, France. (AP Photo/David J. Phillip)
+- ap_par200_lanes.jpg: AP Photo
+- ap_par200_side.jpg: AP Photo
+- ap_shacarri_flag.jpg: AP / Ashley Landis. Sha'Carri Richardson, of the United States, celebrates winning the women's 100 meters during the World Athletics Championships in Budapest, Hungary, Monday, Aug. 21, 2023. (AP Photo/Ashley Landis)
+- ap_shacarri_gold.jpg: AP / Matthias Schrader. Sha'Carri Richardson, of the United States, poses after winning the gold medal in the Women's 100-meter final during the World Athletics Championships in Budapest, Hungary, Monday, Aug. 21, 2023. (AP Photo/Matthias Schrader)
+- ap_shacarri_medal.jpg: AP / Ashley Landis. Sha'Carri Richardson, of the United States, shouts out as she celebrates with her gold medal for winning the women's 100 meters during the World Athletics Championships in Budapest, Hungary, Monday, Aug. 21, 2023. (AP Photo/Ashley Landis)
+- ap_syd_blocks.jpg: AP Photo
+- ap_syd_line.jpg: AP Photo
+- ap_syd_rain.jpg: AP Photo
+- ap_syd_run.jpg: AP Photo
+- ap_tok21_200.jpg: AP Photo
+- gs_draw.jpg: own graphic, data from World Athletics
+- gs_sheet.jpg: own graphic, data from Munro, PLOS ONE 2022
+- gx_lane0.jpg: own illustration
+- gx_lane1.jpg: own illustration
+- gx_lane2.jpg: own illustration
+- gx_lane3.jpg: own illustration
+- gx_lane4.jpg: own illustration
+- gx_lane5.jpg: own illustration
+- gx_lane6.jpg: own illustration
+- gx_lane7.jpg: own illustration
+- gx_lane8.jpg: own illustration
+- gx_lane9.jpg: own illustration
+- img_bolt_2011.jpg: Stephane Kempinaire, Wikimedia Commons, CC BY 3.0
+- img_bolt_brussels2013_vertical.jpg: Arian Zwegers, Wikimedia Commons, CC BY 2.0
+- img_vanniekerk_brussels2015_vertical.jpg: Arian Zwegers, Wikimedia Commons, CC BY 2.0
+- px_11267667.mp4: Pexels
+- px_31229029.mp4: Pexels
+- px_31229035.mp4: Pexels
+- px_31229042.mp4: Pexels
+- px_35829195.mp4: Pexels
+- px_37612700.mp4: Pexels
+- px_37612709.mp4: Pexels
+- px_39536271.mp4: Pexels
+- px_41368156.mp4: Pexels
+- px_6767306.mp4: Pexels
+- px_7822022.mp4: Pexels
+- px_7953576.mp4: Pexels
+- px_7986040.mp4: Pexels
+- px_8061108.mp4: Pexels
+- px_9145017.mp4: Pexels
+- px_9898435.mp4: Pexels
+- px_9944854.mp4: Pexels
+- v_fries.mp4: MART PRODUCTION (Pexels)
+- v_gift.mp4: Katrin Bolovtsova (Pexels)
+- v_hwy.mp4: Eduardo Vite (Pexels)
+- v_nachos.mp4: Los Muertos Crew (Pexels)
+- v_nightstad.mp4: Pexels
+- v_parking.mp4: Altaf Shah (Pexels)
+- v_ramp.mp4: Shafiq (Pexels)
+- v_track_drone.mp4: Pexels
+- v_track_seats.mp4: Pexels
+- wc_stade_paris2024.jpg: RMPB, CC BY-SA 4.0

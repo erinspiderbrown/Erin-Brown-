@@ -1,0 +1,255 @@
+{
+ "face": "work/aroll.mov",
+ "words": "work/words_final.json",
+ "duration": 105.91,
+ "emph": [
+  "200",
+  "hardest",
+  "easiest",
+  "60",
+  "400",
+  "execute",
+  "execution",
+  "outdoor",
+  "rolled",
+  "madness",
+  "21",
+  "flat",
+  "20.8",
+  "ankle",
+  "20.68",
+  "21.54",
+  "win",
+  "gg's",
+  "slow",
+  "video",
+  "fast",
+  "strength",
+  "strong"
+ ],
+ "shots": [
+  {
+   "t": 0.0,
+   "src": "work/clipA_2x.mp4",
+   "ss": 2,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 6.2,
+   "src": "work/clipA_2x.mp4",
+   "ss": 18,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "slice"
+  },
+  {
+   "t": 8.7,
+   "src": "raw/clipD.mov",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "glitch"
+  },
+  {
+   "t": 11.5,
+   "src": "br/photo2.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "streak"
+  },
+  {
+   "t": 13.8,
+   "src": "work/clipC_2x.mp4",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "slice"
+  },
+  {
+   "t": 18.1,
+   "src": "br/photo1.jpg",
+   "ss": 0,
+   "focus": [
+    0.62,
+    0.4
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 24.4,
+   "src": "work/clipB_2x.mp4",
+   "ss": 8,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "glitch"
+  },
+  {
+   "t": 29.5,
+   "src": "br/photo3.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "trans": "streak"
+  },
+  {
+   "t": 34.4,
+   "src": "work/clipA_2x.mp4",
+   "ss": 22,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "slice"
+  },
+  {
+   "t": 39.4,
+   "src": "raw/clipD.mov",
+   "ss": 3,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 46.8,
+   "src": "br/photo2.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.55
+   ],
+   "trans": "glitch"
+  },
+  {
+   "t": 52.7,
+   "src": "work/clipC_2x.mp4",
+   "ss": 2.5,
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "trans": "streak"
+  },
+  {
+   "t": 62.1,
+   "src": "br/photo3.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.6
+   ],
+   "trans": "slice"
+  },
+  {
+   "t": 67.8,
+   "src": "br/photo1.jpg",
+   "ss": 0,
+   "focus": [
+    0.45,
+    0.5
+   ],
+   "trans": "cut"
+  },
+  {
+   "t": 70.5,
+   "src": "work/clipA_2x.mp4",
+   "ss": 30,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "glitch"
+  },
+  {
+   "t": 77.95,
+   "src": "br/photo2.jpg",
+   "ss": 0,
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "trans": "streak"
+  },
+  {
+   "t": 86.4,
+   "src": "raw/clipD.mov",
+   "ss": 1,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "slice"
+  },
+  {
+   "t": 91.7,
+   "src": "work/clipA_2x.mp4",
+   "ss": 26,
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "trans": "glitch"
+  },
+  {
+   "t": 94.8,
+   "src": "br/photo1.jpg",
+   "ss": 0,
+   "focus": [
+    0.6,
+    0.4
+   ],
+   "trans": "streak"
+  }
+ ],
+ "top_over": [],
+ "punches": [
+  8.7,
+  24.1,
+  71.8,
+  92.1
+ ],
+ "stats": [
+  {
+   "t": 7.0,
+   "dur": 1.7,
+   "value": "20.79",
+   "label": "INDOOR 200 \u00b7 THE PODIUM",
+   "sub": "PODIUM RECORD (MEET ANNOUNCER)"
+  },
+  {
+   "t": 80.85,
+   "dur": 5.2,
+   "value": "20.68",
+   "label": "INDOOR PB \u00b7 ALBUQUERQUE",
+   "sub": "FEB 2025 \u00b7 2ND PLACE: 21.54"
+  }
+ ],
+ "credits": [],
+ "poll": {
+  "t": 97.6,
+  "question": "WANT THE INDOOR|200 BREAKDOWN?",
+  "options": [
+   "YES",
+   "NO"
+  ]
+ },
+ "output": "out/indoor200_v2.mp4"
+}

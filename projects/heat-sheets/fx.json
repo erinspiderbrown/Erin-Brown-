@@ -1,0 +1,45 @@
+[
+ {
+  "effect": "parallax",
+  "out": "fx/open_par.mp4",
+  "photo": "br/look_up.jpg",
+  "dur": 5.6,
+  "fx": 0.5,
+  "fy": 0.3,
+  "cy": 0.6,
+  "subj_scale": 0.95,
+  "force": false
+ },
+ {
+  "effect": "ramp",
+  "out": "fx/race_ramp.mp4",
+  "src": "broll/race.mp4",
+  "ss": 0.5,
+  "dur": 3.8,
+  "slow_from": 1.0,
+  "factor": 0.4,
+  "force": false
+ },
+ {
+  "effect": "parallax",
+  "out": "fx/drive_par.mp4",
+  "photo": "br/drive.jpg",
+  "dur": 4.4,
+  "fx": 0.5,
+  "fy": 0.35,
+  "cy": 0.62,
+  "subj_scale": 0.95,
+  "force": false
+ },
+ {
+  "effect": "title_card",
+  "out": "fx/la_card2.mp4",
+  "dur": 4.6,
+  "bg_src": "br/finish_wide.jpg",
+  "bg_t": 0,
+  "title": "LA 2028",
+  "sub": "OLYMPIC TRACK \u00b7 JULY 15\u201324",
+  "size": 230,
+  "force": false
+ }
+]

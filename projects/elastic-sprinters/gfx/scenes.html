@@ -1,0 +1,158 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:MB;src:url(../../../editor/assets/fonts/Montserrat-Black.ttf)}
+@font-face{font-family:MONO;src:url(../../../editor/assets/fonts/IBMPlexMono-Medium.ttf)}
+html,body{margin:0;background:#04070d;overflow:hidden}
+#wrap{position:relative}
+canvas{display:block}
+#ov{position:absolute;inset:0;pointer-events:none;color:#fff;font-family:MB}
+.lab{position:absolute;font-family:MONO;letter-spacing:.18em;color:#9fdcff;font-size:30px}
+.big{position:absolute;font-family:MB;color:#fff;-webkit-text-stroke:2px #000;text-shadow:0 6px 18px rgba(0,0,0,.6)}
+.tag{position:absolute;font-family:MB;color:#fff;transform:translate(-50%,-50%);text-align:center;white-space:nowrap;text-shadow:0 4px 14px rgba(0,0,0,.8)}
+.tag small{display:block;font-family:MONO;font-size:24px;letter-spacing:.16em;color:#9fdcff;margin-top:6px}
+</style></head><body><div id="wrap"><canvas id="c"></canvas><div id="ov"></div></div>
+<script type="importmap">{"imports":{"three":"./three/build/three.module.js","three/addons/":"./three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const Q=new URLSearchParams(location.search), SC=Q.get('s'), W=+Q.get('w'), H=+Q.get('h');
+const cv=document.getElementById('c'), ov=document.getElementById('ov');
+document.getElementById('wrap').style.width=W+'px';document.getElementById('wrap').style.height=H+'px';
+const R=new THREE.WebGLRenderer({canvas:cv,antialias:true,preserveDrawingBuffer:true});
+R.setPixelRatio(1);R.setSize(W,H);R.toneMapping=THREE.ACESFilmicToneMapping;R.outputColorSpace=THREE.SRGBColorSpace;
+const S=new THREE.Scene();S.environment=new THREE.PMREMGenerator(R).fromScene(new RoomEnvironment(),.04).texture;S.background=new THREE.Color(0x04070d);S.fog=new THREE.Fog(0x04070d,14,40);
+const cam=new THREE.PerspectiveCamera(W>H?40:(H>W*1.5?50:42),W/H,.1,100);
+S.add(new THREE.HemisphereLight(0x9fd8ff,0x0a0a18,.9));
+const key=new THREE.DirectionalLight(0xffffff,2.2);key.position.set(4,8,6);S.add(key);
+const rim=new THREE.PointLight(0x3df2ff,40,30);rim.position.set(-5,3,-4);S.add(rim);
+const rim2=new THREE.PointLight(0x7a5cff,30,30);rim2.position.set(5,2,-5);S.add(rim2);
+const CY=0x3df2ff, VI=0x7a5cff;
+const E=x=>{x=Math.min(1,Math.max(0,x));return 1-Math.pow(1-x,3)};
+const EB=x=>{x=Math.min(1,Math.max(0,x));const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+function grid(y=0,size=40,div=40){const g=new THREE.GridHelper(size,div,0x1f6f8f,0x10304a);g.position.y=y;g.material.transparent=true;g.material.opacity=.55;S.add(g);return g}
+function el(cls,html,css){const d=document.createElement('div');d.className=cls;d.innerHTML=html;Object.assign(d.style,css||{});ov.appendChild(d);return d}
+function proj(v){const p=v.clone().project(cam);return [(p.x+1)/2*W,(1-p.y)/2*H]}
+const metal=(c,e=0)=>new THREE.MeshStandardMaterial({color:c,metalness:.85,roughness:.22,emissive:c,emissiveIntensity:e});
+let render;
+
+if(SC==='spring'){                       // elastic: a chrome/cyan coil loads and fires
+  grid(-3.2);
+  const N=9, rad=1.25, turns=N;
+  const mat=metal(0xcfefff,.05), glow=new THREE.MeshBasicMaterial({color:CY,transparent:true,opacity:.35});
+  let mesh, gm, ball;
+  function build(h){
+    if(mesh){S.remove(mesh);S.remove(gm);mesh.geometry.dispose();gm.geometry.dispose()}
+    const pts=[];for(let i=0;i<=600;i++){const a=i/600*turns*Math.PI*2;pts.push(new THREE.Vector3(Math.cos(a)*rad,-3+i/600*h,Math.sin(a)*rad))}
+    const cu=new THREE.CatmullRomCurve3(pts);
+    mesh=new THREE.Mesh(new THREE.TubeGeometry(cu,900,.13,16),mat);S.add(mesh);
+    gm=new THREE.Mesh(new THREE.TubeGeometry(cu,900,.24,10),glow);S.add(gm);
+  }
+  const plate=new THREE.Mesh(new THREE.CylinderGeometry(1.6,1.6,.18,64),metal(0x223548,.0));S.add(plate);
+  ball=new THREE.Mesh(new THREE.SphereGeometry(.55,48,32),new THREE.MeshStandardMaterial({color:CY,emissive:CY,emissiveIntensity:1.4,roughness:.3}));S.add(ball);
+  const trail=[];for(let i=0;i<10;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.5,24,16),new THREE.MeshBasicMaterial({color:CY,transparent:true,opacity:0}));S.add(m);trail.push(m)}
+  const lab=el('lab','ELASTIC ENERGY',{left:'80px',top:(H*.13)+'px',fontSize:'34px',opacity:0});
+  let hist=[];
+  render=t=>{
+    // 0-1.4 compress slowly, 1.4-1.7 release, ball flies, 2.6 second cycle quicker
+    let h, by;
+    const cyc=t<2.3?t:(t-2.3)*1.15;
+    const c=cyc%2.3;
+    if(c<1.3){h=6-3.4*E(c/1.3)}else{const u=(c-1.3)/.25;h=2.6+3.4*EB(u)}
+    build(h);
+    plate.position.y=-3+h+.09;
+    if(c<1.4){by=-3+h+.75}else{by=-3+h+.75+ (c-1.4)*9 - 2.5*(c-1.4)*(c-1.4)}
+    ball.position.set(0,by,0);
+    hist.unshift(by);hist=hist.slice(0,10);
+    trail.forEach((m,i)=>{m.position.set(0,hist[i]??by,0);m.material.opacity=(c>1.4&&i>0)?.25*(1-i/10):0});
+    const a=.5+t*.35;cam.position.set(Math.sin(a)*12,3.2+Math.sin(t*.7)*.4,Math.cos(a)*12);cam.lookAt(0,1.2,0);
+    lab.style.opacity=E((t-.3)/.5);
+  };
+}
+
+if(SC==='barbell'){                     // lift fast: a barbell snaps up rep after rep
+  grid(-2.2,40,40);
+  const g=new THREE.Group();S.add(g);
+  const bar=new THREE.Mesh(new THREE.CylinderGeometry(.09,.09,9,24),metal(0xd8e4ee));bar.rotation.z=Math.PI/2;g.add(bar);
+  for(const s of [-1,1]){
+    for(let i=0;i<2;i++){const p=new THREE.Mesh(new THREE.CylinderGeometry(1.25-i*.25,1.25-i*.25,.28,64),new THREE.MeshStandardMaterial({color:i?0x2a1f55:0x0f3640,metalness:.6,roughness:.35,emissive:i?VI:CY,emissiveIntensity:.18}));p.rotation.z=Math.PI/2;p.position.x=s*(3.2+i*.32);g.add(p);
+      const ring=new THREE.Mesh(new THREE.TorusGeometry(1.25-i*.25,.035,8,80),new THREE.MeshBasicMaterial({color:i?VI:CY}));ring.rotation.y=Math.PI/2;ring.position.x=s*(3.2+i*.32+.15);g.add(ring)}
+    const col=new THREE.Mesh(new THREE.CylinderGeometry(.17,.17,.3,24),metal(0x9aa8b4));col.rotation.z=Math.PI/2;col.position.x=s*2.85;g.add(col);
+  }
+  const lines=[];for(let i=0;i<14;i++){const m=new THREE.Mesh(new THREE.BoxGeometry(.04,1,.04),new THREE.MeshBasicMaterial({color:CY,transparent:true,opacity:0}));m.position.set(-4+i*.62,0,(i%3-1)*.7);S.add(m);lines.push(m)}
+  const vel=el('tag','<span id=v style="font-size:84px">0.00</span><small>BAR SPEED · M/S</small>',{left:'50%',top:'16%',display:'none'});
+  render=t=>{
+    const rep=t%1.35, up=rep<.32, u=up?rep/.32:Math.min(1,(rep-.45)/.7);
+    const y=up?-1.3+2.3*E(u):1.0-2.3*(1-(1-u)*(1-u));
+    const yy=rep<.32?y:(rep<.45?1.0:y);
+    g.position.y=yy;g.rotation.x=t*.05;
+    lines.forEach((m,i)=>{m.material.opacity=up?.55*Math.sin(u*Math.PI):0;m.scale.y=2.5;m.position.y=yy-1.6-(i%4)*.3});
+    const a=-.35+t*.1;cam.position.set(Math.sin(a)*14.5,.9,Math.cos(a)*14.5);cam.lookAt(0,.2,0);
+  };
+}
+
+if(SC==='track55'){                     // 60 m lane, the legs go at 55 m
+  const lanes=new THREE.Group();S.add(lanes);
+  const L=60, sc=.4;
+  const surf=new THREE.Mesh(new THREE.PlaneGeometry(L*sc+4,8),new THREE.MeshStandardMaterial({color:0x8a2f24,roughness:.8}));surf.rotation.x=-Math.PI/2;surf.position.x=L*sc/2;lanes.add(surf);
+  for(let i=0;i<=6;i++){const m=new THREE.Mesh(new THREE.BoxGeometry(L*sc+4,.01,.05),new THREE.MeshBasicMaterial({color:0xdde6ee}));m.position.set(L*sc/2,.01,-3+i);lanes.add(m)}
+  const mk=(x,c,w=.12)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(w,.02,6),new THREE.MeshBasicMaterial({color:c}));m.position.set(x,.02,0);lanes.add(m);return m};
+  mk(0,0xffffff);mk(L*sc,0xffffff,.2);
+  const zone=new THREE.Mesh(new THREE.PlaneGeometry(5*sc,6.2),new THREE.MeshBasicMaterial({color:0xff2a2a,transparent:true,opacity:0}));zone.rotation.x=-Math.PI/2;zone.position.set(57.5*sc,.03,0);lanes.add(zone);
+  const dot=new THREE.Mesh(new THREE.SphereGeometry(.32,32,16),new THREE.MeshStandardMaterial({color:CY,emissive:CY,emissiveIntensity:1.6}));S.add(dot);
+  const tr=new THREE.Mesh(new THREE.BoxGeometry(1,.06,.12),new THREE.MeshBasicMaterial({color:CY,transparent:true,opacity:.6}));S.add(tr);
+  const t0=el('tag','0 M',{fontSize:'40px'}),t55=el('tag','55 M',{fontSize:'52px',color:'#ff5a4a',opacity:0}),t60=el('tag','60 M',{fontSize:'40px'});
+  render=t=>{
+    // runner position: fast to 55m (by 3.0s), then fades/slows
+    const p=t<3?55*E(t/3*0.95)/E(.95):55+5*Math.min(1,(t-3)/1.5)*.6;
+    const x=p*sc;dot.position.set(x,.35,0);
+    const red=p>=54?1:0;
+    dot.material.color.set(red?0xff3a2a:CY);dot.material.emissive.set(red?0xff3a2a:CY);
+    tr.scale.x=Math.max(.01,x);tr.position.set(x/2,.06,0);tr.material.color.set(red?0xff3a2a:CY);
+    zone.material.opacity=red?.45+.15*Math.sin(t*14):0;
+    const cx=Math.min(x,21);cam.position.set(cx-6,3.2,6.5);cam.lookAt(cx+3.5,0,-.5);
+    const P=(v,d,dy=0)=>{const [a,b]=proj(v);d.style.left=a+'px';d.style.top=(b+dy)+'px'};
+    P(new THREE.Vector3(0,0,3.2),t0,30);P(new THREE.Vector3(L*sc,0,3.2),t60,30);P(new THREE.Vector3(55*sc,0,-3.2),t55,-40);
+    t55.style.opacity=red?1:0;
+  };
+}
+
+if(SC==='weights'){                     // 3D bars: listed weights of elastic stars
+  grid(0,30,30);
+  const D=[['VAN NIEKERK','154','WR 43.03 (400 M)'],['COLEMAN','159','WR 6.34 (60 M)'],['LYLES','170','4× WORLD 200 M CHAMP'],['TEBOGO','170','19.46 (200 M)']];
+  const bars=[], tags=[], base=-3.6, gap=2.4;
+  D.forEach((d,i)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(1.6,1,1.6),new THREE.MeshStandardMaterial({color:i%2?VI:CY,emissive:i%2?VI:CY,emissiveIntensity:.22,metalness:.5,roughness:.3}));
+    m.position.set(base+i*gap,0,0);S.add(m);bars.push(m);
+    const e=new THREE.LineSegments(new THREE.EdgesGeometry(m.geometry),new THREE.LineBasicMaterial({color:0xffffff}));m.add(e);
+    tags.push([el('tag',`<span style="font-size:60px">0</span><small>LB</small>`,{opacity:0}),el('tag',`<span style="font-size:30px">${d[0]}</span>`,{opacity:0})]);});
+  const hdr=el('lab','LISTED WEIGHT · ELITE SPRINTERS',{left:'0',right:'0',textAlign:'center',top:(H*.12)+'px',fontSize:'32px',opacity:0});
+  const hdr2=el('big','LIGHT &amp; FAST',{left:'0',right:'0',textAlign:'center',top:(H*.155)+'px',fontSize:'92px',opacity:0});
+  const ft=el('lab','SOURCES: WORLD ATHLETICS / TEAM BIOS · LISTED WEIGHTS VARY BY YEAR',{left:'0',right:'0',textAlign:'center',bottom:(H*.25)+'px',fontSize:'20px',color:'#6f9bb5',opacity:0});
+  render=t=>{
+    hdr.style.opacity=E(t/.5);hdr2.style.opacity=E((t-.2)/.5);ft.style.opacity=E((t-1)/.6);
+    D.forEach((d,i)=>{const u=EB((t-.5-i*.35)/.8), v=+d[1], hh=Math.max(.01,(v-100)/70*4.2*u);
+      const m=bars[i];m.scale.y=hh;m.position.y=hh/2;
+      const [a,b]=proj(new THREE.Vector3(m.position.x,hh+.15,0)), [a2,b2]=proj(new THREE.Vector3(m.position.x,0,1.2));
+      tags[i][0].style.left=a+'px';tags[i][0].style.top=(b-60)+'px';tags[i][0].style.opacity=Math.min(1,u*1.5);
+      tags[i][0].querySelector('span').textContent=Math.round(100+(v-100)*Math.min(1,u));
+      tags[i][1].style.left=a2+'px';tags[i][1].style.top=(b2+40)+'px';tags[i][1].style.opacity=E((t-.5-i*.35)/.5);});
+    const a=-.12+t*.03;cam.position.set(Math.sin(a)*21,5,Math.cos(a)*21);cam.lookAt(0,2.4,0);
+  };
+}
+
+if(SC==='range'){                       // 60 m -> 400 m: one sprinter covers all of it
+  grid(0,30,30);
+  const ev=[['100 M','SUB 10',0],['200 M','SUB 20',1],['400 M','SUB 44',2]];
+  const rows=[];
+  ev.forEach((e,i)=>{const len=[1.6,3.2,6.4][i];const m=new THREE.Mesh(new THREE.BoxGeometry(1,.5,.9),new THREE.MeshStandardMaterial({color:i==2?VI:CY,emissive:i==2?VI:CY,emissiveIntensity:.3,roughness:.3,metalness:.4}));
+    m.position.set(-4.4,.25,-2.2+i*2.2);S.add(m);rows.push([m,len,el('tag',`<span style="font-size:46px">${e[1]}</span><small>${e[0]}</small>`,{opacity:0})])});
+  const hdr=el('lab','WAYDE VAN NIEKERK · FIRST EVER',{left:0,right:0,textAlign:'center',top:'7%',fontSize:'30px',opacity:0});
+  render=t=>{
+    hdr.style.opacity=E(t/.5);
+    rows.forEach(([m,len,tg],i)=>{const u=E((t-.4-i*.6)/.9);const L=Math.max(.01,len*u);m.scale.x=L;m.position.x=-4.4+L/2;
+      const [a,b]=proj(new THREE.Vector3(-4.4+L,.9,m.position.z));tg.style.left=(a+70)+'px';tg.style.top=(b-10)+'px';tg.style.opacity=u>0.05?E((t-.6-i*.6)/.4):0;});
+    cam.position.set(-1.2+t*.1,8.5,9);cam.lookAt(-0.6,0,.2);
+  };
+}
+window.go=t=>{render(t);R.render(S,cam)};
+window.ready=true;
+</script></body></html>

@@ -1,0 +1,32 @@
+# label | anchor-word key value(video start s / photo centre x)
+01 | 0 ap_shove .33 | Noah ap_shove .74 | finish ap_natfinish .47 | national ap_stare .6 | pettiest ap_talk .48
+02 | 0 lanes 6 | beefs ap_kerr_jakob .3 | results ap_overheadv .5 | anybody ap_dray_scuffle .5 | podcast ap_fred_press .42 | only ap_noah_yell .52 | crossed ap_parisfinish .4 | last ap_noah_wave .6 | winner ap_kenny_ult .58 | throw texting 1
+03 | 0 ap_noah_clap .47 | fakest ap_tyreek_drill .66 | Lyles ap_noah_bud .6 | Tyreek ap_tyreek_run .58 | world ap_tyreek_talk .5 | Olympic ap_noah_bib .5 | win ap_noah_yell .52 | rip ap_noah_flagstick .7 | sign ap_noah_shrug .45 | never ap_tyreek_run .55
+04 | 0 ap_tyreek_drill .66 | 1015 timer 1 | football ap_tyreek_run .62 | sign ap_tyreek_talk .5 | Noah ap_noah_salute .5 | date v_calendar 1 | race v_track_drone 2 | canceled v_track_seats 2 | arts write 1 | months v_calendar 5 | nobody lanes 9
+05 | 0 ap_noah_relay .7 | picked ap_gordon_dunk .42 | NBA ap_kd_armsup .5 | finals ap_finals_trophy .8 | hat hat 0.5 | asked ap_noah_shrug .45 | what ap_noah_arms .5
+06 | 0 ap_kd_shake .72 | somebody ap_kd_run .35 | Draymond ap_dray_beal .22 | Aaron ap_gordon_ball .45 | smoke lanes 2 | Aaron#2 ap_gordon_tangle .82 | knees ankle 0.5 | bubble xray 1
+07 | 0 ap_paris100 .2 | Olympic ap_overhead .5 | five ap_overheadv .5 | second ap_noah_leap .32 | world ap_noah_arms .5 | Olympic#2 ap_noah_flag .5 | need ap_gordon_drive .62 | ball v_hoop 1 | Give ap_noah_yell .52
+08 | 0 ap_fred_seville .72 | everybody ap_fred_paris .45 | podcast ap_fred_press .42 | level ap_fred_flag .52 | perfectly ap_noah_clap .47 | gold ap_noah_flag .5 | record ap_parisfinish .4 | raced kerley_usaindoor .5 | 100 ap_paris100 .35 | Noah#3 ap_noah_yell .52
+09 | 0 v_calendar 3 | three tubes 1 | two ap_fred_squat .4 | steroid ap_fred_enh .47 | say ap_fred_press .42 | win ap_fred_enhwin .6 | tell ap_fred_enh .9 | stuff v_doc 2 | bit tubes 3 | Said ap_fred_enh .45 | disrespect ap_fred_enhwin .6
+10 | 0 ap_fred_squat .4 | aint ap_noah_leap .32 | gave v_cash_machine 1 | 250000 v_cash_table 2 | rude ap_fred_flag .52 | loser v_cash_count 1
+11 | 0 ap_shacarri_pre24 .52 | Melissa ap_melissa_carpet .45 | coach whistle 0.1 | practice track3 2 | neither img_jeffersonwooden_zurich2026_vertical2 .5 | internet notif 2 | ShaCarri#2 ap_shacarri_tok .5 | seven ap_shacarri_wave .58 | ran ap_shacarri_relay .74
+12 | 0 img_jeffersonwooden_zurich2026_vertical .5 | violence ap_melissa_tok .73 | Fourth v_track_drone 7 | side lanes 12 | tape ap_shacarri_paris .5 | lean ap_melissa_tok .73 | hundredth clock 0.3 | mic ap_melissa_carpet .45 | wanted vid_jeffersonwooden_bednarek_budapest2026_vertical 27.4
+13 | 0 ap_shacarri_reporters .25 | ride bus 1 | September v_nightstad 4 | beat ap_melissa_one .5 | 1076 ap_shacarri_tok .5 | Melissa ap_melissa_trophy .55 | practice track2 2 | quiet whistle 0.5
+14 | 0 ap_shacarri_stool .22 | against ap_pre21_b .5 | 2021 ap_shacarri_peace .6 | suspension ap_shacarri_press .62 | dead ap_pre21_b .47 | 9th ap_pre21_a .4 | top img_thompsonherah_brussels .5 | was img_shericka_jackson_lausanne .5 | island#2 img_fraserpryce_brussels .5
+15 | 0 ap_shacarri_leave .62 | eight ap_pre21_a .4 | camera ap_shacarri_peace .6 | count img_richardson_trials .5 | internet texting 5 | cooked notif 0.6 | two v_calendar 4
+16 | 0 ap_shacarri_eyes .5 | world v_nightstad 16 | lane track3 9 | nobody v_track_seats 8 | run ap_shacarri_bud .55 | beat img_shericka_jackson_lausanne .5 | ladies img_fraserpryce_brussels .5 | dusted ap_shacarri_kick .5
+16b | 0 ap_shacarri_medal .5 | better ap_shacarri_gold .55 | worlds ap_shacarri_tok .5 | real ap_melissa_tok .73 | everybody img_richardson_trials .5 | she#2 ap_shacarri_bud .55 | went ap_shacarri_flag .5
+17 | 0 v_track_drone 11 | distance paris1500_02 .5 | Stay ap_jakob_eighth .7 | mean ap_kerr_yell .6 | Jakob ap_kerr_jakob .8 | beat ap_kerr_cross .5 | Kerr ap_kerr_ear .5 | asked ap_jakob_5k .72 | next ap_kerr_hands .6
+18 | 0 ap_kerr_suit .55 | big ap_jakob_trophy .42 | yesmen ap_jakob_point .85 | Josh#2 ap_kerr_yell .6 | record timer 6 | Jakob ap_jakob_look .42 | blindfolded Jakob_Ingebrigtsen_at_Bislett_Games_2024_3 .4 | Blindfolded#2 ap_jakob_head .52 | concession v_track_seats 25
+19 | 0 stade_paris2024 .5 | two ap_hocker_kerr .5 | whole paris1500_05 .75 | inside ap_hocker_wide .8 | gold ap_hocker_arms .43 | second ap_hocker_arms .74 | fourth ap_hocker_shake .42
+20 | 0 ap_jakob_5k .72 | whole ap_kerr_ult .45 | cowards ap_jakob_point .85 | week v_calendar 2 | Josh ap_kerr_suit .55 | 150000 v_cash_table 5 | pulled ap_jakob_look .42 | day v_nightstad 24 | surgery ankle 4 | fair ap_jakob_head .52
+21 | 0 ap_jakob_trophy .42 | cowards ap_kerr_hands .6 | Instagram texting 9 | Josh ap_kerr_ult .68 | won ap_kerr_ult .7 | whole v_cash_count 3
+21b | 0 Jakob_Ingebrigtsen_at_Bislett_Games_2024_4 .38 | count lap2 2 | 11 WKBO3597 .5 | But WKBO3604 .5 | worlds ap_kerr_jakob .3 | Olympics ap_hocker_kerr .45 | front ap_kerr_ear .5
+22 | 0 ap_talk .48 | 2025 v_track_drone 14 | lead ap_natfinish .52 | run ap_natfinish .4 | turn ap_stare .4 | stare ap_stare .6 | shoved ap_shove .74 | two ap_shove .33
+23 | 0 ap_talk .4 | problem ap_noah_bud .6 | call notif 3 | fight ap_talk .48 | scheduled v_calendar 1 | Seven clock 1 | worlds ap_tokfinish .6 | beat ap_noah_tok .5 | hundredths ap_noah_tokflag .45 | squashed ap_noah_kenny_trials .7 | shove ap_shove .62 | long ap_talk .48
+24 | 0 ap_noah_wave .6 | every ap_kenny_ult .58 | hated notif 1 | right ap_noah_clap .47 | Kenny img_bednarek .5 | two ap_paris200 .2 | somebody ap_tebogo_kenny .8 | front ap_tebogo_kenny .3 | won ap_noah_knees .5 | silver ap_noah_chair .45
+25 | 0 v_track_drone 17 | Noah ap_noah_paris26 .5 | third ap_kenny_ult .58 | over ap_noah_salute .5 | turn ap_noah_shrug .45
+26 | 0 ap_noah_cover .4 | 200 track2 14 | September v_nightstad 2 | Ultimate ap_noah_carpet .3 | most v_goldpot 1 | Noah#2 ap_noah_carpet .68 | Kenny ap_kenny_ult .5
+27 | 0 lanes 9 | 200 vid_jeffersonwooden_bednarek_budapest2026_vertical 52.2 | exact ap_tokfinish .24 | beat ap_noah_tok .5 | silver img_bednarek .5 | Two v_goldpot 5 | apiece v_cash_machine 3
+28 | 0 ap_noah_yell .52 | stare ap_stare .6 | Kenny vid_jeffersonwooden_bednarek_budapest2026_vertical 54 | givin ap_kenny_ult .58 | Kenny#2 img_bednarek .5 | hearin ap_paris200 .15 | biggest v_goldpot 3 | both ap_kenny_ult .62
+29 | 0 ap_noah_wave .6 | typin texting 1 | hurt ap_noah_chair .45 | Go notif 2 | readin texting 6 | beef ap_shove .3 | Noah#2 ap_noah_arms .5 | watchin ap_stare .6

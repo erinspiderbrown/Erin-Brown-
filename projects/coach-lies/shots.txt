@@ -1,0 +1,33 @@
+# label | anchor-word key value(video start s / photo centre x)
+01 | 0 whistle 0.1 | lyin' lanes 2 | first v_track_drone 2 | practice cones 0.2 | rank WKBO4498 .5 | funny laces 0.5 | cost v_cash_table 2
+02 | 0 kebinatshipi .45 | promise texting 1 | mad notif 2 | stay race 0.5 | athletes simbine_relay .5 | innocent gn_hurd .5 | tell foot2 2
+03 | 0 v_track_seats 2 | light sky2 3 | cones cones 0.8 | stopwatch timer 1 | distance WKB2023_2665 .5 | sorry kipyegon_budapest2023_5000b .5
+04 | 0 v_track_drone 7 | history paris1500_02 .5 | light#2 gx_workout .5 | six run 4 | call whistle 0.6 | Monday v_calendar 1
+05 | 0 lanes 6 | fast sprint 0.5 | empty WKBO3651 .5 | Jesus sky 0.5 | curve track2 6 | layin' bislett2026_200m_5 .45 | feel athletics_paris2024_vert .5 | watch watch 8 | aight timer 6
+06 | 0 kerley_usaindoor .5 | said race 2 | one#2 sprint 0.2 | jogged feet 1 | all WKBO3597 .5 | pay dossantos_wr_05 .5
+07 | 0 track3 2 | worry timer 9 | even v_seats 2 | hand watch 9 | What's v_wallet 1 | cross finish_kalevan .35 | hm whistle 0.3 | That's v_track_seats 16 | hm#2 whistle 1.2
+08 | 0 v_calendar 2 | middle v_seats 6 | hit notif 3 | ran bislett2026_200m_field_tebogo_mena .4 | third timer 12.5 | So kerley_relay_budapest .5
+09 | 0 v_track_drone 11 | lactic feet 4 | sore stairs 1 | fault v_papers 3 | lied whistle 0.8 | lactic#2 tubes 1 | hour clock 0.3 | jog run 7 | lay grass 2 | grass grass2 3
+10 | 0 v_plates 1 | beat v_dumbbell 2 | cool feet 7 | stairs stairs 3.5 | mornin' stairs 6
+11 | 0 trail 0.3 | 100 gn_lanes .5 | five gx_score .5 | what v_papers 9 | sprinter img_bednarek .5 | shoe laces 3 | three woods 2 | woods trail2 1 | October woods 9 | kid trail2 2.2 | inhaler v_doc 2
+12 | 0 sprint 1 | Nothin' v_track_seats 25 | team trail 2.6
+13 | 0 WKBO4498 .3 | personal bus 1 | 10th hall 2 | district v_track_seats 30 | state v_nightstad 4 | 200 img_kebinatshipi .5 | My#2 whistle 0.2 | 400#2 milleruibo .75 | relay kerley_relay_budapest .4 | All simbine_relay .4
+14 | 0 felix_relay_london .55 | 4x2 athletics_paris2024_relay .5 | win felix_trials2008 .5 | walk whistle 0.7 | ready paris1500_01 .5 | 4x4 usa4x400_gold .5
+15 | 0 v_seats 9 | middle grass2 6 | everybody foot1 1 | One bus 3.5 | whole v_calendar 4
+16 | 0 lanes 9 | comments texting 5 | used notif 0.6 | coach#2 whistle 1.4 | put#2 texting 9 | know v_track_drone 14
+17 | 0 track2 14 | fair race 3.5 | No sky2 20 | lineup write2 1 | August v_calendar 5 | three simbine_relay .5 | one v_track_seats 8 | fightin' WKBO3604 .5
+18 | 0 sprint 2.4 | practice cones 0 | heat gx_heat .5 | experience felix_2021 .5 | supposed locker 4 | sweats laundry 2
+19 | 0 track3 9 | peak dossantos_wr_01 .5 | true v_track_drone 17 | dangerous sky 3 | good write 1 | plan write 6 | February v_nightstad 16 | April v_calendar 1.6 | some hall 8 | process#2 write2 5
+20 | 0 run 1 | trust sky2 8 | April feet 9 | trust#2 grass 7 | May v_calendar 5.6 | slow#3 clock 1.8 | buildin' v_seats 8 | senior hall 14
+21 | 0 lanes 12 | joke v_doc 5 | hurt ankle 0.5 | right whistle 0.5 | fakin' laces 3.5 | sore#2 stairs 0.5 | heavy v_dumbbell 6 | couple v_calendar 3 | sharp ankle 4 | worse run 10.5 | ain't#3 xray 1
+22 | 0 feet 2 | stress xray 5 | season v_seats 4 | coach v_track_seats 12 | runner trail2 1.5 | shin ankle 7 | mama ring 2 | looked xray 10
+23 | 0 v_nightstad 24 | biggest dossantos_wr_08 .5 | talkin' HockerNur .5 | Which v_papers2 2 | What's v_papers2 7 | Show lap2 2
+24 | 0 hall 5 | senior locker 6 | waitin' ring 12 | called clock 1 | find v_letter 1 | May v_calendar 0.3 | money v_wallet 5
+25 | 0 lap 6 | 10th bus 5.5 | 49 img_kebinatshipi .5 | SAT write2 7 | emailin' lap2 8 | times timer 3 | scores write 11 | loved env 3 | slow run 6 | walk feet 8
+26 | 0 HockerNur .5 | Division Arkansas .5
+27 | 0 hall 1 | tonight v_nightstad 14 | send lap 10 | nobody whistle 0.4 | future track3 14 | light gx_workout .5
+28 | 0 track3 3 | first lanes 14 | 400 WKBO3651 .6 | Sunday v_calendar 2.6 | text texting 12 | morning clock 0 | food toilet 6.5 | threw toilet 8 | nice notif 3.6 | rest clock 2 | water water 3
+29 | 0 foot1 0.2 | cowboy hat 2 | swingin' foot2 40 | ESPN foot1 3 | me v_tv 2 | sent notif 4.4
+30 | 0 v_track_drone 5 | good run 8.5 | one sprint 2.4 | truth v_seats 1 | home bus 6 | bad sky 1 | ask v_track_seats 34
+31 | 0 track2 20 | real v_letter 3 | why write 3 | good write 8 | bad whistle 0.9 | line gn_lanes .5
+32 | 0 WKBO4498 .6 | coach dossantos_wr_09 .5 | told whistle 0.1 | comments texting 15 | tag notif 1.2 | graduated v_nightstad 20 | team kerley_relay_budapest .5 | don't v_seats 7.5 | practice lanes 4

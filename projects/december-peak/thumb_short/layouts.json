@@ -1,0 +1,100 @@
+{
+ "A_916": {
+  "W": 1080,
+  "H": 1920,
+  "els": [
+   {
+    "t": "img",
+    "src": "bg_916.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 1080
+   },
+   {
+    "t": "text",
+    "cls": "yel",
+    "text": "SEASON OVER?",
+    "x": 0,
+    "y": 190,
+    "w": 1080,
+    "size": 185,
+    "rot": -3
+   },
+   {
+    "t": "text",
+    "cls": "wht",
+    "text": "PEAKED IN DECEMBER",
+    "x": 0,
+    "y": 410,
+    "w": 1080,
+    "size": 100,
+    "rot": -3
+   },
+   {
+    "t": "img",
+    "cls": "subj",
+    "src": "sprinter.png",
+    "x": 70,
+    "y": 600,
+    "w": 1000
+   },
+   {
+    "t": "box",
+    "text": "DEC.",
+    "x": 40,
+    "y": 1500,
+    "size": 150,
+    "rot": -6
+   }
+  ]
+ },
+ "A_34": {
+  "W": 1080,
+  "H": 1440,
+  "els": [
+   {
+    "t": "img",
+    "src": "bg_34.jpg",
+    "x": 0,
+    "y": 0,
+    "w": 1080
+   },
+   {
+    "t": "text",
+    "cls": "yel",
+    "text": "SEASON OVER?",
+    "x": 0,
+    "y": 40,
+    "w": 1080,
+    "size": 170,
+    "rot": -3
+   },
+   {
+    "t": "text",
+    "cls": "wht",
+    "text": "PEAKED IN DECEMBER",
+    "x": 0,
+    "y": 250,
+    "w": 1080,
+    "size": 92,
+    "rot": -3
+   },
+   {
+    "t": "img",
+    "cls": "subj",
+    "src": "sprinter.png",
+    "x": 200,
+    "y": 390,
+    "w": 820
+   },
+   {
+    "t": "box",
+    "text": "DEC.",
+    "x": 30,
+    "y": 1140,
+    "size": 140,
+    "rot": -6
+   }
+  ]
+ }
+}

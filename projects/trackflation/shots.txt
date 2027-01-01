@@ -1,0 +1,23 @@
+# label | anchor-word key value(video start s / photo centre x)
+A | 0 hs_txhurd .63 | braggin v_track_seats 2 | ran timer 1 | back hs_wisc .65 | hate watch 1 | PR key 2 | rolled hs_shock .48 | fast#1 num2 5 | freshman px_37892573 1 | right hs_belen .5 | mind px_5301816 0.5
+B1 | 0 v_track_drone 2 | real hs_flagrace .62 | everybody hs_txhurd .35 | Texas px_30532148 8 | biggest px_37518976 1 | put hs_dash .18 | everybody#2 hs_taterace .55 | year hs_txjump .56
+B2 | 0 track2 14 | heat sky 1 | ranked write 1 | rolled num3 2 | number px_6265092 1 | bad hs_dash .88 | best hs_medals .45 | whole px_30532148 30 | eighth lanes 4 | Eighth#2 hs_shock .48
+C | 0 hs_cr_throw .5 | throwers hs_cr_flag .5 | braggin hs_cr3 .42 | best hs_shotgirl .48 | damn grass 1 | year hs_cr_throw .52 | discus grass2 1 | They img_spikes_nike .5 | everybody laces 1 | big hs_cr3 .42 | same hs_cr_flag .5
+D | 0 hs_txjump .56 | top hs_highj .45 | year hs_highj .62 | pole hs_vault .45 | triple num1 3 | long hs_txjump .56 | further cones 1 | uncle px_5899705 1 | jump#3 hs_highj .45 | leave texting 1 | tellin px_5848635 5
+E | 0 hs_hurdboy .48 | faster hurd1 1 | nothin hs_hurdrow .55 | Only hs_txhurd .63 | best hurd3 2 | go v_shoes 1 | spikes img_spikes_nike .5 | hurdle hurd4 2.2 | inches hs_hurdrow .6 | care hs_hurdtun .5
+F | 0 hs_marist .45 | know hs_shock .48 | number#2 num3 8 | Nah hs_nauman .43 | best track2 30 | year hs_belen .5 | hell hs_nauman .43 | look hs_belen .3 | boys hs_pella .55 | five watch 2
+G | 0 hs_lincoln .5 | girls#2 hs_girlspack .35 | thirteen timer 3 | one hs_girl3 .65 | field v_track_seats 8 | One#2 lanes 6 | year track3 5 | all hs_girlswin .4 | So notif 2 | arguin texting 1 | sister hs_girlwhite .5 | actual hs_girlswin .55
+H | 0 hs_marist .45 | ridiculous clock 0.3 | 1964 track3 3 | four hs_nauman .43 | America v_track_drone 9 | broke watch 3 | Four#3 timer 6 | thirtyfive lanes 5 | five hs_pella .55 | used hs_marist .45 | legend px_37518976 6 | magazine px_6265092 3 | Now#2 notif 3 | somebody texting 5 | splits v_phone 1
+I | 0 hs_anchors .58 | best hs_relay3 .7 | year track2 40 | faster hs_anchors .3 | Every#2 hs_quincy .5 | take px_30532148 20 | biggest px_37518976 10 | bring bus 1 | slowest hs_shock .48 | win px_6265092 1 | gettin hs_relay3 .17
+J | 0 hs_belen .5 | nine timer 1 | real hs_nauman .43 | year watch 1 | boys hs_belen .3 | freshman hall 1 | Ninth px_37892573 1 | senior locker 1 | drive cars 2 | runnin track3 8 | Hey hs_belen .5
+K | 0 hs_coop .47 | 157 num3 5 | tshirt laundry 1 | year hs_coopflag .5 | aint v_track_drone 14 | 2019 v_track_seats 5 | whole hs_wisc .2 | year#2 lanes 2 | So key 2 | Good hs_coop .47
+L | 0 hs_tate .65 | put hs_taterace .55 | tie hs_taterace .15 | run num2 0.7 | third hs_dash .18 | somebody hs_medals .45 | coaches notif 2 | year hs_taterace .85 | eighth hs_dash .88 | Same track2 18 | outside lanes 4 | know v_track_seats 2
+M | 0 hs_tatemedal .6 | kid road1 1 | Winnsboro road2 5 | 1002 track3 3 | wind sky2 1 | mind hs_dash .18 | Olympic ap_bolt_london .3 | fast num1 8 | raise px_37892573 4 | bathroom toilet 1
+N | 0 hs_wisc .65 | best hs_relay3 .7 | walkin hs_medals .45 | owned px_37518976 14 | year track2 5 | scared hs_relay3 .17 | everybody#2 hs_shock .48 | every lanes 1 | four hs_dash .88 | one hs_tate .65 | three stairs 1
+O | 0 v_track_drone 3 | comments texting 1 | year timer 1 | lyin v_phone 1 | track hs_flagrace .62 | look v_laptop 1
+P | 0 hs_shelton .5 | disrespectful hs_shock .48 | best hs_medals .45 | good watch 2 | year hs_quincy .5 | Seven#2 lanes 3 | top hs_shelton .5 | mind ap_bolt_london .3 | 4530 v_track_seats 2 | high hs_shelton .5
+Q | 0 track2 22 | man hs_medals .45 | picture hall 5 | run#1 num2 8 | eighth hs_dash .88 | medal px_6265092 5 | Thanksgiving px_5848635 3 | table px_5899705 4 | heart px_5848635 0.3
+R | 0 v_track_seats 2 | shoes laces 1 | shoes#2 img_spikes_nike .5 | list hs_flagrace .62 | throwers hs_cr3 .42 | stayed hs_cr_throw .5 | even hs_txhurd .35 | real whistle 0.1 | workout v_phone 1 | 2010 px_37892573 1
+S | 0 num1 3 | time clock 0.3 | Take hs_tate .65 | Take#2 hs_taterace .55 | Take#3 hs_shelton .5 | Three#2 hs_coop .47 | five hs_nauman .43 | Texas px_30532148 8 | bank v_cash_count 1 | closer texting 5
+T | 0 hs_girlspack .35 | go watch 1 | quit stairs 3 | boy write 1 | sixth track2 30 | nobody v_track_seats 8 | six road1 3 | dude hs_taplin .555 | Sixth#2 lanes 2 | final#2 hs_taplin .555
+U | 0 v_track_drone 9 | spend v_cash_count 1 | comments texting 1 | year timer 1 | kids hs_txhurd .63 | worth hs_shelton .5
