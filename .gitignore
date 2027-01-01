@@ -28,3 +28,5 @@ projects/mj-super-spikes/cover/*.html
 
 # unused voice takes
 projects/*/vo_c/raw/
+projects/promo-growth/3d/out/
+projects/*/3d/out/

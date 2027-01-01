@@ -1,6 +1,7 @@
 // Render a three.js scene module to an MP4 (no AI, fully procedural 3D).
 // usage: node editor/three3d/render3d.js <scene.mjs> <W> <H> <seconds> <out.mp4> [fps=30]
 // Needs three@0.160 installed: npm i three@0.160.0 in THREE_DIR (env, default: this folder's node_modules parent).
+// env: SUB=3 averages sub-frames for real motion blur (default 1 = off), MSAA (default 4), T0 = start time.
 // A scene module exports  default async function (THREE, ctx) -> { scene, camera, update(t), bloom?:{strength,radius,threshold} }.
 const { chromium } = require('playwright'); const http = require('http'); const fs = require('fs'); const path = require('path');
 const { spawn } = require('child_process');
@@ -20,9 +21,13 @@ const W=${W},H=${H};
 const r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true}); r.setSize(W,H); r.setPixelRatio(1);
 r.toneMapping=THREE.ACESFilmicToneMapping; r.outputColorSpace=THREE.SRGBColorSpace; document.body.appendChild(r.domElement);
 const s=await build(THREE,{W,H,renderer:r});
-const comp=new EffectComposer(r); comp.addPass(new RenderPass(s.scene,s.camera));
+const rt=new THREE.WebGLRenderTarget(W,H,{type:THREE.HalfFloatType,samples:${+process.env.MSAA||4}});
+const comp=new EffectComposer(r,rt); comp.addPass(new RenderPass(s.scene,s.camera));
 const b=s.bloom||{strength:.9,radius:.6,threshold:.2}; comp.addPass(new UnrealBloomPass(new THREE.Vector2(W,H),b.strength,b.radius,b.threshold)); comp.addPass(new OutputPass());
-window.frame=async(t)=>{ s.update(t); comp.render(); return r.domElement.toDataURL('image/png'); };
+const SUB=${+process.env.SUB||1},ac=document.createElement('canvas');ac.width=W;ac.height=H;const ax=ac.getContext('2d');
+window.frame=async(t)=>{ if(SUB<2){ s.update(t); comp.render(); return r.domElement.toDataURL('image/png'); }
+  for(let k=0;k<SUB;k++){ s.update(t+k/SUB*.5/${+FPS}); comp.render(); ax.globalAlpha=1/(k+1); ax.drawImage(r.domElement,0,0); }   // 180-degree shutter
+  return ac.toDataURL('image/png'); };
 window.ready=true;
 </script></body></html>`;
 const srv = http.createServer((q, res) => {

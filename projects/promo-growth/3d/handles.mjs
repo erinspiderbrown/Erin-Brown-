@@ -1,0 +1,7 @@
+// end card: both platforms, same handle
+import * as L from './lib.mjs';
+export default async function (THREE, { W, H, renderer }) {
+  await L.init(); const { scene, cam } = L.studio(THREE, renderer, W, H, { fov: 34, floor: -1.35, mirror: 1 }); const tt = L.tiktok(THREE, 1.15), yt = L.youtube(THREE, 1.35); tt.position.set(-1.05, .75, 0); yt.position.set(1.05, .72, 0); scene.add(tt, yt); const h = L.text(THREE, '@erinspiderbrown', .32); h.position.set(0, -.38, .2); scene.add(h); const a1 = L.text(THREE, '214.2K', .17), a2 = L.text(THREE, '42.5K', .17); a1.position.set(-1.05, -.85, .2); a2.position.set(1.05, -.85, .2); scene.add(a1, a2);
+  const a = L.glow(THREE, L.TT_C, 6, 5, .35), b = L.glow(THREE, L.YT, 6, 5, .4); a.position.set(-2, .6, -2); b.position.set(2, .6, -2); scene.add(a, b); scene.add(L.dust(THREE, 260, [8, 4, 7])); const k = new THREE.DirectionalLight(0xffffff, 2); k.position.set(2, 5, 6); scene.add(k);
+  return { scene, camera: cam, bloom: { strength: .24, radius: .7, threshold: .88 }, update(t) { const u = L.back(t / .5), v = L.back((t - .12) / .5); tt.scale.setScalar(Math.max(.01, u)); yt.scale.setScalar(Math.max(.01, v)); tt.rotation.y = (1 - L.ease(t / .8)) * 3 + .15; yt.rotation.y = (1 - L.ease(t / .8)) * -3 - .15; h.material.opacity = L.c01((t - .15) * 5); a1.material.opacity = a2.material.opacity = L.c01((t - .3) * 5); cam.position.set(Math.sin(t * .6) * .4, .3, 7.2 - t * .15); cam.lookAt(0, .08, 0); } };
+}

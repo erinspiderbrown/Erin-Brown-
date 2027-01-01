@@ -13,6 +13,7 @@ plan: face      1080x960 talking-head video; its audio is the voice
                 into full-screen zoom/whip/burn/dots, out of it whip/flash/zoom/glitch, full->full whip/glitch/burn,
                 split->split every other swap a bottom-half 'swipe' (the face never moves), the rest plain cuts
                 pan: slow drift for a photo (fraction of its size over the shot), default 0 = held still like his
+      cap_full_y  caption height on full-screen shots (default: same as the split); lower it when graphics fill the middle
       breaks    [word index, ...]  force a new caption at these words (optional)
       sfx       transition noises (default true): a sound matched to each transition, quiet under the voice, never the same file
                 twice in a row, least-recently-used first, at least sfx_gap (default 1.6 s) apart; plain cuts are silent
@@ -229,7 +230,7 @@ def render(P, caps, f0, f1, out):
         c = c.copy(); t = T(i) + .5 / FPS
         for cp in caps:
             if cp['t0'] <= t < cp['t1']:
-                rgb, al = caption(cp['words'], max(j for j, s in enumerate(cp['s']) if s <= t)); y = CAP_Y - 210
+                rgb, al = caption(cp['words'], max(j for j, s in enumerate(cp['s']) if s <= t)); y = (P.get('cap_full_y', CAP_Y) if shots[k].get('full') and a >= n / 2 or tr in FX and k and a < n / 2 and shots[k - 1].get('full') else CAP_Y) - 210
                 r = c[y:y + 420]; r[:] = (r * (1 - al) + rgb * al).astype(np.uint8); break
         enc.stdin.write(c.tobytes())
     enc.stdin.close(); enc.wait(); face.close(); [v.close() for v in live.values()]

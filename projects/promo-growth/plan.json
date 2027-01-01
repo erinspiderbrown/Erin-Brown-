@@ -1,0 +1,124 @@
+{
+ "face": "/home/user/Erin-Brown-/projects/promo-growth/work/face.mov",
+ "words": "/home/user/Erin-Brown-/projects/promo-growth/words_final.json",
+ "duration": 62.3,
+ "output": "/home/user/Erin-Brown-/projects/promo-growth/work/master.mp4",
+ "cap_full_y": 1540,
+ "sfx_gap": 1.4,
+ "shots": [
+  {
+   "t": 0,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/00_wall.mp4",
+   "full": false,
+   "trans": "cut"
+  },
+  {
+   "t": 4.3,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/01_logos.mp4",
+   "full": true,
+   "trans": "zoom"
+  },
+  {
+   "t": 7.55,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/02_ring.mp4",
+   "full": false,
+   "trans": "whip"
+  },
+  {
+   "t": 9.55,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/03_phone.mp4",
+   "full": true,
+   "trans": "burn"
+  },
+  {
+   "t": 12.6,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/04_bars.mp4",
+   "full": false,
+   "trans": "flash"
+  },
+  {
+   "t": 15.15,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/05_cash.mp4",
+   "full": false,
+   "trans": "swipe"
+  },
+  {
+   "t": 17.9,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/06_channel.mp4",
+   "full": true,
+   "trans": "whipl"
+  },
+  {
+   "t": 21.2,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/07_route.mp4",
+   "full": false,
+   "trans": "glitch"
+  },
+  {
+   "t": 25.0,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/08_grid.mp4",
+   "full": false,
+   "trans": "swipe"
+  },
+  {
+   "t": 27.9,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/09_comments.mp4",
+   "full": false,
+   "trans": "cut"
+  },
+  {
+   "t": 30.45,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/10_track.mp4",
+   "full": true,
+   "trans": "zoom"
+  },
+  {
+   "t": 35.0,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/11_track.mp4",
+   "full": false,
+   "trans": "flash"
+  },
+  {
+   "t": 37.5,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/12_y2027.mp4",
+   "full": true,
+   "trans": "whip"
+  },
+  {
+   "t": 40.95,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/13_million.mp4",
+   "full": false,
+   "trans": "glitch"
+  },
+  {
+   "t": 43.3,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/14_money.mp4",
+   "full": true,
+   "trans": "dots"
+  },
+  {
+   "t": 47.0,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/15_comments.mp4",
+   "full": false,
+   "trans": "whipl"
+  },
+  {
+   "t": 51.9,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/16_growth.mp4",
+   "full": true,
+   "trans": "burn"
+  },
+  {
+   "t": 57.1,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/17_shine.mp4",
+   "full": true,
+   "trans": "zoom"
+  },
+  {
+   "t": 60.65,
+   "src": "/home/user/Erin-Brown-/projects/promo-growth/3d/out/18_handles.mp4",
+   "full": false,
+   "trans": "whip"
+  }
+ ]
+}

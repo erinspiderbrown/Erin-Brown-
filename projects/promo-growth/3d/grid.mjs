@@ -1,0 +1,9 @@
+// split: his three pinned TikToks with their real view counts
+import * as L from './lib.mjs';
+export default async function (THREE, { W, H, renderer }) {
+  await L.init(); const { scene, cam } = L.studio(THREE, renderer, W, H, { fov: 34, floor: -1.55, mirror: 1 }); const it = [[1, '168.8K'], [0, '1.3M'], [2, '126K']], cs = [];
+  for (const [j, [i, v]] of it.entries()) { const g = new THREE.Group(), c = L.card(THREE, await L.tex(THREE, L.TTV[i] + '.jpg'), 1.42, 2.52, .1); g.add(c); const n = L.type3d(THREE, v, .25, L.white(THREE), { depth: .12 }); n.position.set(0, -.98, .28); g.add(n); const s = L.text(THREE, 'VIEWS', .1, { font: 'B' }); s.position.set(0, -1.2, .3); g.add(s);
+    const sh = new THREE.Mesh(new THREE.PlaneGeometry(1.42, 1.1), new THREE.MeshBasicMaterial({ map: L.canvasTex(THREE, 8, 128, (x) => { const q = x.createLinearGradient(0, 0, 0, 128); q.addColorStop(0, 'rgba(0,0,0,0)'); q.addColorStop(.55, 'rgba(0,0,0,.8)'); q.addColorStop(1, 'rgba(0,0,0,.9)'); x.fillStyle = q; x.fillRect(0, 0, 8, 128); }), transparent: true, depthWrite: false })); sh.position.set(0, -.7, .05); g.add(sh); scene.add(g); cs.push(g); }
+  const a = L.glow(THREE, L.TT_C, 8, 7, .3), b = L.glow(THREE, L.TT_R, 8, 7, .3); a.position.set(-2.8, .4, -2.5); b.position.set(2.8, 0, -2.5); scene.add(a, b); scene.add(L.dust(THREE, 200, [8, 4, 7])); const k = new THREE.DirectionalLight(0xffffff, 2); k.position.set(2, 5, 6); scene.add(k);
+  return { scene, camera: cam, bloom: { strength: .2, radius: .7, threshold: .9 }, update(t) { cs.forEach((g, j) => { const o = [1, 0, 2][j], u = L.back((t - o * .28) / .7); g.position.set((j - 1) * 1.62, (1 - u) * -3.4, j === 1 ? .55 : 0); g.rotation.y = (1 - j) * .24 + (1 - u) * 1.4 + Math.sin(t * .8 + j) * .04; }); cam.position.set(Math.sin(t * .35) * .7, .25, 7.5 - t * .16); cam.lookAt(0, -.06, 0); } };
+}
