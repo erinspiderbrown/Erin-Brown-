@@ -324,6 +324,7 @@ Learned on the Asafa Powell video (Nov 2026); details in `projects/asafa-powell/
    - **TikTok:** (superseded) an older note said not to API-post TikTok because of re-compression. The owner has since asked for TikTok posts on every video (Dec 1 and Dec 3, 2026), so post it with the rest.
    - **YouTube Short:** "The Erin Brown" (@theerinbrowntv, `UCiMHg3V2Q414zFIjb8PyTcg`), public, category 17 (Sports), `#Shorts` in the description, the video title as the YouTube title.
    - **Instagram trial reel:** @e.diamondz (`29211548525143718`), `trialParams.graduationStrategy: SS_PERFORMANCE` (owner, 3 Dec 2026: auto-share to followers when it performs; replaces MANUAL).
+     - Instagram refuses videos over 100 MB (104,857,600 bytes). For a bigger export, make an IG copy from the social copy at CRF ~19 (maxrate 9M, BT.709 tags, audio copied), check SSIM ≥ 0.99, and use it for Instagram and the Facebook reel.
    - **Facebook Page "E.Diamondz"** (id `506309812910570`, the Page linked to @e.diamondz): post every finished video there too, with the same caption as the Instagram reel.
      - Use the Composio Facebook connector, connected 17 Nov 2026: `FACEBOOK_CREATE_VIDEO_POST` with `file_url` set to the export's GitHub LFS media URL. vidIQ has no Facebook Page connected.
      - Then check `FACEBOOK_GET_GRAPH_OBJECT` (fields `permalink_url,status`) until `video_status` is ready, and record the link.
