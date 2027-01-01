@@ -161,6 +161,12 @@ It replaces PHONE, FUTURE and everything below it, and it overrides the Style se
 - Plans can pre-crop any source with `crop: [x,y,w,h]` (drop burned-in captions and other creators' text).
 - **Scope in this copy:** the MANUAL layout needs his talking head. Faceless videos stay full-screen only (Dec 27 rule). Whether they also take MANUAL's yellow spoken word and drop number cards and data bars is not settled: his Dec 28 RANK rule says no yellow spoken word. The Dec 31 movie-style transitions and transition noises apply to faceless videos too ("all of the videos in my TikTok chats"). Ask him before changing the faceless look.
 
+### Approved for channel/growth videos: 3D graphics version (owner, Jan 1, 2027: "I love the way that video was edited")
+He asked for a "high quality, futuristic style video. Cinematic edits and transitions … great graphics and on-screen video graphics, including my TikTok account, my YouTube channel, my growth, put on-screen graphs". Use this look when he asks for that kind of video; MANUAL stays the default for the others.
+- Example: `projects/promo-growth/` (`3d/*.mjs` three.js scenes, `make_plan.py`, `render_shots.sh`, then `editor/manual.py`).
+- Exact 50/50 split with his face on top, about half the runtime full-screen 3D, one scene per phrase, each landing on the spoken word. Black studio with real platform colours and gold; no HUD, brackets or scan lines.
+- Real numbers only, each with its source in NOTES.md. MANUAL captions, lower on full-screen shots (`cap_full_y`). Movie transitions with quiet, varied sounds.
+
 ## Previous house style (Dec 23–31, 2026, replaced Dec 31): PHONE (`editor/phone.py`)
 **No longer the default.** It was the primary editing style for every TikTok, in every TikTok editing chat (owner, Dec 23, 2026, after rejecting the FUTURE cut as "look[s] Claude asf. Do something different": "Much better editing save that style and just make it where a lot of the B roll comes out of the split screen and covers the full screen for future videos save this style in all my TikTok chats"). It replaces FUTURE. All hard rules, fact-checking, voice, no-caption-echo, posting and cover rules still apply. First video: `projects/new-dec23/` (Oregon / Kidali); cards in `projects/new-dec23/gfx2.py`.
 - Same plan format as FUTURE/VIVID, run with `python3 editor/phone.py plan.json`. Talking head top half (untouched except the vignette), hard 50/50 split.

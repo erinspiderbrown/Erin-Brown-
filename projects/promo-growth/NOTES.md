@@ -20,4 +20,4 @@ Owner's take (4K, 62.3 s), Jan 1, 2027. He asked for a futuristic, cinematic edi
 - "Tripled my income" is his claim; no income figure is shown. The cash stacks (1 -> 3) are an illustration.
 - The comment box types example topics, not real comments.
 
-Status: finished and in Dropbox `/TikTok Exports/`. Not posted: needs a cover (one sharp photo of him; the best one online is a 1024 px headshot).
+Status: posted Jan 1, 2027 to TikTok, YouTube Shorts, Instagram (trial reel) and Facebook, as the finished cut with no separate cover. He said he loved the edit.
