@@ -8,7 +8,7 @@ Wikidata asks people writing about themselves to be open about it. Put "Creating
 
 - **Label:** Erin Brown
 - **Description:** American track and field content creator and sprinter
-  - Drop "American" if that isn't right. Descriptions must be short and neutral, with no praise.
+  - Descriptions must be short and neutral, with no praise.
 - **Also known as:** Erin "Spider" Brown | Erin Spider Brown | E.Diamondz
 
 ## Statements
@@ -20,7 +20,7 @@ Wikidata asks people writing about themselves to be open about it. Put "Creating
 | occupation (P106) | sprinter (Q4009406) | R2, R3 |
 | occupation (P106) | content creator (search the item when adding) | R1, R4 |
 | sport (P641) | athletics (Q542) | R2 |
-| member of sports team (P54) | Grand Canyon Antelopes (*search the exact item name*) | R2, R3 |
+| member of sports team (P54) | Grand Canyon Antelopes (*search the exact item name*), with end time = your last season | R2, R3 |
 | educated at (P69) | Grand Canyon University (*search the item when adding*) | R1 |
 | award received (P166) | WAC Men's Track Athlete of the Week, 2023 and 2024 (*skip if no item exists*) | R2, R3 |
 | official website (P856) | https://erinspiderbrown.github.io/ (change to erinspiderbrown.com once bought) | |
@@ -29,7 +29,7 @@ Wikidata asks people writing about themselves to be open about it. Put "Creating
 | YouTube channel ID (P2397) | UCiMHg3V2Q414zFIjb8PyTcg | |
 | World Athletics athlete ID (P1146) | *find your profile on worldathletics.org, if you have one* | |
 | date of birth (P569) | *only with a published source, otherwise leave out* | |
-| country of citizenship (P27) | *only with a published source* | |
+| country of citizenship (P27) | United States of America (Q30). Cite an article calling you a US athlete, not the EssentiallySports one that says Bahamian | |
 
 ## References (use "reference URL" P854, plus title and publication date)
 
