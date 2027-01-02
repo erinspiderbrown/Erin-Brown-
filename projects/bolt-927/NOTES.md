@@ -18,3 +18,9 @@ Commons rate-limited the download server (Retry-After 600), so the Berlin 2009 r
 
 ## Delivery
 - Dropbox: /TikTok Exports/bolt_927_tiktok_hq.mp4 (content hash verified)
+
+## Posted (Jan 2, 2027, after the owner's "Post")
+- TikTok: https://www.tiktok.com/@erinspiderbrown/video/7726206588079590686
+- YouTube Short: https://www.youtube.com/watch?v=ZRRxl5lzV1c (Sports, cover set, marked as altered/synthetic content because of the 3D track shots)
+- Instagram trial reel (SS_PERFORMANCE): https://www.instagram.com/reel/DhshWZitrUi/ (97 MB copy, SSIM 0.984)
+- Facebook Page reel: video_id 1560868472530448
