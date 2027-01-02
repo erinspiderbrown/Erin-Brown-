@@ -18,10 +18,10 @@ Wikidata asks people writing about themselves to be open about it. Put "Creating
 | instance of (P31) | human (Q5) | any below |
 | sex or gender (P21) | *Erin to choose* | |
 | occupation (P106) | sprinter (Q4009406) | R2, R3 |
-| occupation (P106) | content creator (Q108525553) | R1, R4 |
+| occupation (P106) | content creator (search the item when adding) | R1, R4 |
 | sport (P641) | athletics (Q542) | R2 |
 | member of sports team (P54) | Grand Canyon Antelopes (*search the exact item name*) | R2, R3 |
-| educated at (P69) | Grand Canyon University (Q5594559, *check the ID when adding*) | R1 |
+| educated at (P69) | Grand Canyon University (*search the item when adding*) | R1 |
 | award received (P166) | WAC Men's Track Athlete of the Week, 2023 and 2024 (*skip if no item exists*) | R2, R3 |
 | official website (P856) | https://erinspiderbrown.github.io/ (change to erinspiderbrown.com once bought) | |
 | TikTok username (P7085) | erinspiderbrown | |
