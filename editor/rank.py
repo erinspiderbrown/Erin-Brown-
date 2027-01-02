@@ -12,6 +12,7 @@ plan: audio (voice+music wav), words [{w,s,e}], duration, output, accent=[15,92,
   bars   [{t, dur, title, rows [[label, value]], hi, src}]    checked data, bars grow in one by one; hi = highlighted row
   lists  [{t, dur, title, rows [[left, right]], times [..], card=false}]  recap list, or card=true for the A/B question; times = when each row lands
   credits[{t0, t1, text}]
+  font {path, axes, axes_bold} (optional other face), caps (all-caps captions), cap_size
 """
 import sys, os, json, math, re, subprocess, wave
 import numpy as np
@@ -21,17 +22,24 @@ HERE = os.path.dirname(os.path.abspath(__file__)); FP = '/usr/share/fonts/openty
 WHT, INK = (255, 255, 255), (18, 18, 20); IMG = ('.jpg', '.jpeg', '.png', '.webp')
 ease = lambda x: 1 - (1 - min(1, max(0, x))) ** 3
 _c = {}
+FONT = {}          # plan 'font': {'path', 'axes', 'axes_bold'} swaps Inter for another face (e.g. the owner's Kumbh Sans)
+def F(fp, size):
+    if FONT.get('path') and fp in (FP, FB):
+        f = ImageFont.truetype(FONT['path'], size)
+        if FONT.get('axes'): f.set_variation_by_axes(FONT['axes'] if fp == FP else FONT.get('axes_bold', FONT['axes']))
+        return f
+    return ImageFont.truetype(fp, size)
 def text(s, size, col, stroke=None, fp=FP):
     k = (s, size, col, stroke, fp)
     if k in _c: return _c[k]
-    st = stroke or max(3, size // 24); f = ImageFont.truetype(fp, size); b = f.getbbox(s, stroke_width=st); v = f.getbbox('ÁHgp', stroke_width=st); b = (b[0], v[1], b[2], v[3]); p = 26      # same height for every word, so they share one baseline
+    st = stroke or max(3, size // 24); f = F(fp, size); b = f.getbbox(s, stroke_width=st); v = f.getbbox('ÁHgp', stroke_width=st); b = (b[0], v[1], b[2], v[3]); p = 26      # same height for every word, so they share one baseline
     L = Image.new('RGBA', (b[2] - b[0] + 2 * p, b[3] - b[1] + 2 * p)); o = (p - b[0], p - b[1])
     ImageDraw.Draw(L).text((o[0], o[1] + 5), s, font=f, fill=(0, 0, 0, 210), stroke_width=st + 2, stroke_fill=(0, 0, 0, 210))
     L = L.filter(ImageFilter.GaussianBlur(8)); ImageDraw.Draw(L).text(o, s, font=f, fill=col + (255,), stroke_width=st, stroke_fill=(0, 0, 0, 255))
     _c[k] = L; return L
 def plain(d, xy, s, size, col, fp=FP, maxw=None, anchor='mm'):       # flat print, no outline: ink on a bib or card
-    f = ImageFont.truetype(fp, size)
-    while maxw and f.getlength(s) > maxw: size -= 2; f = ImageFont.truetype(fp, size)
+    f = F(fp, size)
+    while maxw and f.getlength(s) > maxw: size -= 2; f = F(fp, size)
     d.text(xy, s, font=f, fill=col, anchor=anchor)
 def bib(n, name, sub, acc):
     k = ('bib', n, name, sub, acc)
@@ -102,7 +110,7 @@ def swish(seed, n=.32):
     n = int(n * SR); x = np.random.default_rng(seed).normal(0, 1, n); S = np.fft.rfft(x); f = np.fft.rfftfreq(n, 1 / SR)
     x = np.fft.irfft(S * np.exp(-((np.log(f + 1) - np.log(1500 + 500 * (seed % 3))) / .7) ** 2), n); return x / np.abs(x).max() * np.hanning(n) ** 1.5
 def main(pp, seg=None):
-    P = json.load(open(pp)); os.chdir(os.path.dirname(os.path.abspath(pp))); D = P['duration']; sh = P['shots']; PH = phrases(P['words'])
+    P = json.load(open(pp)); os.chdir(os.path.dirname(os.path.abspath(pp))); FONT.update(P.get('font', {})); D = P['duration']; sh = P['shots']; PH = phrases(P['words'])
     sfx = np.zeros(int((D + 1) * SR)); last = -9; lv = P.get('sfx_level', .10); snd = []
     T = [x['t'] for x in P.get('titles', [])]
     for i, s in enumerate(sh[1:], 1):          # title cards always; other cuts only when 3 s have passed
@@ -162,7 +170,7 @@ def frames(P, PH, T, a0, a1, out):
         for j, p in enumerate(PH):
             end = min(p[-1]['e'] + .3, PH[j + 1][0]['s'] if j + 1 < len(PH) else 1e9)
             if p[0]['s'] <= t < end:
-                Ls = [text(re.sub(r'[.,]$', '', w['w']), 88, WHT) for w in p]; gap = -34; tw = sum(l.width for l in Ls) + gap * (len(Ls) - 1); cs = min(1, 960 / tw); x = W / 2 - tw * cs / 2
+                Ls = [text((lambda x: x.upper() if P.get('caps') else x)(re.sub(r'[.,?!]$', '', w['w']) if P.get('caps') else re.sub(r'[.,]$', '', w['w'])), P.get('cap_size', 88), WHT) for w in p]; gap = -34; tw = sum(l.width for l in Ls) + gap * (len(Ls) - 1); cs = min(1, 960 / tw); x = W / 2 - tw * cs / 2
                 for w, l in zip(p, Ls):                            # every word waits for its own time, then pops in where it will stay
                     if w['s'] <= t + .02: put(c, l, x + l.width * cs / 2, s.get('cap_y', P.get('cap_y', 1400)), cs * (.78 + .22 * ease((t + .02 - w['s']) / .11)))
                     x += (l.width + gap) * cs

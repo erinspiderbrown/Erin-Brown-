@@ -87,7 +87,7 @@ export default async function (THREE, ctx) {
     const g = new THREE.PlaneGeometry(Math.hypot(b[0] - a[0], b[1] - a[1]), .05); g.rotateX(-Math.PI / 2); g.rotateY(-Math.atan2(b[1] - a[1], b[0] - a[0])); g.translate((a[0] + b[0]) / 2, .004, (a[1] + b[1]) / 2); add(g, lineM); sts.push({ L, ph, r }); }
   // lane numbers at the finish and 100 start (painted)
   const numTex = n => canvasTex(THREE, 256, 256, (x, w, h) => { x.clearRect(0, 0, w, h); x.fillStyle = '#f4f4f0'; x.font = 'bold 230px Arial'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(String(n), w / 2, h / 2 + 10); });
-  for (let L = 1; L <= NL; L++) for (const [xx, rot] of [[C + 2.2, -Math.PI / 2], [-C - 100 + LS - 1.4, -Math.PI / 2]]) {
+  for (let L = 1; L <= NL; L++) for (const [xx, rot] of [[C + 2.2, Math.PI / 2], [-C - 100 + LS - 1.4, Math.PI / 2]]) {
     const m = new THREE.Mesh(new THREE.PlaneGeometry(.95, .95), new THREE.MeshStandardMaterial({ map: numTex(L), transparent: true, roughness: .7, depthWrite: false }));
     m.rotation.set(-Math.PI / 2, 0, rot); m.position.set(xx, .005, R0 + (L - .5) * LW); m.receiveShadow = true; scene.add(m); }
   // ---- stands: stepped bowl + crowd ----
@@ -135,7 +135,16 @@ export default async function (THREE, ctx) {
   const box = new THREE.Mesh(new THREE.BoxGeometry(.7, .32, .12), new THREE.MeshStandardMaterial({ color: 0x15171b })); box.position.y = 1.35;
   const face = new THREE.Mesh(new THREE.PlaneGeometry(.62, .24), new THREE.MeshBasicMaterial({ map: wgT, toneMapped: false })); face.position.set(0, 1.35, .065);
   wgBox.add(pole, box, face); wgBox.position.set(-C + 20, 0, ROUT + 1.2); wgBox.rotation.y = Math.PI; scene.add(wgBox); wgBox.traverse(o => o.castShadow = true);
-  function drawWind(t) { wx.fillStyle = '#050505'; wx.fillRect(0, 0, 512, 200); wx.font = '900 150px Inter, Arial'; wx.textAlign = 'center'; wx.textBaseline = 'middle'; wx.fillStyle = '#ff3b2f'; wx.fillText(t, 256, 108); wgT.needsUpdate = true; }
+  function drawWind(t) {                  // amber seven-segment LED, unlit segments faintly visible, like a real trackside gauge
+    const SEG = { '0': 'abcdef', '1': 'bc', '2': 'abged', '3': 'abgcd', '4': 'fgbc', '5': 'afgcd', '6': 'afgedc', '7': 'abc', '8': 'abcdefg', '9': 'abcdfg', '-': 'g' };
+    wx.fillStyle = '#070605'; wx.fillRect(0, 0, 512, 200);
+    const dw = 74, dh = 136, th = 14, y0 = 32; let x = 44;
+    const seg = (c, on, ox) => { const P = { a: [ox + th, y0, dw - 2 * th, th], d: [ox + th, y0 + dh - th, dw - 2 * th, th], g: [ox + th, y0 + dh / 2 - th / 2, dw - 2 * th, th],
+        f: [ox, y0 + th, th, dh / 2 - 1.5 * th], b: [ox + dw - th, y0 + th, th, dh / 2 - 1.5 * th], e: [ox, y0 + dh / 2 + th / 2, th, dh / 2 - 1.5 * th], c: [ox + dw - th, y0 + dh / 2 + th / 2, th, dh / 2 - 1.5 * th] }[c];
+      wx.fillStyle = on ? '#ffa526' : '#2a1a0b'; if (on) { wx.shadowColor = 'rgba(255,150,40,.8)'; wx.shadowBlur = 10; } else wx.shadowBlur = 0; wx.beginPath(); wx.roundRect(P[0], P[1], P[2], P[3], 4); wx.fill(); };
+    for (const ch of t.padStart(4, ' ')) { if (ch === '.') { wx.shadowBlur = 10; wx.fillStyle = '#ffa526'; wx.beginPath(); wx.arc(x - 12, y0 + dh - 7, 8, 0, 7); wx.fill(); continue; }
+      for (const c of 'abcdefg') seg(c, (SEG[ch] || '').includes(c), x); x += dw + 26; }
+    wx.shadowBlur = 0; wgT.needsUpdate = true; }
   drawWind('-0.3');
   // ---- starting blocks ----
   function blocks(x, z, rotY) { const g = new THREE.Group(); const rail = new THREE.Mesh(new THREE.BoxGeometry(.8, .035, .07), new THREE.MeshStandardMaterial({ color: 0xb8bec6, metalness: .8, roughness: .3 }));
@@ -146,10 +155,10 @@ export default async function (THREE, ctx) {
   for (const { L, ph } of sts) { const r = R0 + (L - .5) * LW; blocks(-C - r * Math.sin(ph) - .0, r * Math.cos(ph), ph + Math.PI); }
   for (let L = 1; L <= NL; L++) blocks(-C - 100 + LS - .45, R0 + (L - .5) * LW, 0);
   // ---- pace line (broadcast "record line") across lane 5 ----
-  const paceM = new THREE.MeshBasicMaterial({ color: 0xffe11a, transparent: true, opacity: .9, toneMapped: false });
-  const pace = new THREE.Mesh(new THREE.PlaneGeometry(.18, LW * .96), paceM); pace.rotation.x = -Math.PI / 2; pace.position.y = .012; scene.add(pace);
-  const glow = new THREE.Mesh(new THREE.PlaneGeometry(.7, LW * 1.2), new THREE.MeshBasicMaterial({ color: 0xffd21a, transparent: true, opacity: .22, toneMapped: false, depthWrite: false })); glow.rotation.x = -Math.PI / 2; glow.position.y = .011; scene.add(glow);
-  const trailPts = []; const trail = new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial({ color: 0xffe11a, transparent: true, opacity: .35, toneMapped: false, depthWrite: false })); scene.add(trail);
+  const paceM = new THREE.MeshBasicMaterial({ color: 0xf2efe6, transparent: true, opacity: .95, toneMapped: false });
+  const pace = new THREE.Mesh(new THREE.PlaneGeometry(.1, LW * .96), paceM); pace.rotation.x = -Math.PI / 2; pace.position.y = .012; scene.add(pace);
+  const glow = new THREE.Mesh(new THREE.PlaneGeometry(.7, LW * 1.2), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: .08, toneMapped: false, depthWrite: false })); glow.rotation.x = -Math.PI / 2; glow.position.y = .011; scene.add(glow);
+  const trailPts = []; const trail = new THREE.Mesh(new THREE.BufferGeometry(), new THREE.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: .12, toneMapped: false, depthWrite: false })); scene.add(trail);
   function setPace(s, show = true, trailOn = false) {
     pace.visible = glow.visible = show; if (!show) { trail.visible = false; return; }
     const [x, z] = run200(s), [x2, z2] = run200(Math.min(200, s + .05)); const ang = Math.atan2(z2 - z, x2 - x);
@@ -167,11 +176,12 @@ export default async function (THREE, ctx) {
   // each shot: dur, (t) -> {pos, look, fov?, race (race clock s), trail, screen, focus}
   const SHOTS = {
     // low rail-cam on the bend: pace line out of the blocks to the 100 mark (race 0 -> 9.92 at real speed)
-    curve: { dur: 10.2, f: t => { const rt = cl(t / 9.92) * 9.92, s = dist(rt), [x, z] = run200(s), [x2, z2] = run200(Math.min(200, s + 4));
-      const r = rLane(5), ph = Math.atan2(z - 0, -(x + C)); const cp = [-C - (r + 6.5) * Math.cos(ph) , (r + 6.5) * Math.sin(ph)];
-      return { pos: V(s < 115.6 ? cp[0] : x - 3, .9, s < 115.6 ? cp[1] : ROUT + 5.5), look: V(x2, .15, z2), race: rt, fov: 40 }; } },
+    curve: { dur: 10.2, f: (t, RR) => { const rt = RR ?? cl(t / 9.92) * 9.92, s = dist(rt), [x, z] = run200(Math.max(0, s - 5)), [xo, zo] = run200(s + 2.5);
+      const r = rLane(5), a = Math.atan2(z, -(x + C)), k = (r + 2.4) / r, cp = s < 115 ? [-C + (x + C) * k, z * k] : [x, z + 2.4];
+      return { pos: V(cp[0], .55, cp[1]), look: V(xo, .05, zo), race: rt, fov: 44, focus: 7.5, ap: .006 }; } },
+    lanes: { dur: 5, f: t => ({ pos: V(C + 3.4, .42, R0 + 1.0 + t * .9), look: V(C + 1.6, 0, R0 + 1.6 + t * .9), race: -1, fov: 40, focus: 2.4, ap: .012 }) },
     // head-on down the home straight: the second 100 (race 9.92 -> 19.19)
-    straight: { dur: 9.5, f: t => { const rt = 9.92 + cl(t / 9.27) * 9.27, s = dist(rt), [x, z] = run200(s); return { pos: V(C + 26, 1.6 + .4 * t / 9.5, rLane(5) + .8), look: V(x, .2, z), race: rt, fov: 24, focus: C + 26 - x }; } },
+    straight: { dur: 9.5, f: (t, RR) => { const rt = RR ?? 9.92 + cl(t / 9.27) * 9.27, s = dist(rt), [x, z] = run200(s); return { pos: V(C + 26, 1.6 + .4 * t / 9.5, rLane(5) + .8), look: V(x, .2, z), race: rt, fov: 24, focus: C + 26 - x }; } },
     // side tracking along the straight, fast, motion-blurred (the flying start)
     fly: { dur: 6, f: t => { const rt = 11 + t * .9, s = dist(rt), [x, z] = run200(s); return { pos: V(x + 1.5, 1.0, ROUT + 4), look: V(x + 6, .3, z), race: rt, trail: true, fov: 34 }; } },
     // wide aerial over the west bend: the stagger, the big screen behind
@@ -181,20 +191,20 @@ export default async function (THREE, ctx) {
     // the open 100 start: low across all eight lanes of blocks
     start100: { dur: 5.5, f: t => { const x0 = -C - 100 + LS; return { pos: V(x0 + 7 - .8 * t, .55, ROUT + 3.5), look: V(x0 - .5, .1, R0 + 4 * LW), race: -1, fov: 34, focus: 9, ap: .004 }; } },
     // the big screen from the finish area (numbers set per cue with SCREEN)
-    screen: { dur: 6, f: t => ({ pos: V(C - 6 - 2 * t / 6, 2.2, ROUT + 1), look: V(-C - RT + 3, YT + 2, 0), race: -1, fov: 17 + 1.5 * t / 6, focus: 130 }) },
+    screen: { dur: 6, f: t => ({ pos: V(C - 6 - 2 * t / 6, 2.2, ROUT + 1), look: V(-C - RT + 3, YT + 2, 0), race: -1, fov: 13 - .8 * t / 6, focus: 130, ap: .0001, mb: .004 }) },
     // the wind gauge, close
-    wind: { dur: 4, f: t => { const p = wgBox.position; return { pos: V(p.x - 1.0 + .2 * t, 1.3, p.z - 1.7 + .2 * t), look: V(p.x, 1.32, p.z), race: -1, fov: 30, focus: 1.9, ap: .01 }; } },
+    wind: { dur: 4, f: t => { const p = wgBox.position; return { pos: V(p.x - .5 + .15 * t, 1.3, p.z - 2.1 + .15 * t), look: V(p.x, 1.34, p.z), race: -1, fov: 30, focus: 1.9, ap: .01 }; } },
     // overhead of the whole 200 with the pace line sweeping round (race 0 -> 19.19 at 2x)
     top: { dur: 10, f: t => { const rt = cl(t / 9.6) * 19.19, s = dist(rt), [x, z] = run200(s); return { pos: V(10, 23, 56), look: V(lerp(-40, 20, sm(cl(t / 9.6))), 0, 20), race: rt, trail: true, fov: 44, focus: 90 }; } },
     // finish line, low, looking back up the straight
-    finish: { dur: 6, f: t => { const rt = 16 + cl(t / 3.3) * 3.19, s = dist(rt), [x, z] = run200(s); return { pos: V(C + 1.5, .5, ROUT + 1.5 + .2 * t), look: V(C - 14, .4, rLane(5)), race: rt, fov: 30, focus: 4 + Math.max(0, C - x), ap: .003 }; } },
+    finish: { dur: 6, f: (t, RR) => { const rt = RR ?? 16 + cl(t / 3.3) * 3.19, s = dist(rt), [x, z] = run200(s); return { pos: V(C + 1.5, .5, ROUT + 1.5 + .2 * t), look: V(C - 1.5, .05, rLane(5)), race: rt, fov: 38, focus: 3.5, ap: .004 }; } },
   };
-  const [name, ...cue] = (ctx.shot || 'curve').split('|'); const SH = SHOTS[name];
+  const [nm, ...cue] = (ctx.shot || 'curve').split('|'); const [name, r0, r1, rd] = nm.split('~'); const SH = SHOTS[name]; const RRf = r0 === undefined ? (t => undefined) : (t => +r0 + (+r1 - +r0) * cl(t / +rd));
   // SCREEN cues: "screen|9.58 + 9.58|19.16@2.5" -> lines appear one by one (t@ seconds optional)
   const lines = cue.map(c => { const [txt, at] = c.split('@'); return { txt, at: +(at || 0) }; });
   return { scene, camera: cam, bloom: { strength: .55, radius: .5, threshold: .82 }, dof,
-    update(t) { const o = SH.f(Math.min(t, SH.dur)); cam.position.copy(o.pos); cam.fov = o.fov || 38; cam.updateProjectionMatrix(); cam.lookAt(o.look);
-      dof.focus = o.focus || cam.position.distanceTo(o.look); dof.aperture = (o.ap || .0012); dof.maxblur = .011;
+    update(t) { const o = SH.f(Math.min(t, SH.dur), RRf(t)); cam.position.copy(o.pos); cam.fov = o.fov || 38; cam.updateProjectionMatrix(); cam.lookAt(o.look);
+      dof.focus = o.focus || cam.position.distanceTo(o.look); dof.aperture = (o.ap || .0012); dof.maxblur = (o.mb || .045);
       flashes(t); if (o.race >= 0) setPace(dist(o.race), true, !!o.trail); else setPace(0, false);
       if (lines.length) drawScreen(lines.filter(l => t >= l.at).map((l, i, a) => [l.txt, i === a.length - 1 && a.length > 1 ? 230 : (a.length > 2 ? 150 : 200), i === a.length - 1 && a.length > 1 ? '#ffe11a' : '#ffffff']));
       else drawScreen([['', 100]]); } };
