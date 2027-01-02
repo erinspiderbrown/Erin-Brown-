@@ -9,7 +9,7 @@
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Erin &quot;Spider&quot; Brown">
 <meta property="og:description" content="Track and field content creator, sprinter and journalist.">
-<meta property="og:image" content="https://erinspiderbrown.github.io/erin-race.jpg">
+<meta property="og:image" content="https://erinspiderbrown.github.io/erin-portrait.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {
@@ -18,7 +18,7 @@
   "name": "Erin Brown",
   "alternateName": ["Erin \"Spider\" Brown", "Erin Spider Brown", "The Erin Brown"],
   "url": "https://erinspiderbrown.github.io/",
-  "image": "https://erinspiderbrown.github.io/erin-race.jpg",
+  "image": "https://erinspiderbrown.github.io/erin-portrait.jpg",
   "jobTitle": "Track and field content creator",
   "description": "American track and field content creator, sprinter and journalist, known for reactions, breakdowns and commentary on the sport.",
   "nationality": { "@type": "Country", "name": "United States" },
@@ -72,12 +72,17 @@
   .card p { color:#d4d4d8; font-size:15px; }
   .cta { display:inline-block; margin-top:22px; font-family:Montserrat; font-weight:800; font-size:16px; text-decoration:none; background:var(--accent); color:#111; padding:14px 24px; border-radius:999px; }
   footer { border-top:1px solid var(--line); padding:28px 0 40px; color:var(--muted); font-size:13px; }
+  .gallery { display:grid; grid-template-columns:1fr 1.5fr 1fr; gap:14px; }
+  .gallery figure { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  .gallery img { width:100%; height:340px; object-fit:cover; display:block; }
+  .gallery figcaption { padding:12px 14px; color:var(--muted); font-size:13px; }
+  @media (max-width:760px) { .gallery { grid-template-columns:1fr; } }
 </style>
 </head>
 <body>
 <header class="hero">
   <div class="wrap">
-    <img src="erin-race.jpg" alt="Erin Brown sprinting for Grand Canyon University">
+    <img src="erin-portrait.jpg" alt="Erin Brown in a Grand Canyon University uniform">
     <div>
       <div class="kicker">Track and field creator · Sprinter · Journalist</div>
       <h1>Erin <span>"Spider"</span> Brown</h1>
@@ -97,6 +102,17 @@
     <p>I'm Erin "Spider" Brown, a track and field content creator, sprinter and journalist. I make reactions, breakdowns and hot takes on the sport's biggest athletes and storylines, and I'm the creator of "The Spider" and "Rolled."</p>
     <p>On the track, I sprinted for Grand Canyon University (GCU), where I'm now working on my master's degree. I was named WAC Men's Track Athlete of the Week in April 2023 and again in March 2024, after WAC-leading runs of 10.35 in the 100m and 20.70 in the 200m at the Willie Williams Classic.</p>
     <p>Off the track, I've been a featured creator in Postgame's Reebok NIL campaign, a guest on Justin Gatlin's <i>Ready Set Go</i> podcast, and I released the track diss record "Step Sons." My takes on the sport's stars regularly make headlines.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Photos</h2>
+    <div class="gallery">
+      <figure><img src="erin-gcu.jpg" alt="Erin Brown on the indoor track for GCU" loading="lazy"><figcaption>On the track for Grand Canyon University.</figcaption></figure>
+      <figure><img src="erin-rolled.jpg" alt="Erin Brown performing with a microphone surrounded by runners filming on their phones" loading="lazy"><figcaption>Performing for a crowd of runners in a "Rolled" shirt.</figcaption></figure>
+      <figure><img src="erin-wac.jpg" alt="Erin Brown holding the 2023 WAC Men's Outdoor Track and Field champion trophy" loading="lazy"><figcaption>With the 2023 WAC Men's Outdoor Track &amp; Field champion trophy.</figcaption></figure>
+    </div>
   </div>
 </section>
 
